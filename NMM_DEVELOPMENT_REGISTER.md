@@ -1,7 +1,7 @@
 # NMM — kanoniczny rejestr rozwoju
 
 **Stan na:** 2026-09-17
-**Przejrzana rewizja bazowa NMM:** `2211448d276643c96ca689176c343cf60cb3bc8d`
+**Przejrzana rewizja bazowa NMM:** `afa171508ceda65b18ce70839af5689b83fa4707`
 **Rola dokumentu:** jedno miejsce, które mówi, co naprawdę jest w kodzie i co nadal trzeba zrobić.
 
 Ten rejestr łączy:
@@ -18,6 +18,7 @@ Ten rejestr łączy:
   wykonane 2026-09-17,
 - audyt, implementację, testy i benchmark odbiorczy P-02 wykonane 2026-09-17,
 - audyt, implementację, testy i benchmark odbiorczy P-03 wykonane 2026-09-17,
+- audyt kodu i research naukowo-techniczny P-15 wykonane 2026-09-17,
 - oraz review kolejności prac wykonane 2026-09-06.
 
 Stare dokumenty nadal wyjaśniają historię i szczegóły decyzji. Ten plik jest nadrzędnym źródłem **aktualnego statusu**.
@@ -802,21 +803,41 @@ wykonalności nie gorszą o więcej niż 5 punktów procentowych.
 **Status:** `planned`
 **Priorytet:** P1
 **Dotyczy:** `update_model.md` Priority 3
+**Plan wykonawczy:** [`P15_ANTI_ALIAS_DECIMATION_PLAN.md`](P15_ANTI_ALIAS_DECIMATION_PLAN.md)
 
 **Problem:** Redukcja 48 kHz do 1 kHz używa prostego uśredniania bloków. Tłumi część wysokich składowych, ale nie daje precyzyjnie zdefiniowanego filtra antyaliasingowego. Energia spoza nowego pasma może trafić w złe miejsce.
 
-**Pomysł na rozwiązanie:**
+**Wynik audytu:** Cel pozostaje potrzebny, ale poprzedni opis był zbyt ogólny.
+Jednobiegunowy filtr obwiedni 80 Hz łagodnie tłumi szybsze zmiany i nie jest
+wystarczającą ochroną antyaliasingową. Obecny filtr prostokątny ma liniową fazę,
+lecz słabe listki boczne i nieopisane odniesienie czasowe. Nie należy też
+zmieniać wspólnej funkcji w sposób, który nadpisze znaczenie LegacyV1.
 
-1. Zdefiniować wymagane pasmo modulacji i pasmo przejściowe.
-2. Zastosować wersjonowany filtr FIR/IIR przed decymacją.
-3. Zmierzyć charakterystykę amplitudową, opóźnienie i tłumienie aliasów.
-4. Dodać testy sinusów poniżej i powyżej częstotliwości Nyquista oraz test zachowania fazy dla PLV.
+**Zaktualizowany pomysł na rozwiązanie:**
+
+1. Zachować pasmo modulacji 0–80 Hz i użyć szerokiego pasma przejściowego
+   80–500 Hz przy wyjściu 1 kHz.
+2. Dodać dla CandidateV2 wersjonowany, symetryczny FIR o liniowej fazie,
+   tętnieniu najwyżej 0,01 dB i tłumieniu co najmniej 80 dB od 500 Hz.
+3. Wspólnie filtrować kanały używane przez P-03, a grupy nośne dla NMM tworzyć
+   z tych samych zdecymowanych próbek.
+4. Jawnie skompensować i zapisać opóźnienie, zachowanie brzegów oraz hash
+   współczynników. Schema 2–5 i LegacyV1 zachowują stare uśrednianie blokowe.
+5. Zmierzyć charakterystykę amplitudy, fazę i aliasy, a następnie ponowić
+   benchmarki P-02, P-03 i P-06 dla nowego Candidate.
 
 **Dlaczego warto:** Błąd decymacji może stworzyć nieistniejącą wolną modulację albo zmienić jej fazę, co bezpośrednio wpływa na CET i PLV.
 
-**Prace naukowe i techniczne:** [Hohmann 2002 — kontrolowana analiza filtrowa](https://www.amtoolbox.org/amt-1.6.0/doc/models/hohmann2002.php); standardowa teoria wieloczęstotliwościowego DSP jest tu podstawą inżynierską, nie hipotezą neurobiologiczną.
+**Prace naukowe i techniczne:** [Crochiere i Rabiner 1975 — FIR i decymacja wielostopniowa](https://web.ece.ucsb.edu/Faculty/Rabiner/ece259/Reprints/087_optimum%20fir%20digital%20filters),
+[Parks i McClellan 1972 — liniowofazowe FIR](https://doi.org/10.1109/TCT.1972.1083419),
+[Jepsen et al. 2008 — filtr obwiedni jako osobny element modelu słuchowego](https://pubmed.ncbi.nlm.nih.gov/18646987/),
+[Widmann et al. 2015 — kontrola amplitudy, fazy, opóźnienia i artefaktów](https://pubmed.ncbi.nlm.nih.gov/25128257/).
 
-**Kryteria odbioru:** Jawna specyfikacja filtra; testy tłumienia aliasów i odpowiedzi fazowej; parametry filtra w sygnaturze modelu; porównanie wpływu na istniejące goldeny.
+**Kryteria odbioru:** Filtr spełnia zmierzone progi 0–80/500–24 000 Hz;
+testy potwierdzają amplitudę, względną fazę, czas i brak aliasów w paśmie P-03;
+parametry oraz hash są w sygnaturze i replay; P-03 oraz NMM korzystają z tych
+samych próbek; LegacyV1 i schema 2–5 zachowują wynik; powtórzone benchmarki
+P-02, P-03 i P-06 oraz artefakt P-15 przechodzą zapisane progi.
 
 ## P-16. Jeden status, poprawne komentarze i polityka twierdzeń
 
