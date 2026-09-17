@@ -1,7 +1,7 @@
 # NMM — kanoniczny rejestr rozwoju
 
 **Stan na:** 2026-09-17
-**Przejrzana rewizja bazowa NMM:** `99e58bc67d0b9a141becf524386fddc1b1d018ae`
+**Przejrzana rewizja bazowa NMM:** `f1035b61eca726a499bad881f71551ad1480088f`
 **Rola dokumentu:** jedno miejsce, które mówi, co naprawdę jest w kodzie i co nadal trzeba zrobić.
 
 Ten rejestr łączy:
@@ -14,6 +14,9 @@ Ten rejestr łączy:
 - review kodu wykonane 2026-09-03,
 - audyt RNG i research P-06 wykonane 2026-09-04–05,
 - implementację i pełny odbiór P-06 wykonane 2026-09-17,
+- pełny benchmark wiarygodności P-10 oraz decyzję o zamrożeniu promocji
+  wykonane 2026-09-17,
+- audyt kodu, research naukowy i plan realizacji P-02 wykonane 2026-09-17,
 - oraz review kolejności prac wykonane 2026-09-06.
 
 Stare dokumenty nadal wyjaśniają historię i szczegóły decyzji. Ten plik jest nadrzędnym źródłem **aktualnego statusu**.
@@ -81,7 +84,7 @@ Prosty słownik:
 | P-07 | `planned` | P1 | Pobudzenie z niepewnością |
 | P-08 | `planned` | P0 | Nowy, wielowymiarowy scoring |
 | P-09 | `planned` | P1 | Ciągłe profile osób |
-| P-10 | `in_progress` | P0 | Implementacja gotowa; benchmark wiarygodności wykazał niepraktyczny budżet 60 s/N=32 |
+| P-10 | `planned` | P0 | Kod eksperymentalny gotowy; promocja zamrożona do ustabilizowania modelu i krótszego protokołu |
 | P-11 | `planned` | P1 | Kontrakt i walidacja surrogate |
 | P-12 | `planned` | P0/P1 | Prawdziwe dane i promocja komponentów |
 | P-13 | `planned` | P1/P3 | Granice celu Sleep i przyszły closed-loop |
@@ -371,22 +374,47 @@ człowieka; ten dowód należy do P-12.
 **Status:** `planned`
 **Priorytet:** P0
 **Dotyczy:** Audit F2, `update_model.md` Priority 1, nowe review normalizacji
+**Szczegółowy plan:** [`P02_LEVEL_CALIBRATION_PLAN.md`](P02_LEVEL_CALIBRATION_PLAN.md)
 
-**Problem:** Pipeline normalizuje każde ucho do własnego maksimum, a FHN dzieli każdy wynik przez jego własny percentyl 95. Przez to cichy i głośny wariant mogą wyglądać dla modelu prawie tak samo.
+**Problem:** Pipeline normalizuje każde ucho do własnego maksimum, a FHN dzieli
+każdy wynik przez jego własny percentyl 95. Przez to cichy i głośny wariant
+mogą wyglądać dla modelu prawie tak samo, a prawdziwa różnica poziomu między
+uszami może zniknąć. Jednocześnie poziom cyfrowy, LUFS, oszacowanie SPL i
+wejście NMM nie mają dziś osobnych, jednoznacznych znaczeń.
 
 **Pomysł na rozwiązanie:**
 
-1. Wprowadzić jeden stały poziom odniesienia, np. mapowanie cyfrowego poziomu sygnału na dB SPL dla określonego urządzenia lub profilu kalibracyjnego.
-2. Zastąpić normalizację per preset stałym gainem zapisanym w sygnaturze modelu.
-3. Zachować ochronę numeryczną wyłącznie jako jawny limiter, nie jako ukrytą normalizację.
-4. Rozdzielić głośność, siłę modulacji i kształt widma.
-5. Dodać testy: wzrost SPL powinien w określonym zakresie monotonicznie zmieniać drive, a identyczny preset przy tym samym SPL ma dawać ten sam wynik.
+1. Zachować LegacyV1 bez zmian i dodać nowy, wersjonowany tryb candidate.
+2. Wprowadzić profil kalibracji z cyfrowym punktem odniesienia, SPL, punktem
+   pomiarowym, kanałami, odpowiedzią częstotliwościową i niepewnością.
+3. Udostępnić jawnie umowny profil wirtualny do CI oraz osobny profil zmierzonego
+   urządzenia. Bez pomiaru nie nazywać wyniku rzeczywistym SPL słuchawek.
+4. Zastąpić normalizację per preset i p95 stałymi gainami zapisanymi w sygnaturze
+   modelu. Limiter ma jedynie wykrywać przeciążenie i raportować clipping.
+5. Rozdzielić pola cyfrowe (`dBFS`, `LUFS`), oszacowany poziom przy uchu
+   (`dB SPL`, Pa) oraz skalę wejścia modelu.
+6. Zachować różnicę poziomu lewo–prawo i dodać testy kontrfaktyczne: `+6.0206 dB`
+   cyfrowo daje `+6.0206 dB` w skalibrowanym drive w liniowym zakresie.
+7. Wymagać monotoniczności samego wejścia modelu, ale nie końcowego score,
+   ponieważ biologiczna odpowiedź ma próg, kompresję i nasycenie.
+8. Po zmianie skali ponowić benchmark P-06; po P-15 ponowić testy amplitudy
+   i fazy.
 
 **Dlaczego warto:** Poziom dźwięku wpływa na słyszalność, komfort i siłę odpowiedzi. Optymalizator nie powinien traktować `master_gain` jako prawie martwego parametru.
 
-**Prace naukowe:** [Glasberg i Moore — modele głośności dźwięków zmiennych w czasie](https://pmc.ncbi.nlm.nih.gov/articles/PMC4227665/), [Ross et al. 2003](https://pubmed.ncbi.nlm.nih.gov/14644459/).
+**Prace naukowe i standardy:** [ITU-R BS.1770-5 — głośność programu i true peak](https://www.itu.int/rec/R-REC-BS.1770-5-202311-I),
+[ITU-T P.57 — sztuczne uszy](https://www.itu.int/dms_pubrec/itu-t/rec/p/T-REC-P.57-202106-I%21%21TOC-HTM-E.htm),
+[ITU-T P.381 — pomiary słuchawek](https://www.itu.int/epublications/publication/itu-t-p-381-2023-03-technical-requirements-and-test-methods-for-analogue-wired-headsets-or-headphones-and-corresponding-universal-interface-of-termina),
+[ITU-T H.870 — dawka odsłuchu](https://www.itu.int/rec/T-REC-H.870-202203-I/en),
+[Heil et al. — funkcje poziom–odpowiedź nerwu słuchowego](https://pmc.ncbi.nlm.nih.gov/articles/PMC6703539/),
+[Irino i Patterson — poziomozależny gammachirp](https://pubmed.ncbi.nlm.nih.gov/19330044/).
 
-**Kryteria odbioru:** Brak normalizacji zależnej od maksimum/p95 presetu w candidate path; jawny profil kalibracji; testy monotoniczności; poziom SPL widoczny w eksporcie.
+**Kryteria odbioru:** Brak normalizacji zależnej od maksimum lub p95 badanego
+presetu w candidate path; jawny i hashowany profil kalibracji; zachowane
+różnice poziomu między presetami i kanałami; clipping widoczny i traktowany
+jako błąd; SPL eksportowany tylko z odpowiednim statusem oraz niepewnością;
+replay wymaga tego samego profilu; LegacyV1 zachowuje goldeny; testy jednostek,
+pipeline'u i ponowiony benchmark P-06 przechodzą.
 
 ## P-03. Pełne oddzielenie nośnej od modulacji
 
@@ -525,7 +553,7 @@ człowieka; ten dowód należy do P-12.
 
 ## P-10. Optymalizator dla zmiennych mieszanych i realnego presetu
 
-**Status:** `in_progress`
+**Status:** `planned`
 **Priorytet:** P0
 **Dotyczy:** `update_model.md` Priority 14 i 28, review przestrzeni optymalizacji
 
@@ -551,7 +579,7 @@ wyboru czasu oceny i liczby realizacji.
 
 **Dlaczego warto:** Optymalizator będzie szukał po parametrach, które rzeczywiście zmieniają audio, i przestanie nadawać sztuczny porządek kategoriom.
 
-**Stan implementacji 2026-09-17:**
+**Stan implementacji przed zamrożeniem 2026-09-17:**
 
 1. Dodano wersjonowany `mixed-v2` o 423 polach i ośmiu stabilnych slotach.
    Kategorie są dziedziczone lub losowane jako etykiety. Parametry ciągłe są
@@ -588,14 +616,20 @@ wyboru czasu oceny i liczby realizacji.
 9. Wybrany budżet ujawnił blocker obliczeniowy. Zamrożony development wymaga
    około 51,3 mln replik, a confirmation 19,0–23,9 mln. Pomiar na Apple M1 Pro
    daje dolne oszacowanie 406–434 dni przy ośmiu pracownikach. Przed dalszym
-   benchmarkiem trzeba zamrozić i sprawdzić adaptacyjne budżetowanie lub
-   wielopoziomową selekcję; szczegóły zawiera
+   wznowieniem trzeba zaprojektować i sprawdzić adaptacyjne budżetowanie lub
+   wielopoziomową selekcję na ustabilizowanym modelu; szczegóły kosztu zawiera
    [`cost_estimate.json`](benchmarks/p10/reliability/cost_estimate.json).
 
-`legacy-v1` pozostaje domyślny. Zmiana domyślnej ścieżki nastąpi wyłącznie po
-wykonalnym benchmarku rozwojowym i niezależnym potwierdzeniu. Obecne artefakty
-nie pozwalają na promocję; potwierdzają wiarygodność 60 s/N=32 i pokazują, że
-protokołu optymalizatora nie można wykonać w obecnej postaci.
+**Decyzja o zamrożeniu:** `mixed-v2` pozostaje eksperymentalny, a `legacy-v1`
+domyślny. Nie rozwijamy teraz adaptacyjnego budżetowania, nie uruchamiamy pełnej
+optymalizacji i nie promujemy nowej ścieżki. P-02 zmieni skalę wejścia, a P-03,
+P-04, P-08 i P-15 zmienią model lub jego wynik; obecny benchmark nie może więc
+być końcowym dowodem dla przyszłej wersji. Do P-10 wracamy po ustabilizowaniu
+tych elementów oraz kontraktu P-11. Wtedy najpierw projektujemy wykonalny,
+adaptacyjny protokół, a dopiero potem wykonujemy development i niezależne
+confirmation. Artefakty z 2026-09-17 pozostają dowodem dla obecnej rewizji:
+potwierdzają wiarygodność 60 s/N=32 i pokazują, że stałego protokołu nie można
+wykonać w rozsądnym czasie.
 
 **Prace naukowe:** [Storn i Price 1997](https://doi.org/10.1023/A:1008202821328),
 [JADE — Zhang i Sanderson 2009](https://doi.org/10.1109/TEVC.2009.2014613),
@@ -757,12 +791,14 @@ wykonalności nie gorszą o więcej niż 5 punktów procentowych.
 
 # Kolejność realizacji
 
-**Aktualny priorytet:** Faza 0 jest zamknięta. Kod kandydata P-10 jest gotowy,
-a benchmark wiarygodności wybrał 60 s/N=32. Pełny protokół wymaga ponad
-70 mln replik, dlatego następnym krokiem P-10 jest zamrożenie wykonalnego,
-adaptacyjnego budżetowania i ponowny audyt jego błędu selekcji. Dopiero potem
-można wykonać development, confirmation i decyzję o promocji. P-11 oraz
-infrastruktura P-12 pozostają kolejnymi zadaniami Fazy A.
+**Aktualny priorytet:** Faza 0 jest zamknięta. P-10 jest zamrożone bez promocji:
+kod eksperymentalny zostaje w repozytorium, ale pełny protokół wymaga ponad
+70 mln replik i dotyczyłby modelu, który zaraz zmienimy. Pierwszym aktywnym
+zadaniem jest P-02 według
+[`P02_LEVEL_CALIBRATION_PLAN.md`](P02_LEVEL_CALIBRATION_PLAN.md). Najpierw
+naprawiamy skalę poziomu, potem nośną/modulację, decymację, model candidate i
+scoring. Do P-10 wracamy na ustabilizowanej wersji, razem z P-11, aby zbudować
+krótszy protokół bez płacenia za benchmark nieaktualnego celu.
 
 Dalsza kolejność rozdziela pilne naprawy, przygotowanie walidacji i rozwój modelu.
 Zadania P-10, P-11, P-12 i P-13 obejmują kilka etapów, dlatego pojawiają się
@@ -819,10 +855,9 @@ jest określony przed jego budową.
 ## Faza B — kalibracja poziomu i stabilność numeryczna
 
 1. P-02 — stała amplituda i jawny profil kalibracji SPL.
-2. P-10, zakres czasu oceny (`in_progress`), oraz weryfikacja numeryczna
-   rdzenia przed P-04 — benchmark względem 60 s/64 realizacji jest wykonany i
-   wybrał 60 s/N=32. Pozostaje opracowanie wykonalnego budżetowania, które
-   zachowa decyzje pełnego panelu, i jego osobna walidacja.
+2. Weryfikacja numeryczna rdzenia przed P-04. Benchmark P-10 względem
+   60 s/64 realizacji wybrał 60 s/N=32, ale dalsze strojenie budżetu jest
+   zamrożone do czasu ustabilizowania modelu.
 
 Korzystamy z seedowania odebranego w fazie 0.
 Po zmianie skali wejścia albo czasu analizy trzeba
@@ -866,13 +901,13 @@ wyniku wymaga nowego, niezależnego sprawdzianu przed kolejną promocją.
 
 ## Faza E — wydajność wyszukiwania i warunkowa rozbudowa
 
-1. P-10, pełna przebudowa (`in_progress`) — implementacja zmiennych mieszanych,
-   masek, crowding, restartów, SHADE i redukcji populacji jest gotowa;
-   pełny stały budżet 60 s/N=32 okazał się niewykonalny. Pozostaje walidacja
-   adaptacyjnego budżetowania, porównanie jakości na wiarygodnych ewaluacjach
-   oraz osobna decyzja o zmianie wartości domyślnej.
-2. P-11, pełny zakres — nowy dataset i surrogate dla ustabilizowanego
+1. P-11, pełny zakres — nowy dataset i surrogate dla ustabilizowanego
    kontraktu; ocena top-K recall/regret oraz niewidzianych trajektorii.
+2. P-10, wznowienie po P-02/P-03/P-04/P-08/P-15 i kontrakcie P-11 — walidacja
+   adaptacyjnego budżetowania na aktualnym modelu, porównanie jakości na
+   wiarygodnych ewaluacjach oraz osobna decyzja o zmianie wartości domyślnej.
+   Gotowe mechanizmy mixed-v2, masek, crowding, restartów, SHADE i redukcji
+   populacji pozostają zamrożonym punktem startowym.
 3. P-14 — dynamiczne półkule i ewentualna sieć wielu kolumn wyłącznie jako
    eksperyment wymagający wykazania przewagi nad prostszym modelem.
 4. P-13, zakres closed-loop — osobny przyszły projekt z własnym protokołem

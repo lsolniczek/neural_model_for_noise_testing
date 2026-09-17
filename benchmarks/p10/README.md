@@ -1,10 +1,17 @@
 # P-10 — benchmark wiarygodności i optymalizatora
 
-P-10 ma dwa kolejne etapy. Pierwszy wybiera najkrótszy czas oceny i najmniejszy
-panel seedów, które zachowują wynik 60 s/64 realizacji. Drugi używa wybranego
-budżetu do porównania `legacy-v1` z wariantami `mixed-v2`. Wynik rozwojowy służy
-do wyboru jednego kandydata, a osobna domena seedów potwierdzająca decyduje o
-promocji.
+> **Stan od 2026-09-17: zamrożony bez promocji.** `mixed-v2` pozostaje
+> eksperymentalny, a `legacy-v1` domyślny. Nie uruchamiamy drugiego etapu ani
+> nie stroimy teraz jego budżetu, ponieważ P-02, P-03, P-04, P-08 i P-15
+> zmienią model lub rozkład score. Do benchmarku wracamy na ustabilizowanej
+> wersji, po ustaleniu kontraktu P-11. Decyzję i kolejność zapisuje
+> [`NMM_DEVELOPMENT_REGISTER.md`](../../NMM_DEVELOPMENT_REGISTER.md).
+
+Zamrożony protokół P-10 miał dwa kolejne etapy. Pierwszy wybierał najkrótszy
+czas oceny i najmniejszy panel seedów, które zachowują wynik 60 s/64 realizacji.
+Drugi miał użyć wybranego budżetu do porównania `legacy-v1` z wariantami
+`mixed-v2`. Wynik rozwojowy miał służyć do wyboru jednego kandydata, a osobna
+domena seedów potwierdzająca do decyzji o promocji.
 
 ## Wynik etapu wiarygodności — 2026-09-17
 
