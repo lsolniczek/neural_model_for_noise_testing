@@ -1,4 +1,8 @@
-use crate::auditory::ArousalModel;
+use crate::auditory::{
+    ArousalModel, CandidateAuditoryFeatureRevision, MAX_PEAKS, MIN_RELIABLE_CYCLES,
+    MIN_RELIABLE_PROMINENCE_DB, MODULATION_MAX_HZ, MODULATION_MIN_HZ, WELCH_MAX_SEGMENT_SAMPLES,
+    WELCH_OVERLAP_DENOMINATOR, WELCH_OVERLAP_NUMERATOR,
+};
 use crate::brain_type::{BandModelType, BrainType, CandidateBrainProfile, TonotopicParams};
 use crate::level_calibration::LevelCalibrationProfile;
 use crate::neural::fhn::legacy_constants_snapshot as fhn_legacy_constants_snapshot;
@@ -15,6 +19,37 @@ pub const MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 3;
 pub const LEGACY_MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 2;
 /// Candidate-v2 schema with an embedded, content-addressed level profile.
 pub const CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 4;
+/// Candidate-v2 schema with channel-resolved cochlear modulation features.
+pub const COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 5;
+
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct CandidateFeatureAnalysisSnapshot {
+    pub modulation_min_hz: f64,
+    pub modulation_max_hz: f64,
+    pub welch_max_segment_samples: usize,
+    pub welch_overlap_numerator: usize,
+    pub welch_overlap_denominator: usize,
+    pub min_reliable_cycles: f64,
+    pub min_reliable_prominence_db: f64,
+    pub max_peaks: usize,
+    pub channel_envelope_decimation_factor: usize,
+}
+
+impl CandidateFeatureAnalysisSnapshot {
+    pub fn cochlear_modulation_v1(channel_envelope_decimation_factor: usize) -> Self {
+        Self {
+            modulation_min_hz: MODULATION_MIN_HZ,
+            modulation_max_hz: MODULATION_MAX_HZ,
+            welch_max_segment_samples: WELCH_MAX_SEGMENT_SAMPLES,
+            welch_overlap_numerator: WELCH_OVERLAP_NUMERATOR,
+            welch_overlap_denominator: WELCH_OVERLAP_DENOMINATOR,
+            min_reliable_cycles: MIN_RELIABLE_CYCLES,
+            min_reliable_prominence_db: MIN_RELIABLE_PROMINENCE_DB,
+            max_peaks: MAX_PEAKS,
+            channel_envelope_decimation_factor,
+        }
+    }
+}
 
 /// Exact DSP source revision used by this NMM build.
 ///
@@ -466,4 +501,8 @@ pub struct ModelSignature {
     pub candidate_drive_abs_limit: Option<f64>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub fhn_input_abs_limit: Option<f64>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub candidate_auditory_feature_revision: Option<CandidateAuditoryFeatureRevision>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub candidate_feature_analysis: Option<CandidateFeatureAnalysisSnapshot>,
 }

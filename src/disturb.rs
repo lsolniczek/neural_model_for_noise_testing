@@ -187,6 +187,7 @@ impl DisturbConfig {
             arousal_model: self.arousal_model,
             fixed_arousal: self.fixed_arousal,
             level_calibration_profile: None,
+            candidate_auditory_feature_revision: Default::default(),
             jr_stochastic_sigma: self.jr_stochastic_sigma,
             cet_b_slow_rate: self.cet_b_slow_rate,
             cet_b_slow_gain: self.cet_b_slow_gain,
@@ -788,6 +789,8 @@ fn run_disturb_legacy_ablated(preset: &Preset, config: &DisturbConfig) -> Distur
         fhn_eeg_gain: None,
         candidate_drive_abs_limit: None,
         fhn_input_abs_limit: None,
+        candidate_auditory_feature_revision: None,
+        candidate_feature_analysis: None,
     };
 
     summarize_disturb_result(
@@ -1542,6 +1545,8 @@ mod tests {
                 target_lfo_freq: None,
                 assr_effective_gain: None,
                 level_diagnostics: None,
+                candidate_left_channels: None,
+                candidate_right_channels: None,
             };
             apply_seeded_auditory_perturbation(
                 &mut auditory,

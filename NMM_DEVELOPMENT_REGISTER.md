@@ -1,7 +1,7 @@
 # NMM — kanoniczny rejestr rozwoju
 
 **Stan na:** 2026-09-17
-**Przejrzana rewizja bazowa NMM:** `2495dac4cf34a59088c067f7e9e3faff685d64a1`
+**Przejrzana rewizja bazowa NMM:** `2211448d276643c96ca689176c343cf60cb3bc8d`
 **Rola dokumentu:** jedno miejsce, które mówi, co naprawdę jest w kodzie i co nadal trzeba zrobić.
 
 Ten rejestr łączy:
@@ -17,7 +17,7 @@ Ten rejestr łączy:
 - pełny benchmark wiarygodności P-10 oraz decyzję o zamrożeniu promocji
   wykonane 2026-09-17,
 - audyt, implementację, testy i benchmark odbiorczy P-02 wykonane 2026-09-17,
-- audyt kodu i research naukowy P-03 wykonane 2026-09-17,
+- audyt, implementację, testy i benchmark odbiorczy P-03 wykonane 2026-09-17,
 - oraz review kolejności prac wykonane 2026-09-06.
 
 Stare dokumenty nadal wyjaśniają historię i szczegóły decyzji. Ten plik jest nadrzędnym źródłem **aktualnego statusu**.
@@ -53,10 +53,10 @@ Prosty słownik:
 
 | Obszar | Co już mamy | Najważniejszy brak |
 |---|---|---|
-| Pipeline | Zielone testy, schema 3/4, wersjonowane drzewo seedów, replikowana ocena i replay | Bitowa gwarancja jest ograniczona do kanonicznego macOS ARM64 |
+| Pipeline | Zielone testy, schema 3/4/5, wersjonowane drzewo seedów, replikowana ocena i replay | Bitowa gwarancja jest ograniczona do kanonicznego macOS ARM64 |
 | Dźwięk | Renderer binauralny, pomieszczenie, gammatone, modulatory i wersjonowana skala poziomu CandidateV2 | Profil prawdziwego urządzenia wymaga osobnego pomiaru |
 | Legacy NMM | JR, WC, FHN, półkule, habituacja, szum | Nośna dźwięku nadal wybiera rodzinę rytmu korowego |
-| Candidate V2 | Oddzielne cechy nośnej i modulacji, diagnostyka | To jeszcze algebraiczny szkic, nie pełny model dynamiczny |
+| Candidate V2 | Kanałowe cechy nośnej, modulacji i poziomu oraz routing diagnostyczny | To jeszcze algebraiczny szkic, nie pełny model dynamiczny |
 | Cele | Dziewięć opisanych celów, jawne etykiety dowodów | Wagi i idealne pasma są głównie ręcznymi założeniami |
 | Optymalizacja | DE, etapy, ograniczenia, surrogate jako filtr i CRN finalistów | Kategorie są nadal traktowane jak liczby, a kontrakt surrogate wymaga naprawy |
 | Walidacja | Schemat danych, podział po uczestnikach, benchmarki i raporty | Brak pełnej walidacji na rzeczywistych danych uczestników |
@@ -78,7 +78,7 @@ Prosty słownik:
 | I-11 | `implemented` | — | Kontrakt interpretacji wyniku |
 | P-01 | `implemented` | P0 | Zielony baseline i CI |
 | P-02 | `implemented` | P0 | Kalibracja amplitudy i SPL |
-| P-03 | `planned` | P0 | Rozdzielenie nośnej od modulacji |
+| P-03 | `implemented` | P0 | Rozdzielenie nośnej od modulacji |
 | P-04 | `planned` | P0 | Dynamiczny CandidateV2 |
 | P-05 | `planned` | P1 | ASSR z faktycznie wyrenderowanego audio |
 | P-06 | `implemented` | P0 | Seedy i odporność na losowość |
@@ -241,12 +241,11 @@ Prosta decymacja wymaga poprawy w P-15.
 
 **Prace naukowe:** [Donoghue et al. 2020 — rozdzielenie okresowych pików i tła aperiodycznego](https://pmc.ncbi.nlm.nih.gov/articles/PMC8106550/), [Yin et al. 2011](https://pubmed.ncbi.nlm.nih.gov/21148093/).
 
-**Znane ograniczenie:** Każde pasmo obwiedni jest dzielone przez własne
-odchylenie standardowe, kanały i uszy są wcześnie uśredniane, a ekstraktor
-czyta pasma po opcjonalnych transformacjach CET/ASSR. Pomaga to wykryć tempo,
-ale usuwa znaczną część informacji o sile modulacji i nie daje czystego
-pomiaru z wyrenderowanego audio. CandidateV2 nie jest jeszcze dynamicznym NMM;
-obsługują to P-03 i P-04.
+**Stan po P-03:** Stary ekstraktor `standardized_bands_v0` pozostaje wyłącznie
+dla zgodności schema 4. Nowy `cochlear_modulation_v1` analizuje osobno kanały i
+uszy przed CET/ASSR, zachowuje moc względną i bezwzględną oraz eksportuje
+wiarygodność wielu pików. CandidateV2 nie jest jeszcze dynamicznym NMM;
+obsługuje to P-04.
 
 ## I-08. Cele, etykiety dowodów i metryki akustyczne
 
@@ -434,7 +433,7 @@ Pełne wyniki i komendy są w [`benchmarks/p02`](benchmarks/p02/README.md).
 
 ## P-03. Pełne oddzielenie nośnej od modulacji
 
-**Status:** `planned`
+**Status:** `implemented`
 **Priorytet:** P0
 **Dotyczy:** Audit F1, Refactor Stage 3
 **Szczegółowy audyt i zaktualizowany zakres:** [`P03_CARRIER_MODULATION_SEPARATION_PLAN.md`](P03_CARRIER_MODULATION_SEPARATION_PLAN.md)
@@ -446,7 +445,7 @@ opcjonalnych transformacjach CET/ASSR. Przez to wykrywa tempo, ale kasuje
 znaczną część informacji o sile modulacji i nie daje jeszcze czystego wejścia
 do CandidateV2.
 
-**Pomysł na rozwiązanie:**
+**Wdrożone rozwiązanie:**
 
 1. Utrzymać osobne, wersjonowane dane nośnej, modulacji, poziomu P-02 i stanu.
 2. Pobierać skalibrowane obwiednie gammatone przed CET, bramką, ASSR i modelem
@@ -477,6 +476,15 @@ moduł; cechy zachowują skalę względną i bezwzględną, uszy i zakres 0,5–
 kontrole bez okresowej modulacji nie tworzą pewnych pików; replay odtwarza
 cechy; LegacyV1 zachowuje goldeny; benchmark macierzy nośna × tempo ×
 głębokość × poziom przechodzi według progów zapisanych przed uruchomieniem.
+
+**Wynik odbioru:** Dodano `cochlear_modulation_v1`, schema 5, publiczne API
+ekstrakcji bez modeli korowych, eksport/replay pełnych cech oraz routing bez
+premii 40 Hz. Benchmark 216 renderów przeszedł wszystkie zamrożone progi:
+wykrywanie `100%`, błąd tempa p95 `0,1172 Hz`, niezależność od nośnej `100%`,
+Spearman głębokości `1,0`, fałszywe piki `0%`, a błędy poziomu pozostały poniżej
+`0,25 dB`. Pełne wyniki są w [`benchmarks/p03`](benchmarks/p03/README.md).
+LegacyV1 oraz schema 4 zachowują dotychczasowe zachowanie; P-03 pozostaje
+diagnostyką i nie zmienia score przed P-04/P-08.
 
 ## P-04. CandidateV2 jako rzeczywisty model dynamiczny
 
@@ -838,13 +846,13 @@ wykonalności nie gorszą o więcej niż 5 punktów procentowych.
 
 # Kolejność realizacji
 
-**Aktualny priorytet:** Faza 0 i zadanie P-02 z fazy B są zamknięte. P-10 jest
+**Aktualny priorytet:** Faza 0 oraz zadania P-02 i P-03 są zamknięte. P-10 jest
 zamrożone bez promocji:
 kod eksperymentalny zostaje w repozytorium, ale pełny protokół wymaga ponad
 70 mln replik i dotyczyłby modelu, który nadal zmieniamy. Pierwszym aktywnym
-zadaniem jest P-03. Skala poziomu jest już naprawiona; teraz oddzielamy
-nośną/modulację, potem decymację, model candidate i
-scoring. Do P-10 wracamy na ustabilizowanej wersji, razem z P-11, aby zbudować
+zadaniem jest P-15. Skala poziomu oraz rozdzielenie nośnej i modulacji są już
+naprawione; teraz poprawiamy decymację, potem model candidate i scoring. Do
+P-10 wracamy na ustabilizowanej wersji, razem z P-11, aby zbudować
 krótszy protokół bez płacenia za benchmark nieaktualnego celu.
 
 Dalsza kolejność rozdziela pilne naprawy, przygotowanie walidacji i rozwój modelu.
@@ -917,7 +925,7 @@ wcześniej zapisanych tolerancji.
 
 ## Faza C — minimalny model i walidacja komponentów
 
-1. P-03 — rozdzielenie nośnej i modulacji.
+1. P-03 — rozdzielenie nośnej i modulacji (`completed`).
 2. P-15 — kontrolowana decymacja i zachowanie fazy przed odbiorem metryk
    modulacji oraz PLV.
 3. P-05 — ASSR z wyrenderowanego audio, z kontrolą niemodulowaną.

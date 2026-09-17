@@ -1549,6 +1549,13 @@ fn surrogate_csv_header() -> String {
             "candidate_spectral_tilt_db_per_oct",
             "candidate_estimated_arousal",
             "candidate_arousal_source",
+            "candidate_feature_revision",
+            "candidate_reliable_peak_count",
+            "candidate_primary_modulation_hz",
+            "candidate_primary_modulation_prominence_db",
+            "candidate_relative_modulation_rms",
+            "candidate_absolute_modulation_power_model_input_sq",
+            "candidate_high_50_80_relative_power",
             "broadband_level_db",
             "speech_band_ratio",
             "modulation_depth",
@@ -1639,6 +1646,12 @@ fn surrogate_csv_row_with_stats(
     let candidate_temporal = candidate.map(|c| &c.temporal_modulation);
     let candidate_cochlear = candidate.map(|c| &c.cochlear);
     let candidate_latent = candidate.map(|c| &c.latent_state);
+    let candidate_v1 = diagnostics.and_then(|d| d.candidate_stimulus_features_v1.as_ref());
+    let candidate_v1_primary = candidate_v1.and_then(|features| {
+        features
+            .primary_reliable_peak_index
+            .and_then(|index| features.peaks.get(index))
+    });
     let violation = acoustic
         .map(|a| Goal::new(goal_kind).comfort_violation(&a.features))
         .unwrap_or(0.0);
@@ -1792,6 +1805,24 @@ fn surrogate_csv_row_with_stats(
                 crate::auditory::ArousalSource::NeutralDefault => "neutral_default".to_string(),
             })
             .unwrap_or_default(),
+        candidate_v1
+            .map(|_| "cochlear_modulation_v1".to_string())
+            .unwrap_or_default(),
+        candidate_v1
+            .map(|features| {
+                features
+                    .peaks
+                    .iter()
+                    .filter(|peak| peak.status == crate::auditory::candidate_features_v1::ModulationPeakStatusV1::Reliable)
+                    .count()
+                    .to_string()
+            })
+            .unwrap_or_default(),
+        fmt_opt(candidate_v1_primary.map(|peak| peak.frequency_hz)),
+        fmt_opt(candidate_v1_primary.map(|peak| peak.prominence_db)),
+        fmt_opt(candidate_v1.map(|features| features.binaural.relative_modulation_rms)),
+        fmt_opt(candidate_v1.map(|features| features.binaural.absolute_modulation_power_model_input_sq)),
+        fmt_opt(candidate_v1.map(|features| features.binaural.relative_band_powers.high_50_80)),
         fmt_opt(features.and_then(|f| f.broadband_level_db)),
         fmt_opt(features.and_then(|f| f.speech_band_ratio)),
         fmt_opt(features.and_then(|f| f.modulation_depth)),
@@ -1861,7 +1892,9 @@ fn reevaluate_best_preset(
     seed_ctx: &SeedPresetContext,
 ) -> (Preset, pipeline::SimulationResult) {
     let best_preset = preset_from_genome_with_seed_context(best_genome, seed_ctx);
-    let best_result = evaluate_preset(&best_preset, goal, sim_config);
+    // The final evaluation carries replayable score-inert diagnostics (P-03).
+    // Search evaluations remain on the cheaper scalar path.
+    let best_result = evaluate_preset_detailed(&best_preset, goal, sim_config).summary;
     (best_preset, best_result)
 }
 
@@ -4526,6 +4559,35 @@ fn run_evaluate(
                     candidate_cortical.beta.response_strength,
                     candidate_cortical.gamma.response_strength
                 );
+            }
+            if let Some(features) = science.candidate_stimulus_features_v1.as_ref() {
+                let primary = features
+                    .primary_reliable_peak_index
+                    .and_then(|index| features.peaks.get(index));
+                println!(
+                    "    P-03 cochlear modulation (score-inert): active channels L/R={}/{}, relative RMS={:.6}",
+                    features.left.active_channel_count,
+                    features.right.active_channel_count,
+                    features.binaural.relative_modulation_rms
+                );
+                if let Some(peak) = primary {
+                    println!(
+                        "      Primary reliable peak: {:.3} Hz, prominence {:.2} dB, phase consistency={}",
+                        peak.frequency_hz,
+                        peak.prominence_db,
+                        peak.cross_channel_phase_consistency
+                            .map(|value| format!("{value:.3}"))
+                            .unwrap_or_else(|| "N/A".to_string())
+                    );
+                } else {
+                    println!("      Primary reliable peak: none");
+                }
+                if let Some(routing) = science.candidate_modulation_routing_v1.as_ref() {
+                    println!(
+                        "      Diagnostic routing: {:?}, dominant={:?}",
+                        routing.status, routing.dominant_route
+                    );
+                }
             }
         }
         println!();

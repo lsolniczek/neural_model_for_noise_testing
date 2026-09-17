@@ -1,10 +1,11 @@
-use crate::model_signature::ModelSignature;
+use crate::model_signature::{ModelSignature, COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION};
 /// JSON export of optimised presets.
 ///
 /// Outputs a JSON file that maps directly to the NoiseEngine API,
 /// making it trivial to load in iOS/WASM apps.
 use crate::pipeline::{
-    try_evaluate_preset, SignatureReplayError, SimulationConfig, SimulationResult,
+    try_evaluate_preset, try_evaluate_preset_detailed, SignatureReplayError, SimulationConfig,
+    SimulationResult,
 };
 use crate::preset::Preset;
 use crate::replicated::{evaluate_preset_replicated, ReplicatedEvaluation};
@@ -80,6 +81,10 @@ pub struct ExportAnalysis {
     pub band_powers: ExportBandPowers,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub level: Option<crate::level_calibration::LevelDiagnostics>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub candidate_stimulus_features_v1: Option<crate::auditory::CandidateStimulusFeaturesV1>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub candidate_modulation_routing_v1: Option<crate::auditory::CandidateModulationRoutingV1>,
 }
 
 #[derive(Debug, Serialize, Deserialize)]
@@ -99,6 +104,22 @@ pub fn export_preset(
     duration_secs: f32,
     output_path: &Path,
 ) -> std::io::Result<()> {
+    let candidate_v1 = result
+        .scientific_diagnostics
+        .as_ref()
+        .and_then(|diagnostics| diagnostics.candidate_stimulus_features_v1.clone());
+    let routing_v1 = result
+        .scientific_diagnostics
+        .as_ref()
+        .and_then(|diagnostics| diagnostics.candidate_modulation_routing_v1.clone());
+    if result.model_signature.schema_version == COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
+        && (candidate_v1.is_none() || routing_v1.is_none())
+    {
+        return Err(std::io::Error::new(
+            std::io::ErrorKind::InvalidInput,
+            "schema 5 export requires a detailed evaluation with P-03 features",
+        ));
+    }
     let export = PresetExport {
         meta: ExportMeta {
             goal: goal.to_string(),
@@ -126,6 +147,8 @@ pub fn export_preset(
                 gamma: result.gamma_power,
             },
             level: result.level_diagnostics.clone(),
+            candidate_stimulus_features_v1: candidate_v1,
+            candidate_modulation_routing_v1: routing_v1,
         },
         replicated_analysis: None,
         optimizer_provenance: None,
@@ -397,6 +420,80 @@ fn compare_summary(
     );
 }
 
+fn compare_serialized_diagnostic<T: Serialize>(
+    differences: &mut Vec<String>,
+    field: &str,
+    expected: Option<&T>,
+    actual: Option<&T>,
+) {
+    let (Some(expected), Some(actual)) = (expected, actual) else {
+        if expected.is_some() != actual.is_some() {
+            differences.push(format!("{field}: optional value presence differs"));
+        }
+        return;
+    };
+    let expected = serde_json::to_value(expected).expect("serializable diagnostic");
+    let actual = serde_json::to_value(actual).expect("serializable diagnostic");
+    compare_json_value(differences, field, &expected, &actual);
+}
+
+fn serialized_numeric_count<T: Serialize>(value: Option<&T>) -> usize {
+    fn count(value: &serde_json::Value) -> usize {
+        match value {
+            serde_json::Value::Number(_) => 1,
+            serde_json::Value::Array(values) => values.iter().map(count).sum(),
+            serde_json::Value::Object(values) => values.values().map(count).sum(),
+            _ => 0,
+        }
+    }
+    value
+        .and_then(|value| serde_json::to_value(value).ok())
+        .as_ref()
+        .map(count)
+        .unwrap_or(0)
+}
+
+fn compare_json_value(
+    differences: &mut Vec<String>,
+    path: &str,
+    expected: &serde_json::Value,
+    actual: &serde_json::Value,
+) {
+    match (expected, actual) {
+        (serde_json::Value::Number(a), serde_json::Value::Number(b)) => {
+            if let (Some(a), Some(b)) = (a.as_f64(), b.as_f64()) {
+                compare_replay_field(differences, path, a, b);
+            } else if a != b {
+                differences.push(format!("{path}: expected {a}, got {b}"));
+            }
+        }
+        (serde_json::Value::Array(a), serde_json::Value::Array(b)) => {
+            if a.len() != b.len() {
+                differences.push(format!(
+                    "{path}: expected {} entries, got {}",
+                    a.len(),
+                    b.len()
+                ));
+                return;
+            }
+            for (index, (a, b)) in a.iter().zip(b).enumerate() {
+                compare_json_value(differences, &format!("{path}[{index}]"), a, b);
+            }
+        }
+        (serde_json::Value::Object(a), serde_json::Value::Object(b)) => {
+            if a.len() != b.len() || a.keys().any(|key| !b.contains_key(key)) {
+                differences.push(format!("{path}: object fields differ"));
+                return;
+            }
+            for (key, a) in a {
+                compare_json_value(differences, &format!("{path}.{key}"), a, &b[key]);
+            }
+        }
+        _ if expected == actual => {}
+        _ => differences.push(format!("{path}: expected {expected}, got {actual}")),
+    }
+}
+
 /// Re-evaluate an exported preset with the exact configuration recorded in its
 /// model signature and compare every exported numerical result.
 pub fn replay_export(path: &Path) -> Result<ReplayReport, ReplayExportError> {
@@ -419,8 +516,16 @@ pub fn replay_export(path: &Path) -> Result<ReplayReport, ReplayExportError> {
     let config = SimulationConfig::try_from(&export.meta.model_signature)
         .map_err(ReplayExportError::UnsupportedSignature)?;
     let goal = Goal::new(goal_kind);
-    let result = try_evaluate_preset(&export.preset, &goal, &config)
-        .map_err(|error| ReplayExportError::Input(error.to_string()))?;
+    let result = if export.meta.model_signature.schema_version
+        == COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
+    {
+        try_evaluate_preset_detailed(&export.preset, &goal, &config)
+            .map_err(|error| ReplayExportError::Input(error.to_string()))?
+            .summary
+    } else {
+        try_evaluate_preset(&export.preset, &goal, &config)
+            .map_err(|error| ReplayExportError::Input(error.to_string()))?
+    };
     let replay_isi_cv = if result.fhn_isi_cv.is_nan() {
         -1.0
     } else {
@@ -495,7 +600,33 @@ pub fn replay_export(path: &Path) -> Result<ReplayReport, ReplayExportError> {
         result.level_diagnostics.as_ref(),
     );
 
+    if export.meta.model_signature.schema_version
+        == COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
+    {
+        let actual = result.scientific_diagnostics.as_ref();
+        compare_serialized_diagnostic(
+            &mut differences,
+            "analysis.candidate_stimulus_features_v1",
+            export.analysis.candidate_stimulus_features_v1.as_ref(),
+            actual.and_then(|value| value.candidate_stimulus_features_v1.as_ref()),
+        );
+        compare_serialized_diagnostic(
+            &mut differences,
+            "analysis.candidate_modulation_routing_v1",
+            export.analysis.candidate_modulation_routing_v1.as_ref(),
+            actual.and_then(|value| value.candidate_modulation_routing_v1.as_ref()),
+        );
+    }
+
     let mut checked_numeric_fields = 10;
+    if export.meta.model_signature.schema_version
+        == COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
+    {
+        checked_numeric_fields +=
+            serialized_numeric_count(export.analysis.candidate_stimulus_features_v1.as_ref());
+        checked_numeric_fields +=
+            serialized_numeric_count(export.analysis.candidate_modulation_routing_v1.as_ref());
+    }
     if let Some(expected_aggregate) = export.replicated_analysis.as_ref() {
         let first = expected_aggregate.replicates.first().ok_or_else(|| {
             ReplayExportError::Input("replicated_analysis has no realizations".to_string())
@@ -625,7 +756,7 @@ mod tests {
     use crate::model_signature::{
         RendererRevision, LEGACY_MODEL_SIGNATURE_SCHEMA_VERSION, MODEL_SIGNATURE_SCHEMA_VERSION,
     };
-    use crate::pipeline::evaluate_preset;
+    use crate::pipeline::{evaluate_preset, evaluate_preset_detailed};
     use crate::reproducibility::{SeedPanel, SeedPolicy};
 
     fn temp_export_path(name: &str) -> std::path::PathBuf {
@@ -680,6 +811,8 @@ mod tests {
             assr_enabled: false,
             thalamic_gate_enabled: false,
             cet_enabled: false,
+            candidate_auditory_feature_revision:
+                crate::auditory::CandidateAuditoryFeatureRevision::StandardizedBandsV0,
             ..SimulationConfig::default()
         };
         let result = evaluate_preset(&preset, &goal, &config);
@@ -696,6 +829,53 @@ mod tests {
             error.to_string().contains("profile hash mismatch"),
             "{error}"
         );
+        let _ = std::fs::remove_file(path);
+    }
+
+    #[test]
+    fn schema_five_replays_features_and_rejects_feature_tampering() {
+        let path = temp_export_path("candidate_feature_replay");
+        let preset: Preset =
+            serde_json::from_str(include_str!("../presets/isolation_normal_clean.json")).unwrap();
+        let goal_kind = GoalKind::Isolation;
+        let goal = Goal::new(goal_kind);
+        let config = SimulationConfig {
+            duration_secs: 3.0,
+            model_version: crate::model_signature::ModelVersion::CandidateV2,
+            seed_policy: SeedPolicy::domain_separated(42, SeedPanel::Direct, 0),
+            level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
+            assr_enabled: false,
+            thalamic_gate_enabled: false,
+            cet_enabled: false,
+            ..SimulationConfig::default()
+        };
+        let result = evaluate_preset_detailed(&preset, &goal, &config).summary;
+        export_preset(&preset, &result, goal_kind, 0, config.duration_secs, &path).unwrap();
+        let replay = replay_export(&path).expect("schema 5 export should replay");
+        assert!(replay.checked_numeric_fields > 100);
+
+        let original = std::fs::read(&path).unwrap();
+        let mut json: serde_json::Value = serde_json::from_slice(&original).unwrap();
+        json["meta"]["model_signature"]["candidate_feature_analysis"]["welch_overlap_numerator"] =
+            serde_json::json!(0);
+        std::fs::write(&path, serde_json::to_vec_pretty(&json).unwrap()).unwrap();
+        let error = replay_export(&path).unwrap_err();
+        assert!(error.to_string().contains(
+            "signature contains derived rates, flags, or numeric parameters that do not match this binary"
+        ));
+
+        let mut json: serde_json::Value = serde_json::from_slice(&original).unwrap();
+        let rms = json["analysis"]["candidate_stimulus_features_v1"]["binaural"]
+            ["relative_modulation_rms"]
+            .as_f64()
+            .unwrap();
+        json["analysis"]["candidate_stimulus_features_v1"]["binaural"]["relative_modulation_rms"] =
+            serde_json::json!(rms + 0.01);
+        std::fs::write(&path, serde_json::to_vec_pretty(&json).unwrap()).unwrap();
+        let error = replay_export(&path).unwrap_err();
+        assert!(error
+            .to_string()
+            .contains("candidate_stimulus_features_v1.binaural.relative_modulation_rms"));
         let _ = std::fs::remove_file(path);
     }
 

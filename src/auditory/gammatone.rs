@@ -326,6 +326,34 @@ impl GammatoneFilterbank {
         profile: &LevelCalibrationProfile,
         left: bool,
     ) -> Result<BandGroupOutput, CalibrationError> {
+        self.process_calibrated(audio, profile, left, None)
+            .map(|output| output.bands)
+    }
+
+    /// As [`Self::process_to_calibrated_band_groups`], additionally retaining
+    /// every calibrated channel envelope at a block-decimated sample rate.
+    pub fn process_to_calibrated_band_groups_with_channels(
+        &mut self,
+        audio: &[f32],
+        profile: &LevelCalibrationProfile,
+        left: bool,
+        decimation_factor: usize,
+    ) -> Result<CalibratedChannelEnvelopeOutput, CalibrationError> {
+        if decimation_factor == 0 {
+            return Err(CalibrationError::new(
+                "channel-envelope decimation factor must be positive",
+            ));
+        }
+        self.process_calibrated(audio, profile, left, Some(decimation_factor))
+    }
+
+    fn process_calibrated(
+        &mut self,
+        audio: &[f32],
+        profile: &LevelCalibrationProfile,
+        left: bool,
+        channel_decimation_factor: Option<usize>,
+    ) -> Result<CalibratedChannelEnvelopeOutput, CalibrationError> {
         profile.validate()?;
         if self.sample_rate.round() as u32 != profile.sample_rate_hz {
             return Err(CalibrationError::new(format!(
@@ -364,11 +392,34 @@ impl GammatoneFilterbank {
             vec![0.0; num_samples],
             vec![0.0; num_samples],
         ];
+        let mut channel_envelopes_decimated = channel_decimation_factor
+            .map(|factor| {
+                (0..self.channels.len())
+                    .map(|_| Vec::with_capacity(num_samples / factor))
+                    .collect::<Vec<Vec<f64>>>()
+            })
+            .unwrap_or_default();
+        let mut channel_block_sums = vec![0.0_f64; self.channels.len()];
         for (sample_index, &sample) in audio.iter().enumerate() {
             for (channel_index, channel) in self.channels.iter_mut().enumerate() {
                 let band = band_membership[channel_index];
-                signals[band][sample_index] +=
-                    channel.process(sample as f64) * gains[channel_index];
+                let value = channel.process(sample as f64) * gains[channel_index];
+                signals[band][sample_index] += value;
+                if channel_decimation_factor.is_some() {
+                    channel_block_sums[channel_index] += value;
+                }
+            }
+            if let Some(factor) = channel_decimation_factor {
+                if (sample_index + 1) % factor == 0 {
+                    let inv = 1.0 / factor as f64;
+                    for (channel, sum) in channel_envelopes_decimated
+                        .iter_mut()
+                        .zip(channel_block_sums.iter_mut())
+                    {
+                        channel.push(*sum * inv);
+                        *sum = 0.0;
+                    }
+                }
             }
         }
         for band in 0..4 {
@@ -379,9 +430,13 @@ impl GammatoneFilterbank {
                 }
             }
         }
-        Ok(BandGroupOutput {
-            signals,
-            energy_fractions: Self::fft_band_energy_fractions(audio, self.sample_rate),
+        Ok(CalibratedChannelEnvelopeOutput {
+            bands: BandGroupOutput {
+                signals,
+                energy_fractions: Self::fft_band_energy_fractions(audio, self.sample_rate),
+            },
+            channel_center_frequencies_hz: self.channels.iter().map(|channel| channel.cf).collect(),
+            channel_envelopes_decimated,
         })
     }
 
@@ -446,11 +501,22 @@ impl GammatoneFilterbank {
 }
 
 /// Output of tonotopic band-grouped processing.
+#[derive(Debug, Clone)]
 pub struct BandGroupOutput {
     /// Per-band aggregated neural input signals (4 bands).
     pub signals: [Vec<f64>; 4],
     /// Fraction of total energy in each band (sums to 1.0).
     pub energy_fractions: [f64; 4],
+}
+
+/// Calibrated cochlear output used by the score-inert CandidateV2 feature path.
+/// Channel envelopes are block-averaged while the filterbank is running, so
+/// the 48 kHz, 32-channel matrix never has to be retained in memory.
+#[derive(Debug, Clone)]
+pub struct CalibratedChannelEnvelopeOutput {
+    pub bands: BandGroupOutput,
+    pub channel_center_frequencies_hz: Vec<f64>,
+    pub channel_envelopes_decimated: Vec<Vec<f64>>,
 }
 
 /// Band labels for display.
@@ -903,5 +969,26 @@ mod tests {
         for b in 0..4 {
             assert_eq!(bg.signals[b].len(), n);
         }
+    }
+
+    #[test]
+    fn channel_capture_keeps_grouped_output_bit_identical() {
+        let audio = sine_tone(1000.0, SR, 0.05);
+        let profile = LevelCalibrationProfile::virtual_reference_v1();
+        let mut grouped_filterbank = GammatoneFilterbank::new(SR);
+        let grouped = grouped_filterbank
+            .process_to_calibrated_band_groups(&audio, &profile, true)
+            .unwrap();
+        let mut captured_filterbank = GammatoneFilterbank::new(SR);
+        let captured = captured_filterbank
+            .process_to_calibrated_band_groups_with_channels(&audio, &profile, true, 48)
+            .unwrap();
+        assert_eq!(grouped.signals, captured.bands.signals);
+        assert_eq!(grouped.energy_fractions, captured.bands.energy_fractions);
+        assert_eq!(captured.channel_envelopes_decimated.len(), 32);
+        assert!(captured
+            .channel_envelopes_decimated
+            .iter()
+            .all(|channel| channel.len() == audio.len() / 48));
     }
 }

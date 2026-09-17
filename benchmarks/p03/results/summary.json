@@ -1,0 +1,14 @@
+{
+  "schema": "nmm_p03_feature_benchmark_v1",
+  "rendered_evaluations": 216,
+  "active_periodic_cases": 48,
+  "detection_rate": 1.0,
+  "rate_error_p95_hz": 0.1171875,
+  "carrier_route_invariance_rate": 1.0,
+  "minimum_depth_spearman": 1.0,
+  "relative_rms_level_variation_p95_db": 0.044134528679030706,
+  "absolute_power_level_error_p95_db": 0.11544741024123656,
+  "unmodulated_false_peak_rate": 0.0,
+  "cet_assr_invariance_rate": 1.0,
+  "passed": true
+}

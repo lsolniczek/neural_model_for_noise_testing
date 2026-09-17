@@ -7,9 +7,12 @@ use crate::acoustic_score::{
 /// into a single evaluation function that the optimizer calls.
 use crate::auditory::{
     apply_rir, diagnostics_for_modulation, estimate_arousal, extract_candidate_auditory_features,
-    generate_rir, generate_rir_seeded, ArousalModel, ArousalSource, AssrDiagnostics,
-    AssrModulationSummary, AssrTransfer, ButterworthCrossover, CandidateAuditoryFeatures,
-    EnvironmentParams, GammatoneFilterbank, PhysiologicalThalamicGate, ThalamicGate,
+    extract_candidate_stimulus_features_v1, generate_rir, generate_rir_seeded,
+    route_candidate_modulation_v1, ArousalModel, ArousalSource, AssrDiagnostics,
+    AssrModulationSummary, AssrTransfer, ButterworthCrossover, CandidateAuditoryFeatureRevision,
+    CandidateAuditoryFeatures, CandidateModulationRoutingV1, CandidateStimulusFeaturesV1,
+    CochlearChannelInput, EnvironmentParams, GammatoneFilterbank, LevelFeatureView,
+    PhysiologicalThalamicGate, ThalamicGate,
 };
 use crate::brain_type::BrainType;
 use crate::level_calibration::{
@@ -18,11 +21,11 @@ use crate::level_calibration::{
     FHN_EEG_GAIN_V1, FHN_INPUT_ABS_LIMIT, MODEL_REFERENCE_LEVEL_DB_SPL,
 };
 use crate::model_signature::{
-    AuditoryFeatureFlags, EnvironmentRenderRevision, ModelSignature, ModelVersion,
-    NeuralFeatureFlags, NormalizationMode, NumericParamsSnapshot, PipelineVariant,
-    RendererRevision, ReproducibilitySeeds, ScoringProfile,
-    CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION, DSP_SOURCE_REVISION,
-    LEGACY_MODEL_SIGNATURE_SCHEMA_VERSION, MODEL_SIGNATURE_SCHEMA_VERSION,
+    AuditoryFeatureFlags, CandidateFeatureAnalysisSnapshot, EnvironmentRenderRevision,
+    ModelSignature, ModelVersion, NeuralFeatureFlags, NormalizationMode, NumericParamsSnapshot,
+    PipelineVariant, RendererRevision, ReproducibilitySeeds, ScoringProfile,
+    CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION, COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION,
+    DSP_SOURCE_REVISION, LEGACY_MODEL_SIGNATURE_SCHEMA_VERSION, MODEL_SIGNATURE_SCHEMA_VERSION,
 };
 use crate::movement::MovementController;
 use crate::neural::{
@@ -201,6 +204,8 @@ pub struct SimulationConfig {
     pub fixed_arousal: Option<f64>,
     /// Required for CandidateV2; absent for every legacy evaluation.
     pub level_calibration_profile: Option<LevelCalibrationProfile>,
+    /// Selects the score-inert CandidateV2 auditory diagnostic contract.
+    pub candidate_auditory_feature_revision: CandidateAuditoryFeatureRevision,
 
     // ── Priority 18 — Theta-Alpha Coexistence parameters ───────────────
     //
@@ -285,6 +290,8 @@ impl Default for SimulationConfig {
             arousal_model: ArousalModel::LegacyHeuristic,
             fixed_arousal: None,
             level_calibration_profile: None,
+            candidate_auditory_feature_revision:
+                CandidateAuditoryFeatureRevision::CochlearModulationV1,
             jr_stochastic_sigma: 15.0,
             cet_b_slow_rate: 5.0,
             cet_b_slow_gain: 10.0,
@@ -334,7 +341,14 @@ impl SimulationConfig {
             .and_then(|profile| profile.hash().ok());
         ModelSignature {
             schema_version: if candidate {
-                CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION
+                match self.candidate_auditory_feature_revision {
+                    CandidateAuditoryFeatureRevision::StandardizedBandsV0 => {
+                        CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION
+                    }
+                    CandidateAuditoryFeatureRevision::CochlearModulationV1 => {
+                        COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
+                    }
+                }
             } else {
                 schema_version
             },
@@ -403,6 +417,16 @@ impl SimulationConfig {
             fhn_eeg_gain: candidate.then_some(FHN_EEG_GAIN_V1),
             candidate_drive_abs_limit: candidate.then_some(CANDIDATE_DRIVE_ABS_LIMIT),
             fhn_input_abs_limit: candidate.then_some(FHN_INPUT_ABS_LIMIT),
+            candidate_auditory_feature_revision: (candidate
+                && self.candidate_auditory_feature_revision
+                    == CandidateAuditoryFeatureRevision::CochlearModulationV1)
+                .then_some(CandidateAuditoryFeatureRevision::CochlearModulationV1),
+            candidate_feature_analysis: (candidate
+                && self.candidate_auditory_feature_revision
+                    == CandidateAuditoryFeatureRevision::CochlearModulationV1)
+                .then(|| {
+                    CandidateFeatureAnalysisSnapshot::cochlear_modulation_v1(DECIMATION_FACTOR)
+                }),
         }
     }
 }
@@ -437,16 +461,24 @@ impl TryFrom<&ModelSignature> for SimulationConfig {
             LEGACY_MODEL_SIGNATURE_SCHEMA_VERSION
                 | MODEL_SIGNATURE_SCHEMA_VERSION
                 | CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION
+                | COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
         ) {
             return Err(SignatureReplayError::new(format!(
-                "unsupported model signature schema {}; expected {}, {}, or {}",
+                "unsupported model signature schema {}; expected {}, {}, {}, or {}",
                 signature.schema_version,
                 LEGACY_MODEL_SIGNATURE_SCHEMA_VERSION,
                 MODEL_SIGNATURE_SCHEMA_VERSION,
-                CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION
+                CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION,
+                COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
             )));
         }
-        let is_calibrated = signature.schema_version == CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION;
+        let is_calibrated = matches!(
+            signature.schema_version,
+            CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION
+                | COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
+        );
+        let is_cochlear_modulation =
+            signature.schema_version == COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION;
         let is_seeded = signature.schema_version == MODEL_SIGNATURE_SCHEMA_VERSION || is_calibrated;
         let expected_renderer = if is_seeded {
             RendererRevision::DspBrownHfV2BinauralBeatV1SeededV1
@@ -569,16 +601,18 @@ impl TryFrom<&ModelSignature> for SimulationConfig {
         }
         if is_calibrated && signature.version != ModelVersion::CandidateV2 {
             return Err(SignatureReplayError::new(
-                "schema 4 is reserved for candidate_v2",
+                "calibrated candidate schemas are reserved for candidate_v2",
             ));
         }
         if !is_calibrated && signature.version == ModelVersion::CandidateV2 {
-            return Err(SignatureReplayError::new("candidate_v2 requires schema 4"));
+            return Err(SignatureReplayError::new(
+                "candidate_v2 requires schema 4 or 5",
+            ));
         }
         let level_calibration_profile = if is_calibrated {
             let profile = signature.level_calibration_profile.clone().ok_or_else(|| {
                 SignatureReplayError::new(
-                    "schema 4 signature is missing its level calibration profile",
+                    "calibrated candidate signature is missing its level calibration profile",
                 )
             })?;
             profile
@@ -638,6 +672,11 @@ impl TryFrom<&ModelSignature> for SimulationConfig {
             arousal_model: signature.auditory_flags.arousal_model,
             fixed_arousal: signature.numeric_params.fixed_arousal,
             level_calibration_profile,
+            candidate_auditory_feature_revision: if is_cochlear_modulation {
+                CandidateAuditoryFeatureRevision::CochlearModulationV1
+            } else {
+                CandidateAuditoryFeatureRevision::StandardizedBandsV0
+            },
             jr_stochastic_sigma: signature.numeric_params.jr_stochastic_sigma,
             cet_b_slow_rate: signature.numeric_params.cet_b_slow_rate,
             cet_b_slow_gain: signature.numeric_params.cet_b_slow_gain,
@@ -725,6 +764,8 @@ pub(crate) struct AuditoryPreparedState {
     pub target_lfo_freq: Option<f64>,
     pub assr_effective_gain: Option<f64>,
     pub level_diagnostics: Option<LevelDiagnostics>,
+    pub candidate_left_channels: Option<CochlearChannelInput>,
+    pub candidate_right_channels: Option<CochlearChannelInput>,
 }
 
 pub(crate) struct CanonicalCorticalStageOutput {
@@ -757,6 +798,10 @@ pub struct ScientificDiagnostics {
     pub arousal_sensitivity: ArousalSensitivityDiagnostics,
     pub candidate_auditory_features: Option<CandidateAuditoryFeatures>,
     pub candidate_cortical_response: Option<CandidateCorticalResponse>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub candidate_stimulus_features_v1: Option<CandidateStimulusFeaturesV1>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub candidate_modulation_routing_v1: Option<CandidateModulationRoutingV1>,
 }
 
 /// Compute spectral brightness from audio via FFT.
@@ -908,6 +953,53 @@ impl std::fmt::Display for EvaluationError {
 }
 
 impl std::error::Error for EvaluationError {}
+
+/// Render a preset and extract only the score-inert P-03 stimulus features.
+/// This stops before JR/Wilson-Cowan/FHN simulation and is the intended API
+/// for feature benchmarks and dataset generation.
+pub fn try_extract_candidate_stimulus_features(
+    preset: &Preset,
+    config: &SimulationConfig,
+) -> Result<CandidateStimulusFeaturesV1, EvaluationError> {
+    validate_evaluation_config(config)?;
+    if config.model_version != ModelVersion::CandidateV2
+        || config.candidate_auditory_feature_revision
+            != CandidateAuditoryFeatureRevision::CochlearModulationV1
+    {
+        return Err(EvaluationError::new(
+            "P-03 feature extraction requires candidate_v2 with cochlear_modulation_v1",
+        ));
+    }
+    let auditory = prepare_canonical_auditory_state(preset, config);
+    let left = auditory
+        .candidate_left_channels
+        .as_ref()
+        .ok_or_else(|| EvaluationError::new("left cochlear channel envelopes were not captured"))?;
+    let right = auditory.candidate_right_channels.as_ref().ok_or_else(|| {
+        EvaluationError::new("right cochlear channel envelopes were not captured")
+    })?;
+    let level = auditory.level_diagnostics.as_ref().map(|diagnostics| {
+        let reported = diagnostics
+            .model_reference_level_db_spl_50_8k
+            .as_ref()
+            .or(diagnostics.estimated_device_spl_db_50_8k.as_ref());
+        LevelFeatureView {
+            profile_id: diagnostics.profile_id.clone(),
+            left_model_input_rms: diagnostics.model_input_rms.left,
+            right_model_input_rms: diagnostics.model_input_rms.right,
+            left_level_db: reported.map(|value| value.left),
+            right_level_db: reported.map(|value| value.right),
+        }
+    });
+    Ok(extract_candidate_stimulus_features_v1(
+        left,
+        right,
+        NEURAL_SR,
+        level,
+        auditory.arousal,
+        auditory.arousal_source,
+    ))
+}
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct CandidateEegScaleMeasurement {
@@ -1259,19 +1351,66 @@ pub(crate) fn prepare_canonical_auditory_state(
     // 4. Cochlear model: tonotopic band-grouped processing.
     let mut filterbank_l = GammatoneFilterbank::new(sr);
     let mut filterbank_r = GammatoneFilterbank::new(sr);
-    let (bands_l, bands_r, left_bands, right_bands, level_diagnostics) = if config.model_version
-        == ModelVersion::CandidateV2
-    {
+    let (
+        bands_l,
+        bands_r,
+        left_bands,
+        right_bands,
+        level_diagnostics,
+        candidate_left_channels,
+        candidate_right_channels,
+    ) = if config.model_version == ModelVersion::CandidateV2 {
         let profile = config
             .level_calibration_profile
             .as_ref()
             .expect("CandidateV2 configuration must be validated before auditory preparation");
-        let bands_l = filterbank_l
-            .process_to_calibrated_band_groups(&left, profile, true)
-            .expect("validated left calibration profile");
-        let bands_r = filterbank_r
-            .process_to_calibrated_band_groups(&right, profile, false)
-            .expect("validated right calibration profile");
+        let (bands_l, bands_r, candidate_left_channels, candidate_right_channels) = if config
+            .candidate_auditory_feature_revision
+            == CandidateAuditoryFeatureRevision::CochlearModulationV1
+        {
+            let output_l = filterbank_l
+                .process_to_calibrated_band_groups_with_channels(
+                    &left,
+                    profile,
+                    true,
+                    DECIMATION_FACTOR,
+                )
+                .expect("validated left calibration profile");
+            let output_r = filterbank_r
+                .process_to_calibrated_band_groups_with_channels(
+                    &right,
+                    profile,
+                    false,
+                    DECIMATION_FACTOR,
+                )
+                .expect("validated right calibration profile");
+            let discard = (config.warmup_discard_secs as f64 * NEURAL_SR) as usize;
+            let channel_input =
+                |output: &crate::auditory::CalibratedChannelEnvelopeOutput| CochlearChannelInput {
+                    center_frequencies_hz: output.channel_center_frequencies_hz.clone(),
+                    envelopes: output
+                        .channel_envelopes_decimated
+                        .iter()
+                        .map(|values| values[discard.min(values.len())..].to_vec())
+                        .collect(),
+                };
+            let left_channels = channel_input(&output_l);
+            let right_channels = channel_input(&output_r);
+            (
+                output_l.bands,
+                output_r.bands,
+                Some(left_channels),
+                Some(right_channels),
+            )
+        } else {
+            let bands_l = filterbank_l
+                .process_to_calibrated_band_groups(&left, profile, true)
+                .expect("validated left calibration profile");
+            let bands_r = filterbank_r
+                .process_to_calibrated_band_groups(&right, profile, false)
+                .expect("validated right calibration profile");
+            (bands_l, bands_r, None, None)
+        };
         let left_bands = bands_l.signals.clone();
         let right_bands = bands_r.signals.clone();
         let band_rms = |bands: &[Vec<f64>; 4]| -> [f64; 4] {
@@ -1373,7 +1512,15 @@ pub(crate) fn prepare_canonical_auditory_state(
                 || peak_r > CANDIDATE_DRIVE_ABS_LIMIT,
             fhn_limit_exceeded: false,
         };
-        (bands_l, bands_r, left_bands, right_bands, Some(diagnostics))
+        (
+            bands_l,
+            bands_r,
+            left_bands,
+            right_bands,
+            Some(diagnostics),
+            candidate_left_channels,
+            candidate_right_channels,
+        )
     } else {
         let bands_l = filterbank_l.process_to_band_groups(&left);
         let bands_r = filterbank_r.process_to_band_groups(&right);
@@ -1398,7 +1545,7 @@ pub(crate) fn prepare_canonical_auditory_state(
             std::array::from_fn(|band| bands_l.signals[band].iter().map(|x| x * norm_l).collect());
         let right_bands =
             std::array::from_fn(|band| bands_r.signals[band].iter().map(|x| x * norm_r).collect());
-        (bands_l, bands_r, left_bands, right_bands, None)
+        (bands_l, bands_r, left_bands, right_bands, None, None, None)
     };
 
     // Average energy fractions for display.
@@ -1535,6 +1682,8 @@ pub(crate) fn prepare_canonical_auditory_state(
         target_lfo_freq: extract_target_lfo_frequency_from_preset(preset),
         assr_effective_gain,
         level_diagnostics,
+        candidate_left_channels,
+        candidate_right_channels,
     }
 }
 
@@ -1835,6 +1984,43 @@ fn build_scientific_diagnostics(
     } else {
         None
     };
+    let candidate_stimulus_features_v1 = if config.model_version == ModelVersion::CandidateV2
+        && config.candidate_auditory_feature_revision
+            == CandidateAuditoryFeatureRevision::CochlearModulationV1
+    {
+        auditory
+            .candidate_left_channels
+            .as_ref()
+            .zip(auditory.candidate_right_channels.as_ref())
+            .map(|(left, right)| {
+                let level = auditory.level_diagnostics.as_ref().map(|diagnostics| {
+                    let reported = diagnostics
+                        .model_reference_level_db_spl_50_8k
+                        .as_ref()
+                        .or(diagnostics.estimated_device_spl_db_50_8k.as_ref());
+                    LevelFeatureView {
+                        profile_id: diagnostics.profile_id.clone(),
+                        left_model_input_rms: diagnostics.model_input_rms.left,
+                        right_model_input_rms: diagnostics.model_input_rms.right,
+                        left_level_db: reported.map(|value| value.left),
+                        right_level_db: reported.map(|value| value.right),
+                    }
+                });
+                extract_candidate_stimulus_features_v1(
+                    left,
+                    right,
+                    NEURAL_SR,
+                    level,
+                    auditory.arousal,
+                    auditory.arousal_source,
+                )
+            })
+    } else {
+        None
+    };
+    let candidate_modulation_routing_v1 = candidate_stimulus_features_v1
+        .as_ref()
+        .map(route_candidate_modulation_v1);
 
     let mut sweep = Vec::with_capacity(AROUSAL_SWEEP_GRID.len());
     for arousal in AROUSAL_SWEEP_GRID {
@@ -1885,6 +2071,8 @@ fn build_scientific_diagnostics(
         },
         candidate_auditory_features: candidate_features,
         candidate_cortical_response,
+        candidate_stimulus_features_v1,
+        candidate_modulation_routing_v1,
     }
 }
 
@@ -2239,7 +2427,7 @@ mod tests {
     }
 
     #[test]
-    fn candidate_replays_exactly_and_embeds_schema_four_profile() {
+    fn candidate_replays_exactly_and_embeds_schema_five_feature_contract() {
         let preset = calibrated_test_preset();
         let goal = Goal::new(GoalKind::Focus);
         let config = calibrated_candidate_config();
@@ -2249,13 +2437,18 @@ mod tests {
         assert_eq!(first.model_signature, second.model_signature);
         assert_eq!(
             first.model_signature.schema_version,
-            CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION
+            COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
         );
         assert!(first.model_signature.level_calibration_profile.is_some());
         assert!(first
             .model_signature
             .level_calibration_profile_hash
             .is_some());
+        assert_eq!(
+            first.model_signature.candidate_auditory_feature_revision,
+            Some(CandidateAuditoryFeatureRevision::CochlearModulationV1)
+        );
+        assert!(first.model_signature.candidate_feature_analysis.is_some());
     }
 
     #[test]

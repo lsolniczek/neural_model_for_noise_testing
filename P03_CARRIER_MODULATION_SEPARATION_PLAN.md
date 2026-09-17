@@ -1,8 +1,8 @@
 # P-03 — rozdzielenie nośnej, modulacji i poziomu
 
-**Status:** `planned`
+**Status:** `implemented`
 **Priorytet:** P0
-**Stan planu:** audyt kodu i research naukowy zakończone 2026-09-17; implementacja nie rozpoczęta
+**Stan planu:** audyt, implementacja, testy regresji i benchmark odbiorczy zakończone 2026-09-17
 **Źródło statusu:** [`NMM_DEVELOPMENT_REGISTER.md`](NMM_DEVELOPMENT_REGISTER.md)
 **Zależności wejściowe:** P-02 i P-06 (`implemented`)
 **Przekazuje wynik do:** P-04, P-05 i P-08
@@ -245,10 +245,12 @@ wpływają na odpowiedź neuronalną.
 
 ### Benchmark odbiorczy
 
-Macierz ma niezależnie zmieniać cztery osie: nośną/kolor, tempo, względną
-głębokość i poziom. Obejmuje tony AM, szumy pasmowe AM, niemodulowane kontrole,
-dwa jednoczesne rytmy i przypadki binauralne. Dla losowych nośników używa
-wersjonowanego panelu seedów P-06.
+Odbiór składa się z kontrolowanych testów ekstraktora oraz benchmarku
+renderera. Testy kontrolowane obejmują tony AM i wąskopasmową nośną przechodzące
+przez gammatone, dwa jednoczesne rytmy oraz przypadki binauralne. Benchmark DSP
+niezależnie zmienia cztery osie: kolor nośnej, tempo, względną głębokość i
+poziom; obejmuje też niemodulowane kontrole i używa wersjonowanego panelu seedów
+P-06. Ten podział pozwala osobno znaleźć błąd ekstraktora i błąd renderera.
 
 Przed uruchomieniem benchmarku trzeba zapisać progi dla:
 
@@ -261,6 +263,32 @@ Przed uruchomieniem benchmarku trzeba zapisać progi dla:
 P-03 otrzymuje status `implemented` dopiero wtedy, gdy macierz przechodzi,
 pełna sygnatura pozwala odtworzyć cechy, a testy LegacyV1 pozostają zielone.
 Po P-15 trzeba ponowić testy amplitudy i fazy, ponieważ zmieni się decymacja.
+
+### Wynik odbioru 2026-09-17
+
+P-03 spełniło kryteria odbioru:
+
+- `cochlear_modulation_v1` analizuje 32 skalibrowane obwiednie gammatone przed
+  CET i ASSR, a eksportuje wyniki per ucho i cztery grupy nośnej;
+- osobno zapisuje bezwzględną gęstość/moc na skali P-02 i względną
+  gęstość/moc/RMS obwiedni;
+- Welch ma poprawną normalizację jednostek, a piki wymagają co najmniej
+  4 cykli i prominencji 6 dB;
+- routing 0,5–50 Hz korzysta wyłącznie z wiarygodnych pików, a 50–80 Hz jest
+  jawnie oznaczone jako zakres poza obecnym modelem korowym; nie ma specjalnego
+  bonusu dla 40 Hz;
+- schema 5 zapisuje rewizję oraz parametry ekstraktora, a replay porównuje
+  cechy i routing. Schema 4 zachowuje `standardized_bands_v0`;
+- publiczne API `try_extract_candidate_stimulus_features` kończy pracę przed
+  JR/WC/FHN, więc benchmark nie uruchamia modelu korowego;
+- zamrożony benchmark 216 renderów przeszedł: wykrywanie `1,0`, błąd tempa p95
+  `0,1171875 Hz`, niezależność routingu od nośnej `1,0`, minimalne Spearman
+  głębokości `1,0`, zmienność względnego RMS z poziomem p95 `0,0441 dB`, błąd
+  skali mocy p95 `0,11545 dB`, fałszywe piki `0,0`, niezmienność CET/ASSR `1,0`;
+- `cargo test --locked --all-targets` oraz 64 testy Python przeszły, w tym
+  historyczne goldeny LegacyV1 i test zgodności z P-02.
+
+Artefakty i dokładna komenda są w [`benchmarks/p03`](benchmarks/p03/README.md).
 
 ## 7. Granice interpretacji
 
