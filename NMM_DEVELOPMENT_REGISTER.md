@@ -1,7 +1,7 @@
 # NMM — kanoniczny rejestr rozwoju
 
 **Stan na:** 2026-09-17
-**Przejrzana rewizja bazowa NMM:** `f1035b61eca726a499bad881f71551ad1480088f`
+**Przejrzana rewizja bazowa NMM:** `2495dac4cf34a59088c067f7e9e3faff685d64a1`
 **Rola dokumentu:** jedno miejsce, które mówi, co naprawdę jest w kodzie i co nadal trzeba zrobić.
 
 Ten rejestr łączy:
@@ -17,6 +17,7 @@ Ten rejestr łączy:
 - pełny benchmark wiarygodności P-10 oraz decyzję o zamrożeniu promocji
   wykonane 2026-09-17,
 - audyt, implementację, testy i benchmark odbiorczy P-02 wykonane 2026-09-17,
+- audyt kodu i research naukowy P-03 wykonane 2026-09-17,
 - oraz review kolejności prac wykonane 2026-09-06.
 
 Stare dokumenty nadal wyjaśniają historię i szczegóły decyzji. Ten plik jest nadrzędnym źródłem **aktualnego statusu**.
@@ -240,7 +241,12 @@ Prosta decymacja wymaga poprawy w P-15.
 
 **Prace naukowe:** [Donoghue et al. 2020 — rozdzielenie okresowych pików i tła aperiodycznego](https://pmc.ncbi.nlm.nih.gov/articles/PMC8106550/), [Yin et al. 2011](https://pubmed.ncbi.nlm.nih.gov/21148093/).
 
-**Znane ograniczenie:** Każde pasmo obwiedni jest dzielone przez własne odchylenie standardowe. Pomaga to wykryć tempo, ale usuwa znaczną część informacji o sile modulacji. CandidateV2 nie jest jeszcze dynamicznym NMM; obsługują to P-03 i P-04.
+**Znane ograniczenie:** Każde pasmo obwiedni jest dzielone przez własne
+odchylenie standardowe, kanały i uszy są wcześnie uśredniane, a ekstraktor
+czyta pasma po opcjonalnych transformacjach CET/ASSR. Pomaga to wykryć tempo,
+ale usuwa znaczną część informacji o sile modulacji i nie daje czystego
+pomiaru z wyrenderowanego audio. CandidateV2 nie jest jeszcze dynamicznym NMM;
+obsługują to P-03 i P-04.
 
 ## I-08. Cele, etykiety dowodów i metryki akustyczne
 
@@ -431,22 +437,46 @@ Pełne wyniki i komendy są w [`benchmarks/p02`](benchmarks/p02/README.md).
 **Status:** `planned`
 **Priorytet:** P0
 **Dotyczy:** Audit F1, Refactor Stage 3
+**Szczegółowy audyt i zaktualizowany zakres:** [`P03_CARRIER_MODULATION_SEPARATION_PLAN.md`](P03_CARRIER_MODULATION_SEPARATION_PLAN.md)
 
-**Problem:** LegacyV1 nadal pozwala, aby niskie pasmo nośne wybierało wolniejszy model, a wysokie pasmo szybszy model. Candidate extractor oddziela cechy, ale standaryzuje każde pasmo osobno i przez to osłabia informację o głębokości modulacji.
+**Problem:** LegacyV1 nadal pozwala, aby pasmo nośne wybierało rodzinę modelu
+korowego. Candidate ma osobne typy cech, ale dzieli każde pasmo przez jego
+własne odchylenie, zbyt wcześnie łączy kanały i uszy oraz analizuje sygnał po
+opcjonalnych transformacjach CET/ASSR. Przez to wykrywa tempo, ale kasuje
+znaczną część informacji o sile modulacji i nie daje jeszcze czystego wejścia
+do CandidateV2.
 
 **Pomysł na rozwiązanie:**
 
-1. Zdefiniować osobne typy danych: `CochlearFeatures`, `TemporalModulationFeatures` i `LevelFeatures`.
-2. Nośna ma opisywać miejsce pobudzenia w ślimaku, masking i głośność.
-3. Częstotliwość obwiedni ma sterować kandydatem odpowiedzi rytmicznej.
-4. Zachować rzeczywistą głębokość i moc modulacji przed standaryzacją.
-5. Dodać testy kontrfaktyczne: ta sama modulacja na różnych nośnych powinna zachować dominujące tempo; różna modulacja na tej samej nośnej powinna zmieniać tempo.
+1. Utrzymać osobne, wersjonowane dane nośnej, modulacji, poziomu P-02 i stanu.
+2. Pobierać skalibrowane obwiednie gammatone przed CET, bramką, ASSR i modelem
+   korowym.
+3. Analizować modulację per ucho i per kanał/grupę nośnej, a integrować dopiero
+   po obliczeniu widm.
+4. Bez standaryzacji per pasmo zachować bezwzględną moc zmian, względny
+   RMS/energię obwiedni, pełne pasmo 0,5–80 Hz oraz wiele pików z miarą jakości.
+5. Pozwolić tempu modulacji wybierać moduł rytmiczny. Nośna i poziom mogą
+   wpływać na jawny gain odpowiedzi, lecz nie mogą zmieniać wykrytego tempa.
+6. Rozróżniać celową okresową modulację od naturalnych fluktuacji nośnika
+   szumowego i nie wymuszać dominującego piku przy słabym dowodzie.
+7. Zachować P-03 jako poprawny ekstraktor i routing diagnostyczny; dynamiczny
+   NMM, biologiczny ASSR i nowy score należą do P-04, P-05 i P-08.
 
 **Dlaczego warto:** Usuwa najważniejszą zależność wpisaną z góry do wyniku i pozwala modelowi naprawdę porównywać presety.
 
-**Prace naukowe:** [Yin et al. 2011](https://pubmed.ncbi.nlm.nih.gov/21148093/), [Ross et al. 2003](https://pubmed.ncbi.nlm.nih.gov/14644459/).
+**Prace naukowe:** [Baumann et al. 2015 — osobne mapy częstotliwości i tempa](https://pubmed.ncbi.nlm.nih.gov/25590651/),
+[Yin et al. 2011 — czasowy i częstościowy kod modulacji](https://pmc.ncbi.nlm.nih.gov/articles/PMC3059165/),
+[Ross et al. 2003 — wpływ nośnej na siłę ASSR](https://pubmed.ncbi.nlm.nih.gov/14644459/),
+[Dau et al. 1997 — bank filtrów modulacyjnych](https://doi.org/10.1121/1.420344),
+[Ewert i Dau 2000 — widmo mocy obwiedni](https://pubmed.ncbi.nlm.nih.gov/11008819/).
 
-**Kryteria odbioru:** Candidate path nie wybiera rytmu na podstawie indeksu pasma nośnego; testy zamiany nośnej i modulacji przechodzą; cechy zachowują tempo i bezwzględną siłę modulacji.
+**Kryteria odbioru:** Candidate nie wybiera modułu rytmicznego na podstawie
+indeksu nośnej; ta sama obwiednia na różnych nośnych zachowuje tempo, lecz może
+mieć inną jawną siłę odpowiedzi; różne tempa na tej samej nośnej zmieniają
+moduł; cechy zachowują skalę względną i bezwzględną, uszy i zakres 0,5–80 Hz;
+kontrole bez okresowej modulacji nie tworzą pewnych pików; replay odtwarza
+cechy; LegacyV1 zachowuje goldeny; benchmark macierzy nośna × tempo ×
+głębokość × poziom przechodzi według progów zapisanych przed uruchomieniem.
 
 ## P-04. CandidateV2 jako rzeczywisty model dynamiczny
 
@@ -477,15 +507,22 @@ Pełne wyniki i komendy są w [`benchmarks/p02`](benchmarks/p02/README.md).
 **Priorytet:** P1
 **Dotyczy:** Audit F6, Refactor Stage 2 i 4, `update_model.md` Priority 13
 
-**Problem:** Główna ścieżka ASSR odczytuje kilka typów modulatora z konfiguracji presetu, wybiera jedną częstotliwość i skaluje wszystkie pasma jednym współczynnikiem. Nie widzi pełnego efektu wielu modulatorów po renderowaniu.
+**Problem:** Główna ścieżka ASSR odczytuje kilka typów modulatora z
+konfiguracji presetu, wybiera jedną częstotliwość i skaluje wszystkie pasma
+jednym współczynnikiem. Po P-03 będzie dostępne widmo faktycznie wyrenderowanych
+obwiedni, ale nadal zabraknie biologicznego transferu, synchronizacji i
+porównania z kontrolą.
 
 **Pomysł na rozwiązanie:**
 
-1. Policzyć widmo modulacji z faktycznej obwiedni w każdym paśmie i uchu.
-2. Obsłużyć kilka jednoczesnych częstotliwości zamiast tylko jednej dominującej.
-3. Zastosować transfer osobno dla częstotliwości modulacji i grup nośnych.
-4. Raportować osobno: amplitudę, vector strength/PLV oraz zmienność opóźnienia między cyklami.
-5. Porównywać odpowiedź do kontrolnego, niemodulowanego bodźca.
+1. Użyć widma, pików i cech per pasmo/ucho dostarczonych przez P-03.
+2. Zastosować transfer osobno dla tempa modulacji, grup nośnych i poziomu.
+3. Obsłużyć kilka jednoczesnych częstotliwości bez redukowania ich do jednego
+   dominującego LFO.
+4. Raportować osobno amplitudę odpowiedzi, vector strength/PLV oraz zmienność
+   opóźnienia między cyklami.
+5. Porównywać przewidzianą odpowiedź z dopasowanym, niemodulowanym bodźcem i
+   kalibrować ją na danych EEG/MEG.
 
 **Dlaczego warto:** Model będzie oceniał dźwięk, który naprawdę został wyrenderowany, a nie tylko intencję zapisaną w JSON presetu.
 
