@@ -1,0 +1,29 @@
+{
+  "schema": "nmm_p02_level_calibration_benchmark_v1",
+  "model_version": "candidate_v2",
+  "model_signature_schema_version": 4,
+  "level_profile": "virtual-reference-v1",
+  "run_seed": 42,
+  "panel": "direct",
+  "duration_secs": 3.0,
+  "fhn_gain_calibration": {
+    "preset_count": 5,
+    "brain_profile_count": 5,
+    "replicates": 8,
+    "selection_rule": "min(1/median(p95_abs_eeg), 2.5/max_abs_eeg)",
+    "raw_results_path": "benchmarks/p02/results/fhn_gain_raw.csv",
+    "summary_path": "benchmarks/p02/results/fhn_gain_summary.json"
+  },
+  "replication_acceptance": {
+    "reference_replicates": 64,
+    "absolute_mean_error_p95_max": 0.01,
+    "median_spearman_min": 0.95,
+    "top1_or_reference_inconclusive_rate_min": 0.95,
+    "status": "passed",
+    "manifest_path": "benchmarks/p02/replication_manifest.json",
+    "selected_candidate_replicates": 16,
+    "global_default_replicates_remains": 64
+  },
+  "presets_source": "benchmarks/p06/manifest.json",
+  "profiles": ["normal", "high_alpha", "adhd", "aging", "anxious"]
+}

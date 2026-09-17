@@ -1,6 +1,6 @@
 //! Replicated evaluation and common-random-number finalist comparison.
 
-use crate::pipeline::{evaluate_preset, SimulationConfig, SimulationResult};
+use crate::pipeline::{try_evaluate_preset, SimulationConfig, SimulationResult};
 use crate::preset::Preset;
 use crate::reproducibility::{ReplicateIdentity, SeedPanel, SeedPolicy};
 use crate::scoring::Goal;
@@ -144,7 +144,8 @@ pub fn evaluate_preset_replicated(
             .evaluation_plan()
             .expect("domain-separated policy has an evaluation plan")
             .identity();
-        let result = evaluate_preset(preset, goal, &config);
+        let result = try_evaluate_preset(preset, goal, &config)
+            .map_err(|error| ReplicationError::new(error.to_string()))?;
         observations.push(ReplicateObservation::from_result(identity, &result));
     }
     ReplicatedEvaluation::from_observations(observations)

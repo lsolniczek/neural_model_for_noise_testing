@@ -1,9 +1,9 @@
 # P-02 — stała skala poziomu dźwięku i profil SPL
 
-**Status:** `planned`
+**Status:** `implemented`
 **Priorytet:** P0
 **Źródło statusu:** [`NMM_DEVELOPMENT_REGISTER.md`](NMM_DEVELOPMENT_REGISTER.md)
-**Stan planu:** audyt kodu i research zakończone 2026-09-17; implementacja jeszcze się nie rozpoczęła
+**Stan planu:** audyt, implementacja, testy i benchmark odbiorczy zakończone 2026-09-17
 **Zależność wejściowa:** P-06 (`implemented`)
 **Blokuje:** P-03, P-04, P-08 oraz końcową walidację P-10
 
@@ -301,7 +301,42 @@ Te granice chronią P-02 przed połączeniem kalibracji jednostek, biologii,
 bezpieczeństwa i optymalizacji w jedną zmianę, której nie dałoby się uczciwie
 odebrać.
 
-## 9. Źródła
+## 9. Wynik implementacji i odbioru
+
+CandidateV2 używa teraz `CalibratedPressureV1` i wymaga jawnego profilu
+kalibracji oraz seedów rozdzielonych domenowo. Wbudowany
+`virtual-reference-v1` służy do powtarzalnych badań i nie jest przedstawiany
+jako pomiar słuchawek. Profil `measured_device` jest akceptowany wyłącznie z
+kompletnym opisem toru, metody, aparatury, daty i niepewności.
+
+Z candidate usunięto normalizację maksimum osobno dla każdego ucha,
+normalizację amplitudy osobno dla każdego pasma i gain FHN liczony z p95
+bieżącego przebiegu. Zastępują je analityczny gain filtrów gammatone oraz stały
+`FHN_EEG_GAIN_V1 = 0.8137176814120619`. Wartość wybrano z 200 pomiarów:
+5 presetów × 5 profili mózgu × 8 replik. Limity wejścia, clipping i wyjście
+poza zakres profilu unieważniają ocenę zamiast zmieniać jej skalę.
+
+Sygnatura schema 4 zawiera pełny profil, jego hash, stałe gainy i limity.
+Eksport rozdziela poziom cyfrowy, umowny poziom odniesienia modelu, oszacowanie
+dla zmierzonego urządzenia oraz wejście neuronalne. Replay sprawdza te dane i
+odrzuca profil o zmienionej treści. LegacyV1 zachowuje stare schematy i starą
+normalizację.
+
+Benchmark P-06 powtórzono dla CandidateV2 na 1600 realizacjach i 14 400
+wierszach score. Panel 16 replik spełnił progi odbioru: błąd p95 względem
+referencji 64-seedowej wyniósł `0.00746264`, mediana Spearmana `1.0`, a
+zgodność top-1 lub wynik nierozstrzygnięty `1.0`. Jest to ustawienie wybrane dla
+tego benchmarku candidate; globalna wartość domyślna pozostaje 64, ponieważ jej
+zmiana wymaga osobnej decyzji. Artefakty są w [`benchmarks/p02`](benchmarks/p02/README.md).
+
+Odbiór objął pełne `cargo test --locked --all-targets`, 64 testy Pythona,
+weryfikację historycznego baseline'u, test CLI eksportu i replay oraz testy
+kontrfaktyczne `+6.0206 dB`, asymetrii kanałów, porządku 40/55/70/85 dB SPL,
+ciszy, limitów i hash profilu. Ponowne pomiary na prawdziwym urządzeniu należą
+do użycia konkretnego profilu `measured_device`; ponowienie testów amplitudy i
+fazy po zmianie decymacji pozostaje częścią P-15.
+
+## 10. Źródła
 
 - [ITU-R BS.1770-5 — programme loudness i true peak](https://www.itu.int/rec/R-REC-BS.1770-5-202311-I)
 - [ITU-T P.57 — sztuczne uszy i punkty odniesienia](https://www.itu.int/dms_pubrec/itu-t/rec/p/T-REC-P.57-202106-I%21%21TOC-HTM-E.htm)
@@ -313,9 +348,10 @@ odebrać.
 - [Heil et al. 2011 — funkcje poziom–odpowiedź nerwu słuchowego](https://pmc.ncbi.nlm.nih.gov/articles/PMC6703539/)
 - [Irino i Patterson 2006 — poziomozależny, kompresyjny filtr gammachirp](https://pubmed.ncbi.nlm.nih.gov/19330044/)
 
-## 10. Decyzja o kolejności
+## 11. Decyzja o kolejności
 
-P-02 jest teraz pierwszym aktywnym zadaniem. P-10 zostaje zamrożone: jego kod
+P-02 jest ukończone. Następnym aktywnym zadaniem jest P-03. P-10 zostaje
+zamrożone: jego kod
 eksperymentalny i wyniki benchmarku zachowujemy, ale nie uruchamiamy kosztownej
 optymalizacji ani nie promujemy `mixed-v2`. Zmiana skali w P-02 zmieni rozkład
 score i unieważniłaby dziś wykonane porównanie optymalizatorów jako dowód

@@ -1,3 +1,4 @@
+use crate::level_calibration::{CalibrationError, LevelCalibrationProfile};
 /// Gammatone filterbank — cochlear model.
 ///
 /// Simulates the basilar membrane's frequency decomposition using a bank of
@@ -123,6 +124,13 @@ impl GammatoneChannel {
         // Smooth envelope (1-pole LPF)
         self.env_state += self.env_coeff * (magnitude - self.env_state);
         self.env_state
+    }
+
+    /// Gain that gives a unit steady-state envelope for a unit-amplitude sine
+    /// at this channel's centre frequency. The factor two converts the real
+    /// sinusoid's positive-frequency component to peak amplitude.
+    fn calibrated_envelope_gain(&self) -> f64 {
+        2.0 * (1.0 - self.decay).powi(FILTER_ORDER as i32)
     }
 
     fn reset(&mut self) {
@@ -306,6 +314,77 @@ impl GammatoneFilterbank {
         }
     }
 
+    /// Candidate-v2 band envelopes on a fixed acoustic-pressure-derived scale.
+    ///
+    /// Unlike `process_to_band_groups`, this applies the analytical filter
+    /// gain, the calibration curve at each channel centre frequency, and the
+    /// fixed 85 dB SPL neural reference. It never examines the current signal
+    /// to choose a normalization factor.
+    pub fn process_to_calibrated_band_groups(
+        &mut self,
+        audio: &[f32],
+        profile: &LevelCalibrationProfile,
+        left: bool,
+    ) -> Result<BandGroupOutput, CalibrationError> {
+        profile.validate()?;
+        if self.sample_rate.round() as u32 != profile.sample_rate_hz {
+            return Err(CalibrationError::new(format!(
+                "filterbank sample rate {:.0} does not match level profile {}",
+                self.sample_rate, profile.sample_rate_hz
+            )));
+        }
+        let num_samples = audio.len();
+        let band_membership: Vec<usize> = self
+            .channels
+            .iter()
+            .map(|ch| band_for_freq(ch.cf))
+            .collect();
+        let mut band_channel_counts = [0_usize; 4];
+        for &band in &band_membership {
+            band_channel_counts[band] += 1;
+        }
+        let gains: Vec<f64> = self
+            .channels
+            .iter()
+            .map(|channel| {
+                profile
+                    .model_drive_gain(
+                        channel.cf.clamp(
+                            profile.valid_range.min_frequency_hz,
+                            profile.valid_range.max_frequency_hz,
+                        ),
+                        left,
+                    )
+                    .map(|profile_gain| profile_gain * channel.calibrated_envelope_gain())
+            })
+            .collect::<Result<_, _>>()?;
+        let mut signals = [
+            vec![0.0; num_samples],
+            vec![0.0; num_samples],
+            vec![0.0; num_samples],
+            vec![0.0; num_samples],
+        ];
+        for (sample_index, &sample) in audio.iter().enumerate() {
+            for (channel_index, channel) in self.channels.iter_mut().enumerate() {
+                let band = band_membership[channel_index];
+                signals[band][sample_index] +=
+                    channel.process(sample as f64) * gains[channel_index];
+            }
+        }
+        for band in 0..4 {
+            if band_channel_counts[band] > 0 {
+                let scale = 1.0 / band_channel_counts[band] as f64;
+                for value in &mut signals[band] {
+                    *value *= scale;
+                }
+            }
+        }
+        Ok(BandGroupOutput {
+            signals,
+            energy_fractions: Self::fft_band_energy_fractions(audio, self.sample_rate),
+        })
+    }
+
     /// Compute energy fractions in 4 frequency bands directly from FFT.
     ///
     /// Uses the same `BAND_BOUNDARIES` as channel assignment.  Only energy in
@@ -400,6 +479,29 @@ mod tests {
     /// Generate silence.
     fn silence(sample_rate: f64, duration_secs: f64) -> Vec<f32> {
         vec![0.0_f32; (sample_rate * duration_secs) as usize]
+    }
+
+    #[test]
+    fn analytical_candidate_gain_is_flat_at_all_channel_centres() {
+        let filterbank = GammatoneFilterbank::new(SR);
+        for frequency in filterbank.center_frequencies() {
+            let mut channel = GammatoneChannel::new(frequency, SR);
+            let amplitude = 0.05;
+            let n = SR as usize;
+            let mut tail_sum = 0.0;
+            let mut tail_count = 0;
+            for index in 0..n {
+                let sample = amplitude * (2.0 * PI * frequency * index as f64 / SR).sin();
+                let envelope = channel.process(sample) * channel.calibrated_envelope_gain();
+                if index >= n / 2 {
+                    tail_sum += envelope;
+                    tail_count += 1;
+                }
+            }
+            let mean = tail_sum / tail_count as f64;
+            let error_db = 20.0 * (mean / amplitude).log10();
+            assert!(error_db.abs() <= 0.1, "{frequency:.2} Hz: {error_db:.4} dB");
+        }
     }
 
     // ---------------------------------------------------------------

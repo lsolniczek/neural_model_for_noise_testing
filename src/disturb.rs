@@ -186,6 +186,7 @@ impl DisturbConfig {
             seed_policy: self.seed_policy,
             arousal_model: self.arousal_model,
             fixed_arousal: self.fixed_arousal,
+            level_calibration_profile: None,
             jr_stochastic_sigma: self.jr_stochastic_sigma,
             cet_b_slow_rate: self.cet_b_slow_rate,
             cet_b_slow_gain: self.cet_b_slow_gain,
@@ -781,6 +782,12 @@ fn run_disturb_legacy_ablated(preset: &Preset, config: &DisturbConfig) -> Distur
             disturbance_right_spike_seed: Some(DISTURB_RIGHT_SPIKE_SEED),
         },
         candidate_brain_profile_v2: None,
+        level_calibration_profile: None,
+        level_calibration_profile_hash: None,
+        neural_reference_level_db_spl: None,
+        fhn_eeg_gain: None,
+        candidate_drive_abs_limit: None,
+        fhn_input_abs_limit: None,
     };
 
     summarize_disturb_result(
@@ -1534,6 +1541,7 @@ mod tests {
                 thalamic_band_shifts: [0.0; 4],
                 target_lfo_freq: None,
                 assr_effective_gain: None,
+                level_diagnostics: None,
             };
             apply_seeded_auditory_perturbation(
                 &mut auditory,

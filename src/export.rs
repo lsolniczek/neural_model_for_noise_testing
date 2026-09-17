@@ -3,7 +3,9 @@ use crate::model_signature::ModelSignature;
 ///
 /// Outputs a JSON file that maps directly to the NoiseEngine API,
 /// making it trivial to load in iOS/WASM apps.
-use crate::pipeline::{evaluate_preset, SignatureReplayError, SimulationConfig, SimulationResult};
+use crate::pipeline::{
+    try_evaluate_preset, SignatureReplayError, SimulationConfig, SimulationResult,
+};
 use crate::preset::Preset;
 use crate::replicated::{evaluate_preset_replicated, ReplicatedEvaluation};
 use crate::scoring::{Goal, GoalKind, GoalSemantics};
@@ -76,6 +78,8 @@ pub struct ExportAnalysis {
     pub fhn_isi_cv: f64,
     pub dominant_freq_hz: f64,
     pub band_powers: ExportBandPowers,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub level: Option<crate::level_calibration::LevelDiagnostics>,
 }
 
 #[derive(Debug, Serialize, Deserialize)]
@@ -121,6 +125,7 @@ pub fn export_preset(
                 beta: result.beta_power,
                 gamma: result.gamma_power,
             },
+            level: result.level_diagnostics.clone(),
         },
         replicated_analysis: None,
         optimizer_provenance: None,
@@ -222,6 +227,109 @@ fn compare_optional_replay_field(
     }
 }
 
+fn compare_level_diagnostics(
+    differences: &mut Vec<String>,
+    expected: Option<&crate::level_calibration::LevelDiagnostics>,
+    actual: Option<&crate::level_calibration::LevelDiagnostics>,
+) {
+    let (Some(expected), Some(actual)) = (expected, actual) else {
+        if expected.is_some() != actual.is_some() {
+            differences.push("analysis.level: optional value presence differs".to_string());
+        }
+        return;
+    };
+    if expected.profile_id != actual.profile_id
+        || expected.profile_hash != actual.profile_hash
+        || expected.calibration_kind != actual.calibration_kind
+        || expected.status != actual.status
+        || expected.measurement_uncertainty != actual.measurement_uncertainty
+        || expected.renderer_clipped_samples != actual.renderer_clipped_samples
+        || expected.drive_limit_exceeded != actual.drive_limit_exceeded
+        || expected.fhn_limit_exceeded != actual.fhn_limit_exceeded
+    {
+        differences.push("analysis.level: identity, status, or limiter fields differ".to_string());
+    }
+    fn stereo(
+        differences: &mut Vec<String>,
+        field: &str,
+        expected: &crate::level_calibration::StereoLevelValue,
+        actual: &crate::level_calibration::StereoLevelValue,
+    ) {
+        compare_replay_field(
+            differences,
+            &format!("{field}.left"),
+            expected.left,
+            actual.left,
+        );
+        compare_replay_field(
+            differences,
+            &format!("{field}.right"),
+            expected.right,
+            actual.right,
+        );
+    }
+    stereo(
+        differences,
+        "analysis.level.digital_rms_dbfs",
+        &expected.digital_rms_dbfs,
+        &actual.digital_rms_dbfs,
+    );
+    match (
+        &expected.model_reference_level_db_spl_50_8k,
+        &actual.model_reference_level_db_spl_50_8k,
+    ) {
+        (Some(a), Some(b)) => stereo(
+            differences,
+            "analysis.level.model_reference_level_db_spl_50_8k",
+            a,
+            b,
+        ),
+        (None, None) => {}
+        _ => differences
+            .push("analysis.level.model_reference_level_db_spl_50_8k presence differs".to_string()),
+    }
+    match (
+        &expected.estimated_device_spl_db_50_8k,
+        &actual.estimated_device_spl_db_50_8k,
+    ) {
+        (Some(a), Some(b)) => stereo(
+            differences,
+            "analysis.level.estimated_device_spl_db_50_8k",
+            a,
+            b,
+        ),
+        (None, None) => {}
+        _ => differences
+            .push("analysis.level.estimated_device_spl_db_50_8k presence differs".to_string()),
+    }
+    stereo(
+        differences,
+        "analysis.level.model_input_rms",
+        &expected.model_input_rms,
+        &actual.model_input_rms,
+    );
+    stereo(
+        differences,
+        "analysis.level.model_input_peak",
+        &expected.model_input_peak,
+        &actual.model_input_peak,
+    );
+    for band in 0..4 {
+        compare_replay_field(
+            differences,
+            &format!("analysis.level.model_input_band_rms.left[{band}]"),
+            expected.model_input_band_rms.left[band],
+            actual.model_input_band_rms.left[band],
+        );
+        compare_replay_field(
+            differences,
+            &format!("analysis.level.model_input_band_rms.right[{band}]"),
+            expected.model_input_band_rms.right[band],
+            actual.model_input_band_rms.right[band],
+        );
+    }
+}
+
 fn compare_summary(
     differences: &mut Vec<String>,
     field: &str,
@@ -311,7 +419,8 @@ pub fn replay_export(path: &Path) -> Result<ReplayReport, ReplayExportError> {
     let config = SimulationConfig::try_from(&export.meta.model_signature)
         .map_err(ReplayExportError::UnsupportedSignature)?;
     let goal = Goal::new(goal_kind);
-    let result = evaluate_preset(&export.preset, &goal, &config);
+    let result = try_evaluate_preset(&export.preset, &goal, &config)
+        .map_err(|error| ReplayExportError::Input(error.to_string()))?;
     let replay_isi_cv = if result.fhn_isi_cv.is_nan() {
         -1.0
     } else {
@@ -378,6 +487,12 @@ pub fn replay_export(path: &Path) -> Result<ReplayReport, ReplayExportError> {
         "analysis.band_powers.gamma",
         export.analysis.band_powers.gamma,
         result.gamma_power,
+    );
+
+    compare_level_diagnostics(
+        &mut differences,
+        export.analysis.level.as_ref(),
+        result.level_diagnostics.as_ref(),
     );
 
     let mut checked_numeric_fields = 10;
@@ -506,9 +621,11 @@ pub fn replay_export(path: &Path) -> Result<ReplayReport, ReplayExportError> {
 mod tests {
     use super::*;
     use crate::brain_type::BrainType;
+    use crate::level_calibration::LevelCalibrationProfile;
     use crate::model_signature::{
         RendererRevision, LEGACY_MODEL_SIGNATURE_SCHEMA_VERSION, MODEL_SIGNATURE_SCHEMA_VERSION,
     };
+    use crate::pipeline::evaluate_preset;
     use crate::reproducibility::{SeedPanel, SeedPolicy};
 
     fn temp_export_path(name: &str) -> std::path::PathBuf {
@@ -545,6 +662,40 @@ mod tests {
         let error = replay_export(&path).unwrap_err();
         assert_eq!(error.exit_code(), 2);
         assert!(error.to_string().contains("meta.score"));
+        let _ = std::fs::remove_file(path);
+    }
+
+    #[test]
+    fn calibrated_candidate_export_embeds_profile_and_rejects_hash_tampering() {
+        let path = temp_export_path("candidate_level_replay");
+        let preset: Preset =
+            serde_json::from_str(include_str!("../presets/isolation_normal_clean.json")).unwrap();
+        let goal_kind = GoalKind::Isolation;
+        let goal = Goal::new(goal_kind);
+        let config = SimulationConfig {
+            duration_secs: 2.1,
+            model_version: crate::model_signature::ModelVersion::CandidateV2,
+            seed_policy: SeedPolicy::domain_separated(42, SeedPanel::Direct, 0),
+            level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
+            assr_enabled: false,
+            thalamic_gate_enabled: false,
+            cet_enabled: false,
+            ..SimulationConfig::default()
+        };
+        let result = evaluate_preset(&preset, &goal, &config);
+        export_preset(&preset, &result, goal_kind, 0, config.duration_secs, &path).unwrap();
+        replay_export(&path).expect("candidate schema 4 export should replay");
+
+        let mut json: serde_json::Value =
+            serde_json::from_slice(&std::fs::read(&path).unwrap()).unwrap();
+        json["meta"]["model_signature"]["level_calibration_profile"]["reference_signal"]
+            ["left_level_db_spl"] = serde_json::json!(71.0);
+        std::fs::write(&path, serde_json::to_vec_pretty(&json).unwrap()).unwrap();
+        let error = replay_export(&path).unwrap_err();
+        assert!(
+            error.to_string().contains("profile hash mismatch"),
+            "{error}"
+        );
         let _ = std::fs::remove_file(path);
     }
 

@@ -1,4 +1,6 @@
 use neural_preset_optimizer::brain_type::BrainType;
+use neural_preset_optimizer::level_calibration::LevelCalibrationProfile;
+use neural_preset_optimizer::model_signature::ModelVersion;
 use neural_preset_optimizer::pipeline::{evaluate_preset_goal_scores, SimulationConfig};
 use neural_preset_optimizer::preset::Preset;
 use neural_preset_optimizer::replicated::{
@@ -47,6 +49,10 @@ struct Manifest {
     selected_default_finalist_replicates: Option<usize>,
     result_summary_path: PathBuf,
     raw_results_path: PathBuf,
+    #[serde(default)]
+    model_version: Option<String>,
+    #[serde(default)]
+    level_profile: Option<String>,
 }
 
 #[derive(Debug, Clone)]
@@ -263,6 +269,19 @@ fn main() {
         .map(|goal| GoalKind::from_str(goal).unwrap_or_else(|| panic!("unknown goal {goal}")))
         .collect::<Vec<_>>();
     assert_eq!(goals, GoalKind::all());
+    let model_version = match manifest.model_version.as_deref().unwrap_or("legacy_v1") {
+        "legacy_v1" | "legacy-v1" => ModelVersion::LegacyV1,
+        "candidate_v2" | "candidate-v2" => ModelVersion::CandidateV2,
+        value => panic!("unknown model_version {value}"),
+    };
+    let level_profile = match (model_version, manifest.level_profile.as_deref()) {
+        (ModelVersion::LegacyV1, None) => None,
+        (ModelVersion::CandidateV2, Some(selector)) => {
+            Some(LevelCalibrationProfile::load(selector).expect("invalid candidate level profile"))
+        }
+        (ModelVersion::CandidateV2, None) => panic!("candidate benchmark requires level_profile"),
+        (ModelVersion::LegacyV1, Some(_)) => panic!("legacy benchmark cannot use level_profile"),
+    };
 
     let jobs = (0..presets.len())
         .flat_map(|preset_index| {
@@ -292,6 +311,7 @@ fn main() {
             let results = Arc::clone(&results);
             let manifest_ref = &manifest;
             let goals_ref = &goals;
+            let level_profile = level_profile.clone();
             scope.spawn(move || loop {
                 let index = next.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
                 let Some(job) = jobs.get(index) else { break };
@@ -303,6 +323,8 @@ fn main() {
                         SeedPanel::Finalist,
                         job.replicate_index as u64,
                     ),
+                    model_version,
+                    level_calibration_profile: level_profile.clone(),
                     ..SimulationConfig::default()
                 };
                 let scores = evaluate_preset_goal_scores(&presets[job.preset_index], &config);
@@ -497,11 +519,13 @@ fn main() {
         .find(|summary| summary.passes_all)
         .map(|summary| summary.replicates)
         .unwrap_or(manifest.reference_replicates);
-    assert_eq!(
-        selected,
-        neural_preset_optimizer::replicated::DEFAULT_REPLICATES,
-        "update replicated::DEFAULT_REPLICATES to the calibrated benchmark result"
-    );
+    if model_version == ModelVersion::LegacyV1 {
+        assert_eq!(
+            selected,
+            neural_preset_optimizer::replicated::DEFAULT_REPLICATES,
+            "update replicated::DEFAULT_REPLICATES to the calibrated legacy benchmark result"
+        );
+    }
     let summary = BenchmarkSummary {
         schema: "nmm_p06_replication_benchmark_result_v1",
         manifest_path: manifest_path.display().to_string(),

@@ -8,10 +8,11 @@
 #[cfg(test)]
 mod tests {
     use crate::auditory::{
-        ArousalModel, ArousalSource, LatentStateEstimate, ModulationBandPowers,
-        ModulationPsdPoint, TemporalModulationFeatures, ThalamicGate,
+        ArousalModel, ArousalSource, LatentStateEstimate, ModulationBandPowers, ModulationPsdPoint,
+        TemporalModulationFeatures, ThalamicGate,
     };
     use crate::brain_type::BrainType;
+    use crate::level_calibration::LevelCalibrationProfile;
     use crate::model_signature::ModelVersion;
     use crate::neural::fhn::*;
     use crate::neural::jansen_rit::*;
@@ -22,6 +23,7 @@ mod tests {
         SAMPLE_RATE,
     };
     use crate::preset::{Preset, GENOME_LEN};
+    use crate::reproducibility::{SeedPanel, SeedPolicy};
     use crate::scoring::{Goal, GoalKind};
 
     fn fast_pipeline_config() -> SimulationConfig {
@@ -245,6 +247,8 @@ mod tests {
             duration_secs,
             brain_type,
             model_version: ModelVersion::CandidateV2,
+            level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
+            seed_policy: SeedPolicy::domain_separated(42, SeedPanel::Direct, 0),
             ..SimulationConfig::default()
         }
     }
@@ -258,6 +262,8 @@ mod tests {
             duration_secs,
             brain_type,
             model_version: ModelVersion::CandidateV2,
+            level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
+            seed_policy: SeedPolicy::domain_separated(42, SeedPanel::Direct, 0),
             arousal_model: ArousalModel::Fixed,
             fixed_arousal: Some(fixed_arousal),
             ..SimulationConfig::default()
@@ -1181,7 +1187,10 @@ mod tests {
         let result = evaluate_preset(&preset, &goal, &config);
         let sig = &result.model_signature;
 
-        assert_eq!(sig.version, crate::model_signature::ModelVersion::CandidateV2);
+        assert_eq!(
+            sig.version,
+            crate::model_signature::ModelVersion::CandidateV2
+        );
         let profile = sig
             .candidate_brain_profile_v2
             .as_ref()
@@ -1731,7 +1740,7 @@ mod tests {
     }
 
     #[test]
-    fn candidate_v2_cortical_response_is_namespaced_and_score_inert() {
+    fn candidate_v2_cortical_response_is_namespaced_with_calibrated_level_path() {
         let preset = fixture_mid_modulated_lateralized();
         let goal = Goal::new(GoalKind::Flow);
         let legacy_cfg = canonical_config(4.0, BrainType::Normal);
@@ -1740,11 +1749,19 @@ mod tests {
         let legacy = evaluate_preset_detailed(&preset, &goal, &legacy_cfg);
         let candidate = evaluate_preset_detailed(&preset, &goal, &candidate_cfg);
 
-        assert_eq!(
+        assert_ne!(
             legacy.summary.score.to_bits(),
             candidate.summary.score.to_bits(),
-            "candidate_v2 diagnostics path must remain score-inert in Stage 4"
+            "P-02 candidate level semantics should differ from legacy normalization"
         );
+        assert!(candidate.summary.score.is_finite());
+        assert_eq!(
+            candidate.summary.multi_score.legacy_v1_neural,
+            Some(candidate.summary.score),
+            "P-02 keeps legacy_v1 scalar scoring while changing the candidate input scale"
+        );
+        assert!(legacy.summary.level_diagnostics.is_none());
+        assert!(candidate.summary.level_diagnostics.is_some());
         assert_eq!(
             candidate.summary.model_signature.pipeline_variant,
             crate::model_signature::PipelineVariant::EvaluateCandidateV2
@@ -1932,7 +1949,10 @@ mod tests {
             expected.to_bits(),
             "default arousal model must stay legacy heuristic for legacy_v1"
         );
-        assert_eq!(candidate.latent_state.arousal_source, ArousalSource::LegacyHeuristic);
+        assert_eq!(
+            candidate.latent_state.arousal_source,
+            ArousalSource::LegacyHeuristic
+        );
     }
 
     #[test]
@@ -1976,7 +1996,10 @@ mod tests {
             .and_then(|d| d.candidate_auditory_features.as_ref())
             .expect("missing candidate diagnostics for high fixed arousal");
 
-        assert_eq!(c_low.latent_state.estimated_arousal.to_bits(), 0.2f64.to_bits());
+        assert_eq!(
+            c_low.latent_state.estimated_arousal.to_bits(),
+            0.2f64.to_bits()
+        );
         assert_eq!(
             c_high.latent_state.estimated_arousal.to_bits(),
             0.8f64.to_bits()
@@ -2010,6 +2033,8 @@ mod tests {
             fixed_arousal: Some(0.2),
             thalamic_gate_enabled: true,
             physiological_thalamic_gate_enabled: false,
+            level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
+            seed_policy: SeedPolicy::domain_separated(42, SeedPanel::Direct, 0),
             ..SimulationConfig::default()
         };
         let cfg_phys_gate = SimulationConfig {
@@ -2019,6 +2044,8 @@ mod tests {
             fixed_arousal: Some(0.2),
             thalamic_gate_enabled: false,
             physiological_thalamic_gate_enabled: true,
+            level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
+            seed_policy: SeedPolicy::domain_separated(42, SeedPanel::Direct, 0),
             ..SimulationConfig::default()
         };
         let d_heur = evaluate_preset_detailed(&preset, &goal, &cfg_heuristic_gate);
@@ -2039,8 +2066,14 @@ mod tests {
 
         assert_eq!(c_heur.latent_state.arousal_source, ArousalSource::Fixed);
         assert_eq!(c_phys.latent_state.arousal_source, ArousalSource::Fixed);
-        assert_eq!(c_heur.latent_state.estimated_arousal.to_bits(), 0.2f64.to_bits());
-        assert_eq!(c_phys.latent_state.estimated_arousal.to_bits(), 0.2f64.to_bits());
+        assert_eq!(
+            c_heur.latent_state.estimated_arousal.to_bits(),
+            0.2f64.to_bits()
+        );
+        assert_eq!(
+            c_phys.latent_state.estimated_arousal.to_bits(),
+            0.2f64.to_bits()
+        );
 
         let shifts_heur = d_heur
             .summary
@@ -2073,6 +2106,8 @@ mod tests {
             fixed_arousal: Some(0.8),
             thalamic_gate_enabled: false,
             physiological_thalamic_gate_enabled: false,
+            level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
+            seed_policy: SeedPolicy::domain_separated(42, SeedPanel::Direct, 0),
             ..SimulationConfig::default()
         };
         let detailed = evaluate_preset_detailed(&preset, &goal, &config);
@@ -2090,7 +2125,10 @@ mod tests {
             0.8f64.to_bits()
         );
         assert_eq!(candidate.latent_state.arousal_source, ArousalSource::Fixed);
-        assert_eq!(diag.arousal_sensitivity.estimated_arousal.to_bits(), 0.8f64.to_bits());
+        assert_eq!(
+            diag.arousal_sensitivity.estimated_arousal.to_bits(),
+            0.8f64.to_bits()
+        );
     }
 
     #[test]

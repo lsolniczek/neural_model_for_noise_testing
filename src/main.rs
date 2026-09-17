@@ -5,6 +5,7 @@ mod brain_type;
 mod disturb;
 mod export;
 mod genome_v2;
+mod level_calibration;
 mod model_signature;
 mod movement;
 mod neural;
@@ -29,8 +30,8 @@ use crate::auditory::ArousalModel;
 use brain_type::BrainType;
 use optimizer::{BoundaryPolicy, DifferentialEvolution, OptimizeConfig};
 use pipeline::{
-    evaluate_preset, evaluate_preset_detailed, validate_analysis_window, DetailedSimulationResult,
-    SimulationConfig, SimulationResult,
+    evaluate_preset, evaluate_preset_detailed, try_evaluate_preset_detailed,
+    validate_analysis_window, DetailedSimulationResult, SimulationConfig, SimulationResult,
 };
 use preset::Preset;
 use replicated::evaluate_preset_replicated;
@@ -434,6 +435,18 @@ enum Commands {
         /// Number of independent direct-panel realizations.
         #[arg(long, default_value_t = replicated::DEFAULT_REPLICATES)]
         replicates: usize,
+
+        /// Evaluation model. Candidate-v2 requires --level-profile.
+        #[arg(long = "model-version", default_value = "legacy-v1")]
+        model_version: String,
+
+        /// Built-in profile id (`virtual-reference-v1`) or measured-profile JSON path.
+        #[arg(long = "level-profile")]
+        level_profile: Option<String>,
+
+        /// Write a self-contained replayable preset export (single goal/brain only).
+        #[arg(long)]
+        export: Option<PathBuf>,
 
         /// Enable ASSR transfer function (auditory pathway filtering)
         #[arg(long, default_value_t = false)]
@@ -1901,6 +1914,8 @@ fn evaluate_score_matrix(
     gaba_b_gain: f64,
     run_seed: u64,
     replicates: usize,
+    model_version: model_signature::ModelVersion,
+    level_profile: Option<&level_calibration::LevelCalibrationProfile>,
 ) -> Vec<Vec<f64>> {
     brain_types
         .iter()
@@ -1909,7 +1924,7 @@ fn evaluate_score_matrix(
                 .iter()
                 .map(|goal_kind| {
                     let goal = Goal::new(*goal_kind);
-                    let sim_config = build_eval_config(
+                    let mut sim_config = build_eval_config(
                         duration,
                         *bt,
                         flags,
@@ -1921,6 +1936,8 @@ fn evaluate_score_matrix(
                         gaba_b_rate,
                         gaba_b_gain,
                     );
+                    sim_config.model_version = model_version;
+                    sim_config.level_calibration_profile = level_profile.cloned();
                     evaluate_preset_replicated(
                         preset,
                         &goal,
@@ -2355,6 +2372,9 @@ fn main() {
             duration,
             seed,
             replicates,
+            model_version,
+            level_profile,
+            export,
             assr,
             no_assr,
             thalamic_gate,
@@ -2388,6 +2408,9 @@ fn main() {
                 duration,
                 seed,
                 replicates,
+                &model_version,
+                level_profile.as_deref(),
+                export.as_deref(),
                 flags,
                 acoustic_score,
                 acoustic_score_fusion,
@@ -3892,6 +3915,9 @@ fn run_evaluate(
     duration: f32,
     run_seed: u64,
     replicates: usize,
+    model_version_str: &str,
+    level_profile_selector: Option<&str>,
+    export_path: Option<&Path>,
     flags: EvaluateFeatureFlags,
     acoustic_score: bool,
     acoustic_score_fusion: bool,
@@ -3913,6 +3939,38 @@ fn run_evaluate(
         SimulationConfig::default().warmup_discard_secs,
     );
     let arousal_model = resolve_arousal_model_or_exit(arousal_model_str, fixed_arousal);
+    let model_version = match model_version_str
+        .trim()
+        .to_ascii_lowercase()
+        .replace('_', "-")
+        .as_str()
+    {
+        "legacy-v1" | "legacy" => model_signature::ModelVersion::LegacyV1,
+        "candidate-v2" | "candidate" => model_signature::ModelVersion::CandidateV2,
+        _ => {
+            eprintln!(
+                "Unknown --model-version '{model_version_str}'. Valid: legacy-v1, candidate-v2"
+            );
+            std::process::exit(2);
+        }
+    };
+    let level_profile = match (model_version, level_profile_selector) {
+        (model_signature::ModelVersion::CandidateV2, Some(selector)) => Some(
+            level_calibration::LevelCalibrationProfile::load(selector).unwrap_or_else(|error| {
+                eprintln!("Invalid --level-profile: {error}");
+                std::process::exit(2);
+            }),
+        ),
+        (model_signature::ModelVersion::CandidateV2, None) => {
+            eprintln!("--model-version candidate-v2 requires an explicit --level-profile");
+            std::process::exit(2);
+        }
+        (model_signature::ModelVersion::LegacyV1, Some(_)) => {
+            eprintln!("--level-profile can only be used with --model-version candidate-v2");
+            std::process::exit(2);
+        }
+        (model_signature::ModelVersion::LegacyV1, None) => None,
+    };
 
     // Load preset from JSON
     let json = std::fs::read_to_string(preset_path).unwrap_or_else(|e| {
@@ -3973,6 +4031,10 @@ fn run_evaluate(
         eprintln!("{msg}");
         std::process::exit(2);
     }
+    if export_path.is_some() && matches!(output_mode, EvaluateOutputMode::Matrix) {
+        eprintln!("--export is only supported for single goal and single brain evaluations");
+        std::process::exit(2);
+    }
 
     println!();
     println!("  Preset Evaluation");
@@ -4030,6 +4092,8 @@ fn run_evaluate(
             gaba_b_gain,
             run_seed,
             replicates,
+            model_version,
+            level_profile.as_ref(),
         );
         let mut signature_preview = build_eval_config(
             duration,
@@ -4045,6 +4109,8 @@ fn run_evaluate(
         );
         signature_preview.seed_policy =
             SeedPolicy::domain_separated(run_seed, SeedPanel::Direct, 0);
+        signature_preview.model_version = model_version;
+        signature_preview.level_calibration_profile = level_profile.clone();
         print_model_signature(&signature_preview.model_signature());
         if acoustic_score {
             println!("  Note: acoustic metrics are shown only for single goal/brain evaluate.");
@@ -4075,7 +4141,13 @@ fn run_evaluate(
             gaba_b_gain,
         );
         sim_config.seed_policy = SeedPolicy::domain_separated(run_seed, SeedPanel::Direct, 0);
-        let detailed = evaluate_preset_detailed(&preset, &goal, &sim_config);
+        sim_config.model_version = model_version;
+        sim_config.level_calibration_profile = level_profile.clone();
+        let detailed =
+            try_evaluate_preset_detailed(&preset, &goal, &sim_config).unwrap_or_else(|error| {
+                eprintln!("Evaluation failed: {error}");
+                std::process::exit(2);
+            });
         let result = &detailed.summary;
         let replicated = (replicates > 1).then(|| {
             evaluate_preset_replicated(
@@ -4105,6 +4177,34 @@ fn run_evaluate(
         }
         println!();
         print_model_signature(&result.model_signature);
+        if let Some(level) = result.level_diagnostics.as_ref() {
+            println!(
+                "  Level profile: {} ({:?})",
+                level.profile_id, level.calibration_kind
+            );
+            if let Some(spl) = level.model_reference_level_db_spl_50_8k.as_ref() {
+                println!(
+                    "  Model reference level: L={:.2} dB SPL, R={:.2} dB SPL",
+                    spl.left, spl.right
+                );
+            }
+            if let Some(spl) = level.estimated_device_spl_db_50_8k.as_ref() {
+                println!(
+                    "  Estimated device level: L={:.2} dB SPL, R={:.2} dB SPL",
+                    spl.left, spl.right
+                );
+            }
+            if let Some(uncertainty) = level.measurement_uncertainty.as_ref() {
+                println!(
+                    "  Measurement uncertainty: ±{:.2} dB (coverage factor k={:.2})",
+                    uncertainty.expanded_uncertainty_db, uncertainty.coverage_factor
+                );
+            }
+            println!(
+                "  Neural drive peak: L={:.6}, R={:.6}",
+                level.model_input_peak.left, level.model_input_peak.right
+            );
+        }
         if fusion_applied {
             println!("  Score:      {:.4} (fused)", result.score);
         } else {
@@ -4483,6 +4583,27 @@ fn run_evaluate(
                 std::process::exit(1);
             });
         }
+        if let Some(path) = export_path {
+            export::export_preset(&preset, result, goal_kind, 0, duration, path).unwrap_or_else(
+                |error| {
+                    eprintln!(
+                        "Failed to write replay export '{}': {error}",
+                        path.display()
+                    );
+                    std::process::exit(1);
+                },
+            );
+            if let Some(aggregate) = replicated.as_ref() {
+                export::attach_replicated_analysis(path, aggregate).unwrap_or_else(|error| {
+                    eprintln!(
+                        "Failed to attach replicated analysis '{}': {error}",
+                        path.display()
+                    );
+                    std::process::exit(1);
+                });
+            }
+            println!("  Replay export: {}", path.display());
+        }
 
         // Verdict
         let verdict_detail = match diagnosis.verdict {
@@ -4562,6 +4683,8 @@ fn print_comparison_matrix(
     gaba_b_gain: f64,
     run_seed: u64,
     replicates: usize,
+    model_version: model_signature::ModelVersion,
+    level_profile: Option<&level_calibration::LevelCalibrationProfile>,
 ) {
     let scores = evaluate_score_matrix(
         preset,
@@ -4577,6 +4700,8 @@ fn print_comparison_matrix(
         gaba_b_gain,
         run_seed,
         replicates,
+        model_version,
+        level_profile,
     );
 
     // Header
@@ -6668,6 +6793,8 @@ mod tests {
             10.0,
             42,
             1,
+            model_signature::ModelVersion::LegacyV1,
+            None,
         );
 
         assert_eq!(matrix.len(), 1);
@@ -6983,6 +7110,8 @@ mod tests {
             10.0,
             42,
             1,
+            model_signature::ModelVersion::LegacyV1,
+            None,
         );
         assert_eq!(matrix.len(), brains.len());
         assert_eq!(matrix[0].len(), goals.len());
@@ -7251,6 +7380,9 @@ mod tests {
             2.1,
             42,
             1,
+            "legacy-v1",
+            None,
+            None,
             flags,
             false,
             false,

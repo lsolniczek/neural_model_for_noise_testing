@@ -1,5 +1,6 @@
 use crate::auditory::ArousalModel;
 use crate::brain_type::{BandModelType, BrainType, CandidateBrainProfile, TonotopicParams};
+use crate::level_calibration::LevelCalibrationProfile;
 use crate::neural::fhn::legacy_constants_snapshot as fhn_legacy_constants_snapshot;
 use crate::neural::jansen_rit::legacy_constants_snapshot;
 use crate::neural::wilson_cowan::{
@@ -12,6 +13,8 @@ use std::fmt;
 pub const MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 3;
 /// Frozen schema used by `LegacyFixedV1` and historical P-01 exports.
 pub const LEGACY_MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 2;
+/// Candidate-v2 schema with an embedded, content-addressed level profile.
+pub const CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 4;
 
 /// Exact DSP source revision used by this NMM build.
 ///
@@ -118,6 +121,7 @@ impl fmt::Display for ScoringProfile {
 pub enum NormalizationMode {
     GlobalPerEar,
     PerBandPerEar,
+    CalibratedPressureV1,
 }
 
 impl fmt::Display for NormalizationMode {
@@ -125,6 +129,7 @@ impl fmt::Display for NormalizationMode {
         match self {
             NormalizationMode::GlobalPerEar => write!(f, "global_per_ear"),
             NormalizationMode::PerBandPerEar => write!(f, "per_band_per_ear"),
+            NormalizationMode::CalibratedPressureV1 => write!(f, "calibrated_pressure_v1"),
         }
     }
 }
@@ -448,4 +453,17 @@ pub struct ModelSignature {
     pub duration_secs: f32,
     pub seeds: ReproducibilitySeeds,
     pub candidate_brain_profile_v2: Option<CandidateBrainProfile>,
+    /// Full profile is embedded so replay never depends on a mutable external file.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub level_calibration_profile: Option<LevelCalibrationProfile>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub level_calibration_profile_hash: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub neural_reference_level_db_spl: Option<f64>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub fhn_eeg_gain: Option<f64>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub candidate_drive_abs_limit: Option<f64>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub fhn_input_abs_limit: Option<f64>,
 }

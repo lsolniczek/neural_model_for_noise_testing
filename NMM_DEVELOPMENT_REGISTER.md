@@ -16,7 +16,7 @@ Ten rejestr łączy:
 - implementację i pełny odbiór P-06 wykonane 2026-09-17,
 - pełny benchmark wiarygodności P-10 oraz decyzję o zamrożeniu promocji
   wykonane 2026-09-17,
-- audyt kodu, research naukowy i plan realizacji P-02 wykonane 2026-09-17,
+- audyt, implementację, testy i benchmark odbiorczy P-02 wykonane 2026-09-17,
 - oraz review kolejności prac wykonane 2026-09-06.
 
 Stare dokumenty nadal wyjaśniają historię i szczegóły decyzji. Ten plik jest nadrzędnym źródłem **aktualnego statusu**.
@@ -52,8 +52,8 @@ Prosty słownik:
 
 | Obszar | Co już mamy | Najważniejszy brak |
 |---|---|---|
-| Pipeline | Zielone testy, schema 3, wersjonowane drzewo seedów, replikowana ocena i replay | Bitowa gwarancja jest ograniczona do kanonicznego macOS ARM64 |
-| Dźwięk | Renderer binauralny, pomieszczenie, gammatone, modulatory | Brak stałej kalibracji poziomu dźwięku do wejścia neuronalnego |
+| Pipeline | Zielone testy, schema 3/4, wersjonowane drzewo seedów, replikowana ocena i replay | Bitowa gwarancja jest ograniczona do kanonicznego macOS ARM64 |
+| Dźwięk | Renderer binauralny, pomieszczenie, gammatone, modulatory i wersjonowana skala poziomu CandidateV2 | Profil prawdziwego urządzenia wymaga osobnego pomiaru |
 | Legacy NMM | JR, WC, FHN, półkule, habituacja, szum | Nośna dźwięku nadal wybiera rodzinę rytmu korowego |
 | Candidate V2 | Oddzielne cechy nośnej i modulacji, diagnostyka | To jeszcze algebraiczny szkic, nie pełny model dynamiczny |
 | Cele | Dziewięć opisanych celów, jawne etykiety dowodów | Wagi i idealne pasma są głównie ręcznymi założeniami |
@@ -76,7 +76,7 @@ Prosty słownik:
 | I-10 | `implemented` | — | Infrastruktura kalibracji EEG |
 | I-11 | `implemented` | — | Kontrakt interpretacji wyniku |
 | P-01 | `implemented` | P0 | Zielony baseline i CI |
-| P-02 | `planned` | P0 | Kalibracja amplitudy i SPL |
+| P-02 | `implemented` | P0 | Kalibracja amplitudy i SPL |
 | P-03 | `planned` | P0 | Rozdzielenie nośnej od modulacji |
 | P-04 | `planned` | P0 | Dynamiczny CandidateV2 |
 | P-05 | `planned` | P1 | ASSR z faktycznie wyrenderowanego audio |
@@ -153,7 +153,9 @@ Prosty słownik:
 
 **Prace naukowe:** [Hohmann 2002 — analiza dźwięku filtrem gammatone](https://www.amtoolbox.org/amt-1.6.0/doc/models/hohmann2002.php), [Glasberg i Moore — rozwój modeli głośności dźwięków zmiennych w czasie](https://pmc.ncbi.nlm.nih.gov/articles/PMC4227665/).
 
-**Znane ograniczenie:** Obecna normalizacja usuwa dużą część informacji o bezwzględnym poziomie dźwięku; obsługuje to P-02. Prosta decymacja wymaga poprawy w P-15.
+**Znane ograniczenie:** CandidateV2 zachowuje bezwzględny poziom przez profil
+P-02, ale LegacyV1 celowo zachowuje dawną normalizację dla odtwarzalności.
+Prosta decymacja wymaga poprawy w P-15.
 
 ## I-03. Dynamiczny rdzeń LegacyV1
 
@@ -367,11 +369,11 @@ człowieka; ten dowód należy do P-12.
 
 ---
 
-# Zadania `planned`
+# Zadania rozwojowe
 
 ## P-02. Stała kalibracja amplitudy i SPL
 
-**Status:** `planned`
+**Status:** `implemented`
 **Priorytet:** P0
 **Dotyczy:** Audit F2, `update_model.md` Priority 1, nowe review normalizacji
 **Szczegółowy plan:** [`P02_LEVEL_CALIBRATION_PLAN.md`](P02_LEVEL_CALIBRATION_PLAN.md)
@@ -415,6 +417,14 @@ różnice poziomu między presetami i kanałami; clipping widoczny i traktowany
 jako błąd; SPL eksportowany tylko z odpowiednim statusem oraz niepewnością;
 replay wymaga tego samego profilu; LegacyV1 zachowuje goldeny; testy jednostek,
 pipeline'u i ponowiony benchmark P-06 przechodzą.
+
+**Wynik odbioru:** CandidateV2 wymaga jawnego profilu, używa stałych gainów i
+schema 4, raportuje osobno dBFS, umowny SPL, SPL zmierzonego urządzenia i drive,
+a replay sprawdza hash pełnego profilu. Gain FHN wybrano na 200 pomiarach.
+Powtórzony benchmark P-06 objął 1600 realizacji i 14 400 wierszy; panel 16
+replik przeszedł wszystkie progi (`p95 error = 0.00746264`, Spearman `1.0`,
+top-1/inconclusive `1.0`). Globalne ustawienie 64 replik pozostaje bez zmian.
+Pełne wyniki i komendy są w [`benchmarks/p02`](benchmarks/p02/README.md).
 
 ## P-03. Pełne oddzielenie nośnej od modulacji
 
@@ -791,12 +801,12 @@ wykonalności nie gorszą o więcej niż 5 punktów procentowych.
 
 # Kolejność realizacji
 
-**Aktualny priorytet:** Faza 0 jest zamknięta. P-10 jest zamrożone bez promocji:
+**Aktualny priorytet:** Faza 0 i zadanie P-02 z fazy B są zamknięte. P-10 jest
+zamrożone bez promocji:
 kod eksperymentalny zostaje w repozytorium, ale pełny protokół wymaga ponad
-70 mln replik i dotyczyłby modelu, który zaraz zmienimy. Pierwszym aktywnym
-zadaniem jest P-02 według
-[`P02_LEVEL_CALIBRATION_PLAN.md`](P02_LEVEL_CALIBRATION_PLAN.md). Najpierw
-naprawiamy skalę poziomu, potem nośną/modulację, decymację, model candidate i
+70 mln replik i dotyczyłby modelu, który nadal zmieniamy. Pierwszym aktywnym
+zadaniem jest P-03. Skala poziomu jest już naprawiona; teraz oddzielamy
+nośną/modulację, potem decymację, model candidate i
 scoring. Do P-10 wracamy na ustabilizowanej wersji, razem z P-11, aby zbudować
 krótszy protokół bez płacenia za benchmark nieaktualnego celu.
 
@@ -852,9 +862,10 @@ odpowiednich testów i benchmarku P-06.
 wejściach, raporty mają poprawną semantykę, a sprawdzian przyszłego modelu
 jest określony przed jego budową.
 
-## Faza B — kalibracja poziomu i stabilność numeryczna
+## Faza B — kalibracja poziomu i stabilność numeryczna (`P-02 completed`)
 
-1. P-02 — stała amplituda i jawny profil kalibracji SPL.
+1. P-02 (`implemented`) — stała amplituda, jawny profil kalibracji SPL,
+   schema 4 i powtórzony benchmark P-06.
 2. Weryfikacja numeryczna rdzenia przed P-04. Benchmark P-10 względem
    60 s/64 realizacji wybrał 60 s/N=32, ale dalsze strojenie budżetu jest
    zamrożone do czasu ustabilizowania modelu.
@@ -918,7 +929,7 @@ w fazie E ponownie przechodzą właściwe sprawdziany P-12 przed promocją.
 
 # Zasada wyboru „najlepszego presetu” do czasu wykonania planu
 
-Do czasu ukończenia P-02, P-03, P-08, P-10 i P-12 wynik należy opisywać tak:
+Do czasu ukończenia P-03, P-08, P-10 i P-12 wynik należy opisywać tak:
 
 > Najlepszy preset znaleziony dla jawnie podanej wersji symulatora, celu, profilu, konfiguracji i seedów.
 

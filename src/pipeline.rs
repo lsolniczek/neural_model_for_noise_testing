@@ -12,17 +12,23 @@ use crate::auditory::{
     EnvironmentParams, GammatoneFilterbank, PhysiologicalThalamicGate, ThalamicGate,
 };
 use crate::brain_type::BrainType;
+use crate::level_calibration::{
+    amplitude_to_dbfs, calibrated_band_rms, rms, CalibrationKind, LevelCalibrationProfile,
+    LevelDiagnostics, LevelStatus, StereoBandValues, StereoLevelValue, CANDIDATE_DRIVE_ABS_LIMIT,
+    FHN_EEG_GAIN_V1, FHN_INPUT_ABS_LIMIT, MODEL_REFERENCE_LEVEL_DB_SPL,
+};
 use crate::model_signature::{
     AuditoryFeatureFlags, EnvironmentRenderRevision, ModelSignature, ModelVersion,
     NeuralFeatureFlags, NormalizationMode, NumericParamsSnapshot, PipelineVariant,
-    RendererRevision, ReproducibilitySeeds, ScoringProfile, DSP_SOURCE_REVISION,
+    RendererRevision, ReproducibilitySeeds, ScoringProfile,
+    CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION, DSP_SOURCE_REVISION,
     LEGACY_MODEL_SIGNATURE_SCHEMA_VERSION, MODEL_SIGNATURE_SCHEMA_VERSION,
 };
 use crate::movement::MovementController;
 use crate::neural::{
     aperiodic, simulate_bilateral_with_seed_plan, simulate_candidate_v2, BilateralResult,
-    CandidateCorticalResponse, FastInhibParams, FhnModel, FhnResult, PerformanceVector,
-    SpectralParameterization,
+    CandidateCorticalResponse, CorticalAmplitudeMode, FastInhibParams, FhnModel, FhnResult,
+    PerformanceVector, SpectralParameterization,
 };
 use crate::preset::Preset;
 use crate::reproducibility::{
@@ -193,6 +199,8 @@ pub struct SimulationConfig {
     pub arousal_model: ArousalModel,
     /// Fixed arousal value used when `arousal_model=fixed`.
     pub fixed_arousal: Option<f64>,
+    /// Required for CandidateV2; absent for every legacy evaluation.
+    pub level_calibration_profile: Option<LevelCalibrationProfile>,
 
     // ── Priority 18 — Theta-Alpha Coexistence parameters ───────────────
     //
@@ -276,6 +284,7 @@ impl Default for SimulationConfig {
             seed_policy: SeedPolicy::LegacyFixedV1,
             arousal_model: ArousalModel::LegacyHeuristic,
             fixed_arousal: None,
+            level_calibration_profile: None,
             jr_stochastic_sigma: 15.0,
             cet_b_slow_rate: 5.0,
             cet_b_slow_gain: 10.0,
@@ -318,8 +327,17 @@ impl SimulationConfig {
                     false,
                 ),
             };
+        let candidate = self.model_version == ModelVersion::CandidateV2;
+        let level_profile_hash = self
+            .level_calibration_profile
+            .as_ref()
+            .and_then(|profile| profile.hash().ok());
         ModelSignature {
-            schema_version,
+            schema_version: if candidate {
+                CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION
+            } else {
+                schema_version
+            },
             renderer_revision,
             environment_render_revision: self.environment_render_revision,
             renderer_source_revision: Some(DSP_SOURCE_REVISION.to_string()),
@@ -335,7 +353,11 @@ impl SimulationConfig {
                 ModelVersion::CandidateV2 => PipelineVariant::EvaluateCandidateV2,
             },
             scoring_profile: self.scoring_profile,
-            normalization_mode: NormalizationMode::GlobalPerEar,
+            normalization_mode: if candidate {
+                NormalizationMode::CalibratedPressureV1
+            } else {
+                NormalizationMode::GlobalPerEar
+            },
             brain_type: self.brain_type,
             audio_sample_rate_hz: SAMPLE_RATE,
             neural_decimation_factor: DECIMATION_FACTOR,
@@ -371,6 +393,16 @@ impl SimulationConfig {
                 ModelVersion::LegacyV1 => None,
                 ModelVersion::CandidateV2 => Some(self.brain_type.candidate_profile_v2()),
             },
+            level_calibration_profile: if candidate {
+                self.level_calibration_profile.clone()
+            } else {
+                None
+            },
+            level_calibration_profile_hash: if candidate { level_profile_hash } else { None },
+            neural_reference_level_db_spl: candidate.then_some(MODEL_REFERENCE_LEVEL_DB_SPL),
+            fhn_eeg_gain: candidate.then_some(FHN_EEG_GAIN_V1),
+            candidate_drive_abs_limit: candidate.then_some(CANDIDATE_DRIVE_ABS_LIMIT),
+            fhn_input_abs_limit: candidate.then_some(FHN_INPUT_ABS_LIMIT),
         }
     }
 }
@@ -402,16 +434,20 @@ impl TryFrom<&ModelSignature> for SimulationConfig {
     fn try_from(signature: &ModelSignature) -> Result<Self, Self::Error> {
         if !matches!(
             signature.schema_version,
-            LEGACY_MODEL_SIGNATURE_SCHEMA_VERSION | MODEL_SIGNATURE_SCHEMA_VERSION
+            LEGACY_MODEL_SIGNATURE_SCHEMA_VERSION
+                | MODEL_SIGNATURE_SCHEMA_VERSION
+                | CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION
         ) {
             return Err(SignatureReplayError::new(format!(
-                "unsupported model signature schema {}; expected {} or {}",
+                "unsupported model signature schema {}; expected {}, {}, or {}",
                 signature.schema_version,
                 LEGACY_MODEL_SIGNATURE_SCHEMA_VERSION,
-                MODEL_SIGNATURE_SCHEMA_VERSION
+                MODEL_SIGNATURE_SCHEMA_VERSION,
+                CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION
             )));
         }
-        let is_seeded = signature.schema_version == MODEL_SIGNATURE_SCHEMA_VERSION;
+        let is_calibrated = signature.schema_version == CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION;
+        let is_seeded = signature.schema_version == MODEL_SIGNATURE_SCHEMA_VERSION || is_calibrated;
         let expected_renderer = if is_seeded {
             RendererRevision::DspBrownHfV2BinauralBeatV1SeededV1
         } else {
@@ -484,14 +520,15 @@ impl TryFrom<&ModelSignature> for SimulationConfig {
                 signature.renderer_seed_derivation_revision.as_deref(),
                 noise_generator_core::SEED_DERIVATION_REVISION,
             )?;
-            let run_seed = signature.seeds.primary_seed.ok_or_else(|| {
-                SignatureReplayError::new("schema 3 signature is missing run_seed")
-            })?;
+            let run_seed = signature
+                .seeds
+                .primary_seed
+                .ok_or_else(|| SignatureReplayError::new("seeded signature is missing run_seed"))?;
             let panel = signature.seeds.panel.ok_or_else(|| {
-                SignatureReplayError::new("schema 3 signature is missing seed panel")
+                SignatureReplayError::new("seeded signature is missing seed panel")
             })?;
             let replicate_index = signature.seeds.replicate_index.ok_or_else(|| {
-                SignatureReplayError::new("schema 3 signature is missing replicate_index")
+                SignatureReplayError::new("seeded signature is missing replicate_index")
             })?;
             SeedPolicy::domain_separated(run_seed, panel, replicate_index)
         } else {
@@ -520,11 +557,57 @@ impl TryFrom<&ModelSignature> for SimulationConfig {
                 signature.pipeline_variant, expected_pipeline
             )));
         }
-        if signature.normalization_mode != NormalizationMode::GlobalPerEar {
+        let expected_normalization = if is_calibrated {
+            NormalizationMode::CalibratedPressureV1
+        } else {
+            NormalizationMode::GlobalPerEar
+        };
+        if signature.normalization_mode != expected_normalization {
             return Err(SignatureReplayError::new(
-                "only global_per_ear evaluation signatures can be replayed",
+                "signature uses an unsupported normalization mode",
             ));
         }
+        if is_calibrated && signature.version != ModelVersion::CandidateV2 {
+            return Err(SignatureReplayError::new(
+                "schema 4 is reserved for candidate_v2",
+            ));
+        }
+        if !is_calibrated && signature.version == ModelVersion::CandidateV2 {
+            return Err(SignatureReplayError::new("candidate_v2 requires schema 4"));
+        }
+        let level_calibration_profile = if is_calibrated {
+            let profile = signature.level_calibration_profile.clone().ok_or_else(|| {
+                SignatureReplayError::new(
+                    "schema 4 signature is missing its level calibration profile",
+                )
+            })?;
+            profile
+                .validate()
+                .map_err(|error| SignatureReplayError::new(error.to_string()))?;
+            let actual_hash = profile
+                .hash()
+                .map_err(|error| SignatureReplayError::new(error.to_string()))?;
+            if signature.level_calibration_profile_hash.as_deref() != Some(&actual_hash) {
+                return Err(SignatureReplayError::new(format!(
+                    "level calibration profile hash mismatch: expected {:?}, computed {actual_hash}",
+                    signature.level_calibration_profile_hash
+                )));
+            }
+            Some(profile)
+        } else {
+            if signature.level_calibration_profile.is_some()
+                || signature.level_calibration_profile_hash.is_some()
+                || signature.neural_reference_level_db_spl.is_some()
+                || signature.fhn_eeg_gain.is_some()
+                || signature.candidate_drive_abs_limit.is_some()
+                || signature.fhn_input_abs_limit.is_some()
+            {
+                return Err(SignatureReplayError::new(
+                    "legacy schemas cannot contain calibrated-level fields",
+                ));
+            }
+            None
+        };
         if signature.seeds.disturbance_left_spike_seed.is_some()
             || signature.seeds.disturbance_right_spike_seed.is_some()
         {
@@ -554,6 +637,7 @@ impl TryFrom<&ModelSignature> for SimulationConfig {
             seed_policy,
             arousal_model: signature.auditory_flags.arousal_model,
             fixed_arousal: signature.numeric_params.fixed_arousal,
+            level_calibration_profile,
             jr_stochastic_sigma: signature.numeric_params.jr_stochastic_sigma,
             cet_b_slow_rate: signature.numeric_params.cet_b_slow_rate,
             cet_b_slow_gain: signature.numeric_params.cet_b_slow_gain,
@@ -602,6 +686,8 @@ pub struct SimulationResult {
     pub scientific_diagnostics: Option<ScientificDiagnostics>,
     /// Optional acoustic-scoring payload reserved for later rollout phases.
     pub acoustic_score: Option<AcousticScoreResult>,
+    /// Present only for the calibrated CandidateV2 path.
+    pub level_diagnostics: Option<LevelDiagnostics>,
 }
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
@@ -638,12 +724,14 @@ pub(crate) struct AuditoryPreparedState {
     pub thalamic_band_shifts: [f64; 4],
     pub target_lfo_freq: Option<f64>,
     pub assr_effective_gain: Option<f64>,
+    pub level_diagnostics: Option<LevelDiagnostics>,
 }
 
 pub(crate) struct CanonicalCorticalStageOutput {
     pub bilateral: BilateralResult,
     pub fhn: FhnResult,
     pub performance: PerformanceVector,
+    pub fhn_limit_exceeded: bool,
 }
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
@@ -800,7 +888,187 @@ pub fn evaluate_preset(
     goal: &Goal,
     config: &SimulationConfig,
 ) -> SimulationResult {
-    evaluate_preset_detailed_internal(preset, goal, config, false).summary
+    try_evaluate_preset(preset, goal, config)
+        .unwrap_or_else(|error| panic!("evaluation failed: {error}"))
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct EvaluationError(String);
+
+impl EvaluationError {
+    fn new(message: impl Into<String>) -> Self {
+        Self(message.into())
+    }
+}
+
+impl std::fmt::Display for EvaluationError {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.write_str(&self.0)
+    }
+}
+
+impl std::error::Error for EvaluationError {}
+
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct CandidateEegScaleMeasurement {
+    pub p95_abs_eeg: f64,
+    pub max_abs_eeg: f64,
+}
+
+/// Measure the raw, unnormalised candidate cortical output used to freeze the
+/// fixed FHN gain. This intentionally bypasses FHN and score calculation.
+pub fn measure_candidate_eeg_scale(
+    preset: &Preset,
+    config: &SimulationConfig,
+) -> Result<CandidateEegScaleMeasurement, EvaluationError> {
+    validate_evaluation_config(config)?;
+    if config.model_version != ModelVersion::CandidateV2 {
+        return Err(EvaluationError::new(
+            "EEG scale measurement requires candidate_v2",
+        ));
+    }
+    let auditory = prepare_canonical_auditory_state(preset, config);
+    if let Some(levels) = auditory.level_diagnostics.as_ref() {
+        if levels.renderer_clipped_samples > 0 || levels.drive_limit_exceeded {
+            return Err(EvaluationError::new(
+                "invalid calibrated input during EEG scale measurement",
+            ));
+        }
+    }
+    let cortical = run_canonical_cortical_stage(&auditory, config);
+    let mut absolute: Vec<f64> = cortical
+        .bilateral
+        .combined
+        .eeg
+        .iter()
+        .map(|value| value.abs())
+        .collect();
+    if absolute.is_empty() || absolute.iter().any(|value| !value.is_finite()) {
+        return Err(EvaluationError::new(
+            "candidate EEG scale measurement is empty or non-finite",
+        ));
+    }
+    absolute.sort_unstable_by(|a, b| a.total_cmp(b));
+    let index = ((absolute.len() as f64 * 0.95).floor() as usize).min(absolute.len() - 1);
+    Ok(CandidateEegScaleMeasurement {
+        p95_abs_eeg: absolute[index],
+        max_abs_eeg: *absolute.last().unwrap(),
+    })
+}
+
+fn validate_evaluation_config(config: &SimulationConfig) -> Result<(), EvaluationError> {
+    validate_analysis_window(config.duration_secs, config.warmup_discard_secs)
+        .map_err(EvaluationError::new)?;
+    match config.model_version {
+        ModelVersion::LegacyV1 => {
+            if config.level_calibration_profile.is_some() {
+                return Err(EvaluationError::new(
+                    "legacy_v1 cannot use a level calibration profile",
+                ));
+            }
+        }
+        ModelVersion::CandidateV2 => {
+            if !matches!(config.seed_policy, SeedPolicy::DomainSeparatedV1 { .. }) {
+                return Err(EvaluationError::new(
+                    "candidate_v2 requires the domain-separated seed policy",
+                ));
+            }
+            if config.scoring_profile != ScoringProfile::LegacyV1 {
+                return Err(EvaluationError::new(
+                    "P-02 candidate_v2 currently requires legacy_v1 scoring",
+                ));
+            }
+            let profile = config.level_calibration_profile.as_ref().ok_or_else(|| {
+                EvaluationError::new("candidate_v2 requires an explicit level calibration profile")
+            })?;
+            profile
+                .validate()
+                .map_err(|error| EvaluationError::new(error.to_string()))?;
+            if profile.sample_rate_hz != SAMPLE_RATE {
+                return Err(EvaluationError::new(format!(
+                    "level profile sample rate {} does not match renderer sample rate {SAMPLE_RATE}",
+                    profile.sample_rate_hz
+                )));
+            }
+        }
+    }
+    Ok(())
+}
+
+fn validate_candidate_level_diagnostics(
+    diagnostics: &LevelDiagnostics,
+    config: &SimulationConfig,
+) -> Result<(), EvaluationError> {
+    if config.model_version != ModelVersion::CandidateV2 {
+        return Ok(());
+    }
+    if diagnostics.renderer_clipped_samples > 0 {
+        return Err(EvaluationError::new(format!(
+            "renderer clipping detected in {} samples; calibrated evaluation aborted",
+            diagnostics.renderer_clipped_samples
+        )));
+    }
+    if diagnostics.drive_limit_exceeded {
+        return Err(EvaluationError::new(format!(
+            "candidate neural drive exceeded the absolute limit {CANDIDATE_DRIVE_ABS_LIMIT}; evaluation aborted"
+        )));
+    }
+    if diagnostics.fhn_limit_exceeded {
+        return Err(EvaluationError::new(format!(
+            "fixed-gain FHN input exceeded the absolute limit {FHN_INPUT_ABS_LIMIT}; evaluation aborted"
+        )));
+    }
+    if diagnostics.status != LevelStatus::Silence {
+        let levels = diagnostics
+            .model_reference_level_db_spl_50_8k
+            .as_ref()
+            .or(diagnostics.estimated_device_spl_db_50_8k.as_ref())
+            .expect("non-silent candidate has calibrated levels");
+        let profile = config.level_calibration_profile.as_ref().unwrap();
+        for (side, level) in [("left", levels.left), ("right", levels.right)] {
+            if !level.is_finite()
+                || level < profile.valid_range.min_level_db_spl
+                || level > profile.valid_range.max_level_db_spl
+            {
+                return Err(EvaluationError::new(format!(
+                    "{side} level {level:.3} dB SPL is outside profile range {:.3}..{:.3} dB SPL",
+                    profile.valid_range.min_level_db_spl, profile.valid_range.max_level_db_spl
+                )));
+            }
+        }
+    }
+    Ok(())
+}
+
+fn validate_candidate_result(
+    result: &DetailedSimulationResult,
+    config: &SimulationConfig,
+) -> Result<(), EvaluationError> {
+    if config.model_version != ModelVersion::CandidateV2 {
+        return Ok(());
+    }
+    let diagnostics =
+        result.summary.level_diagnostics.as_ref().ok_or_else(|| {
+            EvaluationError::new("candidate_v2 did not produce level diagnostics")
+        })?;
+    validate_candidate_level_diagnostics(diagnostics, config)?;
+    if !result.summary.score.is_finite() {
+        return Err(EvaluationError::new(
+            "candidate evaluation produced a non-finite score",
+        ));
+    }
+    Ok(())
+}
+
+pub fn try_evaluate_preset(
+    preset: &Preset,
+    goal: &Goal,
+    config: &SimulationConfig,
+) -> Result<SimulationResult, EvaluationError> {
+    validate_evaluation_config(config)?;
+    let detailed = evaluate_preset_detailed_internal(preset, goal, config, false);
+    validate_candidate_result(&detailed, config)?;
+    Ok(detailed.summary)
 }
 
 /// Evaluate all legacy goals from one stochastic cortical realization.
@@ -821,19 +1089,32 @@ pub fn evaluate_preset_goal_scores(
         !config.acoustic_score_fusion_enabled,
         "multi-goal scoring does not support acoustic fusion"
     );
-    validate_arousal_model_config(config);
-    validate_analysis_window(config.duration_secs, config.warmup_discard_secs)
-        .unwrap_or_else(|message| panic!("invalid SimulationConfig: {message}"));
+    validate_evaluation_config(config)
+        .unwrap_or_else(|error| panic!("invalid SimulationConfig: {error}"));
     let auditory = prepare_canonical_auditory_state(preset, config);
     let cortical = run_canonical_cortical_stage(&auditory, config);
-    GoalKind::all()
+    if config.model_version == ModelVersion::CandidateV2 {
+        let mut diagnostics = auditory
+            .level_diagnostics
+            .clone()
+            .expect("candidate_v2 auditory path produces level diagnostics");
+        diagnostics.fhn_limit_exceeded = cortical.fhn_limit_exceeded;
+        validate_candidate_level_diagnostics(&diagnostics, config)
+            .unwrap_or_else(|error| panic!("candidate evaluation failed: {error}"));
+    }
+    let scores: Vec<_> = GoalKind::all()
         .iter()
         .copied()
         .map(|kind| {
             let goal = Goal::new(kind);
             (kind, compute_neural_score(&goal, &cortical))
         })
-        .collect()
+        .collect();
+    assert!(
+        scores.iter().all(|(_, score)| score.is_finite()),
+        "multi-goal evaluation produced a non-finite score"
+    );
+    scores
 }
 
 pub(crate) fn render_preset_stereo_dry(preset: &Preset, duration_secs: f32) -> RenderedStereoAudio {
@@ -978,45 +1259,147 @@ pub(crate) fn prepare_canonical_auditory_state(
     // 4. Cochlear model: tonotopic band-grouped processing.
     let mut filterbank_l = GammatoneFilterbank::new(sr);
     let mut filterbank_r = GammatoneFilterbank::new(sr);
-    let bands_l = filterbank_l.process_to_band_groups(&left);
-    let bands_r = filterbank_r.process_to_band_groups(&right);
-
-    // 5. Normalise each ear's band signals to [0, 1] using GLOBAL max.
-    let mut left_bands: [Vec<f64>; 4] = [
-        vec![0.0; bands_l.signals[0].len()],
-        vec![0.0; bands_l.signals[1].len()],
-        vec![0.0; bands_l.signals[2].len()],
-        vec![0.0; bands_l.signals[3].len()],
-    ];
-    let mut right_bands: [Vec<f64>; 4] = [
-        vec![0.0; bands_r.signals[0].len()],
-        vec![0.0; bands_r.signals[1].len()],
-        vec![0.0; bands_r.signals[2].len()],
-        vec![0.0; bands_r.signals[3].len()],
-    ];
-
-    let global_max_l = (0..4)
-        .map(|b| bands_l.signals[b].iter().cloned().fold(0.0_f64, f64::max))
-        .fold(0.0_f64, f64::max);
-    let global_max_r = (0..4)
-        .map(|b| bands_r.signals[b].iter().cloned().fold(0.0_f64, f64::max))
-        .fold(0.0_f64, f64::max);
-
-    let norm_l = if global_max_l > 1e-10 {
-        1.0 / global_max_l
+    let (bands_l, bands_r, left_bands, right_bands, level_diagnostics) = if config.model_version
+        == ModelVersion::CandidateV2
+    {
+        let profile = config
+            .level_calibration_profile
+            .as_ref()
+            .expect("CandidateV2 configuration must be validated before auditory preparation");
+        let bands_l = filterbank_l
+            .process_to_calibrated_band_groups(&left, profile, true)
+            .expect("validated left calibration profile");
+        let bands_r = filterbank_r
+            .process_to_calibrated_band_groups(&right, profile, false)
+            .expect("validated right calibration profile");
+        let left_bands = bands_l.signals.clone();
+        let right_bands = bands_r.signals.clone();
+        let band_rms = |bands: &[Vec<f64>; 4]| -> [f64; 4] {
+            std::array::from_fn(|band| {
+                if bands[band].is_empty() {
+                    0.0
+                } else {
+                    (bands[band].iter().map(|value| value * value).sum::<f64>()
+                        / bands[band].len() as f64)
+                        .sqrt()
+                }
+            })
+        };
+        let side_rms = |bands: &[Vec<f64>; 4]| {
+            let count = bands.iter().map(Vec::len).sum::<usize>();
+            if count == 0 {
+                0.0
+            } else {
+                (bands
+                    .iter()
+                    .flatten()
+                    .map(|value| value * value)
+                    .sum::<f64>()
+                    / count as f64)
+                    .sqrt()
+            }
+        };
+        let side_peak =
+            |bands: &[Vec<f64>; 4]| bands.iter().flatten().copied().fold(0.0_f64, f64::max);
+        let raw_rms_l = rms(&left);
+        let raw_rms_r = rms(&right);
+        let corrected_rms_l =
+            calibrated_band_rms(&left, rendered_audio.sample_rate_hz, profile, true)
+                .expect("validated left calibration range");
+        let corrected_rms_r =
+            calibrated_band_rms(&right, rendered_audio.sample_rate_hz, profile, false)
+                .expect("validated right calibration range");
+        let level_l = profile
+            .level_from_rms(corrected_rms_l, true)
+            .unwrap_or(f64::NEG_INFINITY);
+        let level_r = profile
+            .level_from_rms(corrected_rms_r, false)
+            .unwrap_or(f64::NEG_INFINITY);
+        let levels = StereoLevelValue {
+            left: level_l,
+            right: level_r,
+        };
+        let calibrated_levels = match profile.kind {
+            CalibrationKind::VirtualReference => (
+                Some(levels.clone()),
+                None,
+                LevelStatus::ValidVirtualReference,
+            ),
+            CalibrationKind::MeasuredDevice => {
+                (None, Some(levels), LevelStatus::ValidMeasuredDevice)
+            }
+        };
+        let silent = corrected_rms_l <= 1e-12 && corrected_rms_r <= 1e-12;
+        let renderer_clipped_samples = left
+            .iter()
+            .chain(right.iter())
+            .filter(|sample| !sample.is_finite() || sample.abs() > 1.0)
+            .count();
+        let peak_l = side_peak(&left_bands);
+        let peak_r = side_peak(&right_bands);
+        let diagnostics = LevelDiagnostics {
+            profile_id: profile.id.clone(),
+            profile_hash: profile.hash().expect("validated profile hash"),
+            calibration_kind: profile.kind,
+            status: if silent {
+                LevelStatus::Silence
+            } else {
+                calibrated_levels.2
+            },
+            digital_rms_dbfs: StereoLevelValue {
+                left: amplitude_to_dbfs(raw_rms_l),
+                right: amplitude_to_dbfs(raw_rms_r),
+            },
+            model_reference_level_db_spl_50_8k: calibrated_levels.0,
+            estimated_device_spl_db_50_8k: calibrated_levels.1,
+            measurement_uncertainty: profile
+                .measurement
+                .as_ref()
+                .map(|measurement| measurement.uncertainty.clone()),
+            model_input_rms: StereoLevelValue {
+                left: side_rms(&left_bands),
+                right: side_rms(&right_bands),
+            },
+            model_input_peak: StereoLevelValue {
+                left: peak_l,
+                right: peak_r,
+            },
+            model_input_band_rms: StereoBandValues {
+                left: band_rms(&left_bands),
+                right: band_rms(&right_bands),
+            },
+            renderer_clipped_samples,
+            drive_limit_exceeded: peak_l > CANDIDATE_DRIVE_ABS_LIMIT
+                || peak_r > CANDIDATE_DRIVE_ABS_LIMIT,
+            fhn_limit_exceeded: false,
+        };
+        (bands_l, bands_r, left_bands, right_bands, Some(diagnostics))
     } else {
-        1.0
+        let bands_l = filterbank_l.process_to_band_groups(&left);
+        let bands_r = filterbank_r.process_to_band_groups(&right);
+        // Frozen LegacyV1 behavior: normalize each ear by its own global maximum.
+        let global_max_l = (0..4)
+            .map(|b| bands_l.signals[b].iter().copied().fold(0.0_f64, f64::max))
+            .fold(0.0, f64::max);
+        let global_max_r = (0..4)
+            .map(|b| bands_r.signals[b].iter().copied().fold(0.0_f64, f64::max))
+            .fold(0.0, f64::max);
+        let norm_l = if global_max_l > 1e-10 {
+            1.0 / global_max_l
+        } else {
+            1.0
+        };
+        let norm_r = if global_max_r > 1e-10 {
+            1.0 / global_max_r
+        } else {
+            1.0
+        };
+        let left_bands =
+            std::array::from_fn(|band| bands_l.signals[band].iter().map(|x| x * norm_l).collect());
+        let right_bands =
+            std::array::from_fn(|band| bands_r.signals[band].iter().map(|x| x * norm_r).collect());
+        (bands_l, bands_r, left_bands, right_bands, None)
     };
-    let norm_r = if global_max_r > 1e-10 {
-        1.0 / global_max_r
-    } else {
-        1.0
-    };
-
-    for b in 0..4 {
-        left_bands[b] = bands_l.signals[b].iter().map(|x| x * norm_l).collect();
-        right_bands[b] = bands_r.signals[b].iter().map(|x| x * norm_r).collect();
-    }
 
     // Average energy fractions for display.
     let mut band_energy_fractions = [0.0_f64; 4];
@@ -1151,6 +1534,7 @@ pub(crate) fn prepare_canonical_auditory_state(
         thalamic_band_shifts,
         target_lfo_freq: extract_target_lfo_frequency_from_preset(preset),
         assr_effective_gain,
+        level_diagnostics,
     }
 }
 
@@ -1212,6 +1596,11 @@ pub(crate) fn run_canonical_cortical_stage(
         c_slow,
         auditory.arousal,
         config.seed_policy.evaluation_plan(),
+        if config.model_version == ModelVersion::CandidateV2 {
+            CorticalAmplitudeMode::CalibratedV1
+        } else {
+            CorticalAmplitudeMode::LegacyNormalized
+        },
     );
 
     let jr_result = &bilateral_result.combined;
@@ -1222,18 +1611,34 @@ pub(crate) fn run_canonical_cortical_stage(
         neural_params.fhn.epsilon,
         neural_params.fhn.time_scale,
     );
-    let fhn_input: Vec<f64> = {
-        let mut abs_values: Vec<f64> = jr_result.eeg.iter().map(|x| x.abs()).collect();
-        abs_values.sort_unstable_by(|a, b| a.partial_cmp(b).unwrap());
-        let p95_idx = (abs_values.len() as f64 * 0.95) as usize;
-        let p95 = abs_values[p95_idx.min(abs_values.len() - 1)];
-        let scale = if p95 > 1e-10 { 1.0 / p95 } else { 1.0 };
-        jr_result
-            .eeg
-            .iter()
-            .map(|x| (x * scale).clamp(-3.0, 3.0))
-            .collect()
-    };
+    let (fhn_input, fhn_limit_exceeded): (Vec<f64>, bool) =
+        if config.model_version == ModelVersion::CandidateV2 {
+            let exceeded = jr_result.eeg.iter().any(|value| {
+                !value.is_finite() || (value * FHN_EEG_GAIN_V1).abs() > FHN_INPUT_ABS_LIMIT
+            });
+            (
+                jr_result
+                    .eeg
+                    .iter()
+                    .map(|value| value * FHN_EEG_GAIN_V1)
+                    .collect(),
+                exceeded,
+            )
+        } else {
+            let mut abs_values: Vec<f64> = jr_result.eeg.iter().map(|x| x.abs()).collect();
+            abs_values.sort_unstable_by(|a, b| a.partial_cmp(b).unwrap());
+            let p95_idx = (abs_values.len() as f64 * 0.95) as usize;
+            let p95 = abs_values[p95_idx.min(abs_values.len() - 1)];
+            let scale = if p95 > 1e-10 { 1.0 / p95 } else { 1.0 };
+            (
+                jr_result
+                    .eeg
+                    .iter()
+                    .map(|x| (x * scale).clamp(-3.0, 3.0))
+                    .collect(),
+                false,
+            )
+        };
     let fhn_result = fhn.simulate(&fhn_input, neural_params.fhn.input_scale);
 
     let eeg_mean = jr_result.eeg.iter().sum::<f64>() / jr_result.eeg.len() as f64;
@@ -1250,6 +1655,7 @@ pub(crate) fn run_canonical_cortical_stage(
         bilateral: bilateral_result,
         fhn: fhn_result,
         performance,
+        fhn_limit_exceeded,
     }
 }
 
@@ -1491,7 +1897,19 @@ pub fn evaluate_preset_detailed(
     goal: &Goal,
     config: &SimulationConfig,
 ) -> DetailedSimulationResult {
-    evaluate_preset_detailed_internal(preset, goal, config, true)
+    try_evaluate_preset_detailed(preset, goal, config)
+        .unwrap_or_else(|error| panic!("evaluation failed: {error}"))
+}
+
+pub fn try_evaluate_preset_detailed(
+    preset: &Preset,
+    goal: &Goal,
+    config: &SimulationConfig,
+) -> Result<DetailedSimulationResult, EvaluationError> {
+    validate_evaluation_config(config)?;
+    let result = evaluate_preset_detailed_internal(preset, goal, config, true);
+    validate_candidate_result(&result, config)?;
+    Ok(result)
 }
 
 fn evaluate_preset_detailed_internal(
@@ -1594,6 +2012,10 @@ fn evaluate_preset_detailed_internal(
     };
     let norm_bands = jr_result.band_powers.normalized();
 
+    let mut level_diagnostics = auditory.level_diagnostics.clone();
+    if let Some(levels) = level_diagnostics.as_mut() {
+        levels.fhn_limit_exceeded = cortical.fhn_limit_exceeded;
+    }
     let summary = SimulationResult {
         model_signature: config.model_signature(),
         score: active_score,
@@ -1614,6 +2036,7 @@ fn evaluate_preset_detailed_internal(
         performance: cortical.performance,
         scientific_diagnostics,
         acoustic_score,
+        level_diagnostics,
     };
 
     DetailedSimulationResult {
@@ -1628,6 +2051,225 @@ fn evaluate_preset_detailed_internal(
 mod tests {
     use super::*;
     use std::f64::consts::PI;
+
+    fn calibrated_candidate_config() -> SimulationConfig {
+        SimulationConfig {
+            duration_secs: 2.1,
+            model_version: ModelVersion::CandidateV2,
+            scoring_profile: ScoringProfile::LegacyV1,
+            seed_policy: SeedPolicy::domain_separated(
+                42,
+                crate::reproducibility::SeedPanel::Direct,
+                0,
+            ),
+            level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
+            assr_enabled: false,
+            thalamic_gate_enabled: false,
+            cet_enabled: false,
+            ..SimulationConfig::default()
+        }
+    }
+
+    fn calibrated_test_preset() -> Preset {
+        serde_json::from_str(include_str!("../presets/isolation_normal_clean.json")).unwrap()
+    }
+
+    #[test]
+    fn candidate_requires_profile_and_legacy_rejects_one() {
+        let preset = calibrated_test_preset();
+        let goal = Goal::new(GoalKind::Focus);
+        let mut candidate = calibrated_candidate_config();
+        candidate.level_calibration_profile = None;
+        assert!(try_evaluate_preset(&preset, &goal, &candidate)
+            .err()
+            .unwrap()
+            .to_string()
+            .contains("requires an explicit"));
+        let legacy = SimulationConfig {
+            duration_secs: 2.1,
+            level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
+            ..SimulationConfig::default()
+        };
+        assert!(try_evaluate_preset(&preset, &goal, &legacy)
+            .err()
+            .unwrap()
+            .to_string()
+            .contains("legacy_v1 cannot"));
+    }
+
+    #[test]
+    fn candidate_master_gain_doubling_reaches_model_as_six_db() {
+        let config = calibrated_candidate_config();
+        let mut quiet = calibrated_test_preset();
+        quiet.master_gain = 0.25;
+        let mut loud = quiet.clone();
+        loud.master_gain = 0.5;
+        let quiet_state = prepare_canonical_auditory_state(&quiet, &config);
+        let loud_state = prepare_canonical_auditory_state(&loud, &config);
+        let quiet_peak = quiet_state.level_diagnostics.unwrap().model_input_peak.left;
+        let loud_peak = loud_state.level_diagnostics.unwrap().model_input_peak.left;
+        let difference_db = 20.0 * (loud_peak / quiet_peak).log10();
+        assert!(
+            (difference_db - 6.020_599_913).abs() < 0.05,
+            "{difference_db}"
+        );
+    }
+
+    #[test]
+    fn candidate_profile_asymmetry_survives_the_auditory_pipeline() {
+        let preset = calibrated_test_preset();
+        let baseline_config = calibrated_candidate_config();
+        let baseline = prepare_canonical_auditory_state(&preset, &baseline_config)
+            .level_diagnostics
+            .unwrap();
+        let mut asymmetric_config = baseline_config.clone();
+        let profile = asymmetric_config
+            .level_calibration_profile
+            .as_mut()
+            .unwrap();
+        for point in &mut profile.frequency_response {
+            point.left_offset_db += 6.0;
+        }
+        let asymmetric = prepare_canonical_auditory_state(&preset, &asymmetric_config)
+            .level_diagnostics
+            .unwrap();
+        let left_change =
+            20.0 * (asymmetric.model_input_peak.left / baseline.model_input_peak.left).log10();
+        let right_change =
+            20.0 * (asymmetric.model_input_peak.right / baseline.model_input_peak.right).log10();
+        assert!((left_change - 6.0).abs() < 0.05, "{left_change}");
+        assert!(right_change.abs() < 0.05, "{right_change}");
+    }
+
+    #[test]
+    fn measured_profile_uses_device_label_and_exports_uncertainty() {
+        let preset = calibrated_test_preset();
+        let goal = Goal::new(GoalKind::Isolation);
+        let mut config = calibrated_candidate_config();
+        let profile = config.level_calibration_profile.as_mut().unwrap();
+        profile.id = "measured-fixture-v1".to_string();
+        profile.kind = CalibrationKind::MeasuredDevice;
+        profile.reference_point =
+            crate::level_calibration::AcousticReferencePoint::EarReferencePoint;
+        profile.measurement = Some(crate::level_calibration::MeasurementMetadata {
+            device_id: "fixture-headphones".to_string(),
+            output_chain_id: "fixture-dac".to_string(),
+            volume_setting: "42/100".to_string(),
+            method: "fixture coupler measurement".to_string(),
+            equipment: "fixture artificial ear".to_string(),
+            measured_at: "2026-09-17".to_string(),
+            uncertainty: crate::level_calibration::CalibrationUncertainty {
+                expanded_uncertainty_db: 1.2,
+                coverage_factor: 2.0,
+            },
+        });
+
+        let result = try_evaluate_preset(&preset, &goal, &config).unwrap();
+        let diagnostics = result.level_diagnostics.unwrap();
+        assert_eq!(diagnostics.status, LevelStatus::ValidMeasuredDevice);
+        assert!(diagnostics.model_reference_level_db_spl_50_8k.is_none());
+        assert!(diagnostics.estimated_device_spl_db_50_8k.is_some());
+        assert_eq!(
+            diagnostics.measurement_uncertainty.unwrap(),
+            crate::level_calibration::CalibrationUncertainty {
+                expanded_uncertainty_db: 1.2,
+                coverage_factor: 2.0,
+            }
+        );
+    }
+
+    #[test]
+    fn candidate_drive_is_ordered_at_40_55_70_85_db_spl() {
+        let preset = calibrated_test_preset();
+        let goal = Goal::new(GoalKind::Isolation);
+        let mut drives = Vec::new();
+        let mut scores = Vec::new();
+        // The preset is about 19 dB below the profile's digital reference;
+        // these reference levels therefore place this identical waveform at
+        // approximately 40, 55, 70 and 85 dB SPL.
+        for reference_level in [59.0, 74.0, 89.0, 104.0] {
+            let mut config = calibrated_candidate_config();
+            let profile = config.level_calibration_profile.as_mut().unwrap();
+            profile.reference_signal.left_level_db_spl = reference_level;
+            profile.reference_signal.right_level_db_spl = reference_level;
+            profile.valid_range.max_level_db_spl = 110.0;
+            let result = try_evaluate_preset(&preset, &goal, &config).unwrap();
+            drives.push(
+                result
+                    .level_diagnostics
+                    .as_ref()
+                    .unwrap()
+                    .model_input_peak
+                    .left,
+            );
+            scores.push(result.score);
+        }
+        assert!(
+            drives.windows(2).all(|pair| pair[0] < pair[1]),
+            "{drives:?}"
+        );
+        assert!(scores.iter().all(|score| score.is_finite()));
+        assert!(
+            scores
+                .windows(2)
+                .any(|pair| pair[0].to_bits() != pair[1].to_bits()),
+            "{scores:?}"
+        );
+    }
+
+    #[test]
+    fn candidate_reports_silence_and_rejects_profile_level_range_violation() {
+        let silence =
+            prepare_canonical_auditory_state(&Preset::default(), &calibrated_candidate_config());
+        assert_eq!(
+            silence.level_diagnostics.unwrap().status,
+            LevelStatus::Silence
+        );
+
+        let preset = calibrated_test_preset();
+        let goal = Goal::new(GoalKind::Isolation);
+        let mut config = calibrated_candidate_config();
+        let profile = config.level_calibration_profile.as_mut().unwrap();
+        profile.valid_range.min_level_db_spl = 55.0;
+        let error = try_evaluate_preset(&preset, &goal, &config).err().unwrap();
+        assert!(
+            error.to_string().contains("outside profile range"),
+            "{error}"
+        );
+    }
+
+    #[test]
+    fn candidate_replays_exactly_and_embeds_schema_four_profile() {
+        let preset = calibrated_test_preset();
+        let goal = Goal::new(GoalKind::Focus);
+        let config = calibrated_candidate_config();
+        let first = try_evaluate_preset(&preset, &goal, &config).unwrap();
+        let second = try_evaluate_preset(&preset, &goal, &config).unwrap();
+        assert_eq!(first.score.to_bits(), second.score.to_bits());
+        assert_eq!(first.model_signature, second.model_signature);
+        assert_eq!(
+            first.model_signature.schema_version,
+            CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION
+        );
+        assert!(first.model_signature.level_calibration_profile.is_some());
+        assert!(first
+            .model_signature
+            .level_calibration_profile_hash
+            .is_some());
+    }
+
+    #[test]
+    fn candidate_aborts_when_fixed_drive_limit_is_exceeded() {
+        let preset = calibrated_test_preset();
+        let goal = Goal::new(GoalKind::Focus);
+        let mut config = calibrated_candidate_config();
+        let profile = config.level_calibration_profile.as_mut().unwrap();
+        profile.reference_signal.left_level_db_spl = 130.0;
+        profile.reference_signal.right_level_db_spl = 130.0;
+        profile.valid_range.max_level_db_spl = 160.0;
+        let error = try_evaluate_preset(&preset, &goal, &config).err().unwrap();
+        assert!(error.to_string().contains("drive exceeded"), "{error}");
+    }
 
     fn audio_hash(audio: &RenderedStereoAudio) -> blake3::Hash {
         let mut bytes = Vec::with_capacity((audio.left.len() + audio.right.len()) * 4);

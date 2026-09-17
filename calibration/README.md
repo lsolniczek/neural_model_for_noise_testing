@@ -127,3 +127,24 @@ This writes `calibration_report.md` with held-out metrics and uncertainty interv
 - Periodic and aperiodic endpoints stay separate.
 - Daytime attention datasets do not validate sleep claims.
 - Outputs are evidence artifacts for later promotion decisions, not promotion itself.
+
+## P-02 level profiles
+
+P-02 profiles convert digital sample amplitude into a fixed model input scale.
+They do not replace the human-validation workflow above and do not prove that a
+listening level is safe.
+
+`virtual-reference-v1` is built into the binary. It defines a flat virtual
+output at 48 kHz where a 1 kHz sine with -20 dBFS RMS represents 70 dB SPL.
+It is intended for deterministic tests and model comparisons. Its results use
+`model_reference_level_db_spl`.
+
+A measured profile is loaded from JSON and must identify the device, output
+chain, volume setting, reference point, measurement method, equipment, date,
+uncertainty, valid range, and separate left/right frequency responses covering
+50–8000 Hz. Only this profile kind may produce
+`estimated_device_spl_db_50_8k`.
+
+The validation datasets in this directory serve P-12. They compare model
+outputs with external measurements or human observations and remain separate
+from P-02's unit conversion.
