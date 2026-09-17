@@ -81,7 +81,7 @@ Prosty słownik:
 | P-07 | `planned` | P1 | Pobudzenie z niepewnością |
 | P-08 | `planned` | P0 | Nowy, wielowymiarowy scoring |
 | P-09 | `planned` | P1 | Ciągłe profile osób |
-| P-10 | `in_progress` | P0 | Optymalizator zmiennych mieszanych; implementacja gotowa, promocja czeka na benchmark |
+| P-10 | `in_progress` | P0 | Implementacja gotowa; benchmark wiarygodności wykazał niepraktyczny budżet 60 s/N=32 |
 | P-11 | `planned` | P1 | Kontrakt i walidacja surrogate |
 | P-12 | `planned` | P0/P1 | Prawdziwe dane i promocja komponentów |
 | P-13 | `planned` | P1/P3 | Granice celu Sleep i przyszły closed-loop |
@@ -579,10 +579,23 @@ wyboru czasu oceny i liczby realizacji.
 7. Dodano dwa odtwarzalne narzędzia: benchmark czasu i liczby realizacji oraz
    dwuetapowe porównanie wariantów optymalizatora. Dokładna procedura znajduje
    się w [`benchmarks/p10/README.md`](benchmarks/p10/README.md).
+8. Pełny benchmark wiarygodności z 2026-09-17 zebrał 24 192 obserwacje. Żaden
+   czas krótszy niż referencyjne 60 s nie przeszedł progów. Najmniejszy panel,
+   który przeszedł, to N=32. Dla 30 s Spearman wyniósł 0,974, lecz p95 błędu
+   0,131 i top-1 55,6%; dla N=32 wartości wyniosły odpowiednio 0,99977, 0,00605
+   i 100%. Hashe artefaktów są zgodne z manifestem w
+   [`benchmarks/p10/reliability/`](benchmarks/p10/reliability/).
+9. Wybrany budżet ujawnił blocker obliczeniowy. Zamrożony development wymaga
+   około 51,3 mln replik, a confirmation 19,0–23,9 mln. Pomiar na Apple M1 Pro
+   daje dolne oszacowanie 406–434 dni przy ośmiu pracownikach. Przed dalszym
+   benchmarkiem trzeba zamrozić i sprawdzić adaptacyjne budżetowanie lub
+   wielopoziomową selekcję; szczegóły zawiera
+   [`cost_estimate.json`](benchmarks/p10/reliability/cost_estimate.json).
 
 `legacy-v1` pozostaje domyślny. Zmiana domyślnej ścieżki nastąpi wyłącznie po
-pełnym benchmarku rozwojowym i niezależnym potwierdzeniu. Brak artefaktów
-benchmarku oznacza brak decyzji o promocji, a nie niepowodzenie implementacji.
+wykonalnym benchmarku rozwojowym i niezależnym potwierdzeniu. Obecne artefakty
+nie pozwalają na promocję; potwierdzają wiarygodność 60 s/N=32 i pokazują, że
+protokołu optymalizatora nie można wykonać w obecnej postaci.
 
 **Prace naukowe:** [Storn i Price 1997](https://doi.org/10.1023/A:1008202821328),
 [JADE — Zhang i Sanderson 2009](https://doi.org/10.1109/TEVC.2009.2014613),
@@ -744,9 +757,12 @@ wykonalności nie gorszą o więcej niż 5 punktów procentowych.
 
 # Kolejność realizacji
 
-**Aktualny priorytet:** Faza 0 jest zamknięta. Kod kandydata P-10 i procedury
-testowe są gotowe; następny krok to wykonanie pełnego benchmarku P-10 i decyzja
-o promocji. Potem następują P-11 i infrastruktura P-12 zgodnie z Fazą A.
+**Aktualny priorytet:** Faza 0 jest zamknięta. Kod kandydata P-10 jest gotowy,
+a benchmark wiarygodności wybrał 60 s/N=32. Pełny protokół wymaga ponad
+70 mln replik, dlatego następnym krokiem P-10 jest zamrożenie wykonalnego,
+adaptacyjnego budżetowania i ponowny audyt jego błędu selekcji. Dopiero potem
+można wykonać development, confirmation i decyzję o promocji. P-11 oraz
+infrastruktura P-12 pozostają kolejnymi zadaniami Fazy A.
 
 Dalsza kolejność rozdziela pilne naprawy, przygotowanie walidacji i rozwój modelu.
 Zadania P-10, P-11, P-12 i P-13 obejmują kilka etapów, dlatego pojawiają się
@@ -804,8 +820,9 @@ jest określony przed jego budową.
 
 1. P-02 — stała amplituda i jawny profil kalibracji SPL.
 2. P-10, zakres czasu oceny (`in_progress`), oraz weryfikacja numeryczna
-   rdzenia przed P-04 — narzędzie i progi są zamrożone; pozostaje wykonanie
-   benchmarku względem 60 s/64 realizacji i zapis artefaktów.
+   rdzenia przed P-04 — benchmark względem 60 s/64 realizacji jest wykonany i
+   wybrał 60 s/N=32. Pozostaje opracowanie wykonalnego budżetowania, które
+   zachowa decyzje pełnego panelu, i jego osobna walidacja.
 
 Korzystamy z seedowania odebranego w fazie 0.
 Po zmianie skali wejścia albo czasu analizy trzeba
@@ -851,7 +868,8 @@ wyniku wymaga nowego, niezależnego sprawdzianu przed kolejną promocją.
 
 1. P-10, pełna przebudowa (`in_progress`) — implementacja zmiennych mieszanych,
    masek, crowding, restartów, SHADE i redukcji populacji jest gotowa;
-   pozostaje porównanie jakości przy tym samym budżecie prawdziwych ewaluacji
+   pełny stały budżet 60 s/N=32 okazał się niewykonalny. Pozostaje walidacja
+   adaptacyjnego budżetowania, porównanie jakości na wiarygodnych ewaluacjach
    oraz osobna decyzja o zmianie wartości domyślnej.
 2. P-11, pełny zakres — nowy dataset i surrogate dla ustabilizowanego
    kontraktu; ocena top-K recall/regret oraz niewidzianych trajektorii.

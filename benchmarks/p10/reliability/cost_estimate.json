@@ -1,0 +1,70 @@
+{
+  "basis": {
+    "host": "Apple M1 Pro, 10 cores",
+    "full_reliability_run": {
+      "jobs": 8,
+      "system_cpu_secs": 357.46,
+      "user_cpu_secs": 18051.62,
+      "wall_secs": 2422.3
+    },
+    "measured_direct_panel_replicates": 32,
+    "measured_direct_panel_wall_secs": 127.7,
+    "measured_wall_secs_per_replicate": 3.990625,
+    "mixed_v2_probe": {
+      "finalist_count": 2,
+      "finalist_replicates": 2,
+      "generations": 1,
+      "population": 4,
+      "search_replicates": 1,
+      "wall_secs": 69.54
+    },
+    "reliability_manifest_sha256": "2c27f54711d8645c24c9309a551a4f13f886b952dac97317f2398a8a58f8b74e",
+    "selected_duration_secs": 60,
+    "selected_search_replicates": 32
+  },
+  "estimate": {
+    "confirmation_if_winner_fixed_population": {
+      "estimated_cpu_hours": 26459.44,
+      "estimated_wall_days_at_10_workers": 110.24766666666666,
+      "estimated_wall_days_at_8_workers": 137.80958333333334,
+      "replicate_evaluations": 23869440
+    },
+    "confirmation_if_winner_lpsr": {
+      "estimated_cpu_hours": 21096.04,
+      "estimated_wall_days_at_10_workers": 87.90016666666668,
+      "estimated_wall_days_at_8_workers": 109.87520833333333,
+      "replicate_evaluations": 19031040
+    },
+    "development": {
+      "estimated_cpu_hours": 56852.04,
+      "estimated_wall_days_at_10_workers": 236.8835,
+      "estimated_wall_days_at_8_workers": 296.104375,
+      "replicate_evaluations": 51287040
+    },
+    "total_if_winner_fixed_population": {
+      "estimated_cpu_hours": 83311.48,
+      "estimated_wall_days_at_10_workers": 347.1311666666666,
+      "estimated_wall_days_at_8_workers": 433.9139583333333,
+      "replicate_evaluations": 75156480
+    },
+    "total_if_winner_lpsr": {
+      "estimated_cpu_hours": 77948.08,
+      "estimated_wall_days_at_10_workers": 324.78366666666665,
+      "estimated_wall_days_at_8_workers": 405.9795833333333,
+      "replicate_evaluations": 70318080
+    }
+  },
+  "interpretation": "Hardware-specific lower-bound planning estimate based on the direct N=32 panel. The constrained optimizer path was slower in the mixed-v2 probe. It is not a benchmark result.",
+  "protocol": {
+    "confirmation_runs": 720,
+    "development_runs": 1620,
+    "finalist_count": 5,
+    "finalist_replicates": 64,
+    "fixed_population_replicate_evaluations_per_run": 33152,
+    "generations": 31,
+    "heldout_replicates": 64,
+    "lpsr_replicate_evaluations_per_run": 19712,
+    "population": 32
+  },
+  "schema": "nmm_p10_cost_estimate_v1"
+}

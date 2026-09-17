@@ -17,6 +17,7 @@ import json
 import random
 import statistics
 import subprocess
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -85,6 +86,10 @@ def parse_args() -> argparse.Namespace:
                         default=Path("presets/the_flow_handcrafted_v1.json"))
     parser.add_argument("--dev-seeds", type=int, default=10)
     parser.add_argument("--confirm-seeds", type=int, default=20)
+    parser.add_argument("--jobs", type=int, default=1,
+                        help="independent optimizer runs to execute concurrently")
+    parser.add_argument("--phase", choices=("all", "development", "confirmation"),
+                        default="all")
     parser.add_argument("--resume", action="store_true")
     parser.add_argument("--analyze-only", action="store_true")
     return parser.parse_args()
@@ -126,6 +131,81 @@ def append_row(csv_path: Path, row: dict[str, object]) -> None:
         if write_header:
             writer.writeheader()
         writer.writerow(row)
+
+
+def sort_rows(csv_path: Path) -> None:
+    """Canonicalize row order after each resumable phase."""
+    with csv_path.open(newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    phase_order = {"development": 0, "confirmation": 1}
+    variant_order = {name: index for index, name in enumerate(VARIANTS)}
+    goal_order = {name: index for index, name in enumerate(GOALS)}
+    start_order = {"random": 0, "seeded": 1}
+    rows.sort(key=lambda row: (
+        phase_order[row["phase"]], variant_order[row["variant"]],
+        goal_order[row["goal"]], start_order[row["start"]],
+        int(row["optimizer_seed"]),
+    ))
+    temporary = csv_path.with_suffix(".tmp")
+    with temporary.open("w", newline="") as handle:
+        writer = csv.DictWriter(handle, FIELDS)
+        writer.writeheader()
+        writer.writerows(rows)
+    temporary.replace(csv_path)
+
+
+def run_phase(
+    args: argparse.Namespace,
+    protocol: Protocol,
+    csv_path: Path,
+    completed: set[tuple[str, ...]],
+    phase: str,
+    variants: list[str] | tuple[str, ...],
+    count: int,
+    optimizer_base: int,
+    heldout_base: int,
+) -> None:
+    pending = []
+    for variant in variants:
+        for goal, brain in GOALS.items():
+            for start in ("random", "seeded"):
+                for offset in range(count):
+                    optimizer_seed = optimizer_base + offset
+                    key = (phase, variant, goal, start, str(optimizer_seed))
+                    if key not in completed:
+                        pending.append((
+                            phase, variant, goal, brain, start, optimizer_seed,
+                            heldout_base + offset,
+                        ))
+    if not pending:
+        print(f"{phase}: all rows already complete", flush=True)
+        return
+    print(
+        f"{phase}: running {len(pending)} rows with {args.jobs} worker(s)",
+        flush=True,
+    )
+    with ThreadPoolExecutor(max_workers=args.jobs) as executor:
+        futures = {
+            executor.submit(evaluate_run, args, protocol, *spec): spec
+            for spec in pending
+        }
+        for finished, future in enumerate(as_completed(futures), start=1):
+            spec = futures[future]
+            try:
+                row = future.result()
+            except Exception as error:
+                for other in futures:
+                    other.cancel()
+                label = "/".join(str(value) for value in spec[:5])
+                raise RuntimeError(f"benchmark row failed ({label}): {error}") from error
+            append_row(csv_path, row)
+            completed.add((
+                str(row["phase"]), str(row["variant"]), str(row["goal"]),
+                str(row["start"]), str(row["optimizer_seed"]),
+            ))
+            if finished == len(pending) or finished % max(1, args.jobs) == 0:
+                print(f"{phase}: {finished}/{len(pending)} rows complete", flush=True)
+    sort_rows(csv_path)
 
 
 def evaluate_run(
@@ -316,6 +396,8 @@ def main() -> None:
     args = parse_args()
     if args.dev_seeds < 1 or args.confirm_seeds < 1:
         raise SystemExit("--dev-seeds and --confirm-seeds must be at least 1")
+    if args.jobs < 1:
+        raise SystemExit("--jobs must be at least 1")
     args.output_dir.mkdir(parents=True, exist_ok=True)
     csv_path = args.output_dir / "raw_runs.csv"
     if csv_path.exists() and not args.resume and not args.analyze_only:
@@ -326,40 +408,25 @@ def main() -> None:
     completed = existing_keys(csv_path) if args.resume else set()
 
     if not args.analyze_only:
-        phases = [
-            ("development", list(VARIANTS), args.dev_seeds, 0xD310_0000, 0xD310_8000),
-        ]
-        for phase, variants, count, optimizer_base, heldout_base in phases:
-            for variant in variants:
-                for goal, brain in GOALS.items():
-                    for start in ("random", "seeded"):
-                        for offset in range(count):
-                            optimizer_seed = optimizer_base + offset
-                            key = (phase, variant, goal, start, str(optimizer_seed))
-                            if key in completed:
-                                continue
-                            row = evaluate_run(
-                                args, protocol, phase, variant, goal, brain, start,
-                                optimizer_seed, heldout_base + offset,
-                            )
-                            append_row(csv_path, row)
-
-        with csv_path.open(newline="") as handle:
-            dev_rows = [r for r in csv.DictReader(handle) if r["phase"] == "development"]
-        winner = choose_development_winner(dev_rows, args.dev_seeds)
-        for variant in ("legacy_clamp", winner):
-            for goal, brain in GOALS.items():
-                for start in ("random", "seeded"):
-                    for offset in range(args.confirm_seeds):
-                        optimizer_seed = 0xC010_0000 + offset
-                        key = ("confirmation", variant, goal, start, str(optimizer_seed))
-                        if key in completed:
-                            continue
-                        row = evaluate_run(
-                            args, protocol, "confirmation", variant, goal, brain, start,
-                            optimizer_seed, 0xC010_8000 + offset,
-                        )
-                        append_row(csv_path, row)
+        if args.phase in ("all", "development"):
+            run_phase(
+                args, protocol, csv_path, completed, "development", list(VARIANTS),
+                args.dev_seeds, 0xD310_0000, 0xD310_8000,
+            )
+        if args.phase in ("all", "confirmation"):
+            if not csv_path.exists():
+                raise SystemExit("confirmation requires completed development rows")
+            with csv_path.open(newline="") as handle:
+                dev_rows = [
+                    row for row in csv.DictReader(handle)
+                    if row["phase"] == "development"
+                ]
+            winner = choose_development_winner(dev_rows, args.dev_seeds)
+            run_phase(
+                args, protocol, csv_path, completed, "confirmation",
+                ("legacy_clamp", winner), args.confirm_seeds,
+                0xC010_0000, 0xC010_8000,
+            )
 
     if not csv_path.exists():
         raise SystemExit(f"no benchmark rows found at {csv_path}")

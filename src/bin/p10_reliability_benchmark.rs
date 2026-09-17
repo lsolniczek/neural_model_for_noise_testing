@@ -20,6 +20,8 @@ use sha2::{Digest, Sha256};
 use std::collections::BTreeMap;
 use std::fs;
 use std::path::{Path, PathBuf};
+use std::sync::atomic::{AtomicUsize, Ordering};
+use std::sync::Mutex;
 
 const P95_LIMIT: f64 = 0.01;
 const SPEARMAN_LIMIT: f64 = 0.90;
@@ -35,6 +37,9 @@ struct Args {
     seed: u64,
     #[arg(long, value_delimiter = ',', default_value = "3,6,10,12,20,30,60")]
     durations: Vec<f32>,
+    /// Independent fixture/goal/duration evaluations to run concurrently.
+    #[arg(long, default_value_t = 1)]
+    jobs: usize,
 }
 
 #[derive(Clone)]
@@ -77,6 +82,9 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     if args.replicates < 2 {
         return Err("--replicates must be at least 2".into());
     }
+    if args.jobs < 1 {
+        return Err("--jobs must be at least 1".into());
+    }
     if !args.durations.iter().any(|d| (*d - 60.0).abs() < 1e-6) {
         return Err("--durations must include the 60 second reference".into());
     }
@@ -87,49 +95,82 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let fixtures = fixtures();
     let goals = goals();
     let raw_path = args.output_dir.join("raw_scores.csv");
-    let mut raw = String::from("duration_secs,fixture,goal,brain_type,replicate,score\n");
     let mut scores: BTreeMap<String, Vec<f64>> = BTreeMap::new();
-
-    for &duration in &args.durations {
-        for fixture in &fixtures {
-            for &(goal_kind, brain_type) in &goals {
-                let mut config = SimulationConfig {
+    let mut work = Vec::new();
+    for duration_index in 0..args.durations.len() {
+        for fixture_index in 0..fixtures.len() {
+            for goal_index in 0..goals.len() {
+                work.push((duration_index, fixture_index, goal_index));
+            }
+        }
+    }
+    let next = AtomicUsize::new(0);
+    let results: Mutex<Vec<Option<Vec<f64>>>> = Mutex::new(vec![None; work.len()]);
+    let first_error = Mutex::new(None::<String>);
+    std::thread::scope(|scope| {
+        for _ in 0..args.jobs.min(work.len()) {
+            scope.spawn(|| loop {
+                let work_index = next.fetch_add(1, Ordering::Relaxed);
+                let Some(&(duration_index, fixture_index, goal_index)) = work.get(work_index)
+                else {
+                    break;
+                };
+                let duration = args.durations[duration_index];
+                let fixture = &fixtures[fixture_index];
+                let (goal_kind, brain_type) = goals[goal_index];
+                let config = SimulationConfig {
                     duration_secs: duration,
                     warmup_discard_secs: 2.0,
                     brain_type,
                     environment_render_revision: EnvironmentRenderRevision::DspOnlyV2,
                     ..SimulationConfig::default()
                 };
-                config.seed_policy =
-                    neural_preset_optimizer::reproducibility::SeedPolicy::domain_separated(
-                        args.seed,
-                        SeedPanel::BenchmarkDevelopment,
-                        0,
-                    );
-                let aggregate = evaluate_preset_replicated(
+                match evaluate_preset_replicated(
                     &fixture.preset,
                     &Goal::new(goal_kind),
                     &config,
                     args.seed,
                     SeedPanel::BenchmarkDevelopment,
                     args.replicates,
-                )?;
-                let key = key(duration, fixture.name, goal_kind);
-                let values = aggregate
-                    .replicates
-                    .iter()
-                    .enumerate()
-                    .map(|(replicate, observation)| {
-                        raw.push_str(&format!(
-                            "{duration:.1},{},{},{},{replicate},{:.17}\n",
-                            fixture.name, goal_kind, brain_type, observation.score
-                        ));
-                        observation.score
-                    })
-                    .collect();
-                scores.insert(key, values);
-            }
+                ) {
+                    Ok(aggregate) => {
+                        let values = aggregate
+                            .replicates
+                            .into_iter()
+                            .map(|observation| observation.score)
+                            .collect();
+                        results.lock().expect("results mutex poisoned")[work_index] = Some(values);
+                    }
+                    Err(error) => {
+                        let mut slot = first_error.lock().expect("error mutex poisoned");
+                        if slot.is_none() {
+                            *slot = Some(error.to_string());
+                        }
+                    }
+                }
+            });
         }
+    });
+    if let Some(error) = first_error.into_inner().expect("error mutex poisoned") {
+        return Err(error.into());
+    }
+    let results = results.into_inner().expect("results mutex poisoned");
+    let mut raw = String::from("duration_secs,fixture,goal,brain_type,replicate,score\n");
+    for (work_index, &(duration_index, fixture_index, goal_index)) in work.iter().enumerate() {
+        let duration = args.durations[duration_index];
+        let fixture = &fixtures[fixture_index];
+        let (goal_kind, brain_type) = goals[goal_index];
+        let values = results[work_index]
+            .as_ref()
+            .expect("worker did not produce a reliability result")
+            .clone();
+        for (replicate, score) in values.iter().enumerate() {
+            raw.push_str(&format!(
+                "{duration:.1},{},{},{},{replicate},{score:.17}\n",
+                fixture.name, goal_kind, brain_type
+            ));
+        }
+        scores.insert(key(duration, fixture.name, goal_kind), values);
     }
     fs::write(&raw_path, raw)?;
 

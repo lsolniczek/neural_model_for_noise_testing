@@ -6,6 +6,22 @@ budżetu do porównania `legacy-v1` z wariantami `mixed-v2`. Wynik rozwojowy sł
 do wyboru jednego kandydata, a osobna domena seedów potwierdzająca decyduje o
 promocji.
 
+## Wynik etapu wiarygodności — 2026-09-17
+
+Pełny panel 24 192 obserwacji wybrał 60 s i N=32. Żaden krótszy czas nie
+przeszedł wszystkich trzech bramek. Dla 30 s Spearman wyniósł 0,974, ale p95
+błędu wyniósł 0,131, a zgodność top-1 tylko 55,6%. N=32 jako pierwszy panel
+przeszedł komplet kryteriów: p95 0,00605, Spearman 0,99977 i top-1 100%.
+Surowe dane, podsumowanie i hashe są w [`reliability/`](reliability/).
+
+Taki wynik czyni zamrożony drugi etap niewykonalnym na lokalnej maszynie.
+Konserwatywne oszacowanie na podstawie zmierzonego czasu N=32 daje 51,3 mln
+replik dla development i 19,0–23,9 mln dla confirmation. To około 406–434 dni
+przy ośmiu równoległych pracownikach. Szczegóły i założenia zapisuje
+[`reliability/cost_estimate.json`](reliability/cost_estimate.json). Pełnego
+etapu optymalizatora nie należy uruchamiać przed zmianą protokołu budżetowania;
+nie ma wyniku pozwalającego promować `mixed-v2`.
+
 ## Uruchomienie
 
 Z katalogu głównego repozytorium:
@@ -16,19 +32,26 @@ cargo build --release --locked --bins
 target/release/p10_reliability_benchmark \
   --output-dir benchmarks/p10/reliability \
   --replicates 64 \
-  --durations 3,6,10,12,20,30,60
+  --durations 3,6,10,12,20,30,60 \
+  --jobs 8
 
 python3 tools/run_p10_optimizer_benchmark.py \
   --binary target/release/neural_preset_optimizer \
   --reliability-manifest benchmarks/p10/reliability/manifest.json \
-  --output-dir benchmarks/p10/optimizer
+  --output-dir benchmarks/p10/optimizer \
+  --jobs 8
 ```
 
 Drugi etap wykonuje domyślnie 1620 przebiegów rozwojowych i 720 przebiegów
 potwierdzających. Każdy przebieg używa populacji 32, 31 generacji, ograniczeń
 akustycznych, pięciu finalistów po 64 realizacje oraz niezależnej bezpośredniej
 oceny 64-realizacyjnej. To kosztowny benchmark przeznaczony do długiego zadania
-na maszynie benchmarkowej. Przerwany przebieg można wznowić przez `--resume`.
+na maszynie benchmarkowej. Przy aktualnie wybranym budżecie 60 s/N=32 jest
+praktycznie niewykonalny także lokalnie równolegle. Przerwany przebieg można
+wznowić przez `--resume`.
+Opcja `--jobs` uruchamia niezależne oceny równolegle; nie zmienia seedów,
+kolejności w końcowym CSV ani kryteriów decyzji. Etapy optymalizatora można też
+wykonać osobno przez `--phase development` i `--phase confirmation`.
 
 Samą analizę już zebranych wierszy uruchamia:
 
