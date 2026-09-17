@@ -1,0 +1,16 @@
+{
+  "schema": "nmm_p02_fhn_gain_calibration_v1",
+  "duration_secs": 3.0,
+  "presets": 5,
+  "brain_profiles": 5,
+  "replicates": 8,
+  "observations": 200,
+  "median_p95_abs_eeg": 1.1895636106940475,
+  "maximum_abs_eeg": 3.0724405204420595,
+  "initial_gain": 0.8406444102779446,
+  "headroom_gain": 0.8136854020009808,
+  "selected_fhn_eeg_gain_v1": 0.8136854020009808,
+  "selection_rule": "min(1/median(p95_abs_eeg), 2.5/max_abs_eeg)",
+  "model_signature_schema_version": 6,
+  "decimation_revision": "linear_phase_fir_v1"
+}

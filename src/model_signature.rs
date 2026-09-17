@@ -1,7 +1,8 @@
 use crate::auditory::{
-    ArousalModel, CandidateAuditoryFeatureRevision, MAX_PEAKS, MIN_RELIABLE_CYCLES,
-    MIN_RELIABLE_PROMINENCE_DB, MODULATION_MAX_HZ, MODULATION_MIN_HZ, WELCH_MAX_SEGMENT_SAMPLES,
-    WELCH_OVERLAP_DENOMINATOR, WELCH_OVERLAP_NUMERATOR,
+    decimation, ArousalModel, AuditoryDecimationRevision, CandidateAuditoryFeatureRevision,
+    MAX_PEAKS, MIN_RELIABLE_CYCLES, MIN_RELIABLE_PROMINENCE_DB, MODULATION_MAX_HZ,
+    MODULATION_MIN_HZ, WELCH_MAX_SEGMENT_SAMPLES, WELCH_OVERLAP_DENOMINATOR,
+    WELCH_OVERLAP_NUMERATOR,
 };
 use crate::brain_type::{BandModelType, BrainType, CandidateBrainProfile, TonotopicParams};
 use crate::level_calibration::LevelCalibrationProfile;
@@ -21,6 +22,55 @@ pub const LEGACY_MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 2;
 pub const CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 4;
 /// Candidate-v2 schema with channel-resolved cochlear modulation features.
 pub const COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 5;
+/// Candidate-v2 schema with controlled FIR antialias decimation.
+pub const ANTIALIAS_DECIMATION_MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 6;
+
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct AuditoryDecimationSnapshot {
+    pub revision: AuditoryDecimationRevision,
+    pub input_sample_rate_hz: u32,
+    pub output_sample_rate_hz: u32,
+    pub factor: usize,
+    pub passband_edge_hz: f64,
+    pub stopband_edge_hz: f64,
+    pub max_passband_ripple_db: f64,
+    pub min_stopband_attenuation_db: f64,
+    pub design: String,
+    pub design_cutoff_hz: f64,
+    pub kaiser_beta: f64,
+    pub tap_count: usize,
+    pub coefficient_blake3: String,
+    pub group_delay_input_samples: usize,
+    pub group_delay_output_samples: usize,
+    pub group_delay_seconds: f64,
+    pub alignment: String,
+    pub edge_policy: String,
+}
+
+impl AuditoryDecimationSnapshot {
+    pub fn linear_phase_fir_v1() -> Self {
+        Self {
+            revision: AuditoryDecimationRevision::LinearPhaseFirV1,
+            input_sample_rate_hz: decimation::INPUT_SAMPLE_RATE_HZ,
+            output_sample_rate_hz: decimation::OUTPUT_SAMPLE_RATE_HZ,
+            factor: decimation::DECIMATION_FACTOR,
+            passband_edge_hz: decimation::PASSBAND_EDGE_HZ,
+            stopband_edge_hz: decimation::STOPBAND_EDGE_HZ,
+            max_passband_ripple_db: decimation::MAX_PASSBAND_RIPPLE_DB,
+            min_stopband_attenuation_db: decimation::MIN_STOPBAND_ATTENUATION_DB,
+            design: decimation::FIR_DESIGN.to_string(),
+            design_cutoff_hz: decimation::FIR_CUTOFF_HZ,
+            kaiser_beta: decimation::FIR_KAISER_BETA,
+            tap_count: decimation::FIR_TAP_COUNT,
+            coefficient_blake3: decimation::FIR_COEFFICIENT_BLAKE3.to_string(),
+            group_delay_input_samples: decimation::FIR_GROUP_DELAY_INPUT_SAMPLES,
+            group_delay_output_samples: decimation::FIR_GROUP_DELAY_OUTPUT_SAMPLES,
+            group_delay_seconds: decimation::FIR_GROUP_DELAY_SECONDS,
+            alignment: decimation::FIR_ALIGNMENT.to_string(),
+            edge_policy: decimation::FIR_EDGE_POLICY.to_string(),
+        }
+    }
+}
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct CandidateFeatureAnalysisSnapshot {
@@ -505,4 +555,6 @@ pub struct ModelSignature {
     pub candidate_auditory_feature_revision: Option<CandidateAuditoryFeatureRevision>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub candidate_feature_analysis: Option<CandidateFeatureAnalysisSnapshot>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub auditory_decimation: Option<AuditoryDecimationSnapshot>,
 }

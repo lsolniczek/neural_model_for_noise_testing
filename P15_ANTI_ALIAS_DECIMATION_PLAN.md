@@ -1,8 +1,9 @@
 # P-15 — kontrolowana decymacja bez aliasingu
 
-**Status:** `planned`
+**Status:** `implemented`
 **Priorytet:** P1
 **Stan planu:** audyt kodu i research naukowo-techniczny zakończone 2026-09-17
+**Stan wdrożenia:** implementacja i odbiór zakończone 2026-09-17
 **Źródło statusu:** [`NMM_DEVELOPMENT_REGISTER.md`](NMM_DEVELOPMENT_REGISTER.md)
 **Zależności wejściowe:** P-02, P-03 i P-06 (`implemented`)
 **Przekazuje wynik do:** P-04, P-05, P-08 oraz wznowienia P-10
@@ -310,7 +311,27 @@ P-15 otrzyma status `implemented` dopiero, gdy:
 7. benchmarki P-02, P-03 i P-06 zostały ponowione i mają zapisany wynik;
 8. artefakt `benchmarks/p15` oraz pełne testy repozytorium są zielone.
 
-## 9. Czego P-15 nie rozwiązuje
+## 9. Wynik odbioru
+
+Wdrożenie spełniło zamrożone kryteria:
+
+- tętnienie 0–80 Hz: 0,00149 dB przy limicie 0,01 dB;
+- tłumienie od 500 Hz: 81,05 dB przy minimum 80 dB;
+- największy błąd amplitudy sinusów w paśmie: 0,00147 dB;
+- największy błąd fazy: mniej niż `1e-12°`;
+- najgorszy zmierzony alias: −86,88 dB;
+- narzut mediany pełnej ewaluacji: 18,9% przy limicie 25%;
+- P-03: wszystkie 8 kryteriów zaliczone;
+- P-02: 200 pomiarów, gain schema 6 równy `0.8136854020009808`;
+- P-06: 1600 realizacji i 14 400 wyników; najmniejszy przechodzący panel nadal
+  ma 16 replik.
+- pełny test Rust: 1363 zaliczone, 0 błędów, 11 celowo pominiętych; testy
+  Python: 64 zaliczone.
+
+Dowody znajdują się w [`benchmarks/p15`](benchmarks/p15), a zgodność schema 5
+w [`baselines/compatibility/p15_schema5_block_average`](baselines/compatibility/p15_schema5_block_average).
+
+## 10. Czego P-15 nie rozwiązuje
 
 - biologicznej poprawności częstotliwości odcięcia 80 Hz;
 - nieliniowego modelu komórek rzęsatych i kompresji ślimakowej;
@@ -322,7 +343,7 @@ P-15 otrzyma status `implemented` dopiero, gdy:
 Te zadania należą odpowiednio do przyszłych zmian modelu, P-04, P-05, P-08,
 P-12 i późniejszego wznowienia P-10.
 
-## 10. Źródła
+## 11. Źródła
 
 - [Crochiere i Rabiner 1975 — FIR dla decymacji i układy wielostopniowe](https://web.ece.ucsb.edu/Faculty/Rabiner/ece259/Reprints/087_optimum%20fir%20digital%20filters)
 - [Parks i McClellan 1972 — projektowanie liniowofazowych FIR](https://doi.org/10.1109/TCT.1972.1083419)
@@ -332,10 +353,10 @@ P-12 i późniejszego wznowienia P-10.
 - [Jepsen, Ewert i Dau 2008 — osobny filtr obwiedni i analiza modulacji](https://pubmed.ncbi.nlm.nih.gov/18646987/)
 - [Widmann, Schröger i Maess 2015 — raportowanie odpowiedzi, fazy i artefaktów filtrów](https://pubmed.ncbi.nlm.nih.gov/25128257/)
 
-## 11. Decyzja o kolejności
+## 12. Decyzja o kolejności
 
-P-15 pozostaje pierwszym aktywnym zadaniem. Po jego implementacji i odbiorze
-przechodzimy do P-05, a następnie P-04 zgodnie z rejestrem. P-10 pozostaje
+P-15 jest zamknięte. Następne jest P-05, a później P-04 zgodnie z rejestrem.
+P-10 pozostaje
 zamrożone, ponieważ filtr zmieni wejście i może zmienić rozkład wyników
 CandidateV2. Do kosztownej optymalizacji wrócimy dopiero na ustabilizowanym
 modelu i scoringu.

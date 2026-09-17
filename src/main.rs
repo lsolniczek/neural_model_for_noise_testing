@@ -741,6 +741,17 @@ fn print_model_signature(signature: &model_signature::ModelSignature) {
             .as_deref()
             .unwrap_or("unversioned")
     );
+    if let Some(decimation) = signature.auditory_decimation.as_ref() {
+        println!(
+            "  Decimation:     {} ({}→{} Hz, pass ≤{:.0} Hz, stop ≥{:.0} Hz, delay {:.1} ms)",
+            decimation.revision.as_str(),
+            decimation.input_sample_rate_hz,
+            decimation.output_sample_rate_hz,
+            decimation.passband_edge_hz,
+            decimation.stopband_edge_hz,
+            decimation.group_delay_seconds * 1000.0,
+        );
+    }
     let json = serde_json::to_string(signature)
         .unwrap_or_else(|_| "{\"error\":\"signature_serialization_failed\"}".to_string());
     println!("  Model signature (json): {json}");

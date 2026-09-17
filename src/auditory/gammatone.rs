@@ -1,3 +1,4 @@
+use super::decimation::{AuditoryDecimationRevision, FirDecimator48, DECIMATION_FACTOR};
 use crate::level_calibration::{CalibrationError, LevelCalibrationProfile};
 /// Gammatone filterbank — cochlear model.
 ///
@@ -344,7 +345,27 @@ impl GammatoneFilterbank {
                 "channel-envelope decimation factor must be positive",
             ));
         }
-        self.process_calibrated(audio, profile, left, Some(decimation_factor))
+        self.process_calibrated(
+            audio,
+            profile,
+            left,
+            Some((
+                decimation_factor,
+                AuditoryDecimationRevision::BlockAverageV0,
+            )),
+        )
+    }
+
+    /// As [`Self::process_to_calibrated_band_groups_with_channels`], with an
+    /// explicit, versioned decimator contract.
+    pub fn process_to_calibrated_band_groups_with_channels_revision(
+        &mut self,
+        audio: &[f32],
+        profile: &LevelCalibrationProfile,
+        left: bool,
+        revision: AuditoryDecimationRevision,
+    ) -> Result<CalibratedChannelEnvelopeOutput, CalibrationError> {
+        self.process_calibrated(audio, profile, left, Some((DECIMATION_FACTOR, revision)))
     }
 
     fn process_calibrated(
@@ -352,7 +373,7 @@ impl GammatoneFilterbank {
         audio: &[f32],
         profile: &LevelCalibrationProfile,
         left: bool,
-        channel_decimation_factor: Option<usize>,
+        channel_decimation: Option<(usize, AuditoryDecimationRevision)>,
     ) -> Result<CalibratedChannelEnvelopeOutput, CalibrationError> {
         profile.validate()?;
         if self.sample_rate.round() as u32 != profile.sample_rate_hz {
@@ -392,24 +413,39 @@ impl GammatoneFilterbank {
             vec![0.0; num_samples],
             vec![0.0; num_samples],
         ];
-        let mut channel_envelopes_decimated = channel_decimation_factor
-            .map(|factor| {
+        let mut channel_envelopes_decimated = channel_decimation
+            .map(|(factor, _)| {
                 (0..self.channels.len())
                     .map(|_| Vec::with_capacity(num_samples / factor))
                     .collect::<Vec<Vec<f64>>>()
             })
             .unwrap_or_default();
         let mut channel_block_sums = vec![0.0_f64; self.channels.len()];
+        let mut fir_decimators = channel_decimation
+            .filter(|(_, revision)| *revision == AuditoryDecimationRevision::LinearPhaseFirV1)
+            .map(|_| vec![FirDecimator48::new(); self.channels.len()]);
         for (sample_index, &sample) in audio.iter().enumerate() {
             for (channel_index, channel) in self.channels.iter_mut().enumerate() {
                 let band = band_membership[channel_index];
                 let value = channel.process(sample as f64) * gains[channel_index];
                 signals[band][sample_index] += value;
-                if channel_decimation_factor.is_some() {
-                    channel_block_sums[channel_index] += value;
+                match channel_decimation.map(|(_, revision)| revision) {
+                    Some(AuditoryDecimationRevision::BlockAverageV0) => {
+                        channel_block_sums[channel_index] += value;
+                    }
+                    Some(AuditoryDecimationRevision::LinearPhaseFirV1) => {
+                        if let Some(value) = fir_decimators
+                            .as_mut()
+                            .expect("FIR decimators initialized")[channel_index]
+                            .push(value)
+                        {
+                            channel_envelopes_decimated[channel_index].push(value);
+                        }
+                    }
+                    None => {}
                 }
             }
-            if let Some(factor) = channel_decimation_factor {
+            if let Some((factor, AuditoryDecimationRevision::BlockAverageV0)) = channel_decimation {
                 if (sample_index + 1) % factor == 0 {
                     let inv = 1.0 / factor as f64;
                     for (channel, sum) in channel_envelopes_decimated
@@ -422,6 +458,14 @@ impl GammatoneFilterbank {
                 }
             }
         }
+        if let Some(decimators) = fir_decimators.as_mut() {
+            for (decimator, output) in decimators
+                .iter_mut()
+                .zip(channel_envelopes_decimated.iter_mut())
+            {
+                decimator.finish(output);
+            }
+        }
         for band in 0..4 {
             if band_channel_counts[band] > 0 {
                 let scale = 1.0 / band_channel_counts[band] as f64;
@@ -430,6 +474,30 @@ impl GammatoneFilterbank {
                 }
             }
         }
+        let band_envelopes_decimated = channel_decimation
+            .filter(|(_, revision)| *revision == AuditoryDecimationRevision::LinearPhaseFirV1)
+            .map(|_| {
+                let output_len = channel_envelopes_decimated
+                    .first()
+                    .map(Vec::len)
+                    .unwrap_or(0);
+                let mut bands: [Vec<f64>; 4] = std::array::from_fn(|_| vec![0.0; output_len]);
+                for (channel_index, channel) in channel_envelopes_decimated.iter().enumerate() {
+                    let band = band_membership[channel_index];
+                    for (target, value) in bands[band].iter_mut().zip(channel) {
+                        *target += *value;
+                    }
+                }
+                for band in 0..4 {
+                    if band_channel_counts[band] > 0 {
+                        let scale = 1.0 / band_channel_counts[band] as f64;
+                        for value in &mut bands[band] {
+                            *value *= scale;
+                        }
+                    }
+                }
+                bands
+            });
         Ok(CalibratedChannelEnvelopeOutput {
             bands: BandGroupOutput {
                 signals,
@@ -437,6 +505,7 @@ impl GammatoneFilterbank {
             },
             channel_center_frequencies_hz: self.channels.iter().map(|channel| channel.cf).collect(),
             channel_envelopes_decimated,
+            band_envelopes_decimated,
         })
     }
 
@@ -517,6 +586,9 @@ pub struct CalibratedChannelEnvelopeOutput {
     pub bands: BandGroupOutput,
     pub channel_center_frequencies_hz: Vec<f64>,
     pub channel_envelopes_decimated: Vec<Vec<f64>>,
+    /// Present for the shared FIR path. These bands are aggregated from the
+    /// exact channel samples exposed to the P-03 feature extractor.
+    pub band_envelopes_decimated: Option<[Vec<f64>; 4]>,
 }
 
 /// Band labels for display.
@@ -567,6 +639,40 @@ mod tests {
             let mean = tail_sum / tail_count as f64;
             let error_db = 20.0 * (mean / amplitude).log10();
             assert!(error_db.abs() <= 0.1, "{frequency:.2} Hz: {error_db:.4} dB");
+        }
+    }
+
+    #[test]
+    fn fir_band_groups_are_aggregated_from_the_exposed_channel_samples() {
+        let audio = sine_tone(1_000.0, SR, 0.25);
+        let profile = LevelCalibrationProfile::virtual_reference_v1();
+        let mut filterbank = GammatoneFilterbank::new(SR);
+        let output = filterbank
+            .process_to_calibrated_band_groups_with_channels_revision(
+                &audio,
+                &profile,
+                true,
+                AuditoryDecimationRevision::LinearPhaseFirV1,
+            )
+            .unwrap();
+        let bands = output.band_envelopes_decimated.unwrap();
+        let frequencies = output.channel_center_frequencies_hz;
+        for band in 0..4 {
+            let members: Vec<usize> = frequencies
+                .iter()
+                .enumerate()
+                .filter_map(|(index, &frequency)| {
+                    (band_for_freq(frequency) == band).then_some(index)
+                })
+                .collect();
+            for sample in 0..bands[band].len() {
+                let expected = members
+                    .iter()
+                    .map(|&channel| output.channel_envelopes_decimated[channel][sample])
+                    .sum::<f64>()
+                    * (1.0 / members.len() as f64);
+                assert_eq!(bands[band][sample].to_bits(), expected.to_bits());
+            }
         }
     }
 

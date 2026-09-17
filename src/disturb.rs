@@ -188,6 +188,8 @@ impl DisturbConfig {
             fixed_arousal: self.fixed_arousal,
             level_calibration_profile: None,
             candidate_auditory_feature_revision: Default::default(),
+            candidate_decimation_revision:
+                crate::auditory::AuditoryDecimationRevision::BlockAverageV0,
             jr_stochastic_sigma: self.jr_stochastic_sigma,
             cet_b_slow_rate: self.cet_b_slow_rate,
             cet_b_slow_gain: self.cet_b_slow_gain,
@@ -791,6 +793,7 @@ fn run_disturb_legacy_ablated(preset: &Preset, config: &DisturbConfig) -> Distur
         fhn_input_abs_limit: None,
         candidate_auditory_feature_revision: None,
         candidate_feature_analysis: None,
+        auditory_decimation: None,
     };
 
     summarize_disturb_result(

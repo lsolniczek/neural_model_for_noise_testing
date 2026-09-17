@@ -1,0 +1,27 @@
+{
+  "schema": "nmm_p03_feature_benchmark_manifest_v2",
+  "frozen_before_run": true,
+  "model_version": "candidate_v2",
+  "model_signature_schema_version": 6,
+  "feature_revision": "cochlear_modulation_v1",
+  "level_profile": "virtual-reference-v1",
+  "dsp_source_revision": "81b51fad005bb6522cbbf42ef08ca4a3c6c9ab06",
+  "run_seed": 42,
+  "panel": "direct",
+  "rendered_evaluations": 216,
+  "duration_secs": 10.0,
+  "warmup_discard_secs": 2.0,
+  "thresholds": {
+    "detection_rate_min": 0.95,
+    "rate_error_p95_hz_max": 0.5,
+    "carrier_route_invariance_rate_min": 1.0,
+    "depth_spearman_min_each_series": 0.9,
+    "relative_rms_level_variation_p95_db_max": 0.25,
+    "absolute_power_level_error_p95_db_max": 0.25,
+    "unmodulated_false_peak_rate_max": 0.05,
+    "cet_assr_invariance_rate_min": 1.0
+  },
+  "decimation_revision": "linear_phase_fir_v1",
+  "result_summary_path": "benchmarks/p15/results/p03_summary.json",
+  "raw_results_path": "benchmarks/p15/results/p03_raw.csv"
+}

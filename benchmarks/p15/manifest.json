@@ -1,0 +1,28 @@
+{
+  "schema": "nmm_p15_decimation_benchmark_manifest_v1",
+  "frozen_before_run": true,
+  "model_signature_schema_version": 6,
+  "decimation_revision": "linear_phase_fir_v1",
+  "coefficient_blake3": "b46414dec40a7a397fca6ed4b6bbc6fe2932bdbf22c5d07b8f538e3a1c1e8e60",
+  "input_sample_rate_hz": 48000,
+  "output_sample_rate_hz": 1000,
+  "decimation_factor": 48,
+  "tap_count": 577,
+  "group_delay_input_samples": 288,
+  "group_delay_output_samples": 6,
+  "alignment": "centered_zero_extended_floor_length_v1",
+  "edge_policy": "zero_extend_both_edges",
+  "dsp_source_revision": "81b51fad005bb6522cbbf42ef08ca4a3c6c9ab06",
+  "frequency_grid_step_hz": 0.25,
+  "runtime_repetitions": 5,
+  "runtime_duration_secs": 3.0,
+  "thresholds": {
+    "passband_ripple_db_max": 0.01,
+    "stopband_attenuation_db_min": 80.0,
+    "passband_amplitude_error_db_max": 0.01,
+    "passband_phase_error_degrees_max": 0.01,
+    "time_domain_alias_attenuation_db_min": 80.0,
+    "runtime_overhead_fraction_max": 0.25
+  },
+  "result_summary_path": "benchmarks/p15/results/decimation_summary.json"
+}

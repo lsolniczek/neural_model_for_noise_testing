@@ -1,3 +1,6 @@
+use neural_preset_optimizer::auditory::{
+    AuditoryDecimationRevision, CandidateAuditoryFeatureRevision,
+};
 use neural_preset_optimizer::brain_type::BrainType;
 use neural_preset_optimizer::level_calibration::LevelCalibrationProfile;
 use neural_preset_optimizer::model_signature::ModelVersion;
@@ -53,6 +56,8 @@ struct Manifest {
     model_version: Option<String>,
     #[serde(default)]
     level_profile: Option<String>,
+    #[serde(default)]
+    decimation_revision: Option<String>,
 }
 
 #[derive(Debug, Clone)]
@@ -282,6 +287,24 @@ fn main() {
         (ModelVersion::CandidateV2, None) => panic!("candidate benchmark requires level_profile"),
         (ModelVersion::LegacyV1, Some(_)) => panic!("legacy benchmark cannot use level_profile"),
     };
+    let candidate_feature_revision = match manifest.model_signature_schema_version {
+        4 => CandidateAuditoryFeatureRevision::StandardizedBandsV0,
+        5 | 6 => CandidateAuditoryFeatureRevision::CochlearModulationV1,
+        _ if model_version == ModelVersion::LegacyV1 => {
+            CandidateAuditoryFeatureRevision::CochlearModulationV1
+        }
+        schema => panic!("unsupported candidate schema {schema}"),
+    };
+    let candidate_decimation_revision = match manifest.decimation_revision.as_deref() {
+        None if manifest.model_signature_schema_version <= 5 => {
+            AuditoryDecimationRevision::BlockAverageV0
+        }
+        Some("block_average_v0") => AuditoryDecimationRevision::BlockAverageV0,
+        Some("linear_phase_fir_v1") if manifest.model_signature_schema_version == 6 => {
+            AuditoryDecimationRevision::LinearPhaseFirV1
+        }
+        value => panic!("invalid decimation revision {value:?} for benchmark schema"),
+    };
 
     let jobs = (0..presets.len())
         .flat_map(|preset_index| {
@@ -325,8 +348,15 @@ fn main() {
                     ),
                     model_version,
                     level_calibration_profile: level_profile.clone(),
+                    candidate_auditory_feature_revision: candidate_feature_revision,
+                    candidate_decimation_revision,
                     ..SimulationConfig::default()
                 };
+                assert_eq!(
+                    config.model_signature().schema_version,
+                    manifest_ref.model_signature_schema_version,
+                    "benchmark configuration does not match frozen schema"
+                );
                 let scores = evaluate_preset_goal_scores(&presets[job.preset_index], &config);
                 let mut output = results.lock().expect("benchmark result lock poisoned");
                 for &goal in goals_ref {

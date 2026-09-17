@@ -1,4 +1,7 @@
-use crate::model_signature::{ModelSignature, COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION};
+use crate::model_signature::{
+    ModelSignature, ANTIALIAS_DECIMATION_MODEL_SIGNATURE_SCHEMA_VERSION,
+    COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION,
+};
 /// JSON export of optimised presets.
 ///
 /// Outputs a JSON file that maps directly to the NoiseEngine API,
@@ -16,6 +19,14 @@ use std::fmt;
 use std::path::Path;
 
 const REPLAY_TOLERANCE: f64 = 1e-12;
+
+fn requires_candidate_feature_payload(schema_version: u32) -> bool {
+    matches!(
+        schema_version,
+        COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
+            | ANTIALIAS_DECIMATION_MODEL_SIGNATURE_SCHEMA_VERSION
+    )
+}
 
 #[derive(Debug, Serialize, Deserialize)]
 pub struct PresetExport {
@@ -112,12 +123,12 @@ pub fn export_preset(
         .scientific_diagnostics
         .as_ref()
         .and_then(|diagnostics| diagnostics.candidate_modulation_routing_v1.clone());
-    if result.model_signature.schema_version == COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
+    if requires_candidate_feature_payload(result.model_signature.schema_version)
         && (candidate_v1.is_none() || routing_v1.is_none())
     {
         return Err(std::io::Error::new(
             std::io::ErrorKind::InvalidInput,
-            "schema 5 export requires a detailed evaluation with P-03 features",
+            "candidate cochlear export requires a detailed evaluation with P-03 features",
         ));
     }
     let export = PresetExport {
@@ -516,9 +527,7 @@ pub fn replay_export(path: &Path) -> Result<ReplayReport, ReplayExportError> {
     let config = SimulationConfig::try_from(&export.meta.model_signature)
         .map_err(ReplayExportError::UnsupportedSignature)?;
     let goal = Goal::new(goal_kind);
-    let result = if export.meta.model_signature.schema_version
-        == COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
-    {
+    let result = if requires_candidate_feature_payload(export.meta.model_signature.schema_version) {
         try_evaluate_preset_detailed(&export.preset, &goal, &config)
             .map_err(|error| ReplayExportError::Input(error.to_string()))?
             .summary
@@ -600,9 +609,7 @@ pub fn replay_export(path: &Path) -> Result<ReplayReport, ReplayExportError> {
         result.level_diagnostics.as_ref(),
     );
 
-    if export.meta.model_signature.schema_version
-        == COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
-    {
+    if requires_candidate_feature_payload(export.meta.model_signature.schema_version) {
         let actual = result.scientific_diagnostics.as_ref();
         compare_serialized_diagnostic(
             &mut differences,
@@ -619,9 +626,7 @@ pub fn replay_export(path: &Path) -> Result<ReplayReport, ReplayExportError> {
     }
 
     let mut checked_numeric_fields = 10;
-    if export.meta.model_signature.schema_version
-        == COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
-    {
+    if requires_candidate_feature_payload(export.meta.model_signature.schema_version) {
         checked_numeric_fields +=
             serialized_numeric_count(export.analysis.candidate_stimulus_features_v1.as_ref());
         checked_numeric_fields +=
@@ -813,6 +818,8 @@ mod tests {
             cet_enabled: false,
             candidate_auditory_feature_revision:
                 crate::auditory::CandidateAuditoryFeatureRevision::StandardizedBandsV0,
+            candidate_decimation_revision:
+                crate::auditory::AuditoryDecimationRevision::BlockAverageV0,
             ..SimulationConfig::default()
         };
         let result = evaluate_preset(&preset, &goal, &config);
@@ -833,7 +840,7 @@ mod tests {
     }
 
     #[test]
-    fn schema_five_replays_features_and_rejects_feature_tampering() {
+    fn schema_six_replays_features_and_rejects_feature_or_filter_tampering() {
         let path = temp_export_path("candidate_feature_replay");
         let preset: Preset =
             serde_json::from_str(include_str!("../presets/isolation_normal_clean.json")).unwrap();
@@ -851,13 +858,22 @@ mod tests {
         };
         let result = evaluate_preset_detailed(&preset, &goal, &config).summary;
         export_preset(&preset, &result, goal_kind, 0, config.duration_secs, &path).unwrap();
-        let replay = replay_export(&path).expect("schema 5 export should replay");
+        let replay = replay_export(&path).expect("schema 6 export should replay");
         assert!(replay.checked_numeric_fields > 100);
 
         let original = std::fs::read(&path).unwrap();
         let mut json: serde_json::Value = serde_json::from_slice(&original).unwrap();
         json["meta"]["model_signature"]["candidate_feature_analysis"]["welch_overlap_numerator"] =
             serde_json::json!(0);
+        std::fs::write(&path, serde_json::to_vec_pretty(&json).unwrap()).unwrap();
+        let error = replay_export(&path).unwrap_err();
+        assert!(error.to_string().contains(
+            "signature contains derived rates, flags, or numeric parameters that do not match this binary"
+        ));
+
+        let mut json: serde_json::Value = serde_json::from_slice(&original).unwrap();
+        json["meta"]["model_signature"]["auditory_decimation"]["coefficient_blake3"] =
+            serde_json::json!("00");
         std::fs::write(&path, serde_json::to_vec_pretty(&json).unwrap()).unwrap();
         let error = replay_export(&path).unwrap_err();
         assert!(error.to_string().contains(
@@ -877,6 +893,15 @@ mod tests {
             .to_string()
             .contains("candidate_stimulus_features_v1.binaural.relative_modulation_rms"));
         let _ = std::fs::remove_file(path);
+    }
+
+    #[test]
+    fn checked_in_schema_five_block_average_fixture_still_replays() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR"))
+            .join("baselines/compatibility/p15_schema5_block_average/schema5_export.json");
+        let replay = replay_export(&path).expect("frozen schema 5 fixture should replay exactly");
+        assert_eq!(replay.goal, GoalKind::Isolation);
+        assert!(replay.checked_numeric_fields > 100);
     }
 
     #[test]

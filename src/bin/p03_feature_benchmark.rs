@@ -1,5 +1,5 @@
 use neural_preset_optimizer::auditory::candidate_features_v1::ModulationPeakStatusV1;
-use neural_preset_optimizer::auditory::CandidateStimulusFeaturesV1;
+use neural_preset_optimizer::auditory::{AuditoryDecimationRevision, CandidateStimulusFeaturesV1};
 use neural_preset_optimizer::brain_type::BrainType;
 use neural_preset_optimizer::level_calibration::LevelCalibrationProfile;
 use neural_preset_optimizer::model_signature::ModelVersion;
@@ -29,6 +29,12 @@ struct BenchmarkManifest {
     rendered_evaluations: usize,
     duration_secs: f32,
     warmup_discard_secs: f32,
+    #[serde(default)]
+    decimation_revision: Option<String>,
+    #[serde(default)]
+    result_summary_path: Option<PathBuf>,
+    #[serde(default)]
+    raw_results_path: Option<PathBuf>,
     thresholds: AcceptanceThresholds,
 }
 
@@ -105,7 +111,12 @@ fn preset(color: u8, rate_hz: Option<f64>, depth: f64, master_gain: f64) -> Pres
     preset
 }
 
-fn config(replicate: u64, cet_enabled: bool, assr_enabled: bool) -> SimulationConfig {
+fn config(
+    replicate: u64,
+    cet_enabled: bool,
+    assr_enabled: bool,
+    decimation_revision: AuditoryDecimationRevision,
+) -> SimulationConfig {
     SimulationConfig {
         duration_secs: DURATION_SECS,
         warmup_discard_secs: WARMUP_SECS,
@@ -117,6 +128,7 @@ fn config(replicate: u64, cet_enabled: bool, assr_enabled: bool) -> SimulationCo
         assr_enabled,
         thalamic_gate_enabled: false,
         physiological_thalamic_gate_enabled: false,
+        candidate_decimation_revision: decimation_revision,
         ..SimulationConfig::default()
     }
 }
@@ -148,10 +160,11 @@ fn evaluate(
     replicate: u64,
     cet: bool,
     assr: bool,
+    decimation_revision: AuditoryDecimationRevision,
 ) -> Result<(RawRow, CandidateStimulusFeaturesV1), Box<dyn std::error::Error>> {
     let features = try_extract_candidate_stimulus_features(
         &preset(color, rate, depth, gain),
-        &config(replicate, cet, assr),
+        &config(replicate, cet, assr, decimation_revision),
     )?;
     let (count, primary, prominence) = metrics(&features);
     let row = RawRow {
@@ -216,12 +229,17 @@ fn spearman(x: &[f64], y: &[f64]) -> f64 {
 }
 
 fn write_results(
-    root: &Path,
+    raw_path: &Path,
+    summary_path: &Path,
     rows: &[RawRow],
     summary: &BenchmarkSummary,
 ) -> Result<(), Box<dyn std::error::Error>> {
-    let output = root.join("benchmarks/p03/results");
-    std::fs::create_dir_all(&output)?;
+    if let Some(parent) = raw_path.parent() {
+        std::fs::create_dir_all(parent)?;
+    }
+    if let Some(parent) = summary_path.parent() {
+        std::fs::create_dir_all(parent)?;
+    }
     let mut csv = String::from("case_kind,series,color,requested_rate_hz,modulation_depth,master_gain,replicate,cet_enabled,assr_enabled,reliable_peak_count,primary_rate_hz,primary_prominence_db,relative_modulation_rms,absolute_modulation_power_model_input_sq,high_50_80_relative_power\n");
     for row in rows {
         csv.push_str(&format!(
@@ -249,22 +267,44 @@ fn write_results(
             row.high_50_80_relative_power
         ));
     }
-    std::fs::write(output.join("raw.csv"), csv)?;
-    std::fs::write(
-        output.join("summary.json"),
-        serde_json::to_vec_pretty(summary)?,
-    )?;
+    std::fs::write(raw_path, csv)?;
+    std::fs::write(summary_path, serde_json::to_vec_pretty(summary)?)?;
     Ok(())
 }
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     let root = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
+    let mut manifest_path = PathBuf::from("benchmarks/p03/manifest.json");
+    let mut args = std::env::args().skip(1);
+    while let Some(arg) = args.next() {
+        match arg.as_str() {
+            "--manifest" => {
+                manifest_path = PathBuf::from(args.next().ok_or("--manifest requires a path")?);
+            }
+            "--help" | "-h" => {
+                println!("Usage: p03_feature_benchmark [--manifest PATH]");
+                return Ok(());
+            }
+            _ => return Err(format!("unknown argument {arg}").into()),
+        }
+    }
     let manifest: BenchmarkManifest =
-        serde_json::from_slice(&std::fs::read(root.join("benchmarks/p03/manifest.json"))?)?;
-    if manifest.schema != "nmm_p03_feature_benchmark_manifest_v1"
-        || !manifest.frozen_before_run
+        serde_json::from_slice(&std::fs::read(root.join(&manifest_path))?)?;
+    let decimation_revision = match manifest.decimation_revision.as_deref() {
+        None | Some("block_average_v0") => AuditoryDecimationRevision::BlockAverageV0,
+        Some("linear_phase_fir_v1") => AuditoryDecimationRevision::LinearPhaseFirV1,
+        Some(value) => return Err(format!("unknown decimation revision {value}").into()),
+    };
+    let expected_schema = match decimation_revision {
+        AuditoryDecimationRevision::BlockAverageV0 => 5,
+        AuditoryDecimationRevision::LinearPhaseFirV1 => 6,
+    };
+    if !matches!(
+        manifest.schema.as_str(),
+        "nmm_p03_feature_benchmark_manifest_v1" | "nmm_p03_feature_benchmark_manifest_v2"
+    ) || !manifest.frozen_before_run
         || manifest.model_version != "candidate_v2"
-        || manifest.model_signature_schema_version != 5
+        || manifest.model_signature_schema_version != expected_schema
         || manifest.feature_revision != "cochlear_modulation_v1"
         || manifest.level_profile != "virtual-reference-v1"
         || manifest.dsp_source_revision
@@ -291,6 +331,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     replicate,
                     false,
                     false,
+                    decimation_revision,
                 )?;
                 active.push((rate, row.primary_rate_hz));
                 rows.push(row);
@@ -311,6 +352,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                         replicate,
                         false,
                         false,
+                        decimation_revision,
                     )?;
                     rows.push(row);
                 }
@@ -331,6 +373,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                         replicate,
                         false,
                         false,
+                        decimation_revision,
                     )?;
                     rows.push(row);
                 }
@@ -349,6 +392,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 replicate,
                 false,
                 false,
+                decimation_revision,
             )?;
             rows.push(row);
         }
@@ -366,6 +410,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 replicate,
                 false,
                 false,
+                decimation_revision,
             )?;
             let (enabled_row, enabled) = evaluate(
                 "invariance",
@@ -377,6 +422,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 replicate,
                 true,
                 true,
+                decimation_revision,
             )?;
             invariance_pairs.push(base == enabled);
             rows.extend([base_row, enabled_row]);
@@ -512,7 +558,17 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             && false_peak_rate <= manifest.thresholds.unmodulated_false_peak_rate_max
             && cet_assr_invariance_rate >= manifest.thresholds.cet_assr_invariance_rate_min,
     };
-    write_results(&root, &rows, &summary)?;
+    let raw_path = root.join(
+        manifest
+            .raw_results_path
+            .unwrap_or_else(|| PathBuf::from("benchmarks/p03/results/raw.csv")),
+    );
+    let summary_path = root.join(
+        manifest
+            .result_summary_path
+            .unwrap_or_else(|| PathBuf::from("benchmarks/p03/results/summary.json")),
+    );
+    write_results(&raw_path, &summary_path, &rows, &summary)?;
     println!("{}", serde_json::to_string_pretty(&summary)?);
     if !summary.passed {
         return Err("P-03 benchmark thresholds failed".into());

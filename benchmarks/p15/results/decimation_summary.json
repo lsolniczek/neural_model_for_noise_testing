@@ -1,0 +1,61 @@
+{
+  "schema": "nmm_p15_decimation_benchmark_result_v1",
+  "coefficient_blake3": "b46414dec40a7a397fca6ed4b6bbc6fe2932bdbf22c5d07b8f538e3a1c1e8e60",
+  "tap_count": 577,
+  "decimation_factor": 48,
+  "group_delay_input_samples": 288,
+  "group_delay_output_samples": 6,
+  "output_length_contract_passed": true,
+  "impulse_alignment_passed": true,
+  "dc_gain_error": 2.220446049250313e-15,
+  "symmetry_max_error": 0.0,
+  "measured_passband_ripple_db": 0.0014886723545199728,
+  "measured_stopband_attenuation_db": 81.04767353263505,
+  "passband_amplitude_error_db_max": 0.0014704498504167975,
+  "passband_phase_error_degrees_max": 5.852220613892871e-13,
+  "alias_tones": [
+    {
+      "input_frequency_hz": 920.0,
+      "output_alias_frequency_hz": 80.0,
+      "amplitude_db": -87.6511353021546
+    },
+    {
+      "input_frequency_hz": 940.0,
+      "output_alias_frequency_hz": 60.0,
+      "amplitude_db": -100.83483282216628
+    },
+    {
+      "input_frequency_hz": 960.0,
+      "output_alias_frequency_hz": 40.0,
+      "amplitude_db": -91.35924141430766
+    },
+    {
+      "input_frequency_hz": 990.0,
+      "output_alias_frequency_hz": 10.0,
+      "amplitude_db": -86.88434980083711
+    },
+    {
+      "input_frequency_hz": 1010.0,
+      "output_alias_frequency_hz": 10.0,
+      "amplitude_db": -92.16076369326723
+    },
+    {
+      "input_frequency_hz": 1040.0,
+      "output_alias_frequency_hz": 40.0,
+      "amplitude_db": -92.15402809638634
+    },
+    {
+      "input_frequency_hz": 1080.0,
+      "output_alias_frequency_hz": 80.0,
+      "amplitude_db": -89.09756837191753
+    }
+  ],
+  "time_domain_alias_attenuation_db_min": 86.88434980083711,
+  "legacy_runtime_seconds_median": 0.356062166,
+  "fir_runtime_seconds_median": 0.423229625,
+  "runtime_overhead_fraction": 0.18863969669835678,
+  "fir_state_bytes_per_channel": 4648,
+  "fir_state_bytes_stereo_32_channels": 297472,
+  "decimated_band_bytes_for_runtime_fixture": 192000,
+  "passed": true
+}

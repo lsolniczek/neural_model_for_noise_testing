@@ -1,6 +1,7 @@
 pub mod assr;
 pub mod candidate_features_v1;
 pub mod crossover;
+pub mod decimation;
 pub mod features;
 pub mod gammatone;
 pub mod physiological_thalamic_gate;
@@ -16,6 +17,9 @@ pub use candidate_features_v1::{
     WELCH_OVERLAP_DENOMINATOR, WELCH_OVERLAP_NUMERATOR,
 };
 pub use crossover::{ButterworthCrossover, DEFAULT_CET_CUTOFF_HZ};
+pub use decimation::{
+    legacy_block_average, linear_phase_fir_decimate, AuditoryDecimationRevision, FirDecimator48,
+};
 pub use features::{
     extract_candidate_auditory_features, CandidateAuditoryFeatures, CochlearFeatures,
     LatentStateEstimate, ModulationBandPowers, ModulationPsdPoint, TemporalModulationFeatures,

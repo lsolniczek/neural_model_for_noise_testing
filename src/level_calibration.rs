@@ -20,6 +20,8 @@ pub const FHN_INPUT_ABS_LIMIT: f64 = 3.0;
 /// Frozen in P-02 after measuring the unnormalised candidate JR output.
 /// Kept here (rather than derived from each run) so level remains observable.
 pub const FHN_EEG_GAIN_V1: f64 = 0.813_717_681_412_061_9;
+/// P-15 recalibration for CandidateV2 with `linear_phase_fir_v1` decimation.
+pub const FHN_EEG_GAIN_FIR_V1: f64 = 0.813_685_402_000_980_8;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]

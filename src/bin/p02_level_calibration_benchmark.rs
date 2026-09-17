@@ -1,3 +1,6 @@
+use neural_preset_optimizer::auditory::{
+    AuditoryDecimationRevision, CandidateAuditoryFeatureRevision,
+};
 use neural_preset_optimizer::brain_type::BrainType;
 use neural_preset_optimizer::level_calibration::LevelCalibrationProfile;
 use neural_preset_optimizer::model_signature::ModelVersion;
@@ -53,15 +56,16 @@ struct Summary {
     headroom_gain: f64,
     selected_fhn_eeg_gain_v1: f64,
     selection_rule: &'static str,
+    model_signature_schema_version: u32,
+    decimation_revision: String,
 }
 
 fn write_results(
-    root: &Path,
+    output: &Path,
     rows: &[RawRow],
     summary: &Summary,
 ) -> Result<(), Box<dyn std::error::Error>> {
-    let results = root.join("benchmarks/p02/results");
-    std::fs::create_dir_all(&results)?;
+    std::fs::create_dir_all(output)?;
     let mut csv = String::from("preset_id,brain_profile,replicate_index,p95_abs_eeg,max_abs_eeg\n");
     for row in rows {
         csv.push_str(&format!(
@@ -69,9 +73,9 @@ fn write_results(
             row.preset_id, row.brain_profile, row.replicate_index, row.p95_abs_eeg, row.max_abs_eeg
         ));
     }
-    std::fs::write(results.join("fhn_gain_raw.csv"), csv)?;
+    std::fs::write(output.join("fhn_gain_raw.csv"), csv)?;
     std::fs::write(
-        results.join("fhn_gain_summary.json"),
+        output.join("fhn_gain_summary.json"),
         serde_json::to_vec_pretty(summary)?,
     )?;
     Ok(())
@@ -79,6 +83,34 @@ fn write_results(
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     let root = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
+    let mut output = PathBuf::from("benchmarks/p02/results");
+    let mut decimation_revision = AuditoryDecimationRevision::BlockAverageV0;
+    let mut args = std::env::args().skip(1);
+    while let Some(arg) = args.next() {
+        match arg.as_str() {
+            "--output-dir" => output = PathBuf::from(args.next().ok_or("missing output path")?),
+            "--decimation-revision" => {
+                decimation_revision = match args.next().as_deref() {
+                    Some("block_average_v0") => AuditoryDecimationRevision::BlockAverageV0,
+                    Some("linear_phase_fir_v1") => AuditoryDecimationRevision::LinearPhaseFirV1,
+                    value => return Err(format!("unknown decimation revision {value:?}").into()),
+                }
+            }
+            "--help" | "-h" => {
+                println!("Usage: p02_level_calibration_benchmark [--decimation-revision REVISION] [--output-dir PATH]");
+                return Ok(());
+            }
+            _ => return Err(format!("unknown argument {arg}").into()),
+        }
+    }
+    let feature_revision = match decimation_revision {
+        AuditoryDecimationRevision::BlockAverageV0 => {
+            CandidateAuditoryFeatureRevision::StandardizedBandsV0
+        }
+        AuditoryDecimationRevision::LinearPhaseFirV1 => {
+            CandidateAuditoryFeatureRevision::CochlearModulationV1
+        }
+    };
     let mut rows = Vec::with_capacity(PRESETS.len() * BrainType::all().len() * 8);
     for (preset_id, relative_path) in PRESETS {
         let preset: Preset = serde_json::from_slice(&std::fs::read(root.join(relative_path))?)?;
@@ -94,6 +126,8 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                         replicate_index,
                     ),
                     level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
+                    candidate_auditory_feature_revision: feature_revision,
+                    candidate_decimation_revision: decimation_revision,
                     ..SimulationConfig::default()
                 };
                 let measurement = measure_candidate_eeg_scale(&preset, &config)?;
@@ -128,8 +162,13 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         headroom_gain,
         selected_fhn_eeg_gain_v1: selected,
         selection_rule: "min(1/median(p95_abs_eeg), 2.5/max_abs_eeg)",
+        model_signature_schema_version: match decimation_revision {
+            AuditoryDecimationRevision::BlockAverageV0 => 4,
+            AuditoryDecimationRevision::LinearPhaseFirV1 => 6,
+        },
+        decimation_revision: decimation_revision.as_str().to_string(),
     };
-    write_results(&root, &rows, &summary)?;
+    write_results(&root.join(output), &rows, &summary)?;
     println!("{}", serde_json::to_string_pretty(&summary)?);
     Ok(())
 }

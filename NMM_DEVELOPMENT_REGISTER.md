@@ -19,6 +19,7 @@ Ten rejestr łączy:
 - audyt, implementację, testy i benchmark odbiorczy P-02 wykonane 2026-09-17,
 - audyt, implementację, testy i benchmark odbiorczy P-03 wykonane 2026-09-17,
 - audyt kodu i research naukowo-techniczny P-15 wykonane 2026-09-17,
+- implementację, pełne testy i benchmarki odbiorcze P-15 wykonane 2026-09-17,
 - oraz review kolejności prac wykonane 2026-09-06.
 
 Stare dokumenty nadal wyjaśniają historię i szczegóły decyzji. Ten plik jest nadrzędnym źródłem **aktualnego statusu**.
@@ -91,7 +92,7 @@ Prosty słownik:
 | P-12 | `planned` | P0/P1 | Prawdziwe dane i promocja komponentów |
 | P-13 | `planned` | P1/P3 | Granice celu Sleep i przyszły closed-loop |
 | P-14 | `planned` | P2/P3 | Dynamiczne półkule i wiele kolumn |
-| P-15 | `planned` | P1 | Decymacja bez aliasingu |
+| P-15 | `implemented` | P1 | Decymacja bez aliasingu |
 | P-16 | `planned` | P0/P1 | Jeden status i poprawna dokumentacja |
 
 ## Powiązanie ze starszymi planami
@@ -157,7 +158,8 @@ Prosty słownik:
 
 **Znane ograniczenie:** CandidateV2 zachowuje bezwzględny poziom przez profil
 P-02, ale LegacyV1 celowo zachowuje dawną normalizację dla odtwarzalności.
-Prosta decymacja wymaga poprawy w P-15.
+CandidateV2 schema 6 używa filtra P-15; LegacyV1 i schema 2–5 celowo zachowują
+historyczne uśrednianie blokowe dla odtwarzalności.
 
 ## I-03. Dynamiczny rdzeń LegacyV1
 
@@ -678,10 +680,10 @@ wyboru czasu oceny i liczby realizacji.
 
 **Decyzja o zamrożeniu:** `mixed-v2` pozostaje eksperymentalny, a `legacy-v1`
 domyślny. Nie rozwijamy teraz adaptacyjnego budżetowania, nie uruchamiamy pełnej
-optymalizacji i nie promujemy nowej ścieżki. P-02 zmieni skalę wejścia, a P-03,
-P-04, P-08 i P-15 zmienią model lub jego wynik; obecny benchmark nie może więc
-być końcowym dowodem dla przyszłej wersji. Do P-10 wracamy po ustabilizowaniu
-tych elementów oraz kontraktu P-11. Wtedy najpierw projektujemy wykonalny,
+optymalizacji i nie promujemy nowej ścieżki. P-02, P-03 i P-15 już zmieniły
+model lub jego wynik, a P-04 i P-08 zmienią go ponownie; obecny benchmark nie
+może więc być końcowym dowodem dla przyszłej wersji. Do P-10 wracamy po
+ustabilizowaniu tych elementów oraz kontraktu P-11. Wtedy najpierw projektujemy wykonalny,
 adaptacyjny protokół, a dopiero potem wykonujemy development i niezależne
 confirmation. Artefakty z 2026-09-17 pozostają dowodem dla obecnej rewizji:
 potwierdzają wiarygodność 60 s/N=32 i pokazują, że stałego protokołu nie można
@@ -800,7 +802,7 @@ wykonalności nie gorszą o więcej niż 5 punktów procentowych.
 
 ## P-15. Poprawna decymacja bez aliasingu
 
-**Status:** `planned`
+**Status:** `implemented`
 **Priorytet:** P1
 **Dotyczy:** `update_model.md` Priority 3
 **Plan wykonawczy:** [`P15_ANTI_ALIAS_DECIMATION_PLAN.md`](P15_ANTI_ALIAS_DECIMATION_PLAN.md)
@@ -839,6 +841,15 @@ parametry oraz hash są w sygnaturze i replay; P-03 oraz NMM korzystają z tych
 samych próbek; LegacyV1 i schema 2–5 zachowują wynik; powtórzone benchmarki
 P-02, P-03 i P-06 oraz artefakt P-15 przechodzą zapisane progi.
 
+**Wynik wdrożenia (2026-09-17):** CandidateV2 schema 6 używa 577-próbkowego
+FIR `linear_phase_fir_v1`; schema 2–5 pozostają na `block_average_v0`.
+Zmierzono tętnienie 0,00149 dB, tłumienie pasma zaporowego 81,05 dB, błąd
+fazy poniżej `1e-12°` i najgorszy alias testowy −86,88 dB. Narzut pełnej
+ewaluacji po optymalizacji wyniósł 18,9%. P-03 przeszedł 8/8 kryteriów, P-02
+ponownie ustalił bezpieczny gain dla schema 6, a P-06 ponownie wybrał 16
+replik. Końcowo przeszły 1363 testy Rust i 64 testy Python. Manifesty, surowe
+wyniki i podsumowania są w [`benchmarks/p15`](benchmarks/p15).
+
 ## P-16. Jeden status, poprawne komentarze i polityka twierdzeń
 
 **Status:** `planned`
@@ -870,9 +881,9 @@ P-02, P-03 i P-06 oraz artefakt P-15 przechodzą zapisane progi.
 **Aktualny priorytet:** Faza 0 oraz zadania P-02 i P-03 są zamknięte. P-10 jest
 zamrożone bez promocji:
 kod eksperymentalny zostaje w repozytorium, ale pełny protokół wymaga ponad
-70 mln replik i dotyczyłby modelu, który nadal zmieniamy. Pierwszym aktywnym
-zadaniem jest P-15. Skala poziomu oraz rozdzielenie nośnej i modulacji są już
-naprawione; teraz poprawiamy decymację, potem model candidate i scoring. Do
+70 mln replik i dotyczyłby modelu, który nadal zmieniamy. P-15 jest zamknięte;
+kolejnym aktywnym zadaniem jest P-05, a po nim P-04. Skala poziomu,
+rozdzielenie nośnej i modulacji oraz decymacja są już naprawione. Do
 P-10 wracamy na ustabilizowanej wersji, razem z P-11, aby zbudować
 krótszy protokół bez płacenia za benchmark nieaktualnego celu.
 
@@ -947,8 +958,7 @@ wcześniej zapisanych tolerancji.
 ## Faza C — minimalny model i walidacja komponentów
 
 1. P-03 — rozdzielenie nośnej i modulacji (`completed`).
-2. P-15 — kontrolowana decymacja i zachowanie fazy przed odbiorem metryk
-   modulacji oraz PLV.
+2. P-15 — kontrolowana decymacja i zachowanie fazy (`completed`).
 3. P-05 — ASSR z wyrenderowanego audio, z kontrolą niemodulowaną.
 4. P-04 — mały dynamiczny CandidateV2 z własnym wynikiem, testami
    syntetycznymi i odzyskiwania parametrów.
