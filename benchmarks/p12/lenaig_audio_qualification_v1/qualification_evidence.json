@@ -1,0 +1,66 @@
+{
+  "gates": {
+    "EEG_paths_complete": true,
+    "exact_audio_available": true,
+    "stimulus_condition_mapping_verified": false,
+    "presentation_levels_reconstructable": false,
+    "measurement_protocol_defined": false
+  },
+  "reasons": {
+    "EEG_paths_complete": "96 GDF dla 48 identyfikatorów × 2 runy w nagłówkach; poprawny układ EXP1/EXP2 bez dodatkowego korzenia. Nie oznacza QC EEG ani 48 różnych ludzi.",
+    "exact_audio_available": "Cztery oryginalne WAV autorów, wskazane w przypisie pracy BIOSIGNALS, zweryfikowane względem przypiętego drzewa Git. Potwierdza dostępność plików, nie ich fizyczne odtworzenie.",
+    "stimulus_condition_mapping_verified": "Znamy nazwy nośnych i opis zdarzeń w adapterze. Brak potwierdzonego manifestu łączącego te wersje WAV, zyski odtwarzania i powtórzenia z EXP1/EXP2 w wydaniu Zenodo; publikacja opisuje też eksport EDF, a archiwum zawiera GDF.",
+    "presentation_levels_reconstructable": "Brak liczbowej kalibracji WAV → ciśnienie przy uchu oraz toru/wzmocnień dla poziomów. README wskazuje wyrównanie pod Shure SE215-K; 50/56 phon w pracy i 60/66 w rekordzie nie zastępują fizycznych dB SPL.",
+    "measurement_protocol_defined": "Własny wspólny pomiar i podział dla dokładnie czterech nośnych wymagają osobnego zamrożenia. SNR autorów używa ciszy jako odniesienia; nie jest to automatycznie nasza spójna moc 40 Hz ani SNR z sąsiednich pasm. To praca metodyczna po naszej stronie."
+  },
+  "reference_receipts": [
+    {
+      "cache_file": "/Users/lukasz/Library/Caches/nmm/p12_lenaig_source_research_v1/143375.pdf",
+      "url": "https://www.scitepress.org/Papers/2026/143375/143375.pdf",
+      "description": "Assessing Stimuli Detectability and Pleasantness for Auditory BCI; DOI 10.5220/0014337500004070",
+      "bytes": 2357159,
+      "sha256": "c5958d7d23cf97d9c9a5b11d80653a8335f4d50d88f58b4fc1690631a4d88f99"
+    },
+    {
+      "cache_file": "/Users/lukasz/Library/Caches/nmm/p12_lenaig_source_research_v1/143375.txt",
+      "url": "https://www.scitepress.org/Papers/2026/143375/143375.pdf",
+      "description": "Local pdftotext extraction of the paper",
+      "bytes": 41530,
+      "sha256": "f11120a471186d735d5754a6f99ce8266faa74419cf47b95ff9f8befc8ba4481"
+    },
+    {
+      "cache_file": "/Users/lukasz/Library/Caches/nmm/p12_lenaig_source_research_v1/hal_metadata.json",
+      "url": "https://api.archives-ouvertes.fr/search/?q=halId_s%3Ahal-05471975&fl=title_s%2CdoiId_s%2CfileMain_s%2Curi_s%2Cabstract_s&wt=json",
+      "description": "Primary HAL metadata and abstract for the linked paradigm paper",
+      "bytes": 1490,
+      "sha256": "e483ef3e8e38dac190084c702f10c6e812e336a32be1fac55f87cc7143c540f0"
+    },
+    {
+      "cache_file": "/Users/lukasz/Library/Caches/nmm/p12_lenaig_source_research_v1/moabb_lenaig2026.py",
+      "url": "https://raw.githubusercontent.com/NeuroTechX/moabb/develop/moabb/datasets/lenaig2026.py",
+      "description": "MOABB adapter snapshot, reference only; not executed",
+      "bytes": 11977,
+      "sha256": "bf1c3e485d03714d63ea631c6364a8021308d06a50f37f31eb4f46e1da043c4b"
+    },
+    {
+      "cache_file": "/Users/lukasz/Library/Caches/nmm/p12_lenaig_source_research_v1/author_git_commit.json",
+      "url": "https://api.github.com/repos/lenaiggueho/Supplementary-material-BIOSIGNALS/git/commits/017d44e63bab649d66768fdd145123328cb8b940",
+      "description": "Author supplementary commit resolves to pinned tree",
+      "bytes": 2466,
+      "sha256": "ac04cab5d16da6618ac7f7807b88fac9087732b34540c16ce452223f2ad646d0"
+    }
+  ],
+  "interpretation_markdown": "Wynik audytu WAV: cztery pliki PCM16, 48 kHz, stereo, po 10 s.\nW każdym kanały L/R różnią się; dla cykad różnica cyfrowego RMS wynosi\nokoło 4,15 dB. Może to odzwierciedlać osobną korekcję torów, a nie błąd\nnagrania — wymaga wyjaśnienia przed zamianą stereo na wspólne wejście modelu.\nMaksymalnie około 5,00% cyfrowej energii badanego okna leży powyżej 8 kHz\n(cykady, kanał lewy); to nie jest jeszcze udział energii przy uchu.\nTon zawiera jedną próbkę równą dolnej granicy PCM16. Sam ten fakt nie\npotwierdza przesterowania; nie poprawiano ani nie normalizowano plików.\nDiagnostyka obwiedni gotowych nagrań nie zastępuje deklarowanego indeksu\nmodulacji, szczególnie dla szerokopasmowych nośnych po korekcji.\n\n**Wniosek:** znaleźliśmy rzeczywiste EEG oraz oryginalne bodźce, w tym szum.\nBrakuje informacji pozwalających przejść od pliku cyfrowego do dźwięku,\nktóry docierał do ucha. Dostępny WAV zawiera korekcję pod konkretne słuchawki;\nnie jest sam w sobie skalibrowanym zapisem ciśnienia. Nie znaleziono potrzebnych\nliczb w sprawdzonym archiwum, repozytorium audio, publikacji BIOSIGNALS ani\nmetadanych HAL. Pełny tekst powiązanej pracy IEEE/HAL nie był dostępny przez\nsprawdzony endpoint (strona ochronna); braków nie przedstawiamy jako dowodu,\nże autorzy nigdy ich nie udostępnili.\n\nPlan źródłowy był zapisany przed pełną lekturą. Jego określenie „48 osób,\ndwie odrębne grupy” koryguje addendum: mamy 48 identyfikatorów, a publikacja\nopisuje pięć osób w obu poziomach. Przed podziałem obejmującym oba eksperymenty\ntrzeba znać powiązania identyfikatorów. Alternatywa to kwalifikacja jednej grupy,\nbez wniosków o zmianie poziomu u tej samej osoby.\n\nKolejność dalszej pracy:\n\n1. Potwierdzić u autorów zgodność opublikowanych WAV z wydaniem Zenodo oraz\n   uzyskać kalibrację odtwarzania. Preferowane są zmierzone przebiegi ciśnienia\n   HATS dla każdego bodźca i poziomu lub charakterystyka toru wraz ze skalą\n   amplitudy i rzeczywistymi ustawieniami. Projekt pytań jest gotowy.\n2. Zamrozić wspólną miarę odpowiedzi i dokładne wejścia dla czterech nośnych\n   AM40. Sprawdzić znaczenie energii poza 8 kHz po rekonstrukcji toru. Nie\n   zmieniać modelu na podstawie samego cyfrowego widma. Gdy nie znamy mapy\n   powtarzających się ludzi, ograniczyć projekt do jednej grupy. Dopasowywane\n   miary/przekształcenia i wybór filtra wolno wyznaczać wyłącznie na treningu.\n3. Przeprowadzić mały test rozróżnialności z replay, najwyżej 1500 symulacji,\n   przy niezmienionych neuronach i progach ≥80/100 odzyskań oraz ≤20/100\n   fałszywych wskazań NMM. Kryteria dotyczą sztucznego sprawdzianu, nie 80%\n   pewności, że model opisuje człowieka. Siatka jednej częstotliwości może nie\n   rozróżnić modeli; wynik wcześniejszych 36 warunków tego nie rozstrzyga.\n4. Dopiero po przejściu testu zaplanować QC i pilotaż trzech osób development\n   z tej kolekcji. Dla nieudanego testu zachować wynik i odrzucić ten projekt\n   porównania; nie stroić NMM ani wybierać ludzi tak, żeby test zaczął przechodzić.\n\nNie potrzebujemy teraz nowych milionów symulacji. Najbardziej użytecznym\nnastępnym działaniem jest uzupełnienie konkretnych metadanych dźwięku.\n\nŹródła: [rekord EEG](https://zenodo.org/records/21156618),\n[oryginalne audio i README](https://github.com/lenaiggueho/Supplementary-material-BIOSIGNALS/tree/017d44e63bab649d66768fdd145123328cb8b940),\n[praca BIOSIGNALS](https://www.scitepress.org/Papers/2026/143375/143375.pdf),\n[metadane pracy o kalibracji](https://hal.science/hal-05471975v1).\nInstrukcja: [odtworzenie kwalifikacji](../LENAIG_QUALIFICATION_REPRODUCTION.md).\n",
+  "author_request_markdown": "# Draft only — not sent\n\nSubject: Audio calibration and stimulus mapping for Zenodo 21156618\n\nDear Dr Guého and co-authors,\n\nWe are preparing a reproducible comparison of an auditory neural-mass model\nwith simpler linear models using your public EEG dataset (Zenodo 21156618).\nWe found the four WAVs linked from your BIOSIGNALS paper in\nlenaiggueho/Supplementary-material-BIOSIGNALS, commit\n017d44e63bab649d66768fdd145123328cb8b940.\n\nBefore modelling the acoustic input, could you clarify the following?\n\n1. Are these exact WAVs the stimuli used in both EXP1 and EXP2 of the Zenodo\n   release? Were the same waveforms replayed on every repetition, and were\n   any gains, normalization, filters or channel transformations applied by\n   OpenViBE/the audio output? A playback scenario or stimulus/gain manifest\n   would be very helpful. The released WAVs have different left/right\n   channels; please also confirm whether these reflect separate earphone\n   compensation for the diotic presentation.\n2. Can you share calibrated HATS pressure recordings for each stimulus and\n   level, or the measured playback transfer function and numerical scaling\n   needed to convert the released digital WAVs to acoustic pressure? We\n   understand that the files were equalized for Shure SE215-K. We also want\n   to confirm how the paper's 50/56-phon levels relate to the dataset's\n   60/66-phon description, and which level corresponds to each EXP folder.\n3. The BIOSIGNALS paper mentions five people participating at both levels.\n   Does that apply to this release? If so, could you provide only the\n   anonymous correspondence between the relevant EXP1 and EXP2 IDs, so\n   that the same person cannot enter both training and testing?\n\nWe have inspected the archive directory and audio only, not individual EEG\nsignals. This information would let us define the model inputs and splits\nbefore looking at EEG outcomes. Thank you for making these materials available.\n\n[Sender name and affiliation to be added before sending]\n",
+  "reviewed_at": "2026-09-22",
+  "author_contact_sent": false,
+  "known_published_aggregate_results": true,
+  "validation_run": {
+    "command": "/tmp/nmm-p12-venv/bin/python -m unittest discover -s tests",
+    "tests_passed": 247,
+    "new_source_tests": 16,
+    "new_audio_qualification_tests": 11,
+    "Rust_code_changed_by_this_step": false,
+    "log_sha256": "f1ca86b4b602398392d3e7a64acaf5f3574e8adbd232dc2e47952c966ad5775d"
+  }
+}

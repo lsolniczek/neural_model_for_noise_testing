@@ -1,7 +1,8 @@
 # NMM — kanoniczny rejestr rozwoju
 
-**Stan na:** 2026-09-17
+**Stan na:** 2026-09-22
 **Przejrzana rewizja bazowa NMM:** `afa171508ceda65b18ce70839af5689b83fa4707`
+**Rewizja audytu P-05:** `64ba207` — po wdrożeniu P-15
 **Rola dokumentu:** jedno miejsce, które mówi, co naprawdę jest w kodzie i co nadal trzeba zrobić.
 
 Ten rejestr łączy:
@@ -20,6 +21,8 @@ Ten rejestr łączy:
 - audyt, implementację, testy i benchmark odbiorczy P-03 wykonane 2026-09-17,
 - audyt kodu i research naukowo-techniczny P-15 wykonane 2026-09-17,
 - implementację, pełne testy i benchmarki odbiorcze P-15 wykonane 2026-09-17,
+- audyt kodu i research naukowy P-05 wykonane 2026-09-21,
+- implementację i benchmark odbiorczy analizatora P-05A wykonane 2026-09-21,
 - oraz review kolejności prac wykonane 2026-09-06.
 
 Stare dokumenty nadal wyjaśniają historię i szczegóły decyzji. Ten plik jest nadrzędnym źródłem **aktualnego statusu**.
@@ -55,10 +58,10 @@ Prosty słownik:
 
 | Obszar | Co już mamy | Najważniejszy brak |
 |---|---|---|
-| Pipeline | Zielone testy, schema 3/4/5, wersjonowane drzewo seedów, replikowana ocena i replay | Bitowa gwarancja jest ograniczona do kanonicznego macOS ARM64 |
+| Pipeline | Zielone testy, schema 3/4/5/6/7/8, wersjonowane drzewo seedów, replikowana ocena i replay | Bitowa gwarancja jest ograniczona do kanonicznego macOS ARM64 |
 | Dźwięk | Renderer binauralny, pomieszczenie, gammatone, modulatory i wersjonowana skala poziomu CandidateV2 | Profil prawdziwego urządzenia wymaga osobnego pomiaru |
 | Legacy NMM | JR, WC, FHN, półkule, habituacja, szum | Nośna dźwięku nadal wybiera rodzinę rytmu korowego |
-| Candidate V2 | Kanałowe cechy nośnej, modulacji i poziomu oraz routing diagnostyczny | To jeszcze algebraiczny szkic, nie pełny model dynamiczny |
+| Candidate V2 | Dynamiczne populacje E/I, własny przebieg i wynik, analiza ASSR z audio | Parametry i scoring wymagają walidacji na danych ludzi |
 | Cele | Dziewięć opisanych celów, jawne etykiety dowodów | Wagi i idealne pasma są głównie ręcznymi założeniami |
 | Optymalizacja | DE, etapy, ograniczenia, surrogate jako filtr i CRN finalistów | Kategorie są nadal traktowane jak liczby, a kontrakt surrogate wymaga naprawy |
 | Walidacja | Schemat danych, podział po uczestnikach, benchmarki i raporty | Brak pełnej walidacji na rzeczywistych danych uczestników |
@@ -81,15 +84,18 @@ Prosty słownik:
 | P-01 | `implemented` | P0 | Zielony baseline i CI |
 | P-02 | `implemented` | P0 | Kalibracja amplitudy i SPL |
 | P-03 | `implemented` | P0 | Rozdzielenie nośnej od modulacji |
-| P-04 | `planned` | P0 | Dynamiczny CandidateV2 |
-| P-05 | `planned` | P1 | ASSR z faktycznie wyrenderowanego audio |
+| P-04 | `implemented` | P0 | Dynamiczny CandidateV2, priors, własny wynik i replay schema 8/9 |
+| P-05 | `planned` | P1 | P-05A/B i audyt C dla ds005048 wdrożone; szersza walidacja C otwarta |
+| P-05A | `implemented` | P1 | Analizator odpowiedzi względem audio, kontrole i replay schema 7 |
+| P-05B | `implemented` | P1 | Własna dynamiczna odpowiedź Candidate w analizatorze ASSR |
+| P-05C / ds005048 | `implemented` | P1 | Audyt danych i porównanie modeli; brak dowodu przewagi, faza niedostępna |
 | P-06 | `implemented` | P0 | Seedy i odporność na losowość |
 | P-07 | `planned` | P1 | Pobudzenie z niepewnością |
 | P-08 | `planned` | P0 | Nowy, wielowymiarowy scoring |
 | P-09 | `planned` | P1 | Ciągłe profile osób |
 | P-10 | `planned` | P0 | Kod eksperymentalny gotowy; promocja zamrożona do ustabilizowania modelu i krótszego protokołu |
 | P-11 | `planned` | P1 | Kontrakt i walidacja surrogate |
-| P-12 | `planned` | P0/P1 | Prawdziwe dane i promocja komponentów |
+| P-12 | `planned` | P0/P1 | Pilotaże development wdrożone; KV2TM S1–S3 po kwalifikacji znaczników, opisowo bez przewagi NMM; końcowy holdout pozostaje |
 | P-13 | `planned` | P1/P3 | Granice celu Sleep i przyszły closed-loop |
 | P-14 | `planned` | P2/P3 | Dynamiczne półkule i wiele kolumn |
 | P-15 | `implemented` | P1 | Decymacja bez aliasingu |
@@ -193,7 +199,10 @@ historyczne uśrednianie blokowe dla odtwarzalności.
 
 **Prace naukowe:** [Yin et al. 2011 — kodowanie modulacji amplitudy w A1](https://pubmed.ncbi.nlm.nih.gov/21148093/), [Ross et al. 2003 — wpływ nośnej na odpowiedź 40 Hz](https://pubmed.ncbi.nlm.nih.gov/14644459/), [Johnson et al. 2024 — rezonans i czasowa stabilność ASSR](https://www.nature.com/articles/s41598-024-66697-4).
 
-**Znane ograniczenie:** Produkcyjny ASSR nadal korzysta głównie z metadanych modulatorów i jednego gainu. Dokończenie opisuje P-05.
+**Znane ograniczenie:** Produkcyjny ASSR nadal korzysta głównie z metadanych
+modulatorów i jednego gainu. Diagnostyczny jitter i wynikająca z niego
+zgodność fazy są założeniami, nie pomiarem odpowiedzi. Dokończenie opisuje
+P-05, z dynamiką w P-04 i walidacją w P-12.
 
 ## I-05. Jawny model pobudzenia i bramka wzgórzowa
 
@@ -247,8 +256,8 @@ historyczne uśrednianie blokowe dla odtwarzalności.
 **Stan po P-03:** Stary ekstraktor `standardized_bands_v0` pozostaje wyłącznie
 dla zgodności schema 4. Nowy `cochlear_modulation_v1` analizuje osobno kanały i
 uszy przed CET/ASSR, zachowuje moc względną i bezwzględną oraz eksportuje
-wiarygodność wielu pików. CandidateV2 nie jest jeszcze dynamicznym NMM;
-obsługuje to P-04.
+wiarygodność wielu pików. Po P-04 schema 8 ma własną dynamikę E/I.
+Stary szkic algebraiczny i stara kora pozostają dla replay schema 4–7.
 
 ## I-08. Cele, etykiety dowodów i metryki akustyczne
 
@@ -299,7 +308,7 @@ obsługuje to P-04.
 
 **Prace naukowe i metodyczne:** [Varoquaux 2018 — duża niepewność cross-validation przy małych próbach](https://pubmed.ncbi.nlm.nih.gov/28655633/), [Pernet et al. 2020 — zalecenia COBIDAS dla EEG/MEG](https://doi.org/10.1038/s41593-020-00709-0), [Gonçalves et al. 2020 — wnioskowanie dla modeli mechanistycznych](https://elifesciences.org/articles/56261).
 
-**Znane ograniczenie:** Obecne artefakty to głównie fixtures i most condition-level. Nie ma pełnej, end-to-end walidacji finalnych celów; opisuje ją P-12.
+**Znane ograniczenie:** Historyczne artefakty I-10 to głównie fixtures i most condition-level. P-12 dodaje audyt rzeczywistych danych ds005048, ale nadal nie ma pełnej walidacji finalnych celów ani dowodu przewagi Candidate.
 
 ## I-11. Praktyczny kontrakt interpretacji
 
@@ -491,11 +500,11 @@ diagnostyką i nie zmienia score przed P-04/P-08.
 
 ## P-04. CandidateV2 jako rzeczywisty model dynamiczny
 
-**Status:** `planned`
+**Status:** `implemented`
 **Priorytet:** P0
 **Dotyczy:** Refactor Stage 4, obecny `candidate_v2.rs`
 
-**Problem:** CandidateV2 oblicza odpowiedzi modułów prostymi mnożeniami i ręczną krzywą 40 Hz. Pobiera profil mózgu i arousal, ale nie używa ich do dynamiki. `model_version` nie przełącza głównego modelu korowego.
+**Problem przed wdrożeniem:** CandidateV2 oblicza odpowiedzi modułów prostymi mnożeniami i ręczną krzywą 40 Hz. Pobiera profil mózgu i arousal, ale nie używa ich do dynamiki. `model_version` nie przełącza głównego modelu korowego.
 
 **Pomysł na rozwiązanie:**
 
@@ -505,6 +514,9 @@ diagnostyką i nie zmienia score przed P-04/P-08.
 4. Podłączyć `ModelVersion::CandidateV2` do kanonicznej ścieżki bez zmiany domyślnego LegacyV1.
 5. Candidate score liczyć z odpowiedzi candidate, nie z wyjścia legacy.
 6. Przed promocją wykonać testy syntetyczne oraz odzyskiwania znanych parametrów.
+7. W ramach P-05B podłączyć własny przebieg odpowiedzi do analizatora P-05A.
+   Modelować rezonans korowy w jednym miejscu: nowej dynamiki nie wzmacniać
+   równocześnie starym gainem ASSR i ręcznym bonusem 40 Hz.
 
 **Dlaczego warto:** Dopiero wtedy „candidate model” będzie innym NMM, a nie dodatkową formułą scoringową.
 
@@ -512,34 +524,93 @@ diagnostyką i nie zmienia score przed P-04/P-08.
 
 **Kryteria odbioru:** Candidate ma własny stan w czasie, używa jawnie arousal i profilu parametrów, można go wybrać z CLI/API, eksportuje własny wynik i przechodzi testy syntetyczne bez naruszenia goldenów LegacyV1.
 
-## P-05. ASSR liczony z wyrenderowanej obwiedni
+**Wynik wdrożenia (2026-09-21):** Nowe uruchomienie CandidateV2 wybiera schema 8:
+po jednej dynamicznej parze E/I na ucho, wejście z czystych kanałów P-03/P-15,
+stałe wagi wejścia, jawne priors i stan, osobne strumienie szumu. Wynik pochodzi
+z tej odpowiedzi; istniejący FHN służy jako odczyt do dotychczasowej formuły celu.
+Stare ASSR/CET/gate i algebraiczny bonus 40 Hz są pominięte. P-05B analizuje
+właściwy przebieg każdego ucha. Eksport zapisuje parametry, stany i hashe;
+replay schema 2–7 zachowuje wcześniejszą ścieżkę.
+
+**Odbiór techniczny:** odzyskiwanie dwóch znanych parametrów (błąd < 3%),
+sprawdzenie na odłożonym bodźcu (RMS < 3.8%), zbieżność RK4, kontrole audio,
+niezależne realizacje modelu i regresja. Nie oznacza to walidacji ludzkiego EEG.
+
+**Plan i dowody:** [P04_DYNAMIC_CANDIDATE_PLAN.md](P04_DYNAMIC_CANDIDATE_PLAN.md),
+[benchmark P-04](benchmarks/p04/README.md).
+Dalsze ograniczenia: P-12/P-05C — dane ludzi i prostsze modele odniesienia;
+P-08 — formuła scoringu; P-07 — kalibracja stanu; P-14 — centralna binauralność.
+
+## P-05. ASSR z rzeczywistego audio i osobnego sygnału odpowiedzi
 
 **Status:** `planned`
 **Priorytet:** P1
 **Dotyczy:** Audit F6, Refactor Stage 2 i 4, `update_model.md` Priority 13
+**Szczegółowy audyt i zaktualizowany zakres:** [`P05_RENDERED_AUDIO_ASSR_PLAN.md`](P05_RENDERED_AUDIO_ASSR_PLAN.md)
 
 **Problem:** Główna ścieżka ASSR odczytuje kilka typów modulatora z
-konfiguracji presetu, wybiera jedną częstotliwość i skaluje wszystkie pasma
-jednym współczynnikiem. Po P-03 będzie dostępne widmo faktycznie wyrenderowanych
-obwiedni, ale nadal zabraknie biologicznego transferu, synchronizacji i
-porównania z kontrolą.
+konfiguracji presetu, raportuje jedną dominującą częstotliwość i skaluje AC
+wszystkich pasm średnim gainem. P-03 i P-15 już dostarczają czyste, skalibrowane
+obwiednie, ale obecna diagnostyka fazy wynika z założonej formuły. Widmo mocy
+bodźca nie jest pomiarem odpowiedzi mózgu i nie wystarcza do odzyskania fazy.
 
-**Pomysł na rozwiązanie:**
+**Zaktualizowany cel:** Osobno opisać rytmy dźwięku i odpowiedź na każdy z
+nich: jej siłę, zgodność czasową z bodźcem, niepewność oraz różnicę względem
+dopasowanej kontroli. Zachować uszy, nośne i poziom. Nie wymuszać przewagi
+40 Hz kolejną ręczną krzywą.
 
-1. Użyć widma, pików i cech per pasmo/ucho dostarczonych przez P-03.
-2. Zastosować transfer osobno dla tempa modulacji, grup nośnych i poziomu.
-3. Obsłużyć kilka jednoczesnych częstotliwości bez redukowania ich do jednego
-   dominującego LFO.
-4. Raportować osobno amplitudę odpowiedzi, vector strength/PLV oraz zmienność
-   opóźnienia między cyklami.
-5. Porównywać przewidzianą odpowiedź z dopasowanym, niemodulowanym bodźcem i
-   kalibrować ją na danych EEG/MEG.
+**Kolejność rozwiązania:**
 
-**Dlaczego warto:** Model będzie oceniał dźwięk, który naprawdę został wyrenderowany, a nie tylko intencję zapisaną w JSON presetu.
+1. **P-05A — `implemented`:** analizator czystych obwiedni P-03/P-15 oraz osobnego
+   sygnału odpowiedzi. Rzeczywista referencja fazowa, wiele rytmów, osobne
+   miary amplitudy i synchronizacji, kontrole, eksport/replay. Weryfikacja na
+   znanych sygnałach; integracja diagnostyczna bez wpływu na score.
+2. **P-05B — `implemented` z P-04:** własna dynamiczna odpowiedź Candidate
+   zasila analizator; stare gainy i dodatkowy bonus 40 Hz są pominięte.
+3. **P-05C — audyt ds005048 `implemented`, szersza walidacja otwarta:**
+   wykonano porównanie Candidate z akustyką, filtrem liniowym i stałą średnią
+   w CV po uczestnikach. Dwa warunki nie rozróżniają mechanizmów; wynik nie
+   uzasadnia promocji. 7 osób pozostaje na zamkniętym holdoucie fazy D.
+   [Raport i ograniczenia](benchmarks/p12/README.md).
+
+**Dlaczego warto:** Model oceni rytm rzeczywistego dźwięku, a pomiar oddzieli
+dużą odpowiedź od odpowiedzi regularnej w czasie. Nie pomyli założenia
+wpisanego w kod z dowodem, że mózg zareagował w taki sposób.
 
 **Prace naukowe:** [Yin et al. 2011](https://pubmed.ncbi.nlm.nih.gov/21148093/), [Ross et al. 2003](https://pubmed.ncbi.nlm.nih.gov/14644459/), [Johnson et al. 2024](https://www.nature.com/articles/s41598-024-66697-4).
+Uzupełnienie audytu: [Ross et al. 2000 — amplituda i faza ludzkiego ASSR](https://pubmed.ncbi.nlm.nih.gov/10955634/),
+[Vinck et al. 2010 — bias PLV i PPC](https://pubmed.ncbi.nlm.nih.gov/20114076/),
+[van Diepen i Mazaheri 2018 — wpływ SNR na ITPC](https://www.nature.com/articles/s41598-018-20423-z),
+[Mühler et al. 2018 — interakcje wielu rytmów](https://link.springer.com/article/10.1007/s00405-018-5097-y),
+[Schwarz i Taylor 2005 — dudnienia binauralne](https://pubmed.ncbi.nlm.nih.gov/15721080/).
+Johnson et al. badali szczury, a Yin et al. makaki; są to przesłanki dla
+architektury, nie gotowe parametry fizjologii człowieka.
 
-**Kryteria odbioru:** Każdy typ modulatora może być wykryty z audio; dwa rytmy są widoczne osobno; amplituda i stabilność fazy nie są jednym wynikiem; testy kontrolne bez modulacji nie tworzą sztucznego ASSR.
+**Kryteria odbioru:** Nowa analiza zależy od audio i niezależnego przebiegu
+odpowiedzi. Rozdzielalne rytmy mają osobne wyniki, amplituda i zgodność fazy
+przechodzą niezależne testy, a kontrola błędu uwzględnia SNR i liczbę prób.
+Brak danych jest jawnym statusem. Naturalny szum kontrolny nie musi mieć
+zerowej odpowiedzi. Centralne dudnienia binauralne pozostają poza analizą
+samych obwiedni — mechanizm należy do P-14. Replay schema 2–6 i wyniki Legacy
+zostają zachowane. Etap A nie zamyka całego P-05; odbiór B/C wymaga dynamiki
+oraz raportu empirycznego, a promocja dodatniego dowodu w zadanym zakresie.
+
+**Wynik audytu 2026-09-21:** 29 obecnych testów modułu ASSR przechodzi.
+Potwierdzają działanie heurystyki; nie potwierdzają biologicznej predykcji.
+Zaktualizowano zakres i kolejność.
+
+**Wdrożenie P-05A 2026-09-21:** opcjonalne `--assr-analysis`, osobne miary
+amplitudy i fazy, rzeczywiste referencje 32 kanałów na ucho, kontrola jakości
+i niezależności prób, jawne kontrole oraz wersjonowany eksport/replay schema 7.
+Score pozostaje identyczny. Obecny adapter opisuje wyjście `legacy_model`;
+pojedynczej symulacji nie przedstawia jako zestawu niezależnych prób EEG.
+Benchmark przeszedł: 24 pary audio–kontrola, 100 testów zerowych (6 detekcji
+przy limicie 8) oraz odzyskiwanie zadanej amplitudy, fazy i rozrzutu lagów.
+Dowody i zakres: [`benchmarks/p05`](benchmarks/p05/README.md).
+Pełna regresja: 1387 testów Rust i 64 testy Python zaliczone; historyczna
+schema 6 i nowa schema 7 przechodzą release replay.
+P-05 jako całość pozostaje `planned` do szerszej oceny empirycznej C.
+Audyt ds005048 opisano w P-12 i [planie P-12/P-05C](P12_P05C_EMPIRICAL_VALIDATION_PLAN.md).
 
 ## P-07. Pobudzenie jako zmienna z niepewnością
 
@@ -739,7 +810,7 @@ wykonalności nie gorszą o więcej niż 5 punktów procentowych.
 **Priorytet:** P0 dla twierdzeń o działaniu na ludzi, P1 dla narzędzia badawczego
 **Dotyczy:** Audit Stage 5–6, Refactor Stage 8–9, Stage 8c/8d
 
-**Problem:** Repozytorium ma dobry szkielet walidacji, ale obecne fixtures sprawdzają głównie przepływ danych. Most ds005048 przewiduje condition-level siłę gamma/ASSR, a nie pełny wynik presetu. `run_calibration.py` redukuje wiele różnych cech do jednej średniej i dopasowuje prostą regresję.
+**Problem wyjściowy:** Historyczne fixtures i most condition-level sprawdzały głównie przepływ danych, a kalibracja redukowała różne cechy do jednej średniej. Nowa ścieżka usuwa te ograniczenia techniczne, ale pojedynczy warunek 40 Hz nie pozwala zweryfikować mechanizmu ani skuteczności presetów.
 
 **Pomysł na rozwiązanie:**
 
@@ -756,6 +827,510 @@ wykonalności nie gorszą o więcej niż 5 punktów procentowych.
 **Prace naukowe i metodyczne:** [Pernet et al. 2020 — COBIDAS EEG/MEG](https://doi.org/10.1038/s41593-020-00709-0), [Varoquaux 2018](https://pubmed.ncbi.nlm.nih.gov/28655633/), [Yu et al. 2022 — mixed-effects w neuronauce](https://pmc.ncbi.nlm.nih.gov/articles/PMC8763600/), [Gonçalves et al. 2020](https://elifesciences.org/articles/56261).
 
 **Kryteria odbioru:** Co najmniej jeden benchmark korzysta z pełnych, zweryfikowanych danych źródłowych; model ma wynik na zamkniętym holdoucie z przedziałem ufności; raport wyraźnie oddziela walidację komponentu od walidacji celu.
+
+**Wdrożenie faz A/C — 2026-09-21:**
+
+- Wielowymiarowa ridge, skalowanie na treningu, nested CV po uczestnikach,
+  poprawiona agregacja predykcji i CI. Wspólny support dotyczy treningu i testu.
+- Pełna kontrola źródła 35 osób: annex SHA-256, Git, semantyka SET/FDT/JSON/TSV.
+- Zamrożony protokół: Fz jako primary, Cz jako analiza pomocnicza, okno 2–18 s,
+  26 osób development, 7 holdout, 2 wykluczenia na podstawie metadanych.
+- Rzeczywista rekonstrukcja audio → P-03/P-15 → P-04, filtr liniowy i model
+  akustyczny. P-05 opisuje odpowiedź Candidate; brak zmiany runtime/scoringu.
+- 446 odcinków Fz, 210 par bodziec–cisza. Różnica SNR 0,849 dB,
+  95% CI [0,374; 1,353]. Candidate i obie proste rodziny mają MAE 1,194 dB:
+  ich kalibrowane predykcje są równoważne przy tych dwóch warunkach.
+- Rozbieżność markerów do 4 ms blokuje pomiary fazy. Cisza nie zastępuje
+  dopasowanej niemodulowanej nośnej. Brak dowodu przewagi mechanizmu.
+- Narzędzia zamrożenia readoutu i jednokrotnej oceny holdoutu są wdrożone
+  i sprawdzone syntetycznie. Rzeczywisty holdout pozostaje zamknięty do fazy D.
+
+**Dowody:** [plan](P12_P05C_EMPIRICAL_VALIDATION_PLAN.md),
+[protokół, polecenia i ograniczenia](benchmarks/p12/README.md),
+[raport rzeczywistych danych](benchmarks/p12/results/development.md).
+Całe P-12 pozostaje `planned`: nie spełniono końcowego odbioru na holdoucie
+ani wymagań danych dla szerszych twierdzeń o modelu. Następny krok naukowy to
+właściwy zbiór rozróżniający modele, nie dodawanie parametrów dla tych samych danych.
+
+**Dalszy pilotaż ASSR2 (2026-09-21):** wykonano audyt i opisową analizę
+fp05–fp07, łącznie 54 bloków; te osoby są development i pozostają wyłączone
+z przyszłego holdoutu. Zgodność logów i zarejestrowanych zboczy audio potwierdzona,
+opóźnienie audio względem triggera programu 138,67–148,44 ms. Dalsza walidacja
+wymaga kontroli artefaktów, uzupełnienia poziomów i kwalifikacji synchronizacji;
+81,92 Hz zmierzono tylko w EEG, poza aktualnym zakresem modelu. Brak rankingu
+modeli i promocji. [Raport oraz odtwarzalne narzędzia](benchmarks/p12/assr2_pilot/README.md).
+
+**Kontrola jakości ASSR2 (2026-09-22), zakres `implemented`:** wykonano
+[plan QC](P12_ASSR2_QC_IMPLEMENTATION_PLAN.md) i osobną rewizję
+[`assr2_qc_v1`](benchmarks/p12/assr2_qc_v1/README.md). Detekcja nie otrzymuje
+etykiet bodźca ani wyników ASSR. Wspólna maska Fz/FCz obejmuje również
+referencję Nz i pomocnicze EOG; filtry służą detekcji, a pomiar wykorzystuje
+zachowane oryginalne próbki. Po przeglądzie 58 przykładów i 125 testach Python
+zamrożono konfigurację, kod, źródła i maski przed ponowną analizą.
+Wariant podstawowy zachował 774/972 okna czasu (79,6%) i 23/27 pełnych
+warunków osoba × tempo × zadanie. Warianty surowszy/łagodniejszy dały
+odpowiednio 690/857 okien i 18/25 warunków. Braki nie są uzupełniane,
+a zachowane fragmenty nie są gwarantowanie wolne od wszystkich zakłóceń.
+Pełne porównanie trzech temp w wariancie podstawowym obejmuje 6/9 par
+osoba × zadanie. [Interpretacja](benchmarks/p12/assr2_qc_v1/INTERPRETATION.md)
+wskazuje także odpowiedź 81,92 Hz wrażliwą na wybór progu u fp07/high.
+Oryginalne artefakty pilotażu zachowano. Szersza walidacja, brakujący SPL,
+faza akustyczna i protokół porównania modeli pozostają otwarte; P-12/P-05C
+nie uzyskują przez ten etap pełnego odbioru.
+
+**Audyt projektu walidacji ASSR2 (2026-09-22), zakres `implemented`:**
+[protokół i research](P12_ASSR2_VALIDATION_PROTOCOL.md) oraz
+[raport i paczka niezależnej oceny](benchmarks/p12/assr2_validation_design_v1/README.md).
+Sprawdzian przestrzeni predykcji i 300 prób odzyskiwania modeli potwierdzają,
+że przy 20,48/40,96 Hz i swobodnym przesunięciu oraz skali Candidate, model
+liniowy i obwiednia akustyczna są nierozróżnialne. Wszystkie próby dają remis.
+Dodanie osób lub powtarzanie obciążeń wzrokowych nie tworzy nowych wejść
+akustycznych. Przygotowano 72 losowe fragmenty do dwóch niezależnych ocen EEG,
+formularz bez decyzji QC oraz agregację z wagami doboru próby. Oceny ludzi
+pozostają oczekiwane; dotychczasowy przegląd asystenta ich nie zastępuje.
+Następny krok to bogatszy projekt bodźców w zwalidowanym zakresie, test
+odzyskiwania modeli i wspólny estymator widma. Próg praktycznej przewagi
+i liczebność pozostają nieustalone. Nie otwarto nowych osób ani holdoutu,
+nie wykonano empirycznego rankingu i nie zmieniono progów QC ani runtime.
+
+**Mały test komputerowy P-12 (2026-09-22), zakres `implemented`:**
+wykonano [plan](P12_EXPLORATORY_SCREEN_PLAN.md) oraz
+[117 symulacji dynamiki i porównanie modeli](benchmarks/p12/exploratory_screen_v1/README.md).
+Panel 12 dźwięków obejmuje sześć temp i dwie głębokości modulacji przy stałym
+RMS; osobny ton kontrolny jest niemodulowany. NMM, obwiednia i dziesięć
+wariantów filtra mają wspólny estymator i dopasowanie wyłącznie na treningu.
+Przy ustalonym sztucznym szumie NMM odzyskuje się w 97/100 prób bez szumu
+wewnętrznego i 85/100 z nowymi losowaniami. Najsłabszy prosty filtr uzyskał
+79/100 przy progu 80/100; formalnie żaden panel nie przeszedł całego kryterium.
+Sześć dźwięków ma znacznie słabszy najgorszy wynik 24/100.
+[Interpretacja](benchmarks/p12/exploratory_screen_v1/INTERPRETATION.md)
+kwalifikuje 12 warunków jako obiecujący kierunek, nie dowód wiarygodności NMM
+na ludziach. 80% opisuje odzyskiwanie danych sztucznych, nie pewność modelu.
+163 testy Python i trzy testy nowego mostu Rust przechodzą; osobne powtórzenie
+odtwarza 13 hashy audio, 130 przebiegów oraz pełne wyniki. Zachowano 132
+wcześniejsze artefakty. Nie otwarto nowych osób ani holdoutu.
+Ten etap skierował prace na [kwalifikację OSF KV2TM](benchmarks/p12/exploratory_screen_v1/DATASET_ACCESS.md)
+i osobną symulację dokładnych warunków źródła przed analizą EEG.
+
+**Pilotaż KV2TM (2026-09-22), zakres techniczny `implemented`:** wykonano
+[plan](P12_KV2TM_PILOT_IMPLEMENTATION_PLAN.md), pięć etapów runnera i
+[raport z interpretacją](benchmarks/p12/kv2tm_pilot_v1/INTERPRETATION.md).
+Pełne archiwa S1–S3 sprawdzono SHA-256; przewidywania zamrożono przed analizą
+odpowiedzi EEG. Odtworzono 35/40 Hz × pięć głębokości, niemodulowaną nośną
+w drugim uchu i trzy założone poziomy 77/80/83 dB. 1386 symulacji ucha trwało
+około 21 s. Bez strojenia parametrów neuronów i bez zmiany runtime/scoringu.
+
+Przy głównym poziomie 80 dB odzyskiwanie NMM wynosi 39/100 i 45/100 dla
+niezależnych losowań; najgorszy prosty model jest błędnie uznawany za NMM
+w 46/100 prób. Żaden poziom nie spełnia progów ≥80 i ≤20. To ograniczenie
+projektu na danych sztucznych, nie procent trafności na ludziach.
+
+S1 i S2 zachowują 266/300 i 280/300 prób po QC oraz komplet 10 głównych
+warunków każda. S3/block3 ma 61 znaczników wobec 63 zdarzeń w tabeli;
+zamrożona reguła zatrzymała tę osobę. Nie zgadywano brakujących zdarzeń,
+nie wybrano zastępstwa ani nie obniżono wymogu trzech osób. Wynik jest
+opisowy, bez empirycznego porównania modeli. Audyt źródła zachowuje
+hipotezę brakujących impulsów synchronizacji do osobnej kwalifikacji.
+
+190 testów Python (27 nowych), trzy testy Rust i odtworzenie wszystkich
+759 przebiegów przeszły. Zachowano 150 wcześniejszych artefaktów. Instrukcja
+odtworzenia: [KV2TM_REPRODUCTION](benchmarks/p12/KV2TM_REPRODUCTION.md).
+Kontynuacja wyjaśniająca znaczniki S3 jest opisana poniżej. P-12/P-05C
+nadal są otwarte naukowo.
+
+**Kwalifikacja znaczników S3 (2026-09-22), zakres `implemented`:**
+[plan](P12_KV2TM_MARKER_REPAIR_PLAN.md) oraz
+[wynik i interpretacja](benchmarks/p12/kv2tm_marker_repair_v1/INTERPRETATION.md).
+Audyt czterech poprawnych bloków jednoznacznie przypisał jedyny zachowany
+impuls synchronizacji S3/block3 do trzeciego w tabeli. Dwa pierwsze impulsy
+są nieobecne, wszystkie 60 znaczników bodźców zachowane. Różnica offsetu od
+odniesienia 0,052 ms, największa reszta czasowa 1,357 ms. Nie odtwarzano
+znaczników, próbek ani prób; przyczyna utraty w rejestracji/eksporcie nieznana.
+
+Przed ponowną analizą EEG sprawdzono 24 celowe usunięcia synchronizacji
+(granice pomiarów zachowane) i 480 braków obejmujących bodziec (wszystkie
+odrzucone), z pominięciem testowanego bloku przy ustalaniu odniesienia.
+203 testy Python, w tym 13 nowych, przeszły. To osobna rewizja, bez zmiany
+zamrożonego kodu i wyników v1, QC, miary, modeli ani zasad porównania.
+
+S3 zachowuje 271/300 prób po QC oraz komplet 10 warunków; razem S1–S3
+817/900 prób i 30/30 głównych warunków. S1–S2 i przewidywania modeli skopiowano
+bez zmiany. Opisowe MAE przy 80 dB: stała 5,7211, obwiednia 4,4043,
+filtr 4,3583, NMM 4,3674 dB cechy. Błędy NMM i filtra są bardzo podobne;
+brak dowodu przewagi NMM. Słaba rozróżnialność na danych sztucznych nadal
+blokuje wskazanie zwycięzcy i promocję. Następny krok naukowy: ograniczony
+test komputerowy lepiej rozróżniających bodźców powiązanych z danymi EEG.
+S4–S12 i końcowe holdouty pozostają zamknięte; brak strojenia neuronów.
+
+**Test tonów i szumów (2026-09-22), zakres `implemented`:**
+[plan](P12_RICH_STIMULUS_SCREEN_PLAN.md),
+[zamrożony wynik](benchmarks/p12/rich_stimulus_screen_v1/README.md) i
+[prosta interpretacja](benchmarks/p12/RICH_STIMULUS_SCREEN_INTERPRETATION.md).
+Panel 36 warunków (ton/biały/różowy, sześć temp, dwie głębokości) spełnił
+roboczy próg: odzyskanie NMM 92/100 development i 94/100 confirmation,
+najgorsze fałszywe NMM 19/100 i 20/100, przy wymaganiach ≥80 oraz ≤20.
+Panele samych tonów i samych szumów nie przeszły obu bramek. Porównano
+22 warianty filtrów, w tym rezonansowe, z doborem tylko na treningu;
+confirmation zmienia nośną i szum NMM, bez zmiany przewidywań development.
+
+Wynik jest graniczny: 95% przedział częstości dla 20/100 to około 13–29%,
+więc spełnienie progu nie jest jego statystycznym potwierdzeniem z pewnością
+95%. To nadal dane sztuczne, jeden poziom wirtualny i jedna miara odpowiedzi.
+650 symulacji plus 650 replay (1300, limit 1500), około 101 s całego runu,
+780 przebiegów identycznych, 209 starszych artefaktów bez zmiany.
+220 testów Python oraz dwa testy nowego mostu Rust przeszły.
+
+[Przegląd źródeł](benchmarks/p12/RICH_STIMULUS_DATASET_REVIEW_2026-09-22.md)
+nie kwalifikuje jeszcze otwartego EEG dla pełnej siatki. Następny krok:
+kwalifikacja konkretnego źródła i jego dokładnych bodźców; jeśli siatka
+będzie inna, powtórzyć test rozróżnialności dla niej przed nową kohortą.
+Bez zmiany parametrów NMM, promocji, strojenia presetów lub otwierania holdoutu.
+
+**Kwalifikacja Lenaig2026 (2026-09-22), zakres `implemented`:**
+[plan źródłowy](P12_LENAIG_SOURCE_QUALIFICATION_PLAN.md),
+[uzupełnienie po lekturze publikacji](P12_LENAIG_AUDIO_QUALIFICATION_ADDENDUM.md),
+[raport z dalszymi krokami](benchmarks/p12/lenaig_audio_qualification_v1/README.md).
+Potwierdzono 96 plików GDF (48 identyfikatorów × 2 runy) i pobrano cztery
+oryginalne WAV autorów: ton, szum brązowy, cykady i mruczenie kota, AM40.
+WAV są przypięte do commitu, sprawdzone przez Git blob SHA-1 i SHA-256;
+każdy ma 10 s, 48 kHz, PCM16 stereo. Kanały L/R nie są identyczne.
+
+**Wynik: źródło i audio dostępne, `not_qualified` do wiernego porównania modeli.**
+Brakuje powiązania wersji WAV i ustawień odtwarzania z EXP1/EXP2 oraz
+liczbowej kalibracji dźwięku przy uchu. Pliki skorygowano pod Shure SE215-K;
+nie można zastąpić kalibracji dowolnym SPL ani uznać phon za dB SPL.
+Wspólna miara dla tego eksperymentu wymaga osobnego zamrożenia: SNR autorów
+odnosi moc do ciszy, nie do naszej dotychczasowej miary.
+
+Publikacja wskazuje pięć osób w obu grupach, więc 48 identyfikatorów nie
+potwierdza 48 różnych ludzi. To koryguje wstępny opis zamrożonego planu.
+Początkowe niedopasowanie ścieżek dotyczyło dodatkowego katalogu oczekiwanego
+przez adapter; ścisła normalizacja potwierdza komplet danych. Stary katalog
+pozostaje zachowany. Maksymalnie około 5% cyfrowej energii WAV leży ponad
+8 kHz; skutki dla modelu oceniamy dopiero po rekonstrukcji toru akustycznego.
+
+Odczytano 397 621 B nagłówków archiwum i 7 680 785 B WAV z README.
+Bez dekodowania EEG, nowych symulacji lub strojenia. 247 testów Python
+(27 nowych) przeszło; katalog, audyt audio i decyzja odtworzone offline,
+244 wcześniejsze artefakty zachowane. Pełnego MD5 archiwum nie weryfikowano.
+[Instrukcja odtworzenia](benchmarks/p12/LENAIG_QUALIFICATION_REPRODUCTION.md).
+
+**Następny krok:** uzyskać konkretny manifest i kalibrację; przygotowano
+[projekt pytań do autorów](benchmarks/p12/lenaig_audio_qualification_v1/AUTHOR_REQUEST_DRAFT.md),
+bez wysyłania wiadomości. Następnie zamrozić mały test rzeczywistych czterech
+bodźców (limit 1500 symulacji z replay), przed QC nowych osób. Wynik 92–94/100
+z wcześniejszych 36 warunków nie przenosi się na ten zbiór z jedną częstotliwością.
+P-12/P-05C pozostają otwarte naukowo; holdout i parametry NMM bez zmiany.
+
+**Test założeń kalibracji Lenaig2026 (2026-09-22), zakres `implemented`:**
+Na polecenie użytkownika wykonano osobną rewizję wirtualną, bez zmiany
+statusu kwalifikacji fizycznej: [plan](P12_LENAIG_CALIBRATION_SENSITIVITY_PLAN.md),
+[wynik](benchmarks/p12/lenaig_calibration_sensitivity_v1/README.md) i
+[prosta interpretacja](benchmarks/p12/LENAIG_CALIBRATION_SENSITIVITY_INTERPRETATION.md).
+Cztery oryginalne WAV, oba uszy, 9 profili (3 wzmocnienia × 3 charakterystyki),
+bez normalizacji nagrań lub zmian neuronów. Profile są założeniami testowymi,
+nie pomiarem słuchawek, zakresem ufności lub zamianą phon na SPL.
+
+Przewidywania w trybie głównym zawsze zakładają 60/flat; drugi tryb zna
+profil generujący dane. Każdy porównuje stałą, obwiednię, 22 filtry i NMM,
+z wyborem filtra tylko na treningu, bez testowanej osoby i całej nośnej.
+Miara to moc 40 Hz w [1,9) s, spójnie uśredniona po replikach i potem
+mocach L/R. Dziewięciu profili nie łączono w 36 warunków jednego eksperymentu.
+
+**Wynik: 0/9 profili przeszło obie bramki w każdym z dwóch trybów.**
+W głównym trybie odzyskanie NMM 2–74/100, najgorsze fałszywe NMM 20–75/100.
+Przykład znanego profilu 60/treble: 89/100 i 96/100 poprawnych NMM, ale
+48/100 i 52/100 fałszywych, wobec wymogu ≥80 oraz ≤20. Brak wyboru
+korzystnego profilu, rozszerzenia siatki lub zmiany progów po wyniku.
+
+648 symulacji + 648 replay = 1296 / limit 1500, około 50 s obliczeń
+z powtórzeniem. 720 przebiegów identycznych; cechy i decyzje odtworzone.
+264 testy Python (17 nowych) i trzy Rust przeszły, 258 wcześniejszych
+artefaktów zachowano. Brak przekroczeń limitu napędu, nowych EEG i strojenia.
+[Odtworzenie](benchmarks/p12/LENAIG_CALIBRATION_SENSITIVITY_REPRODUCTION.md).
+
+**Następny krok:** audyt miary i rozróżnialności przy czterech nośnych
+AM40, przed kolejnymi symulacjami; nadal uzyskać pomiary toru autorów.
+W badanej siatce sama znajomość profilu nie wystarczyła do uczciwego
+rozpoznawania NMM. Ocena dotyczy tylko zadanych profili i modelowego proxy,
+nie wszystkich możliwych kalibracji ani skuteczności na ludziach.
+Fizyczne źródło nadal `not_qualified`, holdout i parametry NMM zachowane.
+
+**Audyt odczytu i lokalnej liniowości (2026-09-22), zakres `implemented`:**
+Na polecenie użytkownika wykonano następny ograniczony krok:
+[plan i źródła naukowe](P12_LENAIG_READOUT_AUDIT_PLAN.md),
+[raport](benchmarks/p12/lenaig_readout_audit_v1/README.md),
+[proste wyjaśnienie](benchmarks/p12/LENAIG_READOUT_AUDIT_INTERPRETATION.md).
+Wykorzystano istniejące 72 wejścia i 648 odpowiedzi, bez nowych symulacji
+NMM lub EEG. Wyprowadzono liniowe przybliżenie WC wokół spoczynku oraz
+osobne odniesienie z oryginalną statyczną kompresją; żadnego nie dopasowano
+do przebiegów ani ludzi. Porównano całe przebiegi i dwie zadane miary,
+40 Hz oraz 40+80 Hz, we wszystkich 9 znanych profilach.
+
+**Wynik: 0/9 przejść dla każdej miary.** Względny błąd pełnego czystego
+przebiegu liniowego względem NMM: 0,012–5,9% po usunięciu średnich,
+bez dopasowania skali/czasu. Przy SD 0,3 odzyskanie czystego NMM 26–47/100
+dla 40 Hz i 17–25/100 dla 40+80; najgorsze fałszywe NMM odpowiednio
+35–51/100 oraz 26–34/100. Źródła czyste i oba zapisane zaszumione NMM
+oceniono osobno. Dodanie mocniejszych odniesień i korelacji szumu oznacza,
+że nowe liczniki 40 Hz nie są replayem poprzednich liczników kalibracji.
+
+Diagnostyczna korekta mocy o szum czterech replik dała nie-dodatnie
+oszacowania w 25/72 przypadkach przy 40 Hz i 36/72 przy 80 Hz. Zachowano
+ujemne wartości; to ograniczenie pomiaru, nie test istotności lub dowód
+braku odpowiedzi. Dodanie 80 Hz samo nie zapewnia identyfikowalności.
+
+286 testów Python (22 nowe), identyczne odtworzenie cech i porównań,
+720 par wcześniejszych przebiegów sprawdzonych, 271 artefaktów bez zmian.
+Nowe obliczenia audytu około 8,4 s; brak zmian w Rust i zależnościach.
+[Odtworzenie](benchmarks/p12/LENAIG_READOUT_AUDIT_REPRODUCTION.md).
+
+**Następny krok:** audyt skali wejścia WAV → poziom wirtualny → frontend
+słuchowy → średni napęd neuronów, przed zmianą wzmocnień lub parametrów NMM.
+Ustalić, czy mały napęd jest zamierzony i naukowo uzasadniony, oraz oddzielić
+ewentualny błąd implementacji od założenia modelowego. Nie dobierać skali,
+cech lub bodźców wyłącznie w celu zwycięstwa NMM. Pomiary fizycznego toru
+pozostają potrzebne. Źródło nadal `not_qualified`; P-12/P-05C otwarte naukowo.
+
+**Audyt skali wejścia (2026-09-23), zakres `implemented`:**
+[Plan](P12_LENAIG_INPUT_SCALE_AUDIT_PLAN.md),
+[wynik](benchmarks/p12/lenaig_input_scale_audit_v1/README.md),
+[prosta interpretacja](benchmarks/p12/LENAIG_INPUT_SCALE_INTERPRETATION.md).
+Odtworzono niezależnie w SciPy PCM → 32 filtry zespolone → moduł i LP80
+→ kalibrację kanałów → FIR → dodatnie obwiednie → średnią kanałów.
+Wszystkie 72 wejścia zgadzają się z Rust: największy błąd próbki
+3,61e-16, względny RMS 7,63e-15. Poziomy Welcha zgodne do 1,37e-12 dB,
+48 kontroli +10 dB przeszło. Nie znaleziono niezgodności arytmetycznej
+w badanej ścieżce, brak dodatkowego dzielenia lub normalizacji bodźcem.
+
+Mały napęd wynika z cyfrowych amplitud, przyjętej skali względem szczytu
+tonu 85 dB i średniej wszystkich kanałów. Przy g60_flat wirtualne poziomy
+pasmowe: mruczenie ~28 dB, szum brązowy ~34,5 dB, cykady ~44–49 dB,
+ton ~69–71 dB. To nie są zmierzone poziomy badania ani dowód błędu autorów.
+Średnia kanałowa to ~7% największej średniej kanału dla tonu i ~53–54%
+dla szumu brązowego, nie udział fizycznej energii. Jednostka obwiedni jest
+stosunkiem amplitud, nie spikes/s; gain 4, odniesienie 85 dB, globalne
+uśrednianie i SD OU 0,015 nie mają kwalifikacji fizjologicznej.
+
+Wejścia w [1,9) s osiągają peak 0,000115–0,0489, kompresja redukuje szczyty
+najwyżej o 4,66%. FIR praktycznie zachowuje 40/80, osobny LP80 tłumi
+o 0,98/3,03 dB. Obcięcia FIR nie wyjaśniają małego napędu. Wyniki nie
+uzasadniają zamiany średniej na sumę lub podniesienia gain po fakcie.
+
+306 testów Python (20 nowych), pełne identyczne odtworzenie, 279 artefaktów
+zachowanych, 720 par starych przebiegów zweryfikowanych. Zero nowych
+symulacji NMM/EEG, brak zmian w Rust i zależnościach; audyt około 11,3 s.
+[Odtworzenie](benchmarks/p12/LENAIG_INPUT_SCALE_REPRODUCTION.md).
+
+**Następny krok:** wersjonowany kontrakt wejścia (jednostki, stałe odniesienie,
+pooling, kompresja, szum, eksport/replay), z pierwszą wersją zachowującą
+obecne wyniki, oraz mały test zakresu całej drogi audio → neurony. Przed
+strojeniem wybrać zewnętrzny cel fizjologiczny i odłożone bodźce sprawdzające;
+nie optymalizować gain wyłącznie pod odzyskiwanie NMM. Dla Lenaig2026
+nadal potrzebna fizyczna kalibracja odtwarzania. P-12/P-05C otwarte naukowo,
+źródło `not_qualified`, brak promocji i otwarcia holdoutu.
+
+
+**Kontrakt wejścia i kontrola całej ścieżki (2026-09-23), zakres `implemented`:**
+[Plan](P12_INPUT_DRIVE_CONTRACT_IMPLEMENTATION_PLAN.md),
+[wynik i prosta interpretacja](benchmarks/p12/input_drive_contract_v1/INTERPRETATION.md),
+[odtworzenie](benchmarks/p12/INPUT_DRIVE_CONTRACT_REPRODUCTION.md).
+Nowy `fixed_pressure_mean_v1` opisuje rzeczywistą skalę obwiedni, średnią
+32 kanałów i kompresję, bez nowego regulatora wzmocnienia. Gain i szum
+pozostają w istniejącym snapshot dynamiki. Nowe dynamiczne wyniki Candidate
+mają schema 9 i diagnostykę wejścia obu uszu; schema 8 oraz wcześniejsze
+formaty zachowują swoją ścieżkę odtwarzania. Legacy pozostaje domyślny.
+
+Przed zmianą zapisano trzy wzorce schema 8. Testy potwierdzają dokładnie te
+same odpowiedzi, hashe wejścia/wyjścia, seedy i score w schema 8/9 w tym
+samym trybie kompilacji. Oryginalne wzorce powstały w release i w tym trybie
+są sprawdzane w CI; DSP wykazuje drobne różnice renderowania między debug
+a release. Nie zmieniono progów zgodności ani historycznych wzorców.
+
+Kontrola audio → neurony objęła 46 warunków: ciszę, ton 1 kHz, szum biały
+oraz różowy, poziomy wirtualne 40/60/80 dB, brak AM i pulsowanie 40/80 Hz
+z głębokościami 0,25/1. Z czterema replikami szumu, przebiegiem czystym,
+oboma uszami i pełnym replay wykonano **920 symulacji** (limit 1000), około
+**47 s obliczeń** bez kompilacji. Wszystkie **1472 pary przebiegów** identyczne;
+460 diagnostyk niezależnie sprawdzonych; średnia kanałów zgodna dokładnie.
+Maksymalny błąd poziomu 0,011 dB (limit 0,1), szczyt wejścia do 0,142,
+redukcja przez kompresję do 12,43%. Wynik nie był kryterium doboru gain.
+
+1420 testów Rust przeszło (11 wcześniej ignorowanych), 315 testów Python.
+Nowe testy Rust obejmują formaty, niepoprawne dane,
+wszystkie profile mózgu, seedy parametrów i oba tryby szumu. Poprzedni audyt
+nadal weryfikuje 279 artefaktów i 720 par przebiegów. Szczegóły całego
+zestawu kontroli: [walidacja](benchmarks/p12/INPUT_DRIVE_CONTRACT_VALIDATION.md).
+Żadnych nowych danych EEG, strojenia, promocji modelu ani otwarcia holdoutu.
+
+**Wybór celu fizjologicznego i protokół (2026-09-23), dokumentacja gotowa:**
+[Protokół](P12_PHYSIOLOGICAL_CALIBRATION_PROTOCOL.md),
+[przegląd źródeł](benchmarks/p12/calibration_target_v1/SOURCE_REVIEW.md).
+Pierwszy cel to zależność odpowiedzi EEG od poziomu tonu 1 kHz AM około
+40 Hz. Preferowana kohorta Van Eeckhoutte et al. 2018 daje dziewięć
+poziomów i opis kalibracji w sprzęgaczu. **`target_selected_data_pending`:**
+nie znaleziono potwierdzonego publicznego depozytu danych indywidualnych;
+projekt prośby o dane gotowy, niewysłany. Nie zastępujemy danych wykresem.
+
+Plan: 12 osób development (w tym pilot 3), 7 test; pięć poziomów do
+dopasowania, cztery odłożone. Maksymalnie jeden parametr kształtu wejścia
+i skala wyjścia; obowiązkowy konkurent ze statycznym nasyceniem oprócz LTI.
+Jedna częstotliwość nie identyfikuje dynamiki E/I. Budżet przyszłej siatki
+**864 trajektorie jednego ucha z replay**, twardy limit 1000; najpierw
+test, czy gain zmienia kształt krzywej. Progi 10% poprawy i przedział 80%
+to reguła dalszych prac, nie prawdopodobieństwo prawdziwości NMM.
+
+**Aktualizacja kierunku (2026-09-23): praca bez kontaktu z autorami.**
+Użytkownik nie może wysłać prośby; kontakt nie blokuje projektu.
+[Dodatek do planu](P12_PUBLIC_DATA_ROUTE_ADDENDUM.md) odkłada empiryczny
+etap Leuven jako `deferred_source_unavailable`. Historyczny protokół
+pozostaje zachowany; jego podział 12/7 nie dotyczy innych zbiorów.
+
+**Plan wykonawczy z tej aktualizacji (wykonany poniżej):** osobny test syntetyczny krzywej poziomu
+i rozróżnialności gain. Zacząć od 162 czystych trajektorii z replay;
+przy braku rozróżnialności zakończyć bez dalszej siatki. Pełny dotychczasowy
+budżet nadal 864, cap 1000. Dostępne S1–S3 KV2TM mogą służyć dalszym analizom
+rozwojowym względnych zmian, ale nie zastępują kalibracji poziomu ani
+nowego niezależnego testu. Nowy plan EEG musi opierać się na danych
+możliwych do pozyskania samodzielnie i osobnym zamrożonym projekcie.
+Powyższa aktualizacja dotyczyła dokumentacji, bez nowych symulacji i EEG.
+
+**Test krzywej poziomu wykonany (2026-09-23), zakres `implemented`:**
+[Plan wykonania](P12_LEVEL_GROWTH_PREFLIGHT_IMPLEMENTATION.md),
+[wynik](benchmarks/p12/level_growth_preflight_v1/INTERPRETATION.md),
+[odtworzenie](benchmarks/p12/LEVEL_GROWTH_PREFLIGHT_REPRODUCTION.md).
+Osobny bridge korzysta z istniejącego kernela i jawnie zapisuje gain offline.
+Kod produkcyjny, gain domyślny i wcześniejsze wyniki nie zostały zmienione.
+
+Pierwsze 162 trajektorie przeszły próg 1%: największa różnica kształtu mocy
+po usunięciu skali to **8,782%**, między gain 1 i 16. Kontynuowano wcześniej
+zaplanowane kontrole: razem **866 trajektorii**, w tym 864 siatki z replay
+i 2 dodatkowe porównania z produkcją, ujęte w limicie 1000. Wszystkie
+**1374 pary przebiegów replay** identyczne; gain=4 zgodny z lewym przebiegiem
+produkcji w warunku kontrolnym 60 dB. Czas wywołań około **27,5 s** bez
+kompilacji; cache około 500 MiB. Zweryfikowano 378 wcześniejszych plików.
+
+Kontrola długości przeszła (maks. względna zmiana amplitudy 9,28e−12).
+Po przesunięciu wirtualnego poziomu −3/+3 dB największe różnice kształtu
+wynoszą 6,699%/11,081%. Blisko obecnego gain różnice są małe: 4 względem
+2,828 daje 0,791%, względem 5,657 daje 1,080%. Dwie repliki OU pokazują
+medianę zmiany amplitudy 5,27%, 95. percentyl 92,75%; nie są oszacowaniem
+szumu EEG. Nie wybrano najlepszego gain i nie wykazano identyfikowalności
+parametru u ludzi ani przewagi nad filtrem/statycznym kompresorem.
+
+13 nowych testów narzędzia i 9 testów kontraktu wejścia przeszło; nowy
+bridge przechodzi `cargo check` i build release. CI obejmuje matematykę
+i cztery odmowy niepoprawnego uruchomienia przed symulacją. Pełny wynik
+można ponownie sprawdzić z cache bez wykonywania nowych trajektorii.
+
+**Krok wybrany po teście krzywej poziomu (wykonany poniżej):** sprawdzić, czy faktyczne bodźce
+dostępnego KV2TM pozwalają odróżnić gain i prosty model nasycenia. Bieżący
+test zmieniał poziom, KV2TM zmienia głębokość modulacji; nie przenosimy
+wyniku automatycznie. Osobny mały projekt, bez otwierania S4–S12.
+Do tego czasu gain pozostaje 4. Leuven odłożone bez korespondencji;
+Lenaig2026 `not_qualified`, P-12/P-05C nadal otwarte naukowo. Żadnych nowych
+danych EEG, dopasowania do człowieka, promocji ani otwarcia holdoutów.
+
+**Test gain na bodźcach KV2TM wykonany (2026-09-23), zakres `implemented`:**
+[Plan](P12_KV2TM_GAIN_SCREEN_PLAN.md),
+[wynik](benchmarks/p12/kv2tm_gain_screen_v1/INTERPRETATION.md),
+[weryfikacja](benchmarks/p12/KV2TM_GAIN_SCREEN_VALIDATION.md).
+Wykorzystano dokładnie wcześniejsze wejścia 35/40 Hz × pięć głębokości,
+trzy wirtualne poziomy nośnej 77/80/83 dB, dziewięć gain 1–16. Nie czytano
+EEG. Proste rodziny przewidywały syntetyczny NMM, zawsze odkładając obie
+częstotliwości jednej głębokości; wariant i jedną skalę wybierano tylko
+na pozostałych ośmiu punktach.
+
+**Decyzja: `do_not_fit_gain_on_kv2tm`.** Przy głównym poziomie 80 dB
+największa różnica kształtu między gain wynosi **2,209%**, ale prosty
+filtr przewiduje pominięte głębokości NMM przy gain=4 z błędem **0,639%**.
+Przy 77/83 dB jego błąd to **0,513%/0,823%** — poniżej zamrożonego 1%
+przy wszystkich poziomach. Maksymalny błąd pojedynczego punktu przy 80 dB
+to **0,03145 dB**. Sąsiednie gain 2,828/5,657 różnią się od gain=4
+kształtem tylko o **0,152%/0,229%**. We wszystkich piętnastu foldach
+gain=4 wybierano ten sam filtr: jeden stopień, tau=40 ms.
+
+Kompresor i kompresor z filtrem również oceniono. Przy 80 dB ich błędy
+wynoszą 81,75% oraz 0,704%; sam kompresor nie wystarcza. Wynik ogranicza
+wnioski z badanej cechy i bodźców, nie dowodzi biologicznej równoważności
+filtra i NMM ani lepszego dopasowania filtra do człowieka. 1% jest progiem
+technicznym, nie procentem pewności lub trafności EEG.
+
+Wykonano **594 trajektorie z replay**, w około **5,55 s** bez kompilacji;
+cache 199 MiB, limit 1000 trajektorii/900 s/512 MiB. Wszystkie **891 par
+przebiegów** oraz **33 historyczne czyste odpowiedzi gain=4** identyczne.
+13 nowych i 13 istniejących testów przeszło; bridge przechodzi check/build
+release. Niezależnie sprawdzono 324 pomiary DFT, 243 porównania kształtów
+i 675 dopasowań walidacyjnych przez `lstsq`. Zachowano 414 wcześniejszych
+plików; pełna weryfikacja działa bez nowych symulacji. CI dodaje testy
+matematyki i pięć odmów uruchomienia przed symulacją, bez pełnego eksperymentu.
+
+**Bieżący kierunek:** zamrozić strojenie gain na tej cesze KV2TM, zachować
+gain=4 i S4–S12 zamknięte. Nie uruchamiać kolejnej siatki ani testu EEG
+w nadziei na rozdzielenie niemal identycznych przewidywań. Przed następnym
+etapem empirycznym potrzebny jest osobny wybór dostępnego pomiaru/bodźca,
+który pozwala sprawdzić różnicę między NMM a prostym filtrem. Ten wynik
+nie zamyka P-12/P-05C naukowo i nie uzasadnia promocji modelu.
+
+**Plan par krótkich szumów (2026-09-23), następnie wykonany poniżej:**
+[Pary krótkich szumów — implementacja i testy](P12_PAIRED_BURST_IMPLEMENTATION_PLAN.md).
+Sprawdzić wpływ pierwszego 50 ms szumu na odpowiedź na drugi po przerwach
+25/50/100/250/500 ms, przy wirtualnych poziomach 67/70/73 dB. Mierzyć pełny
+przebieg odpowiedzi warunkowej i różnicę względem bodźca izolowanego.
+Każda para oraz oba osobne bodźce przechodzą przez ten sam frontend;
+nieliniowości ucha i ogon filtra nie są dowodem działania NMM.
+
+Przeciwnicy obejmują filtry rezonansowe, liniowe przybliżenie obecnego NMM
+i statyczną kompresję z filtrem. Wariant i jedna skala wybierane tylko
+na uczących przerwach; druga realizacja szumu korzysta z zamrożonych
+dopasowań pierwszej. Gain=4, bez zmian kernela i strojenia ludzi.
+Development z replay/kontrolami: 80 trajektorii; tylko przy przejściu
+bramki dochodzą 72 confirmation, maksymalnie 152, cap 200 / 300 s / 512 MiB.
+Próg 1% dotyczy jawnie zdefiniowanych różnic przebiegów i nie jest
+procentem pewności. Wynik negatywny kończy projekt bez kolejnej siatki.
+
+[Przegląd źródeł](benchmarks/p12/PAIRED_BURST_DATASET_REVIEW_2026-09-23.md)
+nie kwalifikuje jeszcze publicznego surowego EEG dla tej siatki. Test
+syntetyczny nie wymaga kontaktu z autorami; pozytywny wynik uzasadnia
+dopiero osobny sprawdzian szumu i kwalifikację rzeczywistego badania.
+Plan zamrożono przed pierwszą symulacją. Wynik wdrożenia poniżej;
+holdouty pozostają zamknięte.
+
+**Pary krótkich szumów wykonane (2026-09-23), zakres techniczny `implemented`:**
+[Wynik](benchmarks/p12/paired_burst_v1/INTERPRETATION.md),
+[weryfikacja](benchmarks/p12/PAIRED_BURST_VALIDATION.md),
+[odtworzenie](benchmarks/p12/PAIRED_BURST_REPRODUCTION.md).
+Wpływ pierwszego szumu na odpowiedź na drugi, zebrany dla pięciu przerw,
+wynosi **0,141845% / 0,200186% / 0,286397%** przy 67/70/73 dB.
+Wszystkie trzy wartości są poniżej uprzedniego progu 1%. Zgodnie z planem
+wynik to **`not_informative_for_current_nmm`** i zakończenie po development;
+drugiej realizacji szumu nie symulowano, dopasowań nie rozszerzano.
+
+Nie oznacza to identyczności całych odpowiedzi filtra i NMM. Najlepsze
+liniowe przybliżenie przewiduje pominięte przerwy z błędem odpowiedzi
+**3,25% / 4,68% / 6,76%**; przy 70 dB błąd odtworzenia wpływu historii
+wynosi **0,192%** względem normy odpowiedzi izolowanej. Wszystkie foldy
+rodziny liniowej wybrały liniowe przybliżenie kernela (`wc_tangent`).
+Próg nie dotyczy procentu pewności ani trafności przewidywania EEG.
+
+Ukończono **80 trajektorii z replay**, około **11,05 s** obliczeń bez
+kompilacji, cache **149,3 MiB**. Wszystkie **201 par śladów** identyczne;
+**11 porównań z kontraktem produkcyjnym** dokładnych. Wydłużenie ciszy
+początkowej z 2 do 4 s nie zmieniło odpowiedzi. **67 testów Python**
+przeszło, w tym 19 nowych i 13 odmów niepoprawnych żądań bridge przed
+symulacją. Check/build release przeszły. Osobny proces odtworzył analizę,
+a niezależne obliczenia potwierdziły 15 warunków odczytu i 75 dopasowań.
+Zachowano 440 wcześniejszych plików; kod, protokół, bodźce i wynik mają
+pieczęcie integralności. CI obejmuje lekkie testy bez pełnego eksperymentu.
+
+**Bieżący kierunek po wyniku:** zamknąć ten projekt bodźców dla obecnej
+konfiguracji, pozostawić gain=4 i nie rozpoczynać na tej podstawie
+strojenia do EEG ani testu odzyskiwania modeli z szumem. Przed kolejnym
+eksperymentem potrzebny jest osobny audyt, jaki mechanizm model ma
+przewidywać i czy obecne równania go zawierają. Ewentualna zmiana modelu
+wymaga własnego uzasadnienia i planu. Ten wynik nie dowodzi, że prosty
+filtr lepiej opisuje człowieka; **P-12/P-05C pozostają otwarte naukowo**.
+
 
 ## P-13. Osobny zakres dla snu i ewentualnej pętli zamkniętej
 
@@ -793,6 +1368,11 @@ wykonalności nie gorszą o więcej niż 5 punktów procentowych.
 3. Modelować projekcję spoidłową jako pobudzającą, która może rekrutować lokalne interneurony hamujące.
 4. Porównać stałe sprzężenie, homeostatyczną kontrolę hamowania i model bez sprzężenia.
 5. Multi-column oraz gap junctions traktować jako eksperyment, nie automatyczne ulepszenie.
+6. Osobny podzakres wskazany przez audyt P-05: centralne dudnienia binauralne
+   wymagają informacji o różnicach czasu/fazy między uszami przed utratą
+   struktury nośnej. Samo sprzężenie korowych półkul nie zastępuje tego
+   mechanizmu. Do czasu jego walidacji analiza obwiedni nie ocenia pełnej
+   odpowiedzi na binaural beats.
 
 **Dlaczego warto:** Pozwoli badać opóźnienie, stabilność i synchronizację w sposób przyczynowy, ale dopiero gdy prostsze elementy będą skalibrowane.
 
@@ -882,13 +1462,26 @@ wyniki i podsumowania są w [`benchmarks/p15`](benchmarks/p15).
 zamrożone bez promocji:
 kod eksperymentalny zostaje w repozytorium, ale pełny protokół wymaga ponad
 70 mln replik i dotyczyłby modelu, który nadal zmieniamy. P-15 jest zamknięte;
-kolejnym aktywnym zadaniem jest P-05, a po nim P-04. Skala poziomu,
+P-05A, P-04 i P-05B są wdrożone technicznie. P-12/P-05C mają już infrastrukturę
+i raport development ds005048: bez przewagi Candidate i bez dostępnego pomiaru fazy.
+Mały test komputerowy wskazuje obiecujący panel 12 warunków, ale nie spełnia
+całego roboczego progu rozróżnialności (79/100 wobec 80/100 dla jednego filtra).
+Pilotaż KV2TM jest domknięty opisowo na S1–S3 po osobnej kwalifikacji
+brakujących impulsów synchronizacji. MAE NMM 4,3674 i filtra 4,3583 dB cechy
+przy 80 dB są bardzo podobne. Dokładne bodźce również słabo rozróżniają modele
+w sprawdzianie sztucznym (NMM 39–45/100). Osobny test 36 warunków tonów i
+szumów spełnił roboczy próg: NMM 92–94/100, fałszywe wskazania do 20/100
+(na granicy). Nie ma jeszcze zakwalifikowanego EEG dla tej siatki.
+Następny krok przed strojeniem: kwalifikacja konkretnego źródła EEG i
+odtworzenie jego bodźców; inna siatka wymaga własnego sprawdzianu recovery.
+Holdout pozostaje zamknięty do fazy D; nowe parametry modelu nie naprawią braku
+rozróżniających danych. Skala poziomu,
 rozdzielenie nośnej i modulacji oraz decymacja są już naprawione. Do
 P-10 wracamy na ustabilizowanej wersji, razem z P-11, aby zbudować
 krótszy protokół bez płacenia za benchmark nieaktualnego celu.
 
 Dalsza kolejność rozdziela pilne naprawy, przygotowanie walidacji i rozwój modelu.
-Zadania P-10, P-11, P-12 i P-13 obejmują kilka etapów, dlatego pojawiają się
+Zadania P-05, P-10, P-11, P-12 i P-13 obejmują kilka etapów, dlatego pojawiają się
 w więcej niż jednej fazie z jawnym zakresem. Wykonanie części zadania nie
 zmienia jego całego statusu na `implemented`.
 
@@ -927,9 +1520,9 @@ odpowiednich testów i benchmarku P-06.
    wyszukiwania i jawne użycie ścieżki obiektowej.
 2. P-11, zakres naprawczy — zgodne skalowanie trening/runtime i jawne
    odrzucanie niezgodnych artefaktów przed dalszym używaniem filtra surrogate.
-3. P-12, zakres infrastruktury — naprawa agregacji foldów i przypisywania CI
+3. P-12, zakres infrastruktury (`implemented`) — naprawa agregacji foldów i przypisywania CI
    w raportach kalibracji; sprawdzenie poprawności podziałów po uczestnikach.
-4. P-12, zakres protokołu — wybór danych, mierzonych wyników, prostych modeli
+4. P-12, zakres protokołu ds005048 (`implemented`) — wybór danych, mierzonych wyników, prostych modeli
    odniesienia i progów odbioru; wydzielenie danych rozwojowych i zamkniętego
    holdoutu przed strojeniem nowego modelu.
 5. P-16 oraz dokumentacyjna część P-13 — aktualny status, dowody odbioru
@@ -959,11 +1552,16 @@ wcześniej zapisanych tolerancji.
 
 1. P-03 — rozdzielenie nośnej i modulacji (`completed`).
 2. P-15 — kontrolowana decymacja i zachowanie fazy (`completed`).
-3. P-05 — ASSR z wyrenderowanego audio, z kontrolą niemodulowaną.
-4. P-04 — mały dynamiczny CandidateV2 z własnym wynikiem, testami
-   syntetycznymi i odzyskiwania parametrów.
-5. P-12, zakres komponentów — ocena na danych rozwojowych i porównanie
-   z prostymi modelami akustycznymi oraz modulacyjnymi według protokołu fazy A.
+3. P-05A (`completed`) — analizator rytmów audio i osobnej odpowiedzi, rzeczywista
+   referencja fazowa, kontrola niemodulowana i testy miar na znanych sygnałach.
+4. P-04 razem z P-05B (`completed` technicznie) — mały dynamiczny CandidateV2 z własnym wynikiem,
+   analizą odpowiedzi ASSR, testami syntetycznymi i odzyskiwaniem parametrów.
+5. P-12, zakres komponentów, w tym P-05C — audyt development ds005048
+   (`implemented`): porównanie z akustyką i filtrem liniowym bez przewagi
+   Candidate. QC ASSR2, audyt nierozróżnialności oraz mały test 12 bodźców
+   również wdrożone. Pilotaż KV2TM po kwalifikacji synchronizacji S3 daje
+   pełne krzywe trzech osób i opisowe porównanie bez dowodu przewagi NMM.
+   Bodźce słabo rozróżniają modele; szersza walidacja pozostaje otwarta.
 
 **Warunek przejścia:** minimalny candidate przechodzi testy techniczne,
 a wyniki walidacji komponentów określają, które mechanizmy warto rozwijać.

@@ -153,8 +153,13 @@ class Stage8CalibrationTests(unittest.TestCase):
             self.assertTrue((run_dir / "metrics_holdout.csv").exists())
             self.assertTrue((run_dir / "metrics_cv_common_support.csv").exists())
             self.assertTrue((run_dir / "metrics_holdout_common_support.csv").exists())
+            self.assertEqual((run_dir / "predictions_holdout.csv").read_text(), "")
+            manifest = json.loads((run_dir / "calibration_run_manifest.json").read_text())
+            self.assertFalse(manifest["holdout_evaluated"])
 
     def test_common_support_outputs_have_shared_trial_ids_across_families(self) -> None:
+        # Only two fixture participants have candidate scores. Keep both in
+        # development so common training as well as test support can exist.
         with tempfile.TemporaryDirectory() as td:
             td_path = Path(td)
             subprocess.run(
@@ -168,7 +173,7 @@ class Stage8CalibrationTests(unittest.TestCase):
                     "--k-folds",
                     "2",
                     "--holdout-frac",
-                    "0.2",
+                    "0.0",
                     "--seed",
                     "1234",
                 ],

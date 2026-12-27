@@ -1,0 +1,365 @@
+{
+  "arousal": 0.5,
+  "brain": "normal",
+  "carrier_band_hz": [
+    200,
+    6000
+  ],
+  "carrier_rng": "numpy_PCG64_root_seed_plus_carrier_index",
+  "conditions": [
+    {
+      "carrier": "silence",
+      "depth": 0.0,
+      "id": "c000",
+      "level_db": null,
+      "rate_hz": 0
+    },
+    {
+      "carrier": "tone",
+      "depth": 0.0,
+      "id": "c001",
+      "level_db": 40,
+      "rate_hz": 0
+    },
+    {
+      "carrier": "tone",
+      "depth": 0.25,
+      "id": "c002",
+      "level_db": 40,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "tone",
+      "depth": 1.0,
+      "id": "c003",
+      "level_db": 40,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "tone",
+      "depth": 0.25,
+      "id": "c004",
+      "level_db": 40,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "tone",
+      "depth": 1.0,
+      "id": "c005",
+      "level_db": 40,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "tone",
+      "depth": 0.0,
+      "id": "c006",
+      "level_db": 60,
+      "rate_hz": 0
+    },
+    {
+      "carrier": "tone",
+      "depth": 0.25,
+      "id": "c007",
+      "level_db": 60,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "tone",
+      "depth": 1.0,
+      "id": "c008",
+      "level_db": 60,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "tone",
+      "depth": 0.25,
+      "id": "c009",
+      "level_db": 60,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "tone",
+      "depth": 1.0,
+      "id": "c010",
+      "level_db": 60,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "tone",
+      "depth": 0.0,
+      "id": "c011",
+      "level_db": 80,
+      "rate_hz": 0
+    },
+    {
+      "carrier": "tone",
+      "depth": 0.25,
+      "id": "c012",
+      "level_db": 80,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "tone",
+      "depth": 1.0,
+      "id": "c013",
+      "level_db": 80,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "tone",
+      "depth": 0.25,
+      "id": "c014",
+      "level_db": 80,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "tone",
+      "depth": 1.0,
+      "id": "c015",
+      "level_db": 80,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "white",
+      "depth": 0.0,
+      "id": "c016",
+      "level_db": 40,
+      "rate_hz": 0
+    },
+    {
+      "carrier": "white",
+      "depth": 0.25,
+      "id": "c017",
+      "level_db": 40,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "white",
+      "depth": 1.0,
+      "id": "c018",
+      "level_db": 40,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "white",
+      "depth": 0.25,
+      "id": "c019",
+      "level_db": 40,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "white",
+      "depth": 1.0,
+      "id": "c020",
+      "level_db": 40,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "white",
+      "depth": 0.0,
+      "id": "c021",
+      "level_db": 60,
+      "rate_hz": 0
+    },
+    {
+      "carrier": "white",
+      "depth": 0.25,
+      "id": "c022",
+      "level_db": 60,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "white",
+      "depth": 1.0,
+      "id": "c023",
+      "level_db": 60,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "white",
+      "depth": 0.25,
+      "id": "c024",
+      "level_db": 60,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "white",
+      "depth": 1.0,
+      "id": "c025",
+      "level_db": 60,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "white",
+      "depth": 0.0,
+      "id": "c026",
+      "level_db": 80,
+      "rate_hz": 0
+    },
+    {
+      "carrier": "white",
+      "depth": 0.25,
+      "id": "c027",
+      "level_db": 80,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "white",
+      "depth": 1.0,
+      "id": "c028",
+      "level_db": 80,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "white",
+      "depth": 0.25,
+      "id": "c029",
+      "level_db": 80,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "white",
+      "depth": 1.0,
+      "id": "c030",
+      "level_db": 80,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "pink",
+      "depth": 0.0,
+      "id": "c031",
+      "level_db": 40,
+      "rate_hz": 0
+    },
+    {
+      "carrier": "pink",
+      "depth": 0.25,
+      "id": "c032",
+      "level_db": 40,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "pink",
+      "depth": 1.0,
+      "id": "c033",
+      "level_db": 40,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "pink",
+      "depth": 0.25,
+      "id": "c034",
+      "level_db": 40,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "pink",
+      "depth": 1.0,
+      "id": "c035",
+      "level_db": 40,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "pink",
+      "depth": 0.0,
+      "id": "c036",
+      "level_db": 60,
+      "rate_hz": 0
+    },
+    {
+      "carrier": "pink",
+      "depth": 0.25,
+      "id": "c037",
+      "level_db": 60,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "pink",
+      "depth": 1.0,
+      "id": "c038",
+      "level_db": 60,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "pink",
+      "depth": 0.25,
+      "id": "c039",
+      "level_db": 60,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "pink",
+      "depth": 1.0,
+      "id": "c040",
+      "level_db": 60,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "pink",
+      "depth": 0.0,
+      "id": "c041",
+      "level_db": 80,
+      "rate_hz": 0
+    },
+    {
+      "carrier": "pink",
+      "depth": 0.25,
+      "id": "c042",
+      "level_db": 80,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "pink",
+      "depth": 1.0,
+      "id": "c043",
+      "level_db": 80,
+      "rate_hz": 40
+    },
+    {
+      "carrier": "pink",
+      "depth": 0.25,
+      "id": "c044",
+      "level_db": 80,
+      "rate_hz": 80
+    },
+    {
+      "carrier": "pink",
+      "depth": 1.0,
+      "id": "c045",
+      "level_db": 80,
+      "rate_hz": 80
+    }
+  ],
+  "ear_simulations_with_replay": 920,
+  "evidence": "engineering_prior_unvalidated",
+  "hard_limit": 1000,
+  "input_normalization": false,
+  "level_tolerance_db": 0.1,
+  "model_sample_rate_hz": 1000,
+  "neural_parameter_fitting": false,
+  "new_human_EEG": false,
+  "noise_seeds": "domain_separated_v1/direct/replicate_0_to_4/ear; paired_across_conditions",
+  "noise_std": 0.015,
+  "parameter_seed": null,
+  "physical_SPL": null,
+  "promotion_allowed": false,
+  "ramp_seconds": 0.01,
+  "reference_level_db": 80,
+  "reference_rms_dbfs": -20,
+  "replicas": [
+    "clean",
+    "r0",
+    "r1",
+    "r2",
+    "r3"
+  ],
+  "revision": "p12_input_drive_contract_v1",
+  "rms_policy": "whole_waveform_after_AM_and_ramp_before_f32",
+  "run_seed": 2026092301,
+  "sample_rate_hz": 48000,
+  "seconds": 10,
+  "window_seconds": [
+    1,
+    9
+  ]
+}

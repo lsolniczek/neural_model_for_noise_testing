@@ -1,0 +1,649 @@
+{
+  "audio": [
+    {
+      "condition": {
+        "carrier": "silence",
+        "depth": 0.0,
+        "id": "c000",
+        "level_db": null,
+        "rate_hz": 0
+      },
+      "file": "c000.f32",
+      "peak": 0.0,
+      "rms": 0.0,
+      "sha256": "124617c1f65e92d3bc895fbd869e4bb16a30754b198f59e6e973949b9aaa1b01",
+      "virtual_level_db": null
+    },
+    {
+      "condition": {
+        "carrier": "tone",
+        "depth": 0.0,
+        "id": "c001",
+        "level_db": 40,
+        "rate_hz": 0
+      },
+      "file": "c001.f32",
+      "peak": 0.0014150978531688452,
+      "rms": 0.0010000000014723002,
+      "sha256": "bc386c8d40f41da7a01db323d62c43c141f25736c02dce6b050cc15907c77500",
+      "virtual_level_db": 40.005429590040286
+    },
+    {
+      "condition": {
+        "carrier": "tone",
+        "depth": 0.25,
+        "id": "c002",
+        "level_db": 40,
+        "rate_hz": 40
+      },
+      "file": "c002.f32",
+      "peak": 0.001741481595672667,
+      "rms": 0.001000000000887409,
+      "sha256": "8037b04a4d524cc8295aae060be187504b378e9437ee5fd95cbd7ad3445b486c",
+      "virtual_level_db": 40.00694555846433
+    },
+    {
+      "condition": {
+        "carrier": "tone",
+        "depth": 1.0,
+        "id": "c003",
+        "level_db": 40,
+        "rate_hz": 40
+      },
+      "file": "c003.f32",
+      "peak": 0.002309671137481928,
+      "rms": 0.0010000000000420838,
+      "sha256": "7271685979ee6a6418b59485a6e305b6bece113ff576d2b698ec9d10a059da4a",
+      "virtual_level_db": 40.00958924434103
+    },
+    {
+      "condition": {
+        "carrier": "tone",
+        "depth": 0.25,
+        "id": "c004",
+        "level_db": 40,
+        "rate_hz": 80
+      },
+      "file": "c004.f32",
+      "peak": 0.0017391144065186381,
+      "rms": 0.0010000000012675837,
+      "sha256": "50eab5319ad77e09d892b84a119801736877c649f40d8069e7c02e9b3cec7547",
+      "virtual_level_db": 40.00541123383439
+    },
+    {
+      "condition": {
+        "carrier": "tone",
+        "depth": 1.0,
+        "id": "c005",
+        "level_db": 40,
+        "rate_hz": 80
+      },
+      "file": "c005.f32",
+      "peak": 0.0023017253261059523,
+      "rms": 0.0009999999970330745,
+      "sha256": "6c3fec9f5857c4246fc8067db258a99d74f8379f83ed7e904f4d7cdfa5cda27d",
+      "virtual_level_db": 40.00539604244091
+    },
+    {
+      "condition": {
+        "carrier": "tone",
+        "depth": 0.0,
+        "id": "c006",
+        "level_db": 60,
+        "rate_hz": 0
+      },
+      "file": "c006.f32",
+      "peak": 0.014150978997349739,
+      "rms": 0.00999999999383976,
+      "sha256": "ffba2a14e48824dd6b5b412ee707a5a51d5256ff304dac5fb538117053547676",
+      "virtual_level_db": 60.00542957187539
+    },
+    {
+      "condition": {
+        "carrier": "tone",
+        "depth": 0.25,
+        "id": "c007",
+        "level_db": 60,
+        "rate_hz": 40
+      },
+      "file": "c007.f32",
+      "peak": 0.017414815723896027,
+      "rms": 0.010000000006526542,
+      "sha256": "72e1e36d1835d985ba4b84da54c4053161db8a9fe16046f0b2e3e918031ac63f",
+      "virtual_level_db": 60.00694555640731
+    },
+    {
+      "condition": {
+        "carrier": "tone",
+        "depth": 1.0,
+        "id": "c008",
+        "level_db": 60,
+        "rate_hz": 40
+      },
+      "file": "c008.f32",
+      "peak": 0.023096710443496704,
+      "rms": 0.01000000000354738,
+      "sha256": "81cc92a9d8360cfc59a7e6f6f29eb6dc9bc3b369a5d92625fe66a24fd216affb",
+      "virtual_level_db": 60.00958924705693
+    },
+    {
+      "condition": {
+        "carrier": "tone",
+        "depth": 0.25,
+        "id": "c009",
+        "level_db": 60,
+        "rate_hz": 80
+      },
+      "file": "c009.f32",
+      "peak": 0.01739114336669445,
+      "rms": 0.010000000030209604,
+      "sha256": "b4d551bf3a539fcc9ee472327e76aa4c5cb745be9584c013c07da95818fbf4e1",
+      "virtual_level_db": 60.00541124908302
+    },
+    {
+      "condition": {
+        "carrier": "tone",
+        "depth": 1.0,
+        "id": "c010",
+        "level_db": 60,
+        "rate_hz": 80
+      },
+      "file": "c010.f32",
+      "peak": 0.02301725372672081,
+      "rms": 0.009999999939295158,
+      "sha256": "640239fce3987c96c1127db73509185d7f869a24ed0ffcc1b11b6ea485e94120",
+      "virtual_level_db": 60.005396015468236
+    },
+    {
+      "condition": {
+        "carrier": "tone",
+        "depth": 0.0,
+        "id": "c011",
+        "level_db": 80,
+        "rate_hz": 0
+      },
+      "file": "c011.f32",
+      "peak": 0.1415097862482071,
+      "rms": 0.10000000087638974,
+      "sha256": "f0137d8675dcc267401a928467e557f011235f1d928e7a10f056318472506d9f",
+      "virtual_level_db": 80.00542965340658
+    },
+    {
+      "condition": {
+        "carrier": "tone",
+        "depth": 0.25,
+        "id": "c012",
+        "level_db": 80,
+        "rate_hz": 40
+      },
+      "file": "c012.f32",
+      "peak": 0.17414815723896027,
+      "rms": 0.09999999989052509,
+      "sha256": "7649d75a393d322a73e9c544c361f96b6e2296eb4076d3b126a930a43e43a7b1",
+      "virtual_level_db": 80.00694554122238
+    },
+    {
+      "condition": {
+        "carrier": "tone",
+        "depth": 1.0,
+        "id": "c013",
+        "level_db": 80,
+        "rate_hz": 40
+      },
+      "file": "c013.f32",
+      "peak": 0.23096710443496704,
+      "rms": 0.09999999994048663,
+      "sha256": "9b4a04de02b688cdf718694a1803452884acc7c9b83b6da38ed45d970241c85b",
+      "virtual_level_db": 80.00958923880762
+    },
+    {
+      "condition": {
+        "carrier": "tone",
+        "depth": 0.25,
+        "id": "c014",
+        "level_db": 80,
+        "rate_hz": 80
+      },
+      "file": "c014.f32",
+      "peak": 0.1739114373922348,
+      "rms": 0.10000000002050159,
+      "sha256": "6013eebac893b1882e279fda16509ad98013b7086ecfa00fb4a69d6e44451a1d",
+      "virtual_level_db": 80.00541122462869
+    },
+    {
+      "condition": {
+        "carrier": "tone",
+        "depth": 1.0,
+        "id": "c015",
+        "level_db": 80,
+        "rate_hz": 80
+      },
+      "file": "c015.f32",
+      "peak": 0.2301725447177887,
+      "rms": 0.09999999983728387,
+      "sha256": "2b906b6180bfe60757bfbb51def70924ae4ff5f59ba2def1dff6e219af0a161b",
+      "virtual_level_db": 80.00539605407248
+    },
+    {
+      "condition": {
+        "carrier": "white",
+        "depth": 0.0,
+        "id": "c016",
+        "level_db": 40,
+        "rate_hz": 0
+      },
+      "file": "c016.f32",
+      "peak": 0.00529039092361927,
+      "rms": 0.0010000000000276233,
+      "sha256": "544fe19588f7dbc04e3249a06d16bde48d8ce4cc3bb5bce39d16e7b9f6723e37",
+      "virtual_level_db": 40.00229915120929
+    },
+    {
+      "condition": {
+        "carrier": "white",
+        "depth": 0.25,
+        "id": "c017",
+        "level_db": 40,
+        "rate_hz": 40
+      },
+      "file": "c017.f32",
+      "peak": 0.005559844430536032,
+      "rms": 0.0009999999999290602,
+      "sha256": "976ed0285261f143d0e899d85cee3d277beb667172a37da2bb21252aca4b07a1",
+      "virtual_level_db": 40.002424283155065
+    },
+    {
+      "condition": {
+        "carrier": "white",
+        "depth": 1.0,
+        "id": "c018",
+        "level_db": 40,
+        "rate_hz": 40
+      },
+      "file": "c018.f32",
+      "peak": 0.007258221041411161,
+      "rms": 0.0010000000001466707,
+      "sha256": "864587725fe83216e6c655b427e8d6459bd26c5274eebbd338d9070466fdbaea",
+      "virtual_level_db": 40.00320111705149
+    },
+    {
+      "condition": {
+        "carrier": "white",
+        "depth": 0.25,
+        "id": "c019",
+        "level_db": 40,
+        "rate_hz": 80
+      },
+      "file": "c019.f32",
+      "peak": 0.0063528986647725105,
+      "rms": 0.0009999999998739567,
+      "sha256": "1bf15ea3efeba9f453192a67e30ff7fa21165b3730916605e021c19f3d1c26be",
+      "virtual_level_db": 40.00326826054347
+    },
+    {
+      "condition": {
+        "carrier": "white",
+        "depth": 1.0,
+        "id": "c020",
+        "level_db": 40,
+        "rate_hz": 80
+      },
+      "file": "c020.f32",
+      "peak": 0.008114003576338291,
+      "rms": 0.000999999999869696,
+      "sha256": "2fc5f0f6a55d565c791fa8357bd75c253d50da2a2acdf5ad9f7628fc31ef41e3",
+      "virtual_level_db": 40.00415134251285
+    },
+    {
+      "condition": {
+        "carrier": "white",
+        "depth": 0.0,
+        "id": "c021",
+        "level_db": 60,
+        "rate_hz": 0
+      },
+      "file": "c021.f32",
+      "peak": 0.0529039092361927,
+      "rms": 0.010000000000423642,
+      "sha256": "5a0758193783da7c83db06eeaf4891e5945dbd50198d8576ae7f24918d3c76f3",
+      "virtual_level_db": 60.00229915124701
+    },
+    {
+      "condition": {
+        "carrier": "white",
+        "depth": 0.25,
+        "id": "c022",
+        "level_db": 60,
+        "rate_hz": 40
+      },
+      "file": "c022.f32",
+      "peak": 0.05559844523668289,
+      "rms": 0.009999999997817364,
+      "sha256": "a3f665a646b0f01c11431e98cab4fe40ca631c163cdc9bf6ee961b9a047310c4",
+      "virtual_level_db": 60.00242428223494
+    },
+    {
+      "condition": {
+        "carrier": "white",
+        "depth": 1.0,
+        "id": "c023",
+        "level_db": 60,
+        "rate_hz": 40
+      },
+      "file": "c023.f32",
+      "peak": 0.07258220762014389,
+      "rms": 0.010000000001152634,
+      "sha256": "15b136b5d7a81ac57e35beddaf01a6463fd9f6fd3dc90e949f0f52685fb9e184",
+      "virtual_level_db": 60.003201116994404
+    },
+    {
+      "condition": {
+        "carrier": "white",
+        "depth": 0.25,
+        "id": "c024",
+        "level_db": 60,
+        "rate_hz": 80
+      },
+      "file": "c024.f32",
+      "peak": 0.06352898478507996,
+      "rms": 0.009999999999091347,
+      "sha256": "515719cbb8e972eda9b3ef404dfa308364df7d9093ed55061527a57d324ede1b",
+      "virtual_level_db": 60.0032682608439
+    },
+    {
+      "condition": {
+        "carrier": "white",
+        "depth": 1.0,
+        "id": "c025",
+        "level_db": 60,
+        "rate_hz": 80
+      },
+      "file": "c025.f32",
+      "peak": 0.08114003390073776,
+      "rms": 0.009999999998979698,
+      "sha256": "9366a0ec58f24ab6061a669b59e61d007b4099c03ddda12c540c8904575b5116",
+      "virtual_level_db": 60.0041513425925
+    },
+    {
+      "condition": {
+        "carrier": "white",
+        "depth": 0.0,
+        "id": "c026",
+        "level_db": 80,
+        "rate_hz": 0
+      },
+      "file": "c026.f32",
+      "peak": 0.5290390849113464,
+      "rms": 0.09999999999663757,
+      "sha256": "894ecc6cf108d36dc340aa2f9cbc9486788d631d471d83e176571ef7045c2e4f",
+      "virtual_level_db": 80.00229915063753
+    },
+    {
+      "condition": {
+        "carrier": "white",
+        "depth": 0.25,
+        "id": "c027",
+        "level_db": 80,
+        "rate_hz": 40
+      },
+      "file": "c027.f32",
+      "peak": 0.5559844374656677,
+      "rms": 0.10000000000823575,
+      "sha256": "dde6f40901d1716e7e9454bc7c118089b8432218da8da35cebe6b5e967d3c012",
+      "virtual_level_db": 80.00242428478624
+    },
+    {
+      "condition": {
+        "carrier": "white",
+        "depth": 1.0,
+        "id": "c028",
+        "level_db": 80,
+        "rate_hz": 40
+      },
+      "file": "c028.f32",
+      "peak": 0.7258220911026001,
+      "rms": 0.1000000000194705,
+      "sha256": "8e8456db202506aa5cf52852aa8cd395348930284fd450c8db5b0488b3f6649a",
+      "virtual_level_db": 80.0032011176223
+    },
+    {
+      "condition": {
+        "carrier": "white",
+        "depth": 0.25,
+        "id": "c029",
+        "level_db": 80,
+        "rate_hz": 80
+      },
+      "file": "c029.f32",
+      "peak": 0.6352898478507996,
+      "rms": 0.1000000000105279,
+      "sha256": "696d69adfa220e94c5b45057b05f7e940eeb60f02cdd0b793194281def8860c0",
+      "virtual_level_db": 80.00326826267823
+    },
+    {
+      "condition": {
+        "carrier": "white",
+        "depth": 1.0,
+        "id": "c030",
+        "level_db": 80,
+        "rate_hz": 80
+      },
+      "file": "c030.f32",
+      "peak": 0.8114003539085388,
+      "rms": 0.10000000001143546,
+      "sha256": "573689f9f341f3fd03962d883de2fe143d974753a5c28743faa973972bf64f91",
+      "virtual_level_db": 80.00415134462088
+    },
+    {
+      "condition": {
+        "carrier": "pink",
+        "depth": 0.0,
+        "id": "c031",
+        "level_db": 40,
+        "rate_hz": 0
+      },
+      "file": "c031.f32",
+      "peak": 0.004777040332555771,
+      "rms": 0.0010000000000690771,
+      "sha256": "53a0c2d194deea0fe0680a3cf2340ab07ad96ee8a7e03bb158c09f32e2ada398",
+      "virtual_level_db": 40.001981660621844
+    },
+    {
+      "condition": {
+        "carrier": "pink",
+        "depth": 0.25,
+        "id": "c032",
+        "level_db": 40,
+        "rate_hz": 40
+      },
+      "file": "c032.f32",
+      "peak": 0.004966788925230503,
+      "rms": 0.0010000000000611679,
+      "sha256": "14c2ee09b1b59651d96457ee98467b832c5c647095cf1bf172e1f2ab81ce31ea",
+      "virtual_level_db": 40.00590567988005
+    },
+    {
+      "condition": {
+        "carrier": "pink",
+        "depth": 1.0,
+        "id": "c033",
+        "level_db": 40,
+        "rate_hz": 40
+      },
+      "file": "c033.f32",
+      "peak": 0.006186170503497124,
+      "rms": 0.0010000000001373658,
+      "sha256": "38c80c0fb124b5662810bb88640388720257029c7281996cdace720d6fa80d7f",
+      "virtual_level_db": 40.01095586897824
+    },
+    {
+      "condition": {
+        "carrier": "pink",
+        "depth": 0.25,
+        "id": "c034",
+        "level_db": 40,
+        "rate_hz": 80
+      },
+      "file": "c034.f32",
+      "peak": 0.004749115090817213,
+      "rms": 0.0009999999999555347,
+      "sha256": "3a3547e431dbfef559e121379944df5d64368f1ad9c6bea0270d26df259af09e",
+      "virtual_level_db": 39.99854579397659
+    },
+    {
+      "condition": {
+        "carrier": "pink",
+        "depth": 1.0,
+        "id": "c035",
+        "level_db": 40,
+        "rate_hz": 80
+      },
+      "file": "c035.f32",
+      "peak": 0.006149911787360907,
+      "rms": 0.0010000000000682692,
+      "sha256": "135ebe772abbd4fc53e00f9c9b7d6df0e30be17eb6852a29fd4e3b988b949960",
+      "virtual_level_db": 39.9931001406512
+    },
+    {
+      "condition": {
+        "carrier": "pink",
+        "depth": 0.0,
+        "id": "c036",
+        "level_db": 60,
+        "rate_hz": 0
+      },
+      "file": "c036.f32",
+      "peak": 0.04777040705084801,
+      "rms": 0.009999999999325606,
+      "sha256": "abc592e851d0f38c8ee89d1707c2b725450b8660a26002929004b272bf733f2b",
+      "virtual_level_db": 60.00198165921323
+    },
+    {
+      "condition": {
+        "carrier": "pink",
+        "depth": 0.25,
+        "id": "c037",
+        "level_db": 60,
+        "rate_hz": 40
+      },
+      "file": "c037.f32",
+      "peak": 0.04966789111495018,
+      "rms": 0.01000000000007794,
+      "sha256": "8540553accad91040dda2a5e8ee06a120f21e17e328d9ac28babaf87f53e2525",
+      "virtual_level_db": 60.00590567956476
+    },
+    {
+      "condition": {
+        "carrier": "pink",
+        "depth": 1.0,
+        "id": "c038",
+        "level_db": 60,
+        "rate_hz": 40
+      },
+      "file": "c038.f32",
+      "peak": 0.06186170503497124,
+      "rms": 0.009999999998636943,
+      "sha256": "8113f8e5e9b26d6604be0aad0fc36f07ed150e03ec8f2e7ae14950cf934b390e",
+      "virtual_level_db": 60.010955866901995
+    },
+    {
+      "condition": {
+        "carrier": "pink",
+        "depth": 0.25,
+        "id": "c039",
+        "level_db": 60,
+        "rate_hz": 80
+      },
+      "file": "c039.f32",
+      "peak": 0.047491151839494705,
+      "rms": 0.009999999999667823,
+      "sha256": "a3833321911e25c5491e9a787bff6dfabf604dd7668a9c2395def0a41b2a6f66",
+      "virtual_level_db": 59.99854579435244
+    },
+    {
+      "condition": {
+        "carrier": "pink",
+        "depth": 1.0,
+        "id": "c040",
+        "level_db": 60,
+        "rate_hz": 80
+      },
+      "file": "c040.f32",
+      "peak": 0.06149911880493164,
+      "rms": 0.010000000001406275,
+      "sha256": "b01ae2aca248c082575ed2e5d25a1e8a48f2164a68b3792db665f07fc5379d34",
+      "virtual_level_db": 59.9931001411726
+    },
+    {
+      "condition": {
+        "carrier": "pink",
+        "depth": 0.0,
+        "id": "c041",
+        "level_db": 80,
+        "rate_hz": 0
+      },
+      "file": "c041.f32",
+      "peak": 0.4777040481567383,
+      "rms": 0.09999999999662645,
+      "sha256": "45a8b7185c0d8c7967d10a8d657742c2bb1ef0d1bd864a674195d18b9603882c",
+      "virtual_level_db": 80.00198165962665
+    },
+    {
+      "condition": {
+        "carrier": "pink",
+        "depth": 0.25,
+        "id": "c042",
+        "level_db": 80,
+        "rate_hz": 40
+      },
+      "file": "c042.f32",
+      "peak": 0.49667888879776,
+      "rms": 0.1000000000069522,
+      "sha256": "d4fd861d1af151cde03723115b846caaed747e162f35a5b229537e9b79d6abe0",
+      "virtual_level_db": 80.00590567969155
+    },
+    {
+      "condition": {
+        "carrier": "pink",
+        "depth": 1.0,
+        "id": "c043",
+        "level_db": 80,
+        "rate_hz": 40
+      },
+      "file": "c043.f32",
+      "peak": 0.618617057800293,
+      "rms": 0.09999999998732874,
+      "sha256": "f87e08371166553a240bfb967be2fde279545a57add40250e38bf5dbb3d54fd2",
+      "virtual_level_db": 80.01095586654407
+    },
+    {
+      "condition": {
+        "carrier": "pink",
+        "depth": 0.25,
+        "id": "c044",
+        "level_db": 80,
+        "rate_hz": 80
+      },
+      "file": "c044.f32",
+      "peak": 0.47491154074668884,
+      "rms": 0.1000000000090882,
+      "sha256": "15c06b276af11a53c010207349bf01fb23f0e4cbf7e5fed0dfd6cbbeeca8bf23",
+      "virtual_level_db": 79.99854579551894
+    },
+    {
+      "condition": {
+        "carrier": "pink",
+        "depth": 1.0,
+        "id": "c045",
+        "level_db": 80,
+        "rate_hz": 80
+      },
+      "file": "c045.f32",
+      "peak": 0.6149911880493164,
+      "rms": 0.10000000000950923,
+      "sha256": "c5056f710041a0e2ea3bea608bb6b7eebd41b041f7ac60405b7f28f4ce39a9db",
+      "virtual_level_db": 79.99310014082073
+    }
+  ],
+  "protocol_sha256": "bae7c8e6561a98a9b7e959af1ac90f538e7ff4f92a73e51f19be0c7b9de3aa87"
+}

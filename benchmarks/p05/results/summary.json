@@ -1,0 +1,38 @@
+{
+  "amplitude_error_max": 0.000029312130822800597,
+  "analysis_config": {
+    "cycles_per_window": 4.0,
+    "estimator": "hann_complex_demodulation_nonoverlapping_v1",
+    "family_alpha": 0.05,
+    "family_comparisons": 1,
+    "minimum_independent_trials": 8,
+    "minimum_snr_db": 6.0,
+    "minimum_window_secs": 0.5,
+    "minimum_windows": 2,
+    "pipeline_end_guard_secs": 0.006,
+    "pipeline_start_guard_secs": 1.0,
+    "revision": "rendered_assr_v1",
+    "surrogate_count": 999,
+    "surrogate_seed": 505
+  },
+  "analyzer_source_blake3": "8ec815956832b629ffb30d72a8d222fccd4969303840ac5c92557a572cae2d78",
+  "benchmark_source_blake3": "80895a2095e3b7f9655504dc61009559fef93f4fce1bcef25d4f9b05228d5c71",
+  "evidence_category": "engineering_synthetic_response_only",
+  "false_positive_count": 6,
+  "false_positive_fraction": 0.06,
+  "false_positive_wilson_95_interval": [
+    0.02778574526665662,
+    0.12476968531222507
+  ],
+  "manifest_blake3": "5fdc5a77bffe2e40a5e765479048d51df3b352968926ccef3dffcbbd287e71e4",
+  "null_experiments": 100,
+  "null_ppc_mean": 0.0037685041951722453,
+  "passed": true,
+  "phase_error_rad_max": 0.00004772696303295687,
+  "rendered_control_pairs": 24,
+  "rendered_controls_passed": true,
+  "rms_match_error_db_max": 2.3561048154959622e-7,
+  "runtime_seconds": 13.7734005,
+  "schema": "nmm_p05a_summary_v1",
+  "trial_lag_dispersion_error_ms_max": 0.03857113161206316
+}

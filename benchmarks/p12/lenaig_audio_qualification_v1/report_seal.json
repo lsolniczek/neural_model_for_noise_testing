@@ -1,0 +1,10 @@
+{
+  "created_at_utc": "2026-09-22T18:37:40.276625+00:00",
+  "artifacts_sha256": {
+    "audio_seal.json": "2cdb907e662dddddfd276a919d9d63baf882277de991703bcdcbc810a996312c",
+    "qualification_evidence.json": "012ae30497e56d015408218962e333373162a4cd691fc5268cd8d301ec7aa750",
+    "qualification.json": "0d734f6d244fddd5e7a1a85e9989aaa0e32f8021d13ccf3f31914249ffa5df41",
+    "README.md": "bc13f8027cdf49e8da30b9485dc8b5ef6074e7825a8c77e5096066fb6e03b9f6",
+    "AUTHOR_REQUEST_DRAFT.md": "dd9b9a53c437815b919eea901089be9d1fc4e2beea4f68944df0989ae0c558a4"
+  }
+}

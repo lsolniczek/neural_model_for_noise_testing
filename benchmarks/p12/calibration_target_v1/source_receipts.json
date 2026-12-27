@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "scope": "source_metadata_and_published_methods_only",
+  "cache_root": "~/Library/Caches/nmm/p12_calibration_target_v1",
+  "new_individual_eeg_opened": false,
+  "records": [
+    {
+      "file": "curtin_datacite.json",
+      "url": "https://api.datacite.org/dois/10.25917/TVW4-AM97",
+      "retrieved_at_utc": "2026-09-23T05:59:24.193373+00:00",
+      "status": 200,
+      "final_url": "https://api.datacite.org/dois/10.25917/TVW4-AM97",
+      "bytes": 6011,
+      "sha256": "0b3255da105c83ee070b7413da53a9f8992230d916f4309ad631d8aa7f1b1051"
+    },
+    {
+      "file": "curtin_record.html",
+      "url": "https://researchdata.edu.au/bimodal-eegfnirs-dataset-auditory-paradigms/4067385",
+      "retrieved_at_utc": "2026-09-23T05:59:24.193855+00:00",
+      "status": 200,
+      "final_url": "https://researchdata.edu.au/bimodal-eegfnirs-dataset-auditory-paradigms/4067385",
+      "bytes": 99428,
+      "sha256": "ae5e17e9967b7a5dd7b4f03f29969daaa26d71f06330de7f8c76028f1a9fb1a6"
+    },
+    {
+      "file": "guerit_record.json",
+      "url": "https://zenodo.org/api/records/852303",
+      "retrieved_at_utc": "2026-09-23T05:59:24.194039+00:00",
+      "status": 200,
+      "final_url": "https://zenodo.org/api/records/852303",
+      "bytes": 44638,
+      "sha256": "02f5254951c92717218943b9464869a44f5556c63fabd06dbff5ca8a03ce3612"
+    },
+    {
+      "file": "efr_record.json",
+      "url": "https://zenodo.org/api/records/844834",
+      "retrieved_at_utc": "2026-09-23T05:59:24.194192+00:00",
+      "status": 200,
+      "final_url": "https://zenodo.org/api/records/844834",
+      "bytes": 7559,
+      "sha256": "a1bdfc8105f5cae9d752ad844c2b38a288ec5dc8456f99bdfcb1aa9c1790ce50"
+    },
+    {
+      "file": "lenaig_record.json",
+      "url": "https://zenodo.org/api/records/21156618",
+      "retrieved_at_utc": "2026-09-23T05:59:24.680735+00:00",
+      "status": 200,
+      "final_url": "https://zenodo.org/api/records/21156618",
+      "bytes": 5191,
+      "sha256": "05d9744e4c48ef31977b1c4d2c8f08df1f1f66648802c758dc1efd822f5a7718"
+    },
+    {
+      "file": "leuven_paper.xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6196616/fullTextXML",
+      "retrieved_at_utc": "2026-09-23T05:59:24.700287+00:00",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6196616/fullTextXML",
+      "bytes": 94185,
+      "sha256": "444ee92528cac91ff7b9aa7984062dd2d1177a63c9593fd34e90d5460af695f7"
+    },
+    {
+      "file": "efr_paper.xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7997911/fullTextXML",
+      "retrieved_at_utc": "2026-09-23T05:59:25.100935+00:00",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7997911/fullTextXML",
+      "bytes": 638274,
+      "sha256": "7d67d282e5e733abb3cc2402195ed4a26cd3681524e90e59f4e1ae41e0b21358"
+    },
+    {
+      "file": "kv2tm_paper.xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7044261/fullTextXML",
+      "retrieved_at_utc": "2026-09-23T05:59:25.131759+00:00",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7044261/fullTextXML",
+      "bytes": 130781,
+      "sha256": "4abed4d353a48e3d5b8252b4187c7de99bde5a625885ed2eeff92d99bc8483f2"
+    },
+    {
+      "url": "https://ddfe.curtin.edu.au/tvw4-am97/",
+      "retrieved_at_utc": "2026-09-23T06:03:58.164688+00:00",
+      "file": "curtin_files.html",
+      "error": "The read operation timed out"
+    }
+  ]
+}

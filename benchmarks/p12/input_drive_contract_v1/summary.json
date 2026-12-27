@@ -1,0 +1,21 @@
+{
+  "biological_validation": false,
+  "conditions": 46,
+  "diagnostic_ear_checks": 460,
+  "ear_simulations": 920,
+  "full_replay_trace_pairs": 1472,
+  "hard_limit": 1000,
+  "input_peak_range": [
+    0.0,
+    0.1419377813885264
+  ],
+  "max_compression_fraction": 0.12429554718466251,
+  "max_pooling_abs_error": 0.0,
+  "max_virtual_level_error_db": 0.010955868978243188,
+  "model_seconds": 19.796599083,
+  "physical_calibration": false,
+  "promotion_allowed": false,
+  "replay_seconds": 27.0496915,
+  "revision": "p12_input_drive_contract_v1",
+  "status": "engineering_controls_passed"
+}

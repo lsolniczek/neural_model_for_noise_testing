@@ -869,3 +869,152 @@ Reported as `(L − R) / (L + R)` on alpha-band power across hemispheres. Range 
 **Envelope-phase PLV (CET)** ∈ [0, 1] measures phase coherence between the EEG (bandpassed in the 2–9 Hz CET band per Doelling et al. 2014) and the *instantaneous phase of the slow auditory envelope* (Hilbert-extracted from the slow-path crossover output). This is the cortical envelope tracking metric proper — Ding & Simon (2014), Luo & Poeppel (2007), Lakatos et al. (2008). Computed in `compute_envelope_plv()`. Only available when `--cet` is enabled. Reported as `envelope_plv` on `PerformanceVector`.
 
 **Why two PLV metrics?** Carrier PLV asks "does the EEG carry power locked to the LFO frequency?" — appropriate for goals that drive entrainment to a tone (focus, ignition, isolation). Envelope PLV asks "does the EEG follow the slow envelope of the stimulus, phase by phase?" — appropriate for goals that want natural slow-rhythm tracking (sleep, relaxation, meditation). The two are additive on different perceptual axes.
+
+## P-05A: rendered-audio response diagnostics (schema 7)
+
+`evaluate --assr-analysis` enables the optional P-05A analyzer for
+`--model-version candidate-v2 --level-profile virtual-reference-v1` (or an
+explicit measured profile), for a single goal/brain selection. The existing
+`--assr` transfer flag retains its historical meaning. The new flag does not
+change score or neural input. Without it, the current FIR candidate stays schema 6.
+
+The replayable export adds `analysis.rendered_assr_v1` and embeds analysis
+settings in `meta.model_signature.assr_analysis`. The payload distinguishes
+reference amplitude, response power, within-trial window-phase consistency,
+independent-trial ITPC/PPC and explicit missing-data statuses. Runtime responses
+are labelled `legacy_model`; they are not the planned P-04 dynamics. One pipeline
+realization cannot supply cross-trial ITPC, and score replicates are not silently
+reinterpreted as an ASSR experiment. Replay validates settings, signal hashes,
+statuses and measurements; historical schema 2–6 retain their old behavior.
+
+Public Rust API: `auditory::assr_analysis::{analyze_assr, attach_matched_control}`.
+See [the P-05 guide](benchmarks/p05/README.md) for commands, estimator details,
+units, valid time ranges, controls, test results and scientific limits.
+
+## P-04 / P-05B: dynamic CandidateV2 (schemas 8 and 9)
+
+New `--model-version candidate-v2` evaluations now run a small Wilson–Cowan
+E/I model per ear. `legacy-v1` remains the application default. Schemas 8/9
+require the calibrated P-03/P-15 front-end and more than 1.006 seconds after
+auditory warm-up (default warm-up: 2 seconds; use 5–10 seconds or longer).
+
+```sh
+cargo run --locked --release --bin neural_preset_optimizer -- evaluate \
+  presets/isolation_normal_clean.json --goal isolation --brain-type normal \
+  --duration 10 --replicates 1 --model-version candidate-v2 \
+  --level-profile virtual-reference-v1 --export /tmp/candidate-p04.json
+
+cargo run --locked --release --bin neural_preset_optimizer -- replay-export \
+  /tmp/candidate-p04.json
+```
+
+Rendered ASSR analysis is automatic for schemas 8 and 9; `--assr-analysis` is optional.
+`--assr`, CET, historical thalamic gates, JR noise and JR retuning options do
+not alter this dynamics. The signature records their effective disabled state.
+The new model has its own coloured noise parameter. Arousal defaults to a
+fixed 0.5; use `--arousal-model fixed --fixed-arousal 0.7` to change it. It is not
+inferred from preset metadata in this revision.
+
+The scalar score uses the existing goal formula on Candidate's own output,
+including a neutral FHN activity readout. Goal weights are provisional until
+P-08. ASSR phase metrics are diagnostics; there is no extra 40 Hz gain or
+phase bonus in this path. E-I output is dimensionless, not measured EEG in µV.
+The two populations represent separate ear pathways, not coupled hemispheres.
+
+Rust API: `SimulationConfig.candidate_dynamics` defaults to
+`Some(CandidateDynamicsConfig::default())`, effective only with CandidateV2.
+Its fields are `integration_substeps` (default 4), `noise_std` (0.015) and
+`parameter_seed` (`None` = prior medians). A parameter seed samples one fixed
+virtual individual from the brain profile's uniform engineering priors;
+changing the run/replicate seed changes noise and audio without resampling
+that individual's parameters. Custom prior fitting/calibration is not part
+of the CLI. The low-level `simulate_ear` kernel accepts explicit parameters
+for synthetic experiments and recovery benchmarks.
+
+Replayable `--export` JSON includes:
+
+- `meta.model_signature.candidate_dynamics`: revision, effective configuration,
+  prior ranges, realized parameters, integration/readout and signal contracts.
+- `analysis.candidate_dynamic`: E/I states and response per ear, valid interval,
+  time origin, units, input/response hashes and explicit scope.
+- `analysis.rendered_assr_v1`: each clean channel compared against its ear's
+  dynamic response with `candidate_dynamic` provenance.
+
+The API `multi_score.candidate_dynamic` identifies the new score; legacy score
+fields are unavailable (`null`) for this path. Existing CSV's `score` and model signature
+remain authoritative; detailed new traces are in `--export` JSON.
+`--json-report` remains the compact practical report, without these traces.
+
+Schema 2–7 replay explicitly restores historical cortical behavior
+(`candidate_dynamics: None`). Existing P-02/P-03/P-15 benchmarks likewise pin
+their old revision. `serde_json/float_roundtrip` preserves all parameter bits
+through JSON; old schema 6 and 7 release exports were replayed successfully.
+Bitwise signal hashes require the same canonical build/platform as the export.
+
+Evidence and limits: [P-04 plan](P04_DYNAMIC_CANDIDATE_PLAN.md) and
+[engineering benchmark](benchmarks/p04/README.md). Human EEG validation remains
+P-12/P-05C; a single pipeline realization does not supply independent ASSR
+trials, regardless of score replication settings.
+
+## P-12 / P-05C: offline component validation
+
+The new entry point is `tools/public_eeg_benchmarks/run_p12_validation.py`.
+It accepts `prepare`, `development`, `freeze`, and `holdout`. Complete setup
+and commands are in [benchmarks/p12/README.md](benchmarks/p12/README.md).
+
+`prepare` verifies all pinned ds005048 files and writes an immutable participant
+split. `development` extracts EEG outcomes only for development participants.
+The separate Rust binary `p12_assr_bridge` reconstructs publication-described
+audio, runs the calibrated auditory frontend and P-04 dynamics, and records
+P-05 measurements and waveform hashes. It also provides acoustic power and a
+linear low-pass response. These are offline condition descriptors; they do not
+change `evaluate`, model signatures, preset scoring or runtime defaults.
+
+Reports retain trial predictions, participant-weighted errors, paired bootstrap
+comparisons, source hashes, fitted readouts, missingness and phase statuses.
+`source_units_unspecified` prevents interpreting source power as µV². A timing
+mismatch yields `marker_disagreement` and null phase metrics. The silence
+control is explicitly distinct from a level-matched unmodulated carrier.
+
+`freeze` writes trained readout parameters and hashes. `holdout` verifies them,
+uses those fixed parameters, and writes an exclusive consumption marker before
+reading held-out outcomes. Real holdout evaluation has not been performed in
+the current development-stage report; synthetic tests exercise that path.
+No result from the single-rate ds005048 dataset can promote a general ASSR
+mechanism or establish cognitive/clinical preset efficacy.
+
+## Candidate schema 9: fixed input-drive contract
+
+New dynamic Candidate evaluations export schema 9. Legacy remains the default.
+`SimulationConfig.candidate_input_drive_revision` defaults to
+`Some(InputDriveRevision::FixedPressureMeanV1)`; it is effective only when
+Candidate dynamics are enabled. Set it to `None` to reproduce schema 8.
+Historical schemas 2–8 still reconstruct their original signatures and omit
+new optional fields. Preset JSON and CLI parameters need no migration.
+
+`ModelSignature.candidate_input_drive` records the canonical input mapping:
+20 µPa RMS pressure reference; envelope ratio to **sine peak** pressure at
+85 dB (about 0.503 Pa); 32 ordered ERB channels, 50–8000 Hz; 1 kHz FIR output;
+negative envelope samples clipped to zero before the equal channel mean;
+compression `x/(1+x)`. This is an amplitude ratio, **not spikes/s**. The
+resulting increment and OU noise are dimensionless sigmoid-argument values.
+The gain, noise SD and noise time constant have a single authoritative owner,
+`candidate_dynamics`. The new contract references those fields; it does not
+introduce another adjustable gain. Evidence is `engineering_prior_unvalidated`.
+
+Detailed exports require `analysis.candidate_input_drive`. Each ear records
+input and neural stimulus-increment mean/peak/AC RMS, compression loss and
+negative FIR counts, with BLAKE3 of the complete input actually passed to the
+solver and the analyzed interval. Statistics exclude the baseline, arousal
+term and OU noise. `max_compression_fraction` is `max(x/(1+x))`, the fractional
+reduction relative to uncompressed x; `mean_compression_loss` is mean
+`x-x/(1+x)` in input units. The half-open interval is relative to
+`time_origin_secs`, after the existing 1 s cortical start guard and 6 ms end
+guard. This differs from the benchmark's deliberately stricter [1,9) s window.
+
+Replay rejects a missing/changed contract, missing diagnostics, unknown contract
+revision or fields, and inconsistent numerical diagnostics. Three captured
+schema-8 fixtures verify sample-exact neural responses and scores under schema 9.
+The frontend, WC equations, RNG consumption and score formula are unchanged.
+See [the implementation plan](P12_INPUT_DRIVE_CONTRACT_IMPLEMENTATION_PLAN.md)
+and [benchmark reproduction](benchmarks/p12/INPUT_DRIVE_CONTRACT_REPRODUCTION.md).

@@ -1,0 +1,27 @@
+{
+  "id": 21156618,
+  "doi": "10.5281/zenodo.21156618",
+  "license": {
+    "id": "cc-by-nc-nd-4.0"
+  },
+  "description": "<p>This study investigates the EEG activity of 48 participants in response to a set of four auditory stimuli: a pure tone (used as a reference), cicada song and cat's purr (natural sounds), and brownian noise (an artificial signal with a spectral content similar to that of certain natural sounds, such as water noise). In addition, a silent condition, corresponding to the absence of auditory stimulation, was included for subsequent analyses. The stimuli are amplitude-modulated by a 40 Hz sinusoid (modulation index = 1) and have a duration of 10 seconds. The experiment is conducted at two loudness levels (60 and 66 phons, diotic presentation), with 24 participants each.</p>\n<p>EEG acquisition is performed using a 24-channel mBrainTrain headset (international 10&ndash;20 system, passive electrodes, impedance maintained below 10 k&Omega;), coupled with a Smarting module, at a sampling rate of 500 Hz.</p>\n<p>The measurement consists in one session of two 10-minute runs (separated by a 5-minute break), each including 50 trials (10 repetitions per condition), spaced by intervals ranging from 6 to 10 seconds. Stimuli are presented in a pseudo-random order to avoid immediate repetitions of the same stimulus and to prevent a stimulus ending a sequence of five trials from starting the next sequence.</p>",
+  "files": [
+    {
+      "id": "3074c8db-2e33-41af-b7aa-f415efc14382",
+      "key": "EEG_24Chan_AudioStim.rar",
+      "size": 2273362229,
+      "checksum": "md5:8c32112b3f22b5da10600d0461e6098a",
+      "links": {
+        "self": "https://zenodo.org/api/records/21156618/files/EEG_24Chan_AudioStim.rar/content"
+      }
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://hal.science/hal-05471975v1",
+      "relation": "describes",
+      "resource_type": "publication-conferencepaper",
+      "scheme": "url"
+    }
+  ]
+}

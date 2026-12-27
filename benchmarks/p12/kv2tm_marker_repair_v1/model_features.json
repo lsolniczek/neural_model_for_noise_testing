@@ -1,0 +1,4831 @@
+{
+  "conditions": [
+    {
+      "condition_id": "c00",
+      "rate_hz": 35.0,
+      "depth": 0.0625,
+      "level_db": 77.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 7.667416329659717e-08,
+          "target_log_power": -71.15350954538872,
+          "author_amplitude_SNR": 63098.199761415686,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 5.911347154073771e-08,
+          "target_log_power": -72.28313535208464,
+          "author_amplitude_SNR": 351528.9614004974,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 3.484919304266143e-08,
+          "target_log_power": -74.57807273840773,
+          "author_amplitude_SNR": 465850.0182827155,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 1.319086313736935e-08,
+          "target_log_power": -78.79726785686985,
+          "author_amplitude_SNR": 530261.9378013565,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 3.784005039673271e-09,
+          "target_log_power": -84.22048293860934,
+          "author_amplitude_SNR": 545727.4804298664,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 9.822110357219997e-10,
+          "target_log_power": -90.07795190621596,
+          "author_amplitude_SNR": 544905.4036347864,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 4.5574928327273486e-08,
+          "target_log_power": -73.41274005659143,
+          "author_amplitude_SNR": 2576061.894588119,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 1.5839375026602305e-08,
+          "target_log_power": -78.00261958343283,
+          "author_amplitude_SNR": 5028985.374952515,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 2.2693355375622122e-09,
+          "target_log_power": -86.44101285808242,
+          "author_amplitude_SNR": 6914449.0662305,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 1.8674781352054902e-10,
+          "target_log_power": -97.28744474286428,
+          "author_amplitude_SNR": 7557416.68785025,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 1.2582346466760952e-11,
+          "target_log_power": -109.00238360278752,
+          "author_amplitude_SNR": 7657212.595679844,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 2.562518552663362e-09,
+          "target_log_power": -85.91332981627836,
+          "author_amplitude_SNR": 23.82162225035271,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 2.4843138282796728e-09,
+        "target_log_power": -86.04793543245387,
+        "author_amplitude_SNR": 26.942056814150295,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 2.4458494701944355e-09,
+        "target_log_power": -86.11570275131135,
+        "author_amplitude_SNR": 594838.4765350543,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c01",
+      "rate_hz": 35.0,
+      "depth": 0.125,
+      "level_db": 77.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 3.0653700624011694e-07,
+          "target_log_power": -65.13517088402568,
+          "author_amplitude_SNR": 130463.78018163517,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 2.3633164982112128e-07,
+          "target_log_power": -66.26478113229126,
+          "author_amplitude_SNR": 724776.8039294999,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 1.3932468076574755e-07,
+          "target_log_power": -68.55971943368357,
+          "author_amplitude_SNR": 960560.8766127087,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 5.273615800277011e-08,
+          "target_log_power": -72.77891513127622,
+          "author_amplitude_SNR": 1093423.7699521515,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 1.5128189153874403e-08,
+          "target_log_power": -78.20213053969314,
+          "author_amplitude_SNR": 1125340.2490428109,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 3.926811298514077e-09,
+          "target_log_power": -84.05959968091211,
+          "author_amplitude_SNR": 1123658.0909126916,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 1.8220566727089328e-07,
+          "target_log_power": -67.39438118986519,
+          "author_amplitude_SNR": 5319831.954140875,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 6.332482383410729e-08,
+          "target_log_power": -71.98426009717147,
+          "author_amplitude_SNR": 10385617.916107893,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 9.072661412986022e-09,
+          "target_log_power": -80.42265296464905,
+          "author_amplitude_SNR": 14279596.891453845,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 7.466061077483338e-10,
+          "target_log_power": -91.26908461569441,
+          "author_amplitude_SNR": 15607450.391326366,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 5.0303437691038365e-11,
+          "target_log_power": -102.98402334641226,
+          "author_amplitude_SNR": 15813436.485585358,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 9.677811261483625e-09,
+          "target_log_power": -80.14222851838414,
+          "author_amplitude_SNR": 50.91128864036803,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 9.714212974680078e-09,
+        "target_log_power": -80.12592379274098,
+        "author_amplitude_SNR": 51.4551785254337,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 9.778590900905296e-09,
+        "target_log_power": -80.09723722722757,
+        "author_amplitude_SNR": 1225834.4782191,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c02",
+      "rate_hz": 35.0,
+      "depth": 0.25,
+      "level_db": 77.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 1.2235404782097814e-06,
+          "target_log_power": -59.12381658374021,
+          "author_amplitude_SNR": 279742.8531143188,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 9.433179422150767e-07,
+          "target_log_power": -60.253419050599575,
+          "author_amplitude_SNR": 1544442.739870877,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 5.561145001453228e-07,
+          "target_log_power": -62.54835780968772,
+          "author_amplitude_SNR": 2047237.1840296865,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 2.1049637458371805e-07,
+          "target_log_power": -66.76755379694558,
+          "author_amplitude_SNR": 2330623.9412649884,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 6.038416471166074e-08,
+          "target_log_power": -72.19076936875724,
+          "author_amplitude_SNR": 2398769.718564434,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 1.5673866388646313e-08,
+          "target_log_power": -78.0482385968121,
+          "author_amplitude_SNR": 2395243.4987568953,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 7.272744346269209e-07,
+          "target_log_power": -61.38301678612534,
+          "author_amplitude_SNR": 11375386.444664383,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 2.5276123089169446e-07,
+          "target_log_power": -65.97289538384133,
+          "author_amplitude_SNR": 22207255.545755737,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 3.6213557887965474e-08,
+          "target_log_power": -74.41128804782446,
+          "author_amplitude_SNR": 30533859.77776205,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 2.9800808163160823e-09,
+          "target_log_power": -85.25771958204211,
+          "author_amplitude_SNR": 33374443.19076302,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 2.0078634547905931e-10,
+          "target_log_power": -96.97265824817514,
+          "author_amplitude_SNR": 33815878.650807425,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 3.919773656753385e-08,
+          "target_log_power": -74.0673901013798,
+          "author_amplitude_SNR": 127.49928297974728,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 3.947725729401675e-08,
+        "target_log_power": -74.03653027822328,
+        "author_amplitude_SNR": 93.52960601420973,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 3.9035364127472505e-08,
+        "target_log_power": -74.08541765119213,
+        "author_amplitude_SNR": 2610088.4014277924,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c03",
+      "rate_hz": 35.0,
+      "depth": 0.5,
+      "level_db": 77.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 4.846829147301542e-06,
+          "target_log_power": -53.14542289064519,
+          "author_amplitude_SNR": 652719.8563015981,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 3.736782787379951e-06,
+          "target_log_power": -54.27502146192101,
+          "author_amplitude_SNR": 3550658.1471573426,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 2.2029465244518077e-06,
+          "target_log_power": -56.569960450268866,
+          "author_amplitude_SNR": 4708488.683458814,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 8.338431045878755e-07,
+          "target_log_power": -60.789156582613,
+          "author_amplitude_SNR": 5361433.327295401,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 2.392008818293414e-07,
+          "target_log_power": -66.21237223626306,
+          "author_amplitude_SNR": 5518823.387739305,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 6.208916927469101e-08,
+          "target_log_power": -72.06984150781028,
+          "author_amplitude_SNR": 5511026.940135278,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 2.880966419273197e-06,
+          "target_log_power": -55.40461803854035,
+          "author_amplitude_SNR": 26362376.8253442,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 1.0012680351812344e-06,
+          "target_log_power": -59.99449648176971,
+          "author_amplitude_SNR": 51470962.89102871,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 1.4345348245693442e-07,
+          "target_log_power": -68.4328890441713,
+          "author_amplitude_SNR": 70773278.26929747,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 1.1805053183885518e-08,
+          "target_log_power": -79.27932052006179,
+          "author_amplitude_SNR": 77357224.6347222,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 7.95378934557062e-10,
+          "target_log_power": -90.99425915395267,
+          "author_amplitude_SNR": 78378832.62407854,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 1.5390769362983337e-07,
+          "target_log_power": -68.12739669853593,
+          "author_amplitude_SNR": 184.55661709322874,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 1.5399376247098931e-07,
+        "target_log_power": -68.1249686993816,
+        "author_amplitude_SNR": 169.85478977549104,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 1.5470457824819692e-07,
+        "target_log_power": -68.1049683382159,
+        "author_amplitude_SNR": 5996815.672487761,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c04",
+      "rate_hz": 35.0,
+      "depth": 1.0,
+      "level_db": 77.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 1.740294006116931e-05,
+          "target_log_power": -47.593773755978496,
+          "author_amplitude_SNR": 1826985.0659168842,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 1.3417232950339474e-05,
+          "target_log_power": -48.723370399275026,
+          "author_amplitude_SNR": 10332468.390203878,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 7.909864600846042e-06,
+          "target_log_power": -51.01830950586862,
+          "author_amplitude_SNR": 13688510.613659222,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 2.993983680047164e-06,
+          "target_log_power": -55.23750571289152,
+          "author_amplitude_SNR": 15578613.79232703,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 8.588708422127488e-07,
+          "target_log_power": -60.66072140862248,
+          "author_amplitude_SNR": 16031605.637513282,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 2.2293637224477257e-07,
+          "target_log_power": -66.51819070252186,
+          "author_amplitude_SNR": 16006757.248219272,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 1.034435367376363e-05,
+          "target_log_power": -49.85296639332405,
+          "author_amplitude_SNR": 75266496.79635371,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 3.5951376556955305e-06,
+          "target_log_power": -54.442844760837616,
+          "author_amplitude_SNR": 146926314.655059,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 5.150818806051581e-07,
+          "target_log_power": -62.88123727330842,
+          "author_amplitude_SNR": 202002750.97691548,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 4.238704373467468e-08,
+          "target_log_power": -73.72766872049117,
+          "author_amplitude_SNR": 220782220.4831084,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 2.8558754698169033e-09,
+          "target_log_power": -85.4426073385331,
+          "author_amplitude_SNR": 223677065.90708882,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 5.550919348792121e-07,
+          "target_log_power": -62.55635082635532,
+          "author_amplitude_SNR": 421.9112888583509,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 5.577107128854011e-07,
+        "target_log_power": -62.53591013205535,
+        "author_amplitude_SNR": 417.4321069259366,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 5.580304244160931e-07,
+        "target_log_power": -62.533421222168656,
+        "author_amplitude_SNR": 17534771.742949437,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c05",
+      "rate_hz": 40.0,
+      "depth": 0.0625,
+      "level_db": 77.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 7.232948794308018e-08,
+          "target_log_power": -71.40684609481646,
+          "author_amplitude_SNR": 60797.019808134406,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 5.212876016053808e-08,
+          "target_log_power": -72.82922604285335,
+          "author_amplitude_SNR": 330493.8150065382,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 2.819185723101304e-08,
+          "target_log_power": -75.49876312613259,
+          "author_amplitude_SNR": 419476.3214264742,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 9.93791606765504e-09,
+          "target_log_power": -80.02704675482235,
+          "author_amplitude_SNR": 460776.7665781641,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 2.7682499656435837e-09,
+          "target_log_power": -85.57794696802618,
+          "author_amplitude_SNR": 467291.53432166134,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 7.124047101301026e-10,
+          "target_log_power": -91.4727321782088,
+          "author_amplitude_SNR": 464585.21332914586,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 3.756971600507048e-08,
+          "target_log_power": -74.25162087819153,
+          "author_amplitude_SNR": 2338311.512316731,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 1.0988295075978546e-08,
+          "target_log_power": -79.59069686697002,
+          "author_amplitude_SNR": 4187556.4624767806,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 1.3654427062612016e-09,
+          "target_log_power": -88.64726518062973,
+          "author_amplitude_SNR": 5361973.119240812,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 1.0594815114955725e-10,
+          "target_log_power": -99.74906617552064,
+          "author_amplitude_SNR": 5690747.728459239,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 7.016754954636522e-12,
+          "target_log_power": -111.538636900249,
+          "author_amplitude_SNR": 5715539.7723762,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 1.7307735608495554e-09,
+          "target_log_power": -87.61759747668394,
+          "author_amplitude_SNR": 31.77264981464396,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 1.8007754225291235e-09,
+        "target_log_power": -87.44540445335846,
+        "author_amplitude_SNR": 28.95512060474443,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 1.7796687222467967e-09,
+        "target_log_power": -87.49660832236023,
+        "author_amplitude_SNR": 507902.63330215274,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c06",
+      "rate_hz": 40.0,
+      "depth": 0.125,
+      "level_db": 77.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 2.8912275010427077e-07,
+          "target_log_power": -65.38917733801443,
+          "author_amplitude_SNR": 125720.03815631357,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 2.083743578230695e-07,
+          "target_log_power": -66.81155725589024,
+          "author_amplitude_SNR": 680996.3078318961,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 1.1269134592768958e-07,
+          "target_log_power": -69.48109434088406,
+          "author_amplitude_SNR": 864438.6870176889,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 3.9724844231533084e-08,
+          "target_log_power": -74.00937797066291,
+          "author_amplitude_SNR": 949602.5194006367,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 1.1065529021870507e-08,
+          "target_log_power": -79.56027818448237,
+          "author_amplitude_SNR": 963056.4817467292,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 2.8476962313750703e-09,
+          "target_log_power": -85.4550633949925,
+          "author_amplitude_SNR": 957492.7542164727,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 1.5017773810893838e-07,
+          "target_log_power": -68.23394441053574,
+          "author_amplitude_SNR": 4828030.140527443,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 4.392361273233672e-08,
+          "target_log_power": -73.57301946217534,
+          "author_amplitude_SNR": 8646641.359448098,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 5.458097341194102e-09,
+          "target_log_power": -82.62958723271015,
+          "author_amplitude_SNR": 11071681.260568922,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 4.235075981999358e-10,
+          "target_log_power": -93.73138793534685,
+          "author_amplitude_SNR": 11750330.877827447,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 2.8048145367825306e-11,
+          "target_log_power": -105.52095850384595,
+          "author_amplitude_SNR": 11801081.160913888,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 7.276330979653877e-09,
+          "target_log_power": -81.38087554335323,
+          "author_amplitude_SNR": 67.1351752713359,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 7.072976821657775e-09,
+        "target_log_power": -81.50397765110344,
+        "author_amplitude_SNR": 48.01319444115696,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 7.114107825230499e-09,
+        "target_log_power": -81.47879556700458,
+        "author_amplitude_SNR": 1045941.0381848727,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c07",
+      "rate_hz": 40.0,
+      "depth": 0.25,
+      "level_db": 77.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 1.1532862896894805e-06,
+          "target_log_power": -59.38062870850259,
+          "author_amplitude_SNR": 269608.6157836065,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 8.311877607520963e-07,
+          "target_log_power": -60.803008603942885,
+          "author_amplitude_SNR": 1449147.8858665994,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 4.495162861108111e-07,
+          "target_log_power": -63.472545690254634,
+          "author_amplitude_SNR": 1839912.0794756536,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 1.5845905730255297e-07,
+          "target_log_power": -68.00082932086809,
+          "author_amplitude_SNR": 2021416.510085281,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 4.413946312664531e-08,
+          "target_log_power": -73.55172953515854,
+          "author_amplitude_SNR": 2050181.3789652241,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 1.1359220381148336e-08,
+          "target_log_power": -79.44651474591906,
+          "author_amplitude_SNR": 2038401.0596420476,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 5.990468763667476e-07,
+          "target_log_power": -62.22539192049986,
+          "author_amplitude_SNR": 10318465.004163878,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 1.7520776497609595e-07,
+          "target_log_power": -67.56446650385165,
+          "author_amplitude_SNR": 18479923.151342694,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 2.1771913475536003e-08,
+          "target_log_power": -76.62103400295251,
+          "author_amplitude_SNR": 23663526.242349617,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 1.6893379721966883e-09,
+          "target_log_power": -87.72283455949068,
+          "author_amplitude_SNR": 25114954.145379353,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 1.1188181292210518e-10,
+          "target_log_power": -99.51240504977598,
+          "author_amplitude_SNR": 25223951.948868513,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 2.8667820933270958e-08,
+          "target_log_power": -75.42605316911273,
+          "author_amplitude_SNR": 92.97068403172797,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 2.855290841017504e-08,
+        "target_log_power": -75.44349647762873,
+        "author_amplitude_SNR": 125.5977902838485,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 2.8381405573479466e-08,
+        "target_log_power": -75.46966100150915,
+        "author_amplitude_SNR": 2223611.6859594444,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c08",
+      "rate_hz": 40.0,
+      "depth": 0.5,
+      "level_db": 77.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 4.5550832733046045e-06,
+          "target_log_power": -53.41503679106768,
+          "author_amplitude_SNR": 628935.6447336132,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 3.2829051396753094e-06,
+          "target_log_power": -54.83741666131691,
+          "author_amplitude_SNR": 3320854.4071200825,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 1.7754343786103336e-06,
+          "target_log_power": -57.506953749163465,
+          "author_amplitude_SNR": 4218359.847250472,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 6.258586542178569e-07,
+          "target_log_power": -62.035237380746615,
+          "author_amplitude_SNR": 4635699.353367195,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 1.7433566409598652e-07,
+          "target_log_power": -67.5861375955836,
+          "author_amplitude_SNR": 4702298.061484734,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 4.4865004881138424e-08,
+          "target_log_power": -73.48092280663444,
+          "author_amplitude_SNR": 4675598.193374689,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 2.3660297106911245e-06,
+          "target_log_power": -56.25979806154329,
+          "author_amplitude_SNR": 23873164.063068792,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 6.920106190917145e-07,
+          "target_log_power": -61.59887241124818,
+          "author_amplitude_SNR": 42759512.53002086,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 8.599159857459676e-08,
+          "target_log_power": -70.65543977488136,
+          "author_amplitude_SNR": 54756103.276505336,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 6.672306288752855e-09,
+          "target_log_power": -81.75724025850221,
+          "author_amplitude_SNR": 58116044.06939005,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 4.4189483865726993e-10,
+          "target_log_power": -93.54681070978457,
+          "author_amplitude_SNR": 58366471.90345286,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 1.1226082324498961e-07,
+          "target_log_power": -69.4977177728252,
+          "author_amplitude_SNR": 242.51949481629748,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 1.1116263610438913e-07,
+        "target_log_power": -69.54041162938067,
+        "author_amplitude_SNR": 278.31426038492873,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 1.1216393955649739e-07,
+        "target_log_power": -69.50146745297522,
+        "author_amplitude_SNR": 5091658.289103145,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c09",
+      "rate_hz": 40.0,
+      "depth": 1.0,
+      "level_db": 77.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 1.5969685048199725e-05,
+          "target_log_power": -47.967036488695136,
+          "author_amplitude_SNR": 1732149.9221452484,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 1.1509550716579659e-05,
+          "target_log_power": -49.389416290303785,
+          "author_amplitude_SNR": 9600531.483284729,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 6.224502730632944e-06,
+          "target_log_power": -52.05895338203049,
+          "author_amplitude_SNR": 12180558.473540088,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 2.194200442942842e-06,
+          "target_log_power": -56.58723701607356,
+          "author_amplitude_SNR": 13376967.574742733,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 6.112041252123797e-07,
+          "target_log_power": -62.13813723229933,
+          "author_amplitude_SNR": 13564603.92639187,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 1.572924059948231e-07,
+          "target_log_power": -68.03292244408858,
+          "author_amplitude_SNR": 13485285.642950622,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 8.295075205018605e-06,
+          "target_log_power": -50.81179672210261,
+          "author_amplitude_SNR": 67400263.03098525,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 2.42612349845225e-06,
+          "target_log_power": -56.15087095748418,
+          "author_amplitude_SNR": 120696296.22032061,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 3.014783811214183e-07,
+          "target_log_power": -65.20743825468453,
+          "author_amplitude_SNR": 154540710.63149813,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 2.3392472616002435e-08,
+          "target_log_power": -76.30923870250258,
+          "author_amplitude_SNR": 164013474.56060895,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 1.549241373308763e-09,
+          "target_log_power": -88.09880913467671,
+          "author_amplitude_SNR": 164680699.23062414,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 3.947770181202485e-07,
+          "target_log_power": -64.03648137648987,
+          "author_amplitude_SNR": 392.2433406258215,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 3.965358118386878e-07,
+        "target_log_power": -64.01717584685333,
+        "author_amplitude_SNR": 437.93287758088684,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 3.9529761736467874e-07,
+        "target_log_power": -64.03075803335985,
+        "author_amplitude_SNR": 14804015.098119853,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c00",
+      "rate_hz": 35.0,
+      "depth": 0.0625,
+      "level_db": 80.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 1.529850685574703e-07,
+          "target_log_power": -68.15350954538872,
+          "author_amplitude_SNR": 63098.199761369935,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 1.1794688207221937e-07,
+          "target_log_power": -69.28313535208464,
+          "author_amplitude_SNR": 351528.9613947972,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 6.953328158509791e-08,
+          "target_log_power": -71.57807273840773,
+          "author_amplitude_SNR": 465850.01824282174,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 2.6319232119905217e-08,
+          "target_log_power": -75.79726785686985,
+          "author_amplitude_SNR": 530261.9378114602,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 7.550082655312391e-09,
+          "target_log_power": -81.22048293860934,
+          "author_amplitude_SNR": 545727.4803522622,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 1.959768664922662e-09,
+          "target_log_power": -87.07795190621596,
+          "author_amplitude_SNR": 544905.403818167,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 9.093393699881647e-08,
+          "target_log_power": -70.41274005659143,
+          "author_amplitude_SNR": 2576061.8943944476,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 3.160370808323876e-08,
+          "target_log_power": -75.00261958343283,
+          "author_amplitude_SNR": 5028985.373455988,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 4.527919678117522e-09,
+          "target_log_power": -83.44101285808243,
+          "author_amplitude_SNR": 6914449.0700107915,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 3.726108747203915e-10,
+          "target_log_power": -94.28744474286424,
+          "author_amplitude_SNR": 7557416.70083519,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 2.510508173900809e-11,
+          "target_log_power": -106.00238360278786,
+          "author_amplitude_SNR": 7657212.67971027,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 5.0249518623153e-09,
+          "target_log_power": -82.98868094311646,
+          "author_amplitude_SNR": 48.60646329109968,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 4.786906239190525e-09,
+        "target_log_power": -83.19945078931454,
+        "author_amplitude_SNR": 37.7700684406014,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 5.061699757005026e-09,
+        "target_log_power": -82.95703619300865,
+        "author_amplitude_SNR": 598535.9420609833,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c01",
+      "rate_hz": 35.0,
+      "depth": 0.125,
+      "level_db": 80.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 6.116217366942848e-07,
+          "target_log_power": -62.13517088402568,
+          "author_amplitude_SNR": 130463.78018177762,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 4.71543634722505e-07,
+          "target_log_power": -63.26478113229126,
+          "author_amplitude_SNR": 724776.8039425532,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 2.779892850769653e-07,
+          "target_log_power": -65.55971943368358,
+          "author_amplitude_SNR": 960560.876600057,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 1.0522246869917157e-07,
+          "target_log_power": -69.77891513127622,
+          "author_amplitude_SNR": 1093423.7698901182,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 3.0184705712446463e-08,
+          "target_log_power": -75.20213053969316,
+          "author_amplitude_SNR": 1125340.249154463,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 7.83501860191915e-09,
+          "target_log_power": -81.05959968091211,
+          "author_amplitude_SNR": 1123658.0910027525,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 3.6354810147937215e-07,
+          "target_log_power": -64.39438118986517,
+          "author_amplitude_SNR": 5319831.955101814,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 1.2634963459823728e-07,
+          "target_log_power": -68.98426009717147,
+          "author_amplitude_SNR": 10385617.918477945,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 1.8102339413803343e-08,
+          "target_log_power": -77.42265296464905,
+          "author_amplitude_SNR": 14279596.87961055,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 1.4896750309158887e-09,
+          "target_log_power": -88.26908461569428,
+          "author_amplitude_SNR": 15607450.431319026,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 1.0036855353830925e-10,
+          "target_log_power": -99.98402334641247,
+          "author_amplitude_SNR": 15813436.937269796,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 2.0039523897219917e-08,
+          "target_log_power": -76.98112600732257,
+          "author_amplitude_SNR": 64.44748135752036,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 2.0579752136499207e-08,
+        "target_log_power": -76.86559860205213,
+        "author_amplitude_SNR": 68.1700792288243,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 2.023696953734318e-08,
+        "target_log_power": -76.9385452205693,
+        "author_amplitude_SNR": 1233145.0263999025,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c02",
+      "rate_hz": 35.0,
+      "depth": 0.25,
+      "level_db": 80.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 2.44128420701098e-06,
+          "target_log_power": -56.1238165837402,
+          "author_amplitude_SNR": 279742.85311454197,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 1.882166741135732e-06,
+          "target_log_power": -57.253419050599575,
+          "author_amplitude_SNR": 1544442.7398835467,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 1.1095943049477179e-06,
+          "target_log_power": -59.54835780968772,
+          "author_amplitude_SNR": 2047237.1841249173,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 4.1999548364446563e-07,
+          "target_log_power": -63.767553796945585,
+          "author_amplitude_SNR": 2330623.941491056,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 1.2048224827005052e-07,
+          "target_log_power": -69.19076936875724,
+          "author_amplitude_SNR": 2398769.7191445525,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 3.127347493512326e-08,
+          "target_log_power": -75.04823859681213,
+          "author_amplitude_SNR": 2395243.49738616,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 1.4511032720513914e-06,
+          "target_log_power": -58.383016786125346,
+          "author_amplitude_SNR": 11375386.444729768,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 5.043249586833454e-07,
+          "target_log_power": -62.97289538384134,
+          "author_amplitude_SNR": 22207255.56089816,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 7.225554734480151e-08,
+          "target_log_power": -71.41128804782446,
+          "author_amplitude_SNR": 30533859.586861078,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 5.9460429483571105e-09,
+          "target_log_power": -82.25771958204217,
+          "author_amplitude_SNR": 33374442.93529422,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 4.006214284946974e-10,
+          "target_log_power": -93.97265824817504,
+          "author_amplitude_SNR": 33815884.57941427,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 8.21043443733596e-08,
+          "target_log_power": -70.85633862521726,
+          "author_amplitude_SNR": 122.82483050440268,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 7.891907522700504e-08,
+        "target_log_power": -71.02818012448759,
+        "author_amplitude_SNR": 132.93829509745777,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 8.078636034623744e-08,
+        "target_log_power": -70.92661957621416,
+        "author_amplitude_SNR": 2624507.456559737,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c03",
+      "rate_hz": 35.0,
+      "depth": 0.5,
+      "level_db": 80.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 9.670695544703509e-06,
+          "target_log_power": -50.14542289064519,
+          "author_amplitude_SNR": 652719.8563023251,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 7.455861874883576e-06,
+          "target_log_power": -51.27502146192101,
+          "author_amplitude_SNR": 3550658.1471494627,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 4.395456182130357e-06,
+          "target_log_power": -53.569960450268866,
+          "author_amplitude_SNR": 4708488.6841002945,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 1.6637357231808408e-06,
+          "target_log_power": -57.789156582613,
+          "author_amplitude_SNR": 5361433.327013484,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 4.772685052214093e-07,
+          "target_log_power": -63.21237223626306,
+          "author_amplitude_SNR": 5518823.389044456,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 1.2388417962151475e-07,
+          "target_log_power": -69.0698415078103,
+          "author_amplitude_SNR": 5511026.943704844,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 5.748283727066643e-06,
+          "target_log_power": -52.40461803854035,
+          "author_amplitude_SNR": 26362376.80919562,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 1.997792377780049e-06,
+          "target_log_power": -56.994496481769716,
+          "author_amplitude_SNR": 51470963.02942235,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 2.8622732749737026e-07,
+          "target_log_power": -65.4328890441713,
+          "author_amplitude_SNR": 70773278.12173353,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 2.355417774401043e-08,
+          "target_log_power": -76.27932052006175,
+          "author_amplitude_SNR": 77357224.18294616,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 1.586989614241799e-09,
+          "target_log_power": -87.99425915395268,
+          "author_amplitude_SNR": 78378827.96711835,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 3.22265087190363e-07,
+          "target_log_power": -64.91786741530359,
+          "author_amplitude_SNR": 263.57991771250425,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 3.1955529588025206e-07,
+        "target_log_power": -64.9545398064238,
+        "author_amplitude_SNR": 216.78444719494783,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 3.202091061863497e-07,
+        "target_log_power": -64.9456632166641,
+        "author_amplitude_SNR": 6026761.034706337,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c04",
+      "rate_hz": 35.0,
+      "depth": 1.0,
+      "level_db": 80.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 3.47234304737133e-05,
+          "target_log_power": -44.593773755978496,
+          "author_amplitude_SNR": 1826985.0659349426,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 2.6770899276971048e-05,
+          "target_log_power": -45.72337039927504,
+          "author_amplitude_SNR": 10332468.389469897,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 1.5782254754574457e-05,
+          "target_log_power": -48.01830950586862,
+          "author_amplitude_SNR": 13688510.612100687,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 5.973782808429945e-06,
+          "target_log_power": -52.23750571289152,
+          "author_amplitude_SNR": 15578613.79381793,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 1.713672624892679e-06,
+          "target_log_power": -57.66072140862249,
+          "author_amplitude_SNR": 16031605.642128844,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 4.4481654217586827e-07,
+          "target_log_power": -63.51819070252188,
+          "author_amplitude_SNR": 16006757.254417961,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 2.063969905797044e-05,
+          "target_log_power": -46.85296639332406,
+          "author_amplitude_SNR": 75266496.77918169,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 7.173242681534848e-06,
+          "target_log_power": -51.442844760837616,
+          "author_amplitude_SNR": 146926314.37611425,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 1.02772346549477e-06,
+          "target_log_power": -59.88123727330843,
+          "author_amplitude_SNR": 202002749.59270608,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 8.457327100673422e-08,
+          "target_log_power": -70.72766872049117,
+          "author_amplitude_SNR": 220782228.0900255,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 5.698220701169735e-09,
+          "target_log_power": -82.4426073385331,
+          "author_amplitude_SNR": 223677055.3781861,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 1.1547537230704946e-06,
+          "target_log_power": -59.37510628859407,
+          "author_amplitude_SNR": 602.9760215981217,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 1.1549215169074997e-06,
+        "target_log_power": -59.37447527401353,
+        "author_amplitude_SNR": 432.78593143970886,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 1.1567285278137608e-06,
+        "target_log_power": -59.36768553499601,
+        "author_amplitude_SNR": 17663517.1689777,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c05",
+      "rate_hz": 40.0,
+      "depth": 0.0625,
+      "level_db": 80.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 1.4431630155382374e-07,
+          "target_log_power": -68.40684609481646,
+          "author_amplitude_SNR": 60797.0198082409,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 1.0401055067437253e-07,
+          "target_log_power": -69.82922604285336,
+          "author_amplitude_SNR": 330493.81502436835,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 5.6250150322023244e-08,
+          "target_log_power": -72.49876312613259,
+          "author_amplitude_SNR": 419476.3214157097,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 1.9828749419115778e-08,
+          "target_log_power": -77.02704675482235,
+          "author_amplitude_SNR": 460776.76658710156,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 5.52338483486264e-09,
+          "target_log_power": -82.57794696802611,
+          "author_amplitude_SNR": 467291.5344400832,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 1.4214342711289445e-09,
+          "target_log_power": -88.47273217820872,
+          "author_amplitude_SNR": 464585.2133082123,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 7.496143852900026e-08,
+          "target_log_power": -71.25162087819153,
+          "author_amplitude_SNR": 2338311.5127544347,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 2.192453107085811e-08,
+          "target_log_power": -76.59069686697,
+          "author_amplitude_SNR": 4187556.4639635244,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 2.7244163750521153e-09,
+          "target_log_power": -85.6472651806297,
+          "author_amplitude_SNR": 5361973.094598302,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 2.1139435332933005e-10,
+          "target_log_power": -96.74906617552081,
+          "author_amplitude_SNR": 5690747.610144782,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 1.400026673435316e-11,
+          "target_log_power": -108.53863690025034,
+          "author_amplitude_SNR": 5715540.322328004,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 3.6771610941724506e-09,
+          "target_log_power": -84.3448734353945,
+          "author_amplitude_SNR": 34.504434761108364,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 3.650503020704927e-09,
+        "target_log_power": -84.37647287854631,
+        "author_amplitude_SNR": 35.71425512223833,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 3.672011487124608e-09,
+        "target_log_power": -84.35095968868664,
+        "author_amplitude_SNR": 510268.27539224084,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c06",
+      "rate_hz": 40.0,
+      "depth": 0.125,
+      "level_db": 80.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 5.76875727683216e-07,
+          "target_log_power": -62.389177338014434,
+          "author_amplitude_SNR": 125720.03815593346,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 4.15761503570211e-07,
+          "target_log_power": -63.811557255890236,
+          "author_amplitude_SNR": 680996.3078494631,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 2.2484879575264055e-07,
+          "target_log_power": -66.48109434088406,
+          "author_amplitude_SNR": 864438.6870174322,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 7.926148466318683e-08,
+          "target_log_power": -71.00937797066291,
+          "author_amplitude_SNR": 949602.519572865,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 2.207863305253275e-08,
+          "target_log_power": -76.56027818448236,
+          "author_amplitude_SNR": 963056.4818169423,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 5.681900974941551e-09,
+          "target_log_power": -82.45506339499252,
+          "author_amplitude_SNR": 957492.7543047046,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 2.996439813960302e-07,
+          "target_log_power": -65.23394441053574,
+          "author_amplitude_SNR": 4828030.142055496,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 8.763912922211871e-08,
+          "target_log_power": -70.57301946217534,
+          "author_amplitude_SNR": 8646641.365303664,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 1.0890335936316461e-08,
+          "target_log_power": -79.62958723271015,
+          "author_amplitude_SNR": 11071681.253917838,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 8.450087507912936e-10,
+          "target_log_power": -90.73138793534694,
+          "author_amplitude_SNR": 11750330.786914356,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 5.5963407457193325e-11,
+          "target_log_power": -102.52095850384575,
+          "author_amplitude_SNR": 11801080.685039526,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 1.5029182176020835e-08,
+          "target_log_power": -78.23064651223122,
+          "author_amplitude_SNR": 79.6279768853599,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 1.4440327371137467e-08,
+        "target_log_power": -78.40422960930721,
+        "author_amplitude_SNR": 70.62937797201582,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 1.4678747749519516e-08,
+        "target_log_power": -78.33310992694527,
+        "author_amplitude_SNR": 1050500.785239125,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c07",
+      "rate_hz": 40.0,
+      "depth": 0.25,
+      "level_db": 80.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 2.3011086721877012e-06,
+          "target_log_power": -56.38062870850259,
+          "author_amplitude_SNR": 269608.6157840499,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 1.6584376156920266e-06,
+          "target_log_power": -57.803008603942885,
+          "author_amplitude_SNR": 1449147.8858511616,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 8.969029056416701e-07,
+          "target_log_power": -60.47254569025463,
+          "author_amplitude_SNR": 1839912.0794221102,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 3.1616738550127806e-07,
+          "target_log_power": -65.00082932086809,
+          "author_amplitude_SNR": 2021416.510010666,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 8.806980737955374e-08,
+          "target_log_power": -70.55172953515854,
+          "author_amplitude_SNR": 2050181.3794404739,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 2.2664624353931735e-08,
+          "target_log_power": -76.44651474591905,
+          "author_amplitude_SNR": 2038401.0590551938,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 1.1952556573143917e-06,
+          "target_log_power": -59.225391920499874,
+          "author_amplitude_SNR": 10318465.005073013,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 3.495854507467279e-07,
+          "target_log_power": -64.56446650385166,
+          "author_amplitude_SNR": 18479923.158430226,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 4.344067848250014e-08,
+          "target_log_power": -73.62103400295251,
+          "author_amplitude_SNR": 23663526.360645,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 3.3706723931699335e-09,
+          "target_log_power": -84.72283455949076,
+          "author_amplitude_SNR": 25114952.933786113,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 2.2323356505387225e-10,
+          "target_log_power": -96.51240504977605,
+          "author_amplitude_SNR": 25223951.551327445,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 5.937403895004437e-08,
+          "target_log_power": -72.26403406959844,
+          "author_amplitude_SNR": 134.78907242139127,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 5.9317382929855045e-08,
+        "target_log_power": -72.26818018199879,
+        "author_amplitude_SNR": 223.79033098789213,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 5.856225107391598e-08,
+        "target_log_power": -72.3238223778658,
+        "author_amplitude_SNR": 2232155.176237533,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c08",
+      "rate_hz": 40.0,
+      "depth": 0.5,
+      "level_db": 80.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 9.08858599676976e-06,
+          "target_log_power": -50.41503679106768,
+          "author_amplitude_SNR": 628935.6447322203,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 6.550256908811788e-06,
+          "target_log_power": -51.83741666131691,
+          "author_amplitude_SNR": 3320854.407077876,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 3.542457308341387e-06,
+          "target_log_power": -54.506953749163465,
+          "author_amplitude_SNR": 4218359.847423402,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 1.2487521872580277e-06,
+          "target_log_power": -59.035237380746615,
+          "author_amplitude_SNR": 4635699.352857709,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 3.478453807257946e-07,
+          "target_log_power": -64.5861375955836,
+          "author_amplitude_SNR": 4702298.061342286,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 8.951745350023039e-08,
+          "target_log_power": -70.48092280663442,
+          "author_amplitude_SNR": 4675598.194029655,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 4.720849917838719e-06,
+          "target_log_power": -53.25979806154329,
+          "author_amplitude_SNR": 23873164.057578284,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 1.3807427098319797e-06,
+          "target_log_power": -58.59887241124818,
+          "author_amplitude_SNR": 42759512.53658772,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 1.7157579603982434e-07,
+          "target_log_power": -67.65543977488137,
+          "author_amplitude_SNR": 54756103.38932441,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 1.3313001291878428e-08,
+          "target_log_power": -78.75724025850221,
+          "author_amplitude_SNR": 58116043.48457178,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 8.816961187521018e-10,
+          "target_log_power": -90.54681070978458,
+          "author_amplitude_SNR": 58366464.71902202,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 2.3149686163670183e-07,
+          "target_log_power": -66.35454892262017,
+          "author_amplitude_SNR": 288.5086705022334,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 2.3297878228590855e-07,
+        "target_log_power": -66.32683628998596,
+        "author_amplitude_SNR": 362.2624528916197,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 2.314769926607204e-07,
+        "target_log_power": -66.35492168607344,
+        "author_amplitude_SNR": 5108081.59550288,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c09",
+      "rate_hz": 40.0,
+      "depth": 1.0,
+      "level_db": 80.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 3.186371075859487e-05,
+          "target_log_power": -44.96703648869514,
+          "author_amplitude_SNR": 1732149.9221331405,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 2.2964572807014442e-05,
+          "target_log_power": -46.389416290303785,
+          "author_amplitude_SNR": 9600531.483185047,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 1.2419515727852796e-05,
+          "target_log_power": -49.05895338203049,
+          "author_amplitude_SNR": 12180558.4734115,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 4.378005455291872e-06,
+          "target_log_power": -53.58723701607356,
+          "author_amplitude_SNR": 13376967.574108236,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 1.2195125577897808e-06,
+          "target_log_power": -59.13813723229933,
+          "author_amplitude_SNR": 13564603.932849932,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 3.138396101122552e-07,
+          "target_log_power": -65.03292244408858,
+          "author_amplitude_SNR": 13485285.649982546,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 1.655085095640637e-05,
+          "target_log_power": -47.81179672210261,
+          "author_amplitude_SNR": 67400263.04424188,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 4.840752787922232e-06,
+          "target_log_power": -53.15087095748418,
+          "author_amplitude_SNR": 120696296.08469358,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 6.0152845262939e-07,
+          "target_log_power": -62.20743825468454,
+          "author_amplitude_SNR": 154540709.32992768,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 4.667411906465081e-08,
+          "target_log_power": -73.30923870250261,
+          "author_amplitude_SNR": 164013471.05808327,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 3.0911429289536762e-09,
+          "target_log_power": -85.09880913467661,
+          "author_amplitude_SNR": 164680673.7836999,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 8.170438715256822e-07,
+          "target_log_power": -60.87754623210579,
+          "author_amplitude_SNR": 644.1813859601076,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 8.133168867285832e-07,
+        "target_log_power": -60.89740210440654,
+        "author_amplitude_SNR": 581.554144370833,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 8.17174478218319e-07,
+        "target_log_power": -60.876852056005745,
+        "author_amplitude_SNR": 14892729.845174894,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c00",
+      "rate_hz": 35.0,
+      "depth": 0.0625,
+      "level_db": 83.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 3.0524534204565137e-07,
+          "target_log_power": -65.15350954538872,
+          "author_amplitude_SNR": 63098.199761504395,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 2.3533496896677818e-07,
+          "target_log_power": -66.28313535208464,
+          "author_amplitude_SNR": 351528.9614071581,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 1.3873713638286575e-07,
+          "target_log_power": -68.57807273840771,
+          "author_amplitude_SNR": 465850.018287182,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 5.251377200776549e-08,
+          "target_log_power": -72.79726785686984,
+          "author_amplitude_SNR": 530261.9377591853,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 1.5064395397045078e-08,
+          "target_log_power": -78.22048293860931,
+          "author_amplitude_SNR": 545727.4802815806,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 3.910252563177035e-09,
+          "target_log_power": -84.07795190621599,
+          "author_amplitude_SNR": 544905.4036783559,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 1.8143705764549308e-07,
+          "target_log_power": -67.41274005659142,
+          "author_amplitude_SNR": 2576061.8947882014,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 6.305768775176381e-08,
+          "target_log_power": -72.00261958343282,
+          "author_amplitude_SNR": 5028985.380444375,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 9.034387498953889e-09,
+          "target_log_power": -80.44101285808244,
+          "author_amplitude_SNR": 6914449.084352982,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 7.43456436477189e-10,
+          "target_log_power": -91.28744474286422,
+          "author_amplitude_SNR": 7557416.845875945,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 5.009122350805149e-11,
+          "target_log_power": -103.00238360278826,
+          "author_amplitude_SNR": 7657212.4161506975,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 1.1112202922298057e-08,
+          "target_log_power": -79.5419983645424,
+          "author_amplitude_SNR": 52.27452991342334,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 1.0231729363543454e-08,
+        "target_log_power": -79.90050955772769,
+        "author_amplitude_SNR": 48.32990630844934,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 1.0614389947136912e-08,
+        "target_log_power": -79.74104961479672,
+        "author_amplitude_SNR": 603967.4143456733,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c01",
+      "rate_hz": 35.0,
+      "depth": 0.125,
+      "level_db": 83.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 1.2203458022419278e-06,
+          "target_log_power": -59.135170884025676,
+          "author_amplitude_SNR": 130463.78018172133,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 9.408532442252665e-07,
+          "target_log_power": -60.264781132291255,
+          "author_amplitude_SNR": 724776.8039422836,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 5.546615444792107e-07,
+          "target_log_power": -62.55971943368357,
+          "author_amplitude_SNR": 960560.8766591,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 2.0994642648344983e-07,
+          "target_log_power": -66.77891513127621,
+          "author_amplitude_SNR": 1093423.7700480118,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 6.022640579647073e-08,
+          "target_log_power": -72.20213053969314,
+          "author_amplitude_SNR": 1125340.2490880291,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 1.563291735348949e-08,
+          "target_log_power": -78.0595996809121,
+          "author_amplitude_SNR": 1123658.0907751718,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 7.253738265602738e-07,
+          "target_log_power": -61.39438118986518,
+          "author_amplitude_SNR": 5319831.955395113,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 2.5210066442395123e-07,
+          "target_log_power": -65.98426009717146,
+          "author_amplitude_SNR": 10385617.912440361,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 3.6118915645137724e-08,
+          "target_log_power": -74.42265296464902,
+          "author_amplitude_SNR": 14279596.938922817,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 2.9722924507365827e-09,
+          "target_log_power": -85.26908461569427,
+          "author_amplitude_SNR": 15607450.406022714,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 2.0026159248293059e-10,
+          "target_log_power": -96.98402334641233,
+          "author_amplitude_SNR": 15813436.718685908,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 4.2049208060080485e-08,
+          "target_log_power": -73.76242179137789,
+          "author_amplitude_SNR": 98.6293845245041,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 4.121935653822323e-08,
+        "target_log_power": -73.84898792131773,
+        "author_amplitude_SNR": 98.44639320251389,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 4.2437053929281506e-08,
+        "target_log_power": -73.72254773372649,
+        "author_amplitude_SNR": 1243891.5332421025,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c02",
+      "rate_hz": 35.0,
+      "depth": 0.25,
+      "level_db": 83.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 4.871002378377698e-06,
+          "target_log_power": -53.123816583740194,
+          "author_amplitude_SNR": 279742.8531139675,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 3.7554163690759167e-06,
+          "target_log_power": -54.25341905059958,
+          "author_amplitude_SNR": 1544442.7398844953,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 2.2139317015662714e-06,
+          "target_log_power": -56.548357809687715,
+          "author_amplitude_SNR": 2047237.1839177983,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 8.38001160972932e-07,
+          "target_log_power": -60.76755379694558,
+          "author_amplitude_SNR": 2330623.9412461915,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 2.403936895959568e-07,
+          "target_log_power": -66.19076936875723,
+          "author_amplitude_SNR": 2398769.7186202332,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 6.239878599617515e-08,
+          "target_log_power": -72.04823859681213,
+          "author_amplitude_SNR": 2395243.49774305,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 2.895331673852181e-06,
+          "target_log_power": -55.38301678612534,
+          "author_amplitude_SNR": 11375386.44641296,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 1.0062605845591181e-06,
+          "target_log_power": -59.97289538384132,
+          "author_amplitude_SNR": 22207255.544782177,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 1.441687706645324e-07,
+          "target_log_power": -68.41128804782446,
+          "author_amplitude_SNR": 30533859.767289337,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 1.186391541804348e-08,
+          "target_log_power": -79.25771958204213,
+          "author_amplitude_SNR": 33374443.063316017,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 7.993448388444208e-10,
+          "target_log_power": -90.97265824817529,
+          "author_amplitude_SNR": 33815883.579225555,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 1.6679020571489247e-07,
+          "target_log_power": -67.7782945566989,
+          "author_amplitude_SNR": 184.80821236225395,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 1.701773561464512e-07,
+        "target_log_power": -67.69098227770118,
+        "author_amplitude_SNR": 211.9767212486721,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 1.6941143259414937e-07,
+        "target_log_power": -67.71057285002857,
+        "author_amplitude_SNR": 2645722.0739045995,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c03",
+      "rate_hz": 35.0,
+      "depth": 0.5,
+      "level_db": 83.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 1.929557437988438e-05,
+          "target_log_power": -47.145422890645186,
+          "author_amplitude_SNR": 652719.8563025887,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 1.4876400224568442e-05,
+          "target_log_power": -48.275021461921,
+          "author_amplitude_SNR": 3550658.1471670433,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 8.770088077301705e-06,
+          "target_log_power": -50.56996045026886,
+          "author_amplitude_SNR": 4708488.6834447775,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 3.3195891905302353e-06,
+          "target_log_power": -54.789156582612996,
+          "author_amplitude_SNR": 5361433.327297778,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 9.52275862589807e-07,
+          "target_log_power": -60.212372236263064,
+          "author_amplitude_SNR": 5518823.388084046,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 2.4718143501964406e-07,
+          "target_log_power": -66.06984150781028,
+          "author_amplitude_SNR": 5511026.943196673,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 1.1469333896364941e-05,
+          "target_log_power": -49.40461803854034,
+          "author_amplitude_SNR": 26362376.81984443,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 3.98611984451661e-06,
+          "target_log_power": -53.9944964817697,
+          "author_amplitude_SNR": 51470963.01730222,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 5.710986000697601e-07,
+          "target_log_power": -62.43288904417129,
+          "author_amplitude_SNR": 70773278.57958423,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 4.699676321270278e-08,
+          "target_log_power": -73.27932052006175,
+          "author_amplitude_SNR": 77357225.07299858,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 3.166460571543645e-09,
+          "target_log_power": -84.99425915395271,
+          "author_amplitude_SNR": 78378831.23773517,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 6.727525936482704e-07,
+          "target_log_power": -61.72144619235021,
+          "author_amplitude_SNR": 690.685164299968,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 6.745695688198183e-07,
+        "target_log_power": -61.70973254596163,
+        "author_amplitude_SNR": 446.389585043656,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 6.715354673702303e-07,
+        "target_log_power": -61.72931044981257,
+        "author_amplitude_SNR": 6070719.882442569,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c04",
+      "rate_hz": 35.0,
+      "depth": 1.0,
+      "level_db": 83.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 6.928235227064227e-05,
+          "target_log_power": -41.59377375597849,
+          "author_amplitude_SNR": 1826985.0659455452,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 5.341496646516805e-05,
+          "target_log_power": -42.723370399275026,
+          "author_amplitude_SNR": 10332468.389631866,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 3.1489738157040886e-05,
+          "target_log_power": -45.01830950586863,
+          "author_amplitude_SNR": 13688510.612868728,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 1.1919263715469254e-05,
+          "target_log_power": -49.23750571289151,
+          "author_amplitude_SNR": 15578613.793222824,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 3.4192264086421703e-06,
+          "target_log_power": -54.66072140862248,
+          "author_amplitude_SNR": 16031605.638525765,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 8.875256836782759e-07,
+          "target_log_power": -60.51819070252187,
+          "author_amplitude_SNR": 16006757.263038129,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 4.118161372266717e-05,
+          "target_log_power": -43.85296639332405,
+          "author_amplitude_SNR": 75266496.80049598,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 1.4312500798592824e-05,
+          "target_log_power": -48.44284476083761,
+          "author_amplitude_SNR": 146926314.86616394,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 2.0505779009109375e-06,
+          "target_log_power": -56.881237273308415,
+          "author_amplitude_SNR": 202002750.64006916,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 1.6874586049338726e-07,
+          "target_log_power": -67.72766872049115,
+          "author_amplitude_SNR": 220782233.15957156,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 1.1369445027419512e-08,
+          "target_log_power": -79.4426073385331,
+          "author_amplitude_SNR": 223677064.03712568,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 2.4274269674559103e-06,
+          "target_log_power": -56.14853827581864,
+          "author_amplitude_SNR": 904.8007796790746,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 2.4308067926780674e-06,
+        "target_log_power": -56.14249558724886,
+        "author_amplitude_SNR": 750.8450197574009,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 2.4298169936130894e-06,
+        "target_log_power": -56.14426434902494,
+        "author_amplitude_SNR": 17846761.74999363,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c05",
+      "rate_hz": 40.0,
+      "depth": 0.0625,
+      "level_db": 83.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 2.8794887792602987e-07,
+          "target_log_power": -65.40684609481646,
+          "author_amplitude_SNR": 60797.01980818463,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 2.0752833211973683e-07,
+          "target_log_power": -66.82922604285336,
+          "author_amplitude_SNR": 330493.8150198154,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 1.1223380514886779e-07,
+          "target_log_power": -69.49876312613257,
+          "author_amplitude_SNR": 419476.32142565,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 3.9563556468922714e-08,
+          "target_log_power": -74.02704675482236,
+          "author_amplitude_SNR": 460776.76652872213,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 1.1020601612072104e-08,
+          "target_log_power": -79.57794696802608,
+          "author_amplitude_SNR": 467291.5346035534,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 2.836134234388743e-09,
+          "target_log_power": -85.47273217820887,
+          "author_amplitude_SNR": 464585.21335363004,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 1.495677333727708e-07,
+          "target_log_power": -68.25162087819153,
+          "author_amplitude_SNR": 2338311.5129207475,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 4.374519061904758e-08,
+          "target_log_power": -73.59069686697,
+          "author_amplitude_SNR": 4187556.462889261,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 5.435925323425486e-09,
+          "target_log_power": -82.6472651806298,
+          "author_amplitude_SNR": 5361973.114783676,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 4.217871867952437e-10,
+          "target_log_power": -93.74906617552065,
+          "author_amplitude_SNR": 5690747.490044653,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 2.7934204614552364e-11,
+          "target_log_power": -105.53863690025265,
+          "author_amplitude_SNR": 5715540.157898319,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 7.217470831946177e-09,
+          "target_log_power": -81.41614962563338,
+          "author_amplitude_SNR": 63.1411691738065,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 7.3704674354279075e-09,
+        "target_log_power": -81.32504968288904,
+        "author_amplitude_SNR": 76.55516358346482,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 7.666580680883944e-09,
+        "target_log_power": -81.15398289575161,
+        "author_amplitude_SNR": 513740.69989404717,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c06",
+      "rate_hz": 40.0,
+      "depth": 0.125,
+      "level_db": 83.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 1.1510183998665719e-06,
+          "target_log_power": -59.38917733801443,
+          "author_amplitude_SNR": 125720.0381564982,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 8.295532600884429e-07,
+          "target_log_power": -60.81155725589022,
+          "author_amplitude_SNR": 680996.3078421504,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 4.486323287313792e-07,
+          "target_log_power": -63.481094340884056,
+          "author_amplitude_SNR": 864438.6870195203,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 1.5814745337694067e-07,
+          "target_log_power": -68.00937797066291,
+          "author_amplitude_SNR": 949602.5193912728,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 4.4052664495744816e-08,
+          "target_log_power": -73.56027818448237,
+          "author_amplitude_SNR": 963056.4818933215,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 1.1336882892685887e-08,
+          "target_log_power": -79.4550633949925,
+          "author_amplitude_SNR": 957492.7543179203,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 5.97868343986737e-07,
+          "target_log_power": -62.23394441053573,
+          "author_amplitude_SNR": 4828030.143023839,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 1.7486305185358157e-07,
+          "target_log_power": -67.57301946217534,
+          "author_amplitude_SNR": 8646641.363627076,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 2.172907689108348e-08,
+          "target_log_power": -76.62958723271016,
+          "author_amplitude_SNR": 11071681.266790513,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 1.6860141162727769e-09,
+          "target_log_power": -87.731387935347,
+          "author_amplitude_SNR": 11750330.75948415,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 1.1166167791657852e-10,
+          "target_log_power": -99.52095850384603,
+          "author_amplitude_SNR": 11801081.190049857,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 3.0703283043094305e-08,
+          "target_log_power": -75.12815183764913,
+          "author_amplitude_SNR": 106.3735935173162,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 3.026318903913354e-08,
+        "target_log_power": -75.19085309322641,
+        "author_amplitude_SNR": 115.76276627212458,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 3.064710120773229e-08,
+        "target_log_power": -75.13610597459525,
+        "author_amplitude_SNR": 1057212.4276694343,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c07",
+      "rate_hz": 40.0,
+      "depth": 0.25,
+      "level_db": 83.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 4.591315416264206e-06,
+          "target_log_power": -53.380628708502584,
+          "author_amplitude_SNR": 269608.6157838264,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 3.3090180763171447e-06,
+          "target_log_power": -54.80300860394288,
+          "author_amplitude_SNR": 1449147.8858522996,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 1.7895565678129148e-06,
+          "target_log_power": -57.472545690254634,
+          "author_amplitude_SNR": 1839912.0793465218,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 6.308368695129388e-07,
+          "target_log_power": -62.000829320868085,
+          "author_amplitude_SNR": 2021416.5099412713,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 1.7572236775099198e-07,
+          "target_log_power": -67.55172953515854,
+          "author_amplitude_SNR": 2050181.3791288086,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 4.5221870856325856e-08,
+          "target_log_power": -73.44651474591905,
+          "author_amplitude_SNR": 2038401.060096045,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 2.384848569792767e-06,
+          "target_log_power": -56.22539192049986,
+          "author_amplitude_SNR": 10318465.00634495,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 6.975146757363565e-07,
+          "target_log_power": -61.56446650385165,
+          "author_amplitude_SNR": 18479923.158144966,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 8.667554871281219e-08,
+          "target_log_power": -70.6210340029525,
+          "author_amplitude_SNR": 23663526.43970489,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 6.725375602198097e-09,
+          "target_log_power": -81.72283455949068,
+          "author_amplitude_SNR": 25114953.82792695,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 4.4540951978819797e-10,
+          "target_log_power": -93.51240504977552,
+          "author_amplitude_SNR": 25223955.5386175,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 1.2245935817522385e-07,
+          "target_log_power": -69.1200802108589,
+          "author_amplitude_SNR": 167.7244802880264,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 1.2134088179892507e-07,
+        "target_log_power": -69.15992853309757,
+        "author_amplitude_SNR": 304.9669912324185,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 1.222727447135218e-07,
+        "target_log_power": -69.12670338872702,
+        "author_amplitude_SNR": 2244796.4023117386,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c08",
+      "rate_hz": 40.0,
+      "depth": 0.5,
+      "level_db": 83.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 1.8134113135708605e-05,
+          "target_log_power": -47.41503679106767,
+          "author_amplitude_SNR": 628935.6447353361,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 1.3069480763516723e-05,
+          "target_log_power": -48.8374166613169,
+          "author_amplitude_SNR": 3320854.407113103,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 7.0681315697196695e-06,
+          "target_log_power": -51.50695374916346,
+          "author_amplitude_SNR": 4218359.847494138,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 2.4915881799709085e-06,
+          "target_log_power": -56.03523738074661,
+          "author_amplitude_SNR": 4635699.353599893,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 6.940427795981824e-07,
+          "target_log_power": -61.58613759558358,
+          "author_amplitude_SNR": 4702298.059623757,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 1.7861080150098905e-07,
+          "target_log_power": -67.48092280663442,
+          "author_amplitude_SNR": 4675598.190384129,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 9.419333935687544e-06,
+          "target_log_power": -50.259798061543286,
+          "author_amplitude_SNR": 23873164.060926326,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 2.754943895595767e-06,
+          "target_log_power": -55.59887241124818,
+          "author_amplitude_SNR": 42759512.507506125,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 3.4233871999904947e-07,
+          "target_log_power": -64.65543977488136,
+          "author_amplitude_SNR": 54756103.3157724,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 2.6562929776817398e-08,
+          "target_log_power": -75.75724025850215,
+          "author_amplitude_SNR": 58116045.68314529,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 1.7592150390003715e-09,
+          "target_log_power": -87.54681070978464,
+          "author_amplitude_SNR": 58366471.07543443,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 4.85691954267326e-07,
+          "target_log_power": -63.13639090774946,
+          "author_amplitude_SNR": 561.2431171287271,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 4.847800321400819e-07,
+        "target_log_power": -63.14455276857388,
+        "author_amplitude_SNR": 379.224915431286,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 4.833682159848957e-07,
+        "target_log_power": -63.15721910147221,
+        "author_amplitude_SNR": 5132465.469439098,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c09",
+      "rate_hz": 40.0,
+      "depth": 1.0,
+      "level_db": 83.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 6.357646129169286e-05,
+          "target_log_power": -41.96703648869514,
+          "author_amplitude_SNR": 1732149.9221287498,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 4.582034670119508e-05,
+          "target_log_power": -43.389416290303785,
+          "author_amplitude_SNR": 9600531.483498143,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 2.478019170194803e-05,
+          "target_log_power": -46.05895338203048,
+          "author_amplitude_SNR": 12180558.47411076,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 8.73526929967206e-06,
+          "target_log_power": -50.58723701607355,
+          "author_amplitude_SNR": 13376967.572600072,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 2.43324744918926e-06,
+          "target_log_power": -56.13813723229933,
+          "author_amplitude_SNR": 13564603.92411348,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 6.261923470015085e-07,
+          "target_log_power": -62.032922444088584,
+          "author_amplitude_SNR": 13485285.629488219,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 3.3023289193984324e-05,
+          "target_log_power": -44.811796722102606,
+          "author_amplitude_SNR": 67400263.03779049,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 9.658571613821785e-06,
+          "target_log_power": -50.15087095748417,
+          "author_amplitude_SNR": 120696295.98389307,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 1.2002070529129665e-06,
+          "target_log_power": -59.20743825468453,
+          "author_amplitude_SNR": 154540708.383755,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 9.312711085406901e-08,
+          "target_log_power": -70.30923870250258,
+          "author_amplitude_SNR": 164013475.57351258,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 6.167640996323988e-09,
+          "target_log_power": -82.09880913467646,
+          "author_amplitude_SNR": 164680684.5426989,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 1.720309844125401e-06,
+          "target_log_power": -57.64393325490652,
+          "author_amplitude_SNR": 1000.089729354958,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 1.7118304399743308e-06,
+        "target_log_power": -57.66539255214017,
+        "author_amplitude_SNR": 796.5900116903314,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 1.7096575201473996e-06,
+        "target_log_power": -57.67090879085458,
+        "author_amplitude_SNR": 15017405.503672251,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    }
+  ],
+  "controls": [
+    {
+      "condition_id": "c10",
+      "rate_hz": 35.0,
+      "depth": 0.0,
+      "level_db": 77.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 2.0547683220244357e-17,
+          "target_log_power": -166.87237138332182,
+          "author_amplitude_SNR": 0.9999978407567999,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 5.076902902668379e-19,
+          "target_log_power": -182.9440114253169,
+          "author_amplitude_SNR": 1.0000004936083517,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 1.7045211374444206e-19,
+          "target_log_power": -187.68397608797923,
+          "author_amplitude_SNR": 1.0000004800495017,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 4.980013431137855e-20,
+          "target_log_power": -193.02769485942855,
+          "author_amplitude_SNR": 1.0000004722857387,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 1.3488296074427443e-20,
+          "target_log_power": -198.70042909647057,
+          "author_amplitude_SNR": 1.0000004685065293,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 3.511795186194543e-21,
+          "target_log_power": -204.5447082081244,
+          "author_amplitude_SNR": 1.0000004641184967,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 7.310825147565254e-21,
+          "target_log_power": -201.36033602958648,
+          "author_amplitude_SNR": 0.9999999637868138,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 6.667206454249634e-22,
+          "target_log_power": -211.76056096463884,
+          "author_amplitude_SNR": 0.9999999597750838,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 5.053123833666552e-23,
+          "target_log_power": -222.9644005865489,
+          "author_amplitude_SNR": 0.9999999648546056,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 3.480893939314682e-24,
+          "target_log_power": -234.58309209198362,
+          "author_amplitude_SNR": 0.999999943369082,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 2.2845667615900594e-25,
+          "target_log_power": -246.41196146093057,
+          "author_amplitude_SNR": 1.000000213528544,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 5.341482573740751e-13,
+          "target_log_power": -122.7233818412686,
+          "author_amplitude_SNR": 0.3422634807933804,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 4.326995101139267e-12,
+        "target_log_power": -113.63813596492838,
+        "author_amplitude_SNR": 1.088313791800847,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 7.328163398736562e-21,
+        "target_log_power": -201.35004855609515,
+        "author_amplitude_SNR": 1.0000004757050216,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c10",
+      "rate_hz": 40.0,
+      "depth": 0.0,
+      "level_db": 77.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 2.0885463786328785e-17,
+          "target_log_power": -166.8015587627116,
+          "author_amplitude_SNR": 0.9999979680312564,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 5.059857645148674e-19,
+          "target_log_power": -182.95861701499348,
+          "author_amplitude_SNR": 1.0000004945030287,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 1.6989528999794818e-19,
+          "target_log_power": -187.6981866089702,
+          "author_amplitude_SNR": 1.0000004808910246,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 4.9640087938232474e-20,
+          "target_log_power": -193.04167457812807,
+          "author_amplitude_SNR": 1.0000004731931984,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 1.3445332511494792e-20,
+          "target_log_power": -198.714284529333,
+          "author_amplitude_SNR": 1.000000468797462,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 3.500661601057983e-21,
+          "target_log_power": -204.55849869211062,
+          "author_amplitude_SNR": 1.0000004678970527,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 7.31287069316775e-21,
+          "target_log_power": -201.3591210574165,
+          "author_amplitude_SNR": 0.9999999641184498,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 6.669297347203527e-22,
+          "target_log_power": -211.7591991935284,
+          "author_amplitude_SNR": 0.9999999606008367,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 5.0548088899222667e-23,
+          "target_log_power": -222.9629525938478,
+          "author_amplitude_SNR": 0.9999999580036099,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 3.4820925376445486e-24,
+          "target_log_power": -234.58159691560337,
+          "author_amplitude_SNR": 0.9999999653284588,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 2.286144620517638e-25,
+          "target_log_power": -246.4089629979107,
+          "author_amplitude_SNR": 1.0000001763295698,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 1.8164173307971004e-11,
+          "target_log_power": -107.40784363061734,
+          "author_amplitude_SNR": 2.7439062014379236,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 4.752397432913781e-13,
+        "target_log_power": -123.23087247382088,
+        "author_amplitude_SNR": 0.4489798572636584,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 7.304523532319552e-21,
+        "target_log_power": -201.36408107454957,
+        "author_amplitude_SNR": 1.0000004746778777,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c10",
+      "rate_hz": 35.0,
+      "depth": 0.0,
+      "level_db": 80.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 4.0998017990451835e-17,
+          "target_log_power": -163.87237138319682,
+          "author_amplitude_SNR": 0.9999978407709701,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 1.0129753036151643e-18,
+          "target_log_power": -179.9440114263024,
+          "author_amplitude_SNR": 1.0000004934575026,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 3.400966792386104e-19,
+          "target_log_power": -184.68397608571212,
+          "author_amplitude_SNR": 1.0000004802935338,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 9.936433126545778e-20,
+          "target_log_power": -190.02769485970933,
+          "author_amplitude_SNR": 1.0000004720691884,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 2.6912688853490137e-20,
+          "target_log_power": -195.70042909597962,
+          "author_amplitude_SNR": 1.0000004682889392,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 7.006952612742827e-21,
+          "target_log_power": -201.54470819582764,
+          "author_amplitude_SNR": 1.0000004652849548,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 1.4587013902382742e-20,
+          "target_log_power": -198.36033603133743,
+          "author_amplitude_SNR": 0.9999999633477175,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 1.3302825753908334e-21,
+          "target_log_power": -208.76056097455475,
+          "author_amplitude_SNR": 0.9999999587580722,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 1.0082307378639067e-22,
+          "target_log_power": -219.96440066388854,
+          "author_amplitude_SNR": 0.9999999540278145,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 6.945297000376549e-24,
+          "target_log_power": -231.5830917787932,
+          "author_amplitude_SNR": 0.9999999854688499,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 4.5583098813085e-25,
+          "target_log_power": -243.4119615410787,
+          "author_amplitude_SNR": 1.000000201594905,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 6.005258146603205e-12,
+          "target_log_power": -112.21468318946238,
+          "author_amplitude_SNR": 1.088121861920635,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 1.805527677525497e-11,
+        "target_log_power": -107.4339584974368,
+        "author_amplitude_SNR": 2.387188202125892,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 1.4970793041949493e-20,
+        "target_log_power": -198.24755193336296,
+        "author_amplitude_SNR": 1.0000004728072291,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c10",
+      "rate_hz": 40.0,
+      "depth": 0.0,
+      "level_db": 80.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 4.167197882267786e-17,
+          "target_log_power": -163.80155876279827,
+          "author_amplitude_SNR": 0.999997968019735,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 1.0095743280259916e-18,
+          "target_log_power": -179.9586170142245,
+          "author_amplitude_SNR": 1.000000494587638,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 3.3898566987919845e-19,
+          "target_log_power": -184.6981866056958,
+          "author_amplitude_SNR": 1.000000481246745,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 9.904499672760319e-20,
+          "target_log_power": -190.0416745802018,
+          "author_amplitude_SNR": 1.0000004729485605,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 2.6826965312708528e-20,
+          "target_log_power": -195.71428452280944,
+          "author_amplitude_SNR": 1.000000469473353,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 6.98473814189706e-21,
+          "target_log_power": -201.5584987096152,
+          "author_amplitude_SNR": 1.0000004658547101,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 1.459109532374303e-20,
+          "target_log_power": -198.35912105282532,
+          "author_amplitude_SNR": 0.9999999645739565,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 1.3306997482763316e-21,
+          "target_log_power": -208.75919925274212,
+          "author_amplitude_SNR": 0.9999999539133708,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 1.0085669684530416e-22,
+          "target_log_power": -219.96295259509708,
+          "author_amplitude_SNR": 0.9999999577180922,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 6.94768807295318e-24,
+          "target_log_power": -231.58159688100034,
+          "author_amplitude_SNR": 0.9999999716804349,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 4.561455755201982e-25,
+          "target_log_power": -243.40896533310286,
+          "author_amplitude_SNR": 0.999999911217328,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 3.599206034137638e-12,
+          "target_log_power": -114.43793291738888,
+          "author_amplitude_SNR": 1.4686534343071163,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 2.0785307249466073e-12,
+        "target_log_power": -116.82243551347257,
+        "author_amplitude_SNR": 1.138417736576914,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 1.4922503946639488e-20,
+        "target_log_power": -198.2615829757594,
+        "author_amplitude_SNR": 1.0000004768846051,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c10",
+      "rate_hz": 35.0,
+      "depth": 0.0,
+      "level_db": 83.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 8.180180028779007e-17,
+          "target_log_power": -160.8723713830362,
+          "author_amplitude_SNR": 0.9999978407932014,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 2.02115144951021e-18,
+          "target_log_power": -176.94401142584536,
+          "author_amplitude_SNR": 1.0000004935249385,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 6.785820872947548e-19,
+          "target_log_power": -181.6839760872232,
+          "author_amplitude_SNR": 1.0000004801377096,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 1.982579058995851e-19,
+          "target_log_power": -187.02769485371746,
+          "author_amplitude_SNR": 1.0000004728519754,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 5.369787390301666e-20,
+          "target_log_power": -192.7004290928121,
+          "author_amplitude_SNR": 1.0000004689389415,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 1.3980708485993628e-20,
+          "target_log_power": -198.5447081973761,
+          "author_amplitude_SNR": 1.0000004652712196,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 2.910491915413894e-20,
+          "target_log_power": -195.36033602734025,
+          "author_amplitude_SNR": 0.9999999641177759,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 2.654262699323855e-21,
+          "target_log_power": -205.76056096083218,
+          "author_amplitude_SNR": 0.9999999604004649,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 2.0116847880195262e-22,
+          "target_log_power": -216.96440068123195,
+          "author_amplitude_SNR": 0.9999999555661102,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 1.385768819213244e-23,
+          "target_log_power": -228.58309214828253,
+          "author_amplitude_SNR": 0.9999999252810023,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 9.095022988515638e-25,
+          "target_log_power": -240.41196198879453,
+          "author_amplitude_SNR": 1.0000001616865986,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 2.0750678993556998e-12,
+          "target_log_power": -116.82967687948009,
+          "author_amplitude_SNR": 0.8442634844230875,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 4.97814265288792e-13,
+        "target_log_power": -123.02932662473432,
+        "author_amplitude_SNR": 0.30202204853430015,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 3.080810693412584e-20,
+        "target_log_power": -195.11334986958025,
+        "author_amplitude_SNR": 1.0000004727064726,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    },
+    {
+      "condition_id": "c10",
+      "rate_hz": 40.0,
+      "depth": 0.0,
+      "level_db": 83.0,
+      "variants": {
+        "acoustic_envelope": {
+          "target_coherent_power": 8.314652894007504e-17,
+          "target_log_power": -160.80155876253684,
+          "author_amplitude_SNR": 0.9999979680504608,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.0025": {
+          "target_coherent_power": 2.0143656106726295e-18,
+          "target_log_power": -176.95861701465063,
+          "author_amplitude_SNR": 1.00000049453676,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.005": {
+          "target_coherent_power": 6.763653317518492e-19,
+          "target_log_power": -181.69818661001455,
+          "author_amplitude_SNR": 1.0000004807821736,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.01": {
+          "target_coherent_power": 1.976207496407698e-19,
+          "target_log_power": -187.04167457615887,
+          "author_amplitude_SNR": 1.0000004734474024,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.02": {
+          "target_coherent_power": 5.3526832763245883e-20,
+          "target_log_power": -192.7142845349943,
+          "author_amplitude_SNR": 1.0000004680382122,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o1_tau0.04": {
+          "target_coherent_power": 1.393638479614735e-20,
+          "target_log_power": -198.5584987090872,
+          "author_amplitude_SNR": 1.000000465607699,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.0025": {
+          "target_coherent_power": 2.9113062538972697e-20,
+          "target_log_power": -195.35912106693885,
+          "author_amplitude_SNR": 0.9999999629496025,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.005": {
+          "target_coherent_power": 2.6550950823231215e-21,
+          "target_log_power": -205.75919921667688,
+          "author_amplitude_SNR": 0.9999999575009948,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.01": {
+          "target_coherent_power": 2.01235572497676e-22,
+          "target_log_power": -216.96295246409795,
+          "author_amplitude_SNR": 0.9999999714306352,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.02": {
+          "target_coherent_power": 1.386245911888206e-23,
+          "target_log_power": -228.58159721598068,
+          "author_amplitude_SNR": 0.9999999312530661,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "o2_tau0.04": {
+          "target_coherent_power": 9.10130073830846e-25,
+          "target_log_power": -240.40896534810724,
+          "author_amplitude_SNR": 0.9999999239107219,
+          "trials": 1,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        },
+        "candidate": {
+          "target_coherent_power": 5.623088229050319e-12,
+          "target_log_power": -112.50025102140768,
+          "author_amplitude_SNR": 1.4811236742901486,
+          "trials": 10,
+          "channels": 1,
+          "source_power_units": "native_units_squared",
+          "windows_are_not_people": true
+        }
+      },
+      "candidate_confirmation": {
+        "target_coherent_power": 1.0614505721491e-12,
+        "target_log_power": -119.74100224524541,
+        "author_amplitude_SNR": 0.8433783893691484,
+        "trials": 10,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      },
+      "candidate_zero_noise": {
+        "target_coherent_power": 3.0708746981988733e-20,
+        "target_log_power": -195.12737903840554,
+        "author_amplitude_SNR": 1.000000473511397,
+        "trials": 1,
+        "channels": 1,
+        "source_power_units": "native_units_squared",
+        "windows_are_not_people": true
+      }
+    }
+  ],
+  "primary_level_db": 80.0
+}

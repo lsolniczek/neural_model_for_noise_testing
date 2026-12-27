@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-09-23T06:14:52.058666+00:00",
+  "scope": "target_selection_and_conditional_protocol_not_execution",
+  "prior_design_seal_sha256": "59b6cc48b82c7491980e9fcbcc5699245599e054b6a4aeb0226c892a032af306",
+  "artifacts_sha256": {
+    "P12_PHYSIOLOGICAL_CALIBRATION_PROTOCOL.md": "eb82c5aa1de305e5f2bebf1a6317b3554ac218cc8d6037a97e60d3feabd1aa5c",
+    "benchmarks/p12/calibration_target_v1/SOURCE_REVIEW.md": "ae6910804b1118a4da91b45f50847a7524051c07ebfae3b8e55ae81ade4ebd8d",
+    "benchmarks/p12/calibration_target_v1/DATA_REQUEST_DRAFT.md": "045611b55b2d2dbd9fdfdfe9e32b3975b374e888d1e526ba9efb171ed5d55411",
+    "benchmarks/p12/calibration_target_v1/protocol.json": "31b307484c25a4108f605a58ce5a34ce16a8d7f1c392c634f995d64924c77f7a",
+    "benchmarks/p12/calibration_target_v1/source_receipts.json": "225b915e190ed378f8bcc66ec77f7ec22a59d74188e6e0de772d778dfca7fde0",
+    "benchmarks/p12/calibration_target_v1/verification.json": "1bb507bc488682fae1fca5e2410870e242bb66cbf4cfa227ed1243299eaf84f4"
+  },
+  "mutable_registers_excluded": [
+    "NMM_DEVELOPMENT_REGISTER.md",
+    "NMM_SCIENTIFIC_AUDIT_AND_REMEDIATION_PLAN.md"
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "revision": "p12_kv2tm_pilot_v1",
+  "participants": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "participant_role": "development_only",
+  "unopened_people": [
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12"
+  ],
+  "condition_names": [
+    "mon",
+    "bin",
+    "dich",
+    "cross-mon",
+    "cross-bin",
+    "cross-dich"
+  ],
+  "primary_conditions": {
+    "1": 40.0,
+    "4": 35.0
+  },
+  "depths": [
+    0.0625,
+    0.125,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "source_events": {
+    "markers_per_block": 63,
+    "leading_sync_markers": 3,
+    "stimuli_per_block": 60,
+    "sync_condition_and_level": 0,
+    "maximum_log_drift_ms": 100,
+    "maximum_inter_event_log_residual_ms": 10,
+    "absolute_phase_not_qualified_by_log_alignment": true
+  },
+  "simulation": {
+    "carrier_hz": 1000.0,
+    "rates_hz": [
+      35.0,
+      40.0
+    ],
+    "depths": [
+      0.0625,
+      0.125,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "source_sample_rate_hz": 44100,
+    "audio_sample_rate_hz": 48000,
+    "model_sample_rate_hz": 1000,
+    "active_seconds": 11.0,
+    "silence_seconds": 3.0,
+    "amplitude": 0.5,
+    "modulation_phase_radians": 3.141592653589793,
+    "ramps": false,
+    "normalize_RMS": false,
+    "resampling": "scipy_resample_poly_160_147_kaiser_8.6",
+    "nominal_carrier_levels_db": [
+      77.0,
+      80.0,
+      83.0
+    ],
+    "primary_level_db": 80.0,
+    "level_status": "virtual_assumption_not_measured_headphone_calibration",
+    "noisy_replicas": 20,
+    "development_replicas": 10,
+    "noise_std": 0.015,
+    "run_seed": 20260925,
+    "maximum_ear_simulations": 1500,
+    "ear_combination": "existing_independent_monaural_populations_mean_L_R"
+  },
+  "measurement": {
+    "sample_rate_hz": 1000,
+    "start_seconds": 1.0,
+    "seconds": 10.0,
+    "window": "rectangular",
+    "detrend": "none",
+    "roi": [
+      "Fz",
+      "Cz",
+      "F1",
+      "F2",
+      "C1",
+      "C2",
+      "FCz",
+      "FC1",
+      "FC2"
+    ],
+    "primary": "10log10_mean_ROI_power_of_trial_mean_complex_FFT_coefficient",
+    "author_snr": "mean_ROI_abs_trial_mean_target_over_mean_abs_trial_mean_10_neighbors",
+    "absolute_acoustic_phase": "unavailable",
+    "model_SNR_is_not_EEG_SNR": true
+  },
+  "qc": {
+    "window_samples": 1000,
+    "stride_samples": 500,
+    "ptp_scaled_MAD_multiplier": 8.0,
+    "minimum_trials": 6,
+    "expected_trials": 10,
+    "reference": "source_whole_head_average",
+    "unit": "source_native_not_assumed_microvolts",
+    "variant": "primary_and_technical_only",
+    "mask": "union_over_fixed_ROI_whole_trials_no_interpolation"
+  },
+  "linear_baseline": {
+    "tau_seconds": [
+      0.0025,
+      0.005,
+      0.01,
+      0.02,
+      0.04
+    ],
+    "orders": [
+      1,
+      2
+    ]
+  },
+  "comparison": {
+    "folds": "leave_one_person_and_one_depth_out_both_frequencies",
+    "readout": "shared_intercept_nonnegative_gain_training_only",
+    "metric": "MAE_equal_people_conditions",
+    "linear_selection": "training_MSE_average_tied_predictions",
+    "tie_tolerance": 1e-10,
+    "require_complete_people": 3,
+    "fit_neural_parameters": false
+  },
+  "recovery": {
+    "runs": 100,
+    "people": 3,
+    "noise_sd": [
+      0.0,
+      0.1,
+      0.3,
+      0.6
+    ],
+    "seed": 20260926,
+    "person_intercept_sd": 0.5,
+    "log_person_gain_sd": 0.15,
+    "condition_noise_fraction": 0.1,
+    "target_noise": 0.3,
+    "minimum_NMM_recovery": 0.8,
+    "maximum_false_NMM": 0.2,
+    "weak_discrimination_action": "continue_descriptive_pilot_no_winner"
+  },
+  "additional_EEG_datasets_opened": [],
+  "confirmatory_holdout_opened": false,
+  "promotion_allowed": false,
+  "parameter_search_allowed": false
+}

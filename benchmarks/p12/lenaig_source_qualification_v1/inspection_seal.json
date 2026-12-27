@@ -1,0 +1,10 @@
+{
+  "created_at_utc": "2026-09-22T18:20:22.385753+00:00",
+  "artifacts_sha256": {
+    "preparation_seal.json": "a84c566a556cb0cc3119cbb1bb02f52ae6def6dcc333dce8a53249c6795cdace",
+    "source_record.json": "2b7ed76dbe4bf6f64499bb561db35a7d2d27c7d511e79d08945bb546ed38230e",
+    "archive_inventory.json": "9d1b4813af52e1764e32b0f126273306f489b860937c3fa8540059bf66666473",
+    "range_receipt.json": "4b7987eabd3756976a09b5e030be9636aef4f318f21c39a1f931bddbeb19a9b8",
+    "metadata_receipts.json": "5c9f4a7ad4e2b3c944f4c6d424bea07929fd6ba6b48744232906498686408b3e"
+  }
+}

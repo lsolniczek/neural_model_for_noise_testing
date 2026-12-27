@@ -1,0 +1,6280 @@
+[
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-01",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 87500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-02",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 87500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-03",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 87500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-04",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 87500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-05",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 87500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-06",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 87500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-07",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 87500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-08",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 87500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-09",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-10",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-11",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-12",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-13",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-14",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-15",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-16",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-17",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-18",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-19",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-20",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-21",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-22",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-23",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-24",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-25",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-26",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-27",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-28",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-29",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-30",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-31",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-32",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-33",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-34",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "absolute_audio_sync": "unavailable",
+    "channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "event_sample_convention": "one_based_eeglab_sample_equals_onset_times_fs_plus_one",
+    "events": [
+      {
+        "duration": "40",
+        "onset": "5",
+        "sample": "1251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "45",
+        "sample": "11251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "65",
+        "sample": "16251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "105",
+        "sample": "26251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "125",
+        "sample": "31251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "165",
+        "sample": "41251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "185",
+        "sample": "46251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "225",
+        "sample": "56251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "245",
+        "sample": "61251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "285",
+        "sample": "71251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "305",
+        "sample": "76251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "345",
+        "sample": "86251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "365",
+        "sample": "91251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "405",
+        "sample": "101251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "425",
+        "sample": "106251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "465",
+        "sample": "116251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "485",
+        "sample": "121251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "20",
+        "onset": "525",
+        "sample": "131251",
+        "trial_type": "Rest",
+        "value": "1"
+      },
+      {
+        "duration": "40",
+        "onset": "545",
+        "sample": "136251",
+        "trial_type": "Stimulus",
+        "value": "2"
+      },
+      {
+        "duration": "5",
+        "onset": "585",
+        "sample": "146251",
+        "trial_type": "Rest",
+        "value": "1"
+      }
+    ],
+    "participant_id": "sub-35",
+    "phase_timing_status": "marker_disagreement",
+    "sample_rate_hz": 250.0,
+    "samples": 147500,
+    "set_metadata_verified": true,
+    "set_tsv_marker_discrepancy_samples": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+]

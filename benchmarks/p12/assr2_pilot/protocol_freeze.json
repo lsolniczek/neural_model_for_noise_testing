@@ -1,0 +1,6 @@
+{
+  "frozen_at_utc": "2026-09-21T19:17:30.976338+00:00",
+  "protocol_sha256": "7ad5ff1e9995b934bab35e61af5cec05cbce9e4229cd8abf46914caa5b57eb1d",
+  "new_eeg_signals_read_before_freeze": false,
+  "scope": "technical development pilot; all three participants permanently excluded from confirmatory holdout"
+}

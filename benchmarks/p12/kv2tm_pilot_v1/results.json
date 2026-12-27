@@ -1,0 +1,50 @@
+{
+  "participants": [
+    "S1",
+    "S2"
+  ],
+  "scope": "development_pilot_no_neural_parameter_fit",
+  "levels": {},
+  "confirmatory_holdout_opened": false,
+  "promotion_allowed": false,
+  "primary_level_db": 80.0,
+  "human_accuracy": null,
+  "confidence_model_is_true": null,
+  "people_with_complete_primary_panel": [
+    "S1",
+    "S2"
+  ],
+  "status": "descriptive_incomplete_people_or_conditions",
+  "model_winner": null,
+  "source_failures": [
+    {
+      "participant": "S3",
+      "reason": "Trigger count, width or spacing disagrees with trial table",
+      "replacement_selected": false
+    }
+  ],
+  "EEG_people_analyzed": [
+    "S1",
+    "S2"
+  ],
+  "downloads": [
+    {
+      "file": "S1.tar",
+      "bytes": 1456732160,
+      "sha256": "39c647a13f01dbeda056089ffaf9d700809b3d3ad5be2c94a2c6d8c2ec531690",
+      "verified": true
+    },
+    {
+      "file": "S2.tar",
+      "bytes": 1446492160,
+      "sha256": "fbecdc72755dd44ab0bd7f2956c5b74076d4c73e36c980f8febfce5321904b6a",
+      "verified": true
+    },
+    {
+      "file": "S3.tar",
+      "bytes": 1446072320,
+      "sha256": "60bf6e459797d9e0f5f118d146663ad2422907b8de0fe90a3f713adae31f3092",
+      "verified": true
+    }
+  ]
+}

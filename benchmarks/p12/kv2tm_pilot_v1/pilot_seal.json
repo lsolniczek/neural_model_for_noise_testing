@@ -1,0 +1,9 @@
+{
+  "created_at_utc": "2026-09-22T15:44:25.784597+00:00",
+  "artifacts_sha256": {
+    "prediction_seal.json": "494131c003d157d1f435176df58f9985b3a56d146ea4afd2a6fa2b54094b5bb3",
+    "results.json": "4efc1901e6dcf493a18d5f5fa26dfe9ac56b8c2e151cba1a592dd8a8dabfa42b",
+    "S1_EEG.json": "f37c9a99cb67bd3bbd82f3e649b2fdee37ee4220cb9a0a588d37885556fd4e34",
+    "S2_EEG.json": "210774aff3261514ce751e4408bc7cd0a721d6d777f017313edf53a938263eab"
+  }
+}

@@ -120,6 +120,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     duration_secs: 3.0,
                     brain_type,
                     model_version: ModelVersion::CandidateV2,
+                    candidate_dynamics: None, // Frozen pre-P-04 compatibility case.
                     seed_policy: SeedPolicy::domain_separated(
                         42,
                         SeedPanel::Direct,

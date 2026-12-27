@@ -1,0 +1,60 @@
+{
+  "EEG_response_features_analyzed": false,
+  "blocks": [
+    {
+      "block": 1,
+      "samples": 868427,
+      "clock_scale": 0.9998625231735182,
+      "clock_drift_ppm": -137.47682648179716,
+      "software_timestamp_offset_ms": -50.39440264375673,
+      "max_affine_clock_residual_ms": 1.7449668525841844,
+      "sample_boundaries": "stored_EEG_marker_plus_1000_to_plus_11000_zero_based",
+      "alignment_search_performed": false,
+      "EEG_time_or_samples_modified": false
+    },
+    {
+      "block": 2,
+      "samples": 873179,
+      "clock_scale": 0.9998622324768996,
+      "clock_drift_ppm": -137.76752310035167,
+      "software_timestamp_offset_ms": -50.37799931560064,
+      "max_affine_clock_residual_ms": 1.147663640040264,
+      "sample_boundaries": "stored_EEG_marker_plus_1000_to_plus_11000_zero_based",
+      "alignment_search_performed": false,
+      "EEG_time_or_samples_modified": false
+    },
+    {
+      "block": 3,
+      "samples": 866859,
+      "clock_scale": 0.9998625268681376,
+      "clock_drift_ppm": -137.47313186240893,
+      "software_timestamp_offset_ms": -50.90511077436817,
+      "max_affine_clock_residual_ms": 1.9235846278320423,
+      "sample_boundaries": "stored_EEG_marker_plus_1000_to_plus_11000_zero_based",
+      "alignment_search_performed": false,
+      "EEG_time_or_samples_modified": false
+    },
+    {
+      "block": 4,
+      "samples": 958882,
+      "clock_scale": 0.9998624015281351,
+      "clock_drift_ppm": -137.59847186489705,
+      "software_timestamp_offset_ms": -50.51337610231234,
+      "max_affine_clock_residual_ms": 1.9813448780041654,
+      "sample_boundaries": "stored_EEG_marker_plus_1000_to_plus_11000_zero_based",
+      "alignment_search_performed": false,
+      "EEG_time_or_samples_modified": false
+    },
+    {
+      "block": 5,
+      "samples": 869867,
+      "clock_scale": 0.9998624723918882,
+      "clock_drift_ppm": -137.52760811180931,
+      "software_timestamp_offset_ms": -51.44492903574471,
+      "max_affine_clock_residual_ms": 1.5841815721842067,
+      "sample_boundaries": "stored_EEG_marker_plus_1000_to_plus_11000_zero_based",
+      "alignment_search_performed": false,
+      "EEG_time_or_samples_modified": false
+    }
+  ]
+}

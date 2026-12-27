@@ -1,0 +1,13 @@
+{
+  "audit_digest": "f52c9c48665da046cf63749b7f7d3929951cf9d7b7cdc3c62e80cebb05ae17b6",
+  "holdout_status": "closed_no_outcome_analysis",
+  "inventory_digest": "aa23e9af1fee65c4591e3c8c4f393579e0fd5bf7cf12c8ebc7b95fa78617f233",
+  "prepared_at_utc": "2026-09-21T18:31:37.555028+00:00",
+  "protocol_sha256": "04a3774215b0dc35d94c983d5340d9dcf015015b16a1412f6f2bd2775e15eb10",
+  "source_code_hashes": {
+    "tools/calibration/grouped_validation.py": "1369dcc1ef3b95bd4a75f058dfb33a2acdc9fdc74e4c24169d9c5705b395152b",
+    "tools/public_eeg_benchmarks/p12_source.py": "d4f22a6d758627b3a4db6fc8348bdf599b7b2a1f2bf883e8b2fefa9ba1b0c42c",
+    "tools/public_eeg_benchmarks/run_p12_validation.py": "d200c80fe48ac6a873a76a61ba3c0b23e6bde5c5322aee38bedc2c80fa8acf8c"
+  },
+  "split_digest": "24d206886c49e5e0e1eb7bcebc427101af330dad6047798c697442a3931b75da"
+}

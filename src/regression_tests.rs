@@ -247,6 +247,7 @@ mod tests {
             duration_secs,
             brain_type,
             model_version: ModelVersion::CandidateV2,
+            candidate_dynamics: None, // Frozen pre-P-04 compatibility case.
             level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
             seed_policy: SeedPolicy::domain_separated(42, SeedPanel::Direct, 0),
             ..SimulationConfig::default()
@@ -262,6 +263,7 @@ mod tests {
             duration_secs,
             brain_type,
             model_version: ModelVersion::CandidateV2,
+            candidate_dynamics: None, // Frozen pre-P-04 compatibility case.
             level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
             seed_policy: SeedPolicy::domain_separated(42, SeedPanel::Direct, 0),
             arousal_model: ArousalModel::Fixed,
@@ -2029,6 +2031,7 @@ mod tests {
         let cfg_heuristic_gate = SimulationConfig {
             duration_secs: 4.0,
             model_version: ModelVersion::CandidateV2,
+            candidate_dynamics: None, // Frozen pre-P-04 compatibility case.
             arousal_model: ArousalModel::Fixed,
             fixed_arousal: Some(0.2),
             thalamic_gate_enabled: true,
@@ -2040,6 +2043,7 @@ mod tests {
         let cfg_phys_gate = SimulationConfig {
             duration_secs: 4.0,
             model_version: ModelVersion::CandidateV2,
+            candidate_dynamics: None, // Frozen pre-P-04 compatibility case.
             arousal_model: ArousalModel::Fixed,
             fixed_arousal: Some(0.2),
             thalamic_gate_enabled: false,
@@ -2102,6 +2106,7 @@ mod tests {
         let config = SimulationConfig {
             duration_secs: 4.0,
             model_version: ModelVersion::CandidateV2,
+            candidate_dynamics: None, // Frozen pre-P-04 compatibility case.
             arousal_model: ArousalModel::Fixed,
             fixed_arousal: Some(0.8),
             thalamic_gate_enabled: false,

@@ -1,0 +1,113 @@
+{
+  "revision": "p12_rich_stimulus_screen_v1",
+  "scope": "engineering_design_not_human_validation",
+  "simulation": {
+    "rates_hz": [
+      4.0,
+      8.0,
+      16.0,
+      24.0,
+      40.0,
+      64.0
+    ],
+    "depths": [
+      0.25,
+      1.0
+    ],
+    "carriers": [
+      "tone",
+      "white",
+      "pink"
+    ],
+    "carrier_hz": 500.0,
+    "noise_band_hz": [
+      200.0,
+      6000.0
+    ],
+    "seconds": 15.0,
+    "audio_sample_rate_hz": 48000,
+    "model_sample_rate_hz": 1000,
+    "fade_seconds": 0.01,
+    "rms_dbfs": -30.2,
+    "noise_std": 0.015,
+    "noisy_replicas": 4,
+    "noise_realizations_per_phase": 2,
+    "phases": [
+      "development",
+      "confirmation"
+    ],
+    "run_seed": 2026092204,
+    "audio_count": 130,
+    "ear_simulations": 650,
+    "with_replay": 1300,
+    "hard_limit": 1500
+  },
+  "measurement": {
+    "start_seconds": 2.0,
+    "end_seconds": 14.0,
+    "window": "rectangular",
+    "feature": "10_log10_power_of_mean_complex_amplitude",
+    "remove_mean": true,
+    "average_carrier_realizations_before_power": true,
+    "average_neural_replicas_before_power": true
+  },
+  "linear_baseline": {
+    "lowpass_tau_seconds": [
+      0.0025,
+      0.005,
+      0.01,
+      0.02,
+      0.04
+    ],
+    "orders": [
+      1,
+      2
+    ],
+    "resonance_hz": [
+      10.0,
+      20.0,
+      40.0,
+      60.0
+    ],
+    "quality_factors": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "resonator": "scipy.signal.iirpeak",
+    "selection": "training_MSE_only"
+  },
+  "recovery": {
+    "runs": 100,
+    "people": 3,
+    "noise_sd": [
+      0.0,
+      0.1,
+      0.3,
+      0.6
+    ],
+    "target_noise": 0.3,
+    "person_intercept_sd": 0.5,
+    "log_person_gain_sd": 0.15,
+    "condition_noise_fraction": 0.1,
+    "seed": 2026092205,
+    "minimum_NMM_recovery": 0.8,
+    "maximum_false_NMM": 0.2,
+    "folds": "leave_one_person_and_entire_modulation_rate_out",
+    "predictors": "development_zero_neural_noise_only",
+    "readout": "shared_intercept_nonnegative_gain",
+    "panel_order": [
+      "tone_12",
+      "noise_24",
+      "all_36"
+    ],
+    "tie_tolerance": 1e-10
+  },
+  "physical_spl": null,
+  "level_profile": "virtual-reference-v1",
+  "EEG_dataset_qualified": false,
+  "additional_human_subjects_to_open": [],
+  "neural_parameter_fitting": false,
+  "holdout_release_allowed": false,
+  "promotion_allowed": false
+}

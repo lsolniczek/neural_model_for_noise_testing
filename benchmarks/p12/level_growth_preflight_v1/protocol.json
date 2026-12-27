@@ -1,0 +1,84 @@
+{
+  "arousal": 0.5,
+  "audio_scale": "whole_10.24s_post_ramp_RMS; reuse_same_amplitude_for_long",
+  "carrier_hz": 1000,
+  "clean_replica": 0,
+  "compatibility_extra_trajectories": 2,
+  "depth": 1.0,
+  "gains": [
+    1.0,
+    1.4142135623730951,
+    2.0,
+    2.8284271247461903,
+    4.0,
+    5.656854249492381,
+    8.0,
+    11.313708498984761,
+    16.0
+  ],
+  "grid_trajectories_with_replay": 864,
+  "hard_limit": 1000,
+  "input_normalization": false,
+  "late_window_samples": [
+    11264,
+    19456
+  ],
+  "level_tolerance_db": 0.1,
+  "levels": [
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80
+  ],
+  "long_levels": [
+    40,
+    60,
+    80
+  ],
+  "long_seconds": 20.48,
+  "main_seconds": 10.24,
+  "max_cache_bytes": 2147483648,
+  "max_planned_trajectories": 866,
+  "max_simulation_seconds": 900,
+  "model_sample_rate_hz": 1000,
+  "modulation_hz": 39.0625,
+  "neural_parameter_fitting": false,
+  "new_human_eeg": false,
+  "noise_pairing": "domain_separated_v1/direct/replica/left; paired across conditions and gains",
+  "noise_std": 0.015,
+  "offsets_db": [
+    -3,
+    3
+  ],
+  "ou_replicas": [
+    1,
+    2
+  ],
+  "phase_counts": {
+    "clean": 81,
+    "compat": 2,
+    "long": 27,
+    "offsets": 162,
+    "ou": 162
+  },
+  "physical_calibration": false,
+  "promotion_allowed": false,
+  "ramp_samples": 480,
+  "reference_level_db": 80,
+  "reference_rms_dbfs": -20,
+  "revision": "p12_level_growth_preflight_v1",
+  "run_seed": 2026092302,
+  "sample_rate_hz": 48000,
+  "shape_threshold": 0.01,
+  "steady_tolerance": 0.01,
+  "window_samples": [
+    1024,
+    9216
+  ],
+  "zero_amplitude_threshold": 1e-12
+}

@@ -1,0 +1,9 @@
+{
+  "scope": "metadata_and_timing_audit_before_response_measurement",
+  "source_samples_read_for_structural_audit": true,
+  "EEG_response_features_computed": false,
+  "model_predictions_computed": false,
+  "reason": "Separate software clock: first three events are sync, stimulus timestamps offset about -50ms and drift -137.48ppm. Use fixed ordinal mapping plus affine clock audit without changing EEG samples.",
+  "first_block_max_residual_ms": 1.7449668525841844,
+  "first_block_clock_scale": 0.9998625231735182
+}

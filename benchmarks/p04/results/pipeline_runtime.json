@@ -1,0 +1,34 @@
+{
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "duration_secs": 5,
+  "replicates": 1,
+  "command": [
+    "./target/release/neural_preset_optimizer",
+    "evaluate",
+    "presets/isolation_normal_clean.json",
+    "--goal",
+    "isolation",
+    "--brain-type",
+    "normal",
+    "--duration",
+    "5",
+    "--replicates",
+    "1",
+    "--model-version",
+    "candidate-v2",
+    "--level-profile",
+    "virtual-reference-v1",
+    "--export",
+    "/tmp/p04-schema8-export.json"
+  ],
+  "runtime_seconds": [
+    1.431800958,
+    0.9204522079999999,
+    0.9222669999999997
+  ],
+  "median_runtime_seconds": 0.9222669999999997,
+  "scope": "one_fixture_release_process_startup_evaluate_and_export_not_general_runtime_bound",
+  "score": 0.558194972869764,
+  "schema": 8,
+  "replay": "Replay matched: goal=isolation, score=0.558194972870, checked_fields=27567"
+}

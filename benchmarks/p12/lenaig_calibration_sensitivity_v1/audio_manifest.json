@@ -1,0 +1,102 @@
+{
+  "revision": "p12_lenaig_calibration_sensitivity_v1",
+  "protocol_sha256": "49de28415c9867dc5afde46a5cacad41fa38b86e6c922aa0a570d84b66031539",
+  "audio": [
+    {
+      "audio_id": "a0",
+      "carrier": "brownnoise",
+      "ear": "left",
+      "source_file": "stimulus_brownnoise.wav",
+      "file": "a0.f32",
+      "samples": 480000,
+      "sha256": "3db695356b3b37da57d412acafde56109ed278bf9d767b9ff42c79fcdf139e45",
+      "source_sha256": "a5b536af7a7ebcf5ca20e3abcfe7b774af70505292567360fc53b2c65e3b5e1a",
+      "rms_dbfs": -45.402975618770725,
+      "peak": 0.02593994140625
+    },
+    {
+      "audio_id": "a1",
+      "carrier": "brownnoise",
+      "ear": "right",
+      "source_file": "stimulus_brownnoise.wav",
+      "file": "a1.f32",
+      "samples": 480000,
+      "sha256": "033bb079ca3e8d62cd1f22a2bd5d1ce86a3cd353381e33193893eff6b9ba71da",
+      "source_sha256": "a5b536af7a7ebcf5ca20e3abcfe7b774af70505292567360fc53b2c65e3b5e1a",
+      "rms_dbfs": -45.36143991279161,
+      "peak": 0.02557373046875
+    },
+    {
+      "audio_id": "a2",
+      "carrier": "catspurring",
+      "ear": "left",
+      "source_file": "stimulus_catspurring.wav",
+      "file": "a2.f32",
+      "samples": 480000,
+      "sha256": "93e6db82e5c8e24f80bedeecd57a7d836e15954556e56e96b645fde1e11798a4",
+      "source_sha256": "c336c14a545a4ed743c8f1afb8908fd6187d85b84fcf2394f48fedc0dcb9b2e8",
+      "rms_dbfs": -52.06235710328797,
+      "peak": 0.023406982421875
+    },
+    {
+      "audio_id": "a3",
+      "carrier": "catspurring",
+      "ear": "right",
+      "source_file": "stimulus_catspurring.wav",
+      "file": "a3.f32",
+      "samples": 480000,
+      "sha256": "2844154060623632b7e5e6dbd7c3b730547abbe0ec549a4ed6e1b943ebef4c07",
+      "source_sha256": "c336c14a545a4ed743c8f1afb8908fd6187d85b84fcf2394f48fedc0dcb9b2e8",
+      "rms_dbfs": -51.93308392921968,
+      "peak": 0.0234375
+    },
+    {
+      "audio_id": "a4",
+      "carrier": "cicadas",
+      "ear": "left",
+      "source_file": "stimulus_cicadas.wav",
+      "file": "a4.f32",
+      "samples": 480000,
+      "sha256": "b9846641ef8db222adab9374d019eb2b8fb8f01da64941c5041721e8fc6da8ba",
+      "source_sha256": "2a24041986d8135301d017b10104538b62958cf8657bbe013a880e0c1e9ae191",
+      "rms_dbfs": -35.57888106789488,
+      "peak": 0.102783203125
+    },
+    {
+      "audio_id": "a5",
+      "carrier": "cicadas",
+      "ear": "right",
+      "source_file": "stimulus_cicadas.wav",
+      "file": "a5.f32",
+      "samples": 480000,
+      "sha256": "69624a773d73adfbf5f721752af9e122dface3bbefce6bc5eb3c7a9708ed59bc",
+      "source_sha256": "2a24041986d8135301d017b10104538b62958cf8657bbe013a880e0c1e9ae191",
+      "rms_dbfs": -31.426637705375256,
+      "peak": 0.168792724609375
+    },
+    {
+      "audio_id": "a6",
+      "carrier": "sinusoid",
+      "ear": "left",
+      "source_file": "stimulus_sinusoid.wav",
+      "file": "a6.f32",
+      "samples": 480000,
+      "sha256": "7c0b00c382bb0f1ecf1acbfa97671316c2d6152fb8c8fe0cbefd039cee044634",
+      "source_sha256": "98b49ab3bd77dbc89fb6bfe716b423504dc2c613e15663c4e3ea78cfc8c1b106",
+      "rms_dbfs": -9.09057825347351,
+      "peak": 1.0
+    },
+    {
+      "audio_id": "a7",
+      "carrier": "sinusoid",
+      "ear": "right",
+      "source_file": "stimulus_sinusoid.wav",
+      "file": "a7.f32",
+      "samples": 480000,
+      "sha256": "a31e43430afcbb300a2d52e1ad7c346f648d69812835631c1e537962c43a8347",
+      "source_sha256": "98b49ab3bd77dbc89fb6bfe716b423504dc2c613e15663c4e3ea78cfc8c1b106",
+      "rms_dbfs": -10.980159083383754,
+      "peak": 0.99444580078125
+    }
+  ]
+}

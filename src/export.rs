@@ -1,3 +1,6 @@
+use crate::model_signature::INPUT_DRIVE_MODEL_SIGNATURE_SCHEMA_VERSION;
+use crate::model_signature::DYNAMIC_CANDIDATE_MODEL_SIGNATURE_SCHEMA_VERSION;
+use crate::model_signature::ASSR_ANALYSIS_MODEL_SIGNATURE_SCHEMA_VERSION;
 use crate::model_signature::{
     ModelSignature, ANTIALIAS_DECIMATION_MODEL_SIGNATURE_SCHEMA_VERSION,
     COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION,
@@ -25,6 +28,8 @@ fn requires_candidate_feature_payload(schema_version: u32) -> bool {
         schema_version,
         COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
             | ANTIALIAS_DECIMATION_MODEL_SIGNATURE_SCHEMA_VERSION
+            | ASSR_ANALYSIS_MODEL_SIGNATURE_SCHEMA_VERSION
+            | DYNAMIC_CANDIDATE_MODEL_SIGNATURE_SCHEMA_VERSION | INPUT_DRIVE_MODEL_SIGNATURE_SCHEMA_VERSION
     )
 }
 
@@ -86,6 +91,12 @@ pub struct ExportMeta {
 
 #[derive(Debug, Serialize, Deserialize)]
 pub struct ExportAnalysis {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub candidate_input_drive: Option<crate::input_drive::InputDriveDiagnostics>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub candidate_dynamic: Option<crate::neural::candidate_dynamics::CandidateDynamicResponse>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub rendered_assr_v1: Option<Vec<crate::auditory::assr_analysis::AssrAnalysis>>,
     pub fhn_firing_rate: f64,
     pub fhn_isi_cv: f64,
     pub dominant_freq_hz: f64,
@@ -131,6 +142,25 @@ pub fn export_preset(
             "candidate cochlear export requires a detailed evaluation with P-03 features",
         ));
     }
+    let rendered_assr_v1 = result.scientific_diagnostics.as_ref()
+        .and_then(|d| d.rendered_assr_v1.clone());
+    if result.model_signature.assr_analysis.is_some() && rendered_assr_v1.is_none() {
+        return Err(std::io::Error::new(
+            std::io::ErrorKind::InvalidInput,
+            "schema 7 requires detailed P-05A diagnostics",
+        ));
+    }
+    let candidate_dynamic = result.scientific_diagnostics.as_ref().and_then(|d| d.candidate_dynamic.clone());
+    if result.model_signature.candidate_dynamics.is_some() && candidate_dynamic.is_none() {
+        return Err(std::io::Error::new(std::io::ErrorKind::InvalidInput, "schemas 8 and 9 require detailed dynamic response"));
+    }
+    let candidate_input_drive = result.scientific_diagnostics.as_ref().and_then(|d| d.candidate_input_drive.clone());
+    if result.model_signature.schema_version == INPUT_DRIVE_MODEL_SIGNATURE_SCHEMA_VERSION {
+        SimulationConfig::try_from(&result.model_signature).map_err(std::io::Error::other)?;
+        if candidate_input_drive.is_none() {
+            return Err(std::io::Error::new(std::io::ErrorKind::InvalidInput, "schema 9 requires input drive diagnostics"));
+        }
+    }
     let export = PresetExport {
         meta: ExportMeta {
             goal: goal.to_string(),
@@ -143,6 +173,9 @@ pub fn export_preset(
         },
         preset: preset.clone(),
         analysis: ExportAnalysis {
+            candidate_input_drive,
+            candidate_dynamic,
+            rendered_assr_v1,
             fhn_firing_rate: result.fhn_firing_rate,
             fhn_isi_cv: if result.fhn_isi_cv.is_nan() {
                 -1.0
@@ -625,7 +658,21 @@ pub fn replay_export(path: &Path) -> Result<ReplayReport, ReplayExportError> {
         );
     }
 
-    let mut checked_numeric_fields = 10;
+    compare_serialized_diagnostic(
+        &mut differences, "analysis.rendered_assr_v1",
+        export.analysis.rendered_assr_v1.as_ref(),
+        result.scientific_diagnostics.as_ref().and_then(|d| d.rendered_assr_v1.as_ref()),
+    );
+    compare_serialized_diagnostic(
+        &mut differences, "analysis.candidate_dynamic", export.analysis.candidate_dynamic.as_ref(),
+        result.scientific_diagnostics.as_ref().and_then(|d| d.candidate_dynamic.as_ref()),
+    );
+    compare_serialized_diagnostic(
+        &mut differences, "analysis.candidate_input_drive", export.analysis.candidate_input_drive.as_ref(),
+        result.scientific_diagnostics.as_ref().and_then(|d| d.candidate_input_drive.as_ref()),
+    );
+    let mut checked_numeric_fields = 10 + serialized_numeric_count(export.analysis.candidate_input_drive.as_ref()) + serialized_numeric_count(export.analysis.rendered_assr_v1.as_ref())
+        + serialized_numeric_count(export.analysis.candidate_dynamic.as_ref());
     if requires_candidate_feature_payload(export.meta.model_signature.schema_version) {
         checked_numeric_fields +=
             serialized_numeric_count(export.analysis.candidate_stimulus_features_v1.as_ref());
@@ -811,6 +858,7 @@ mod tests {
         let config = SimulationConfig {
             duration_secs: 2.1,
             model_version: crate::model_signature::ModelVersion::CandidateV2,
+            candidate_dynamics: None, // Frozen pre-P-04 compatibility case.
             seed_policy: SeedPolicy::domain_separated(42, SeedPanel::Direct, 0),
             level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
             assr_enabled: false,
@@ -849,6 +897,7 @@ mod tests {
         let config = SimulationConfig {
             duration_secs: 3.0,
             model_version: crate::model_signature::ModelVersion::CandidateV2,
+            candidate_dynamics: None, // Frozen pre-P-04 compatibility case.
             seed_policy: SeedPolicy::domain_separated(42, SeedPanel::Direct, 0),
             level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
             assr_enabled: false,

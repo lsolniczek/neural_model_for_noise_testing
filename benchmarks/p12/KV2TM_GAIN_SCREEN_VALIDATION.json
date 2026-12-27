@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "dft_measurements": 324,
+  "max_abs_power_difference": 3.7947076036992655e-19,
+  "max_abs_coefficient_difference": 5.530755773533699e-16,
+  "max_dft_roundoff_bound_ratio": 0.0013903157148931243,
+  "dft_roundoff_bound": "64 * eps * (2*pi*rate*10) * mean(abs(windowed_signal))",
+  "shape_comparisons": 243,
+  "max_shape_difference": 4.1200697893861163e-16,
+  "independent_lstsq_folds": 675,
+  "max_relative_scale_difference": 8.436118049799148e-16,
+  "max_prediction_difference_over_target_norm": 8.428395451454183e-16,
+  "protected_files": 414,
+  "design_code_files": 5,
+  "sealed_source_files": 70,
+  "sealed_result_files": 17,
+  "verification": {
+    "completed_ear_trajectories": 594,
+    "historical_gain4_trace_matches": 33,
+    "replay_trace_pairs": 891,
+    "simulation_seconds": 5.249641458999999
+  },
+  "resource_usage": {
+    "cache_bytes": 208624861,
+    "hard_limit": 1000,
+    "reserved_ear_trajectories": 594,
+    "simulation_wall_seconds": 5.550357084000002
+  },
+  "decision": {
+    "default_gain": 4.0,
+    "fit_to_humans": false,
+    "promotion_allowed": false,
+    "reasons": [
+      {
+        "family": "linear",
+        "level_db": 77.0,
+        "reason": "simple_model_matches_frozen_nmm"
+      },
+      {
+        "family": "linear",
+        "level_db": 80.0,
+        "reason": "simple_model_matches_frozen_nmm"
+      },
+      {
+        "family": "linear",
+        "level_db": 83.0,
+        "reason": "simple_model_matches_frozen_nmm"
+      }
+    ],
+    "status": "do_not_fit_gain_on_kv2tm"
+  },
+  "new_python_tests": 13,
+  "existing_level_growth_tests": 13,
+  "skipped_tests": 0,
+  "rust_check": "passed",
+  "rust_release_build": "passed",
+  "ci_yaml_syntax": "passed",
+  "github_actions_executed": false,
+  "independent_verification_runs_neural_trajectories": false
+}

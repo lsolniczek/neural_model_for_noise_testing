@@ -1,0 +1,366 @@
+{
+  "status": "not_identifiable_under_affine_readout",
+  "supported_rates_hz": [
+    20.48,
+    40.96
+  ],
+  "unavailable_model_rates_hz": [
+    81.92
+  ],
+  "raw_power_descriptors": {
+    "acoustic_envelope": [
+      1.9803604382857897e-06,
+      1.0397643819395269e-06
+    ],
+    "linear": [
+      7.466904479826914e-07,
+      1.371464612955362e-07
+    ],
+    "candidate": [
+      1.217210149360188e-07,
+      2.1877219862176426e-08
+    ],
+    "acoustic_energy_diagnostic": [
+      0.0009557340764437581,
+      0.0009551080392629602
+    ]
+  },
+  "raw_space_audit": {
+    "families": {
+      "acoustic_envelope": {
+        "unique_conditions": 2,
+        "observations": 2,
+        "readout_rank": 2,
+        "unfitted_condition_dimensions": 0,
+        "standardized_condition_design": [
+          [
+            1.0,
+            0.5
+          ],
+          [
+            1.0,
+            -0.5
+          ]
+        ]
+      },
+      "linear": {
+        "unique_conditions": 2,
+        "observations": 2,
+        "readout_rank": 2,
+        "unfitted_condition_dimensions": 0,
+        "standardized_condition_design": [
+          [
+            1.0,
+            0.5
+          ],
+          [
+            1.0,
+            -0.4999999999999999
+          ]
+        ]
+      },
+      "candidate": {
+        "unique_conditions": 2,
+        "observations": 2,
+        "readout_rank": 2,
+        "unfitted_condition_dimensions": 0,
+        "standardized_condition_design": [
+          [
+            1.0,
+            0.5
+          ],
+          [
+            1.0,
+            -0.49999999999999994
+          ]
+        ]
+      }
+    },
+    "pairs": [
+      {
+        "a": "acoustic_envelope",
+        "b": "linear",
+        "projection_distance": 0.0,
+        "equivalent_prediction_spaces": true
+      },
+      {
+        "a": "acoustic_envelope",
+        "b": "candidate",
+        "projection_distance": 0.0,
+        "equivalent_prediction_spaces": true
+      },
+      {
+        "a": "linear",
+        "b": "candidate",
+        "projection_distance": 0.0,
+        "equivalent_prediction_spaces": true
+      }
+    ],
+    "all_families_equivalent": true
+  },
+  "log_power_space_audit": {
+    "families": {
+      "acoustic_envelope": {
+        "unique_conditions": 2,
+        "observations": 2,
+        "readout_rank": 2,
+        "unfitted_condition_dimensions": 0,
+        "standardized_condition_design": [
+          [
+            1.0,
+            0.4999999999999987
+          ],
+          [
+            1.0,
+            -0.5000000000000012
+          ]
+        ]
+      },
+      "linear": {
+        "unique_conditions": 2,
+        "observations": 2,
+        "readout_rank": 2,
+        "unfitted_condition_dimensions": 0,
+        "standardized_condition_design": [
+          [
+            1.0,
+            0.500000000000001
+          ],
+          [
+            1.0,
+            -0.49999999999999906
+          ]
+        ]
+      },
+      "candidate": {
+        "unique_conditions": 2,
+        "observations": 2,
+        "readout_rank": 2,
+        "unfitted_condition_dimensions": 0,
+        "standardized_condition_design": [
+          [
+            1.0,
+            0.500000000000001
+          ],
+          [
+            1.0,
+            -0.49999999999999906
+          ]
+        ]
+      }
+    },
+    "pairs": [
+      {
+        "a": "acoustic_envelope",
+        "b": "linear",
+        "projection_distance": 0.0,
+        "equivalent_prediction_spaces": true
+      },
+      {
+        "a": "acoustic_envelope",
+        "b": "candidate",
+        "projection_distance": 0.0,
+        "equivalent_prediction_spaces": true
+      },
+      {
+        "a": "linear",
+        "b": "candidate",
+        "projection_distance": 0.0,
+        "equivalent_prediction_spaces": true
+      }
+    ],
+    "all_families_equivalent": true
+  },
+  "repeated_observation_audit": {
+    "families": {
+      "acoustic_envelope": {
+        "unique_conditions": 2,
+        "observations": 36,
+        "readout_rank": 2,
+        "unfitted_condition_dimensions": 0,
+        "standardized_condition_design": [
+          [
+            1.0,
+            0.4999999999999987
+          ],
+          [
+            1.0,
+            -0.5000000000000012
+          ]
+        ]
+      },
+      "linear": {
+        "unique_conditions": 2,
+        "observations": 36,
+        "readout_rank": 2,
+        "unfitted_condition_dimensions": 0,
+        "standardized_condition_design": [
+          [
+            1.0,
+            0.500000000000001
+          ],
+          [
+            1.0,
+            -0.49999999999999906
+          ]
+        ]
+      },
+      "candidate": {
+        "unique_conditions": 2,
+        "observations": 36,
+        "readout_rank": 2,
+        "unfitted_condition_dimensions": 0,
+        "standardized_condition_design": [
+          [
+            1.0,
+            0.500000000000001
+          ],
+          [
+            1.0,
+            -0.49999999999999906
+          ]
+        ]
+      }
+    },
+    "pairs": [
+      {
+        "a": "acoustic_envelope",
+        "b": "linear",
+        "projection_distance": 3.070411548599881e-16,
+        "equivalent_prediction_spaces": true
+      },
+      {
+        "a": "acoustic_envelope",
+        "b": "candidate",
+        "projection_distance": 3.070411548599881e-16,
+        "equivalent_prediction_spaces": true
+      },
+      {
+        "a": "linear",
+        "b": "candidate",
+        "projection_distance": 0.0,
+        "equivalent_prediction_spaces": true
+      }
+    ],
+    "all_families_equivalent": true
+  },
+  "positive_affine_maps": [
+    {
+      "from": "acoustic_envelope",
+      "to": "linear",
+      "positive_affine_mapping_exists": true,
+      "slope": 0.648040125805889,
+      "intercept": -5.366625795850374e-07
+    },
+    {
+      "from": "acoustic_envelope",
+      "to": "candidate",
+      "positive_affine_mapping_exists": true,
+      "slope": 0.10614949361119451,
+      "intercept": -8.849324275566099e-08
+    },
+    {
+      "from": "linear",
+      "to": "candidate",
+      "positive_affine_mapping_exists": true,
+      "slope": 0.16380080396902777,
+      "intercept": -5.874807595395505e-10
+    }
+  ],
+  "constant_control_audit": {
+    "families": {
+      "constant_mean": {
+        "unique_conditions": 2,
+        "observations": 2,
+        "readout_rank": 1,
+        "unfitted_condition_dimensions": 1,
+        "standardized_condition_design": [
+          [
+            1.0
+          ],
+          [
+            1.0
+          ]
+        ]
+      },
+      "candidate": {
+        "unique_conditions": 2,
+        "observations": 2,
+        "readout_rank": 2,
+        "unfitted_condition_dimensions": 0,
+        "standardized_condition_design": [
+          [
+            1.0,
+            0.5
+          ],
+          [
+            1.0,
+            -0.49999999999999994
+          ]
+        ]
+      }
+    },
+    "pairs": [
+      {
+        "a": "constant_mean",
+        "b": "candidate",
+        "projection_distance": 1.0,
+        "equivalent_prediction_spaces": false
+      }
+    ],
+    "all_families_equivalent": false
+  },
+  "recovery": {
+    "seed": 20260923,
+    "simulated_people": 8,
+    "repeated_loads": 3,
+    "scope": "synthetic_counterexample_no_human_outcomes_no_power_calculation",
+    "rows": [
+      {
+        "generating_family": "acoustic_envelope",
+        "runs": 100,
+        "selection_counts": {
+          "tie": 100,
+          "acoustic_envelope": 0,
+          "linear": 0,
+          "candidate": 0
+        },
+        "max_mae_gap": 8.881784197001252e-16
+      },
+      {
+        "generating_family": "linear",
+        "runs": 100,
+        "selection_counts": {
+          "tie": 100,
+          "acoustic_envelope": 0,
+          "linear": 0,
+          "candidate": 0
+        },
+        "max_mae_gap": 7.771561172376096e-16
+      },
+      {
+        "generating_family": "candidate",
+        "runs": 100,
+        "selection_counts": {
+          "tie": 100,
+          "acoustic_envelope": 0,
+          "linear": 0,
+          "candidate": 0
+        },
+        "max_mae_gap": 8.881784197001252e-16
+      }
+    ]
+  },
+  "estimator_compatibility": {
+    "existing_model_descriptor": "16s_periodic_Hann_mean_removal_target_demodulation_power",
+    "existing_model_P05_snr": "separate_P05_0.5s_window_estimator",
+    "EEG": "mean_6.25s_periodic_Hann_linear_detrend_periodograms_neighbor_noise",
+    "direct_numeric_SNR_comparison_allowed": false,
+    "reason": "different_estimators_and_unvalidated_model_noise_to_EEG_mapping",
+    "existing_power_descriptor_used_only_for_design_rank": true
+  },
+  "decision": "do_not_rank_models_or_expand_human_cohort_for_this_affine_comparison",
+  "model_ranking_allowed": false,
+  "confirmatory_holdout_opened": false,
+  "promotion_allowed": false
+}

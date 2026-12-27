@@ -1,0 +1,131 @@
+{
+  "revision": "p12_lenaig_input_scale_audit_v1",
+  "scope": "input_scale_diagnostic_not_neural_calibration",
+  "profiles": [
+    {
+      "id": "g50_flat",
+      "reference_level_db": 50.0,
+      "shape": "flat",
+      "offsets_db": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "g50_bass",
+      "reference_level_db": 50.0,
+      "shape": "bass",
+      "offsets_db": [
+        6.0,
+        0.0,
+        -6.0
+      ]
+    },
+    {
+      "id": "g50_treble",
+      "reference_level_db": 50.0,
+      "shape": "treble",
+      "offsets_db": [
+        -6.0,
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "id": "g60_flat",
+      "reference_level_db": 60.0,
+      "shape": "flat",
+      "offsets_db": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "g60_bass",
+      "reference_level_db": 60.0,
+      "shape": "bass",
+      "offsets_db": [
+        6.0,
+        0.0,
+        -6.0
+      ]
+    },
+    {
+      "id": "g60_treble",
+      "reference_level_db": 60.0,
+      "shape": "treble",
+      "offsets_db": [
+        -6.0,
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "id": "g70_flat",
+      "reference_level_db": 70.0,
+      "shape": "flat",
+      "offsets_db": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "g70_bass",
+      "reference_level_db": 70.0,
+      "shape": "bass",
+      "offsets_db": [
+        6.0,
+        0.0,
+        -6.0
+      ]
+    },
+    {
+      "id": "g70_treble",
+      "reference_level_db": 70.0,
+      "shape": "treble",
+      "offsets_db": [
+        -6.0,
+        0.0,
+        6.0
+      ]
+    }
+  ],
+  "original_audio_ears": 8,
+  "archived_inputs": 72,
+  "new_neural_simulations": 0,
+  "new_human_EEG_samples": 0,
+  "frontend_implementation": "scipy_four_complex_lfilter_stages_magnitude_one_pole_upfirdn",
+  "frontend_equations_frozen": true,
+  "filter_coefficients_reused_from_frozen_Rust": true,
+  "source_code_sha256": {
+    "src/level_calibration.rs": "d0f4a80b312e14083d656aeccd8395ff01ab68f911e9354b0915ea3aa0b90ae7",
+    "src/auditory/gammatone.rs": "fc046d7558d0c75fefd058229b9af01111e02e2599a4c9a19849ce3262c4ff14",
+    "src/auditory/decimation.rs": "62005ff07eb47d94da3877ed20aa5e18b7379a1f18233733e417bf728e2fe142",
+    "src/neural/candidate_dynamics.rs": "8adb15d267c0d89735a075e2a631ab402f25f7171a04b868c44be7a33143c8b9",
+    "src/bin/p12_lenaig_sensitivity_bridge.rs": "c46756d5a315ba1c37358fbd90e9b9bf359f55a29a91a309060b9ea4d31bf7c2"
+  },
+  "input_sample_rate_hz": 48000,
+  "model_sample_rate_hz": 1000,
+  "channels": 32,
+  "reference_pressure_rms_pa": 2e-05,
+  "neural_reference_tone_db": 85.0,
+  "statistics_window_seconds": [
+    1.0,
+    9.0
+  ],
+  "smoothing_cutoff_hz": 80.0,
+  "input_comparison": {
+    "rtol": 1e-09,
+    "atol": 1e-12
+  },
+  "level_tolerance_db": 1e-08,
+  "profile_scale_rtol": 1e-10,
+  "neural_parameter_fitting": false,
+  "physical_calibration_qualified": false,
+  "promotion_allowed": false,
+  "holdout_release_allowed": false,
+  "per_stimulus_normalization_allowed": false
+}

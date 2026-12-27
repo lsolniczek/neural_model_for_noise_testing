@@ -1,0 +1,98 @@
+{
+  "active_level_tolerance_db": 0.01,
+  "arousal": 0.5,
+  "audio_rng": "PCG64/SeedSequence([run_seed, phase_index])/standard_normal(2400)/rFFT_band/ramps/active_RMS",
+  "audio_sample_rate_hz": 48000,
+  "audio_scale": "active_50ms_RMS=10**((level_db-100)/20); same_burst_copied_no_record_normalization",
+  "band_hz": [
+    200,
+    6000
+  ],
+  "brain_type": "Normal",
+  "burst_ms": 50,
+  "compressor_c": [
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1,
+    3,
+    10
+  ],
+  "confirmation_fit": "reuse_development_folds_without_refitting",
+  "early_stop_with_replay": 80,
+  "fit": "leave_one_gap_out; A_only_and_four_conditional_windows; one_nonnegative_scale; first_minimum_SSE",
+  "gain": 4,
+  "gaps_ms": [
+    25,
+    50,
+    100,
+    250,
+    500
+  ],
+  "hard_limit": 200,
+  "holdout_release_allowed": false,
+  "integration_substeps": 4,
+  "levels_db": [
+    67,
+    70,
+    73
+  ],
+  "linear_orders": [
+    1,
+    2
+  ],
+  "linear_tau_seconds": [
+    0.0025,
+    0.005,
+    0.01,
+    0.02,
+    0.04
+  ],
+  "long_onset_ms": 4000,
+  "long_samples": 6000,
+  "main_samples": 4000,
+  "max_cache_bytes": 536870912,
+  "max_compute_seconds": 300,
+  "minimum_isolated_rms": 1e-10,
+  "model_sample_rate_hz": 1000,
+  "neural_parameter_fitting": false,
+  "new_eeg": false,
+  "noise_std": 0,
+  "onset_ms": 2000,
+  "phase_counts": {
+    "compatibility": 2,
+    "confirmation": 33,
+    "development": 34,
+    "long_confirmation": 3,
+    "long_development": 4
+  },
+  "physical_calibration": false,
+  "planned_with_replay": 152,
+  "primary_level_db": 70,
+  "promotion_allowed": false,
+  "quality_factors": [
+    0.5,
+    1,
+    2
+  ],
+  "ramp_ms": 5,
+  "readout": "r_iso=yB-y0; r_cond=yAB-yA; delta=r_cond-r_iso; [B,B+250ms)",
+  "reference_level_db": 80,
+  "reference_rms_dbfs": -20,
+  "resonance_hz": [
+    10,
+    20,
+    40,
+    60
+  ],
+  "response_samples": 250,
+  "revision": "p12_paired_burst_v1",
+  "run_seed": 2026092305,
+  "silence_drift_tolerance": 1e-10,
+  "threshold": 0.01,
+  "warmup_check_samples": 800,
+  "warmup_relative_tolerance": 1e-06
+}

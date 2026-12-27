@@ -188,6 +188,9 @@ impl DisturbConfig {
             fixed_arousal: self.fixed_arousal,
             level_calibration_profile: None,
             candidate_auditory_feature_revision: Default::default(),
+            assr_analysis_enabled: false,
+            candidate_dynamics: None,
+            candidate_input_drive_revision: None,
             candidate_decimation_revision:
                 crate::auditory::AuditoryDecimationRevision::BlockAverageV0,
             jr_stochastic_sigma: self.jr_stochastic_sigma,
@@ -794,6 +797,9 @@ fn run_disturb_legacy_ablated(preset: &Preset, config: &DisturbConfig) -> Distur
         candidate_auditory_feature_revision: None,
         candidate_feature_analysis: None,
         auditory_decimation: None,
+        assr_analysis: None,
+        candidate_dynamics: None,
+        candidate_input_drive: None,
     };
 
     summarize_disturb_result(

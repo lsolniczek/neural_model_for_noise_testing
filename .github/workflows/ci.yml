@@ -30,6 +30,9 @@ jobs:
       - name: Run calibration tests
         run: python -m unittest discover -s tests/calibration -p "test_*.py" -v
 
+      - name: Install P-12 source-reader and ASSR2 QC dependencies
+        run: python -m pip install -r tools/public_eeg_benchmarks/requirements-assr2.txt
+
       - name: Run compatibility tests
         run: python -m unittest discover -s tests/compatibility -p "test_*.py" -v
 
@@ -106,8 +109,52 @@ jobs:
       - name: Resolve the locked dependency graph
         run: cargo metadata --locked --format-version 1 --no-deps
 
+      - name: Check every Rust target
+        run: cargo check --locked --all-targets
+
       - name: Run all Rust targets
         run: cargo test --locked --all-targets
+
+      - name: Verify input-drive compatibility in the captured release profile
+        run: cargo test --locked --release --test input_drive_contract --test p04_dynamic
+
+      - name: Build the offline level-growth bridge
+        run: cargo build --locked --release --bin p12_level_growth_bridge
+
+      - name: Build the offline KV2TM gain bridge
+        run: cargo build --locked --release --bin p12_kv2tm_gain_bridge
+
+      - name: Build the offline paired-burst bridge
+        run: cargo build --locked --release --bin p12_paired_burst_bridge
+
+      - name: Set up Python for bridge preflight checks
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Install bridge test dependencies
+        run: python -m pip install -r tools/public_eeg_benchmarks/requirements-p12.txt
+
+      - name: Test level-growth mathematics and bridge rejection paths
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -x target/release/p12_level_growth_bridge
+          python -m unittest discover -s tests/public_eeg_benchmarks -p "test_level_growth.py" -v
+
+      - name: Test KV2TM gain mathematics and bridge rejection paths
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -x target/release/p12_kv2tm_gain_bridge
+          python -m unittest discover -s tests/public_eeg_benchmarks -p "test_kv2tm_gain_screen.py" -v
+
+      - name: Test paired-burst mathematics and bridge rejection paths
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -x target/release/p12_paired_burst_bridge
+          python -m unittest discover -s tests/public_eeg_benchmarks -p "test_paired_burst.py" -v
 
       - name: Smoke-test export replay
         run: cargo test --locked replay_export_round_trip_matches_current_renderer

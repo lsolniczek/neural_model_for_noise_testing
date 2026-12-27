@@ -1,0 +1,20 @@
+{
+  "reviewer": "assistant_technical_display_check_not_independent_EEG_rater",
+  "scope": "six_images_one_per_person_and_automatic_decision_stratum",
+  "reviewed_files": [
+    "reviewer/images/7e5d8c1137b90d89.png",
+    "reviewer/images/b169d33aff4ebab2.png",
+    "reviewer/images/c3d67edd9651d9d7.png",
+    "reviewer/images/618e3034000bd649.png",
+    "reviewer/images/7a4c25fc1c609757.png",
+    "reviewer/images/c5e3ef6154e44964.png"
+  ],
+  "display_passed": true,
+  "notes": [
+    "All six channel traces, microvolt scales, opaque IDs and 0\u20136.25s boundaries are readable.",
+    "Traces include both large transients and slow variations; no amplitude clipping or QC overlays.",
+    "No expert usability labels assigned. This is not the independent human review."
+  ],
+  "browser_rendering_checked": false,
+  "browser_limitation": "node_repl execution tool unavailable; JavaScript behavior checked with minimal DOM instead."
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "nmm_p05a_benchmark_v1",
+  "frozen_before_run": true,
+  "analysis_revision": "rendered_assr_v1",
+  "sample_rate_hz": 1000,
+  "duration_secs": 8,
+  "independent_trials": 32,
+  "null_experiments": 100,
+  "held_out_seed_start": 91001,
+  "rates_hz": [
+    5,
+    10,
+    20,
+    40,
+    80
+  ],
+  "gain": 0.7,
+  "delay_ms": 3,
+  "jitter_ms": 2,
+  "thresholds": {
+    "amplitude_error_max": 0.01,
+    "phase_error_rad_max": 0.03,
+    "jitter_error_ms_max": 0.6,
+    "null_false_positive_fraction_max": 0.08,
+    "random_phase_ppc_abs_max": 0.08,
+    "rms_match_db_max": 0.01,
+    "runtime_seconds_max": 180
+  },
+  "null_trials": 16,
+  "null_duration_secs": 2,
+  "rendered": {
+    "carriers_hz": [
+      250,
+      1000,
+      4000
+    ],
+    "rates_hz": [
+      10,
+      40
+    ],
+    "depths": [
+      0.2,
+      0.8
+    ],
+    "levels": [
+      0.01,
+      0.03
+    ],
+    "duration_secs": 8,
+    "warmup_secs": 2,
+    "end_guard_samples": 6
+  }
+}

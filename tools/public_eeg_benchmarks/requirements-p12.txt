@@ -1,0 +1,4 @@
+# Optional raw EEGLAB reader; the calibration/statistics core uses stdlib only.
+numpy==2.0.2
+scipy==1.13.1
+h5py==3.12.1

@@ -1,0 +1,43 @@
+{
+  "audio_manifest_sha256": "91fb309d419206358a6d799543e728038eb7a40e2f6ab376ad6c7437035db035",
+  "hard_limit": 200,
+  "protocol_sha256": "6cb71465a23425f952a34941f0f5836db481c2485cc496baccf3a61acd28b486",
+  "reservations": [
+    {
+      "output": "/Users/lukasz/Library/Caches/nmm/p12_paired_burst_v1/development",
+      "phase": "development",
+      "ticket": "t000",
+      "trajectories": 34
+    },
+    {
+      "output": "/Users/lukasz/Library/Caches/nmm/p12_paired_burst_v1/development_replay",
+      "phase": "development",
+      "ticket": "t001",
+      "trajectories": 34
+    },
+    {
+      "output": "/Users/lukasz/Library/Caches/nmm/p12_paired_burst_v1/long_development",
+      "phase": "long_development",
+      "ticket": "t002",
+      "trajectories": 4
+    },
+    {
+      "output": "/Users/lukasz/Library/Caches/nmm/p12_paired_burst_v1/long_development_replay",
+      "phase": "long_development",
+      "ticket": "t003",
+      "trajectories": 4
+    },
+    {
+      "output": "/Users/lukasz/Library/Caches/nmm/p12_paired_burst_v1/compatibility",
+      "phase": "compatibility",
+      "ticket": "t004",
+      "trajectories": 2
+    },
+    {
+      "output": "/Users/lukasz/Library/Caches/nmm/p12_paired_burst_v1/compatibility_replay",
+      "phase": "compatibility",
+      "ticket": "t005",
+      "trajectories": 2
+    }
+  ]
+}

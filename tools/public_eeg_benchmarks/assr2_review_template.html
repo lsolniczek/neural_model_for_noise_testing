@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Niezależna ocena EEG</title>
+<style>
+body{max-width:1200px;margin:24px auto;padding:0 16px;font:16px system-ui;color:#163047;background:#f7fafc}
+button,input,select,textarea{font:inherit;padding:8px;margin:4px}button{cursor:pointer}img{width:100%;background:white}
+textarea{display:block;width:95%}.bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+#notice{color:#a12323;min-height:24px}fieldset{border:1px solid #cad7df}label{display:inline-block}
+</style>
+<h1>Niezależna ocena EEG</h1>
+<p>Oceniaj 0–6,25 s między liniami. Skale amplitudy różnią się między wykresami.
+Przed rozpoczęciem przeczytaj <a href="README.md">instrukcję</a>.</p>
+<label>Twój identyfikator <input id="reviewer" autocomplete="off"></label>
+<label><input id="independent" type="checkbox"> Oceniałem/am samodzielnie, bez znajomości decyzji automatu i ocen drugiej osoby.</label>
+<div class="bar"><button id="prev">← Poprzedni</button><select id="jump" aria-label="Przejdź do przykładu"></select>
+<button id="next">Następny →</button><span id="progress"></span></div>
+<img id="trace" alt="Sześć surowych przebiegów EEG z opisanymi skalami">
+<fieldset><legend>Ocena bieżącego fragmentu</legend>
+<label>Decyzja <select id="label"><option value="">Nieoceniony</option><option value="usable">Użyteczny</option>
+<option value="unusable">Zakłócony</option><option value="uncertain">Niepewny</option></select></label>
+<label for="comment">Uzasadnienie / rodzaj zakłócenia</label><textarea id="comment" rows="2"></textarea></fieldset>
+<p>Pobierz JSON przed zamknięciem — postęp nie zapisuje się automatycznie. Możesz później wczytać częściowe oceny.</p>
+<button id="download">Pobierz oceny JSON</button><label>Wczytaj oceny <input type="file" id="upload" accept=".json"></label>
+<p id="notice" role="status"></p>
+<script>
+const template = __REVIEW_DATA__;
+let data = JSON.parse(JSON.stringify(template)), current = 0;
+const el = id => document.getElementById(id);
+for (let i=0; i<data.ratings.length; i++) {
+ const o=document.createElement('option'); o.value=i; o.textContent=`Przykład ${i+1}`; el('jump').append(o);
+}
+function save() {
+ data.reviewer_id=el('reviewer').value.trim(); data.independent_blind_review=el('independent').checked;
+ data.ratings[current].label=el('label').value; data.ratings[current].comment=el('comment').value;
+ el('progress').textContent=`Oceniono ${data.ratings.filter(r=>r.label).length} / ${data.ratings.length}`;
+}
+function show() {
+ const r=data.ratings[current]; el('jump').value=current; el('label').value=r.label; el('comment').value=r.comment;
+ el('trace').src=`images/${r.example_id}.png`;
+ el('prev').disabled=current===0; el('next').disabled=current===data.ratings.length-1;
+ el('progress').textContent=`Oceniono ${data.ratings.filter(r=>r.label).length} / ${data.ratings.length}`;
+}
+function move(n) {save(); current=Math.max(0,Math.min(data.ratings.length-1,n)); show();}
+el('prev').onclick=()=>move(current-1); el('next').onclick=()=>move(current+1);
+el('jump').onchange=()=>move(Number(el('jump').value));
+for (const id of ['label','comment','reviewer','independent']) el(id).oninput=save;
+el('download').onclick=()=>{
+ save(); const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
+ const a=document.createElement('a'); a.href=url; a.download='eeg_review.json'; a.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
+ el('notice').textContent='Pobrano aktualny stan ocen. Sprawdź folder pobranych plików.';
+};
+el('upload').onchange=async()=>{
+ try {
+  const file=el('upload').files[0]; if(!file) return;
+  const d=JSON.parse(await file.text());
+  if(d.revision!==template.revision || typeof d.reviewer_id!=='string' || typeof d.independent_blind_review!=='boolean'
+    || !Array.isArray(d.ratings) || d.ratings.length!==template.ratings.length) throw Error('Nieprawidłowy format.');
+  const ids=new Set(d.ratings.map(r=>r.example_id));
+  if(ids.size!==template.ratings.length || !template.ratings.every(r=>ids.has(r.example_id))
+    || !d.ratings.every(r=>['','usable','unusable','uncertain'].includes(r.label) && typeof r.comment==='string'))
+    throw Error('Niepasujące przykłady lub oceny.');
+  const byId=new Map(d.ratings.map(r=>[r.example_id,r]));
+  d.ratings=template.ratings.map(r=>byId.get(r.example_id)); data=d;
+  el('reviewer').value=d.reviewer_id; el('independent').checked=d.independent_blind_review; current=0; show();
+  el('notice').textContent='Wczytano oceny.';
+ } catch(e) {el('notice').textContent=`Nie wczytano pliku: ${e.message}`;}
+};
+show();
+</script></html>

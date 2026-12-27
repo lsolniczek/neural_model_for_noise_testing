@@ -1,0 +1,16 @@
+{
+  "date": "2026-09-21",
+  "rust_command": "cargo test --locked --all-targets",
+  "rust_passed": 1403,
+  "rust_failed": 0,
+  "rust_ignored": 11,
+  "python_command": "python3 -m unittest discover -s tests -p 'test_*.py'",
+  "python_passed": 64,
+  "post_metadata_and_diagnostic_window_changes": [
+    "cargo test --locked --test p04_dynamic: 4 passed",
+    "cargo check --locked --all-targets: passed"
+  ],
+  "schema6_release_replay": "Replay matched: goal=isolation, score=0.816572250205, checked_fields=2874",
+  "schema7_release_replay": "Replay matched: goal=isolation, score=0.421697984323, checked_fields=9562",
+  "schema8_release_replay": "Replay matched: goal=isolation, score=0.558194972870, checked_fields=27567"
+}

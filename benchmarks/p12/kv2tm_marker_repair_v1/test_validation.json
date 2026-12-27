@@ -1,0 +1,13 @@
+{
+  "python_passed": 203,
+  "new_marker_tests": 13,
+  "command": "python -m unittest discover -s tests -p test_*.py -v",
+  "log": "python-tests.log",
+  "log_sha256": "4826926fbe45c95bfb6ef8074e2e0b4509230fc90468cb9a8f8a39401efc2ca6",
+  "source_injection_tests": "source_injection_tests.json",
+  "positive_sync_loss_cases": 24,
+  "negative_stimulus_loss_cases": 480,
+  "same_EEG_labels_boundaries_QC_and_coefficients_in_both_extractors": true,
+  "Rust_and_neural_parameters_changed": false,
+  "scope": "software_and_source_qualification_not_final_biological_validation"
+}

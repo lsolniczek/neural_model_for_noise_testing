@@ -209,6 +209,11 @@ impl EvaluationSeedPlan {
         ChaCha12Rng::from_seed(self.neural_seed(hemisphere, band))
     }
 
+    /// P-04 owns a separate consumer; legacy neural addresses never change.
+    pub fn candidate_neural_seed(self, ear: Hemisphere) -> [u8; 32] {
+        self.consumer_seed(6, &[ear.id()])
+    }
+
     pub fn environment_rir_seed(self) -> [u8; 32] {
         self.consumer_seed(CONSUMER_ENVIRONMENT_RIR, &[])
     }

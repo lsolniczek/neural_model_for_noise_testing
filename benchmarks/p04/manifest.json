@@ -1,0 +1,66 @@
+{
+  "schema": "p04_dynamic_verification_v1",
+  "frozen_before_first_run": "2026-09-21",
+  "sample_rate_hz": 1000,
+  "training_rates_hz": [
+    7,
+    19,
+    43
+  ],
+  "training_levels": [
+    0.1,
+    0.4
+  ],
+  "holdout_rate_hz": 29,
+  "holdout_level": 0.25,
+  "seconds_per_condition": 2,
+  "true_tau_i_secs": [
+    0.01025,
+    0.01325,
+    0.01625
+  ],
+  "true_gains": [
+    3.35,
+    4.25,
+    4.65
+  ],
+  "fit_tau_i_range_step_secs": [
+    0.008,
+    0.018,
+    0.0005
+  ],
+  "fit_gain_range_step": [
+    3.0,
+    5.0,
+    0.1
+  ],
+  "observation_noise_sd": 2e-05,
+  "observation_noise_seeds": [
+    44001,
+    44002,
+    44003
+  ],
+  "max_parameter_relative_error": 0.1,
+  "max_holdout_relative_rms_error": 0.05,
+  "max_integration_relative_rms_error": 0.001,
+  "max_runtime_secs": 180,
+  "rendered_controls": {
+    "carriers_hz": [
+      250,
+      4000
+    ],
+    "rates_hz": [
+      10,
+      40
+    ],
+    "depth": 0.8,
+    "level": 0.02,
+    "seconds": 8,
+    "max_rms_difference_db": 0.1
+  },
+  "independent_model_trials": {
+    "run_seed": 55001,
+    "count": 16,
+    "noise_std": 0.015
+  }
+}

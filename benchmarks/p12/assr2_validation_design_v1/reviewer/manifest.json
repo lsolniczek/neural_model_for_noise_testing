@@ -1,0 +1,295 @@
+{
+  "revision": "assr2_independent_review_v1",
+  "window_seconds": 6.25,
+  "context_seconds": 1.0,
+  "examples": [
+    {
+      "example_id": "618e3034000bd649",
+      "image": "images/618e3034000bd649.png"
+    },
+    {
+      "example_id": "c3d67edd9651d9d7",
+      "image": "images/c3d67edd9651d9d7.png"
+    },
+    {
+      "example_id": "b169d33aff4ebab2",
+      "image": "images/b169d33aff4ebab2.png"
+    },
+    {
+      "example_id": "067ead6bffac502a",
+      "image": "images/067ead6bffac502a.png"
+    },
+    {
+      "example_id": "7e5d8c1137b90d89",
+      "image": "images/7e5d8c1137b90d89.png"
+    },
+    {
+      "example_id": "c5e3ef6154e44964",
+      "image": "images/c5e3ef6154e44964.png"
+    },
+    {
+      "example_id": "7a4c25fc1c609757",
+      "image": "images/7a4c25fc1c609757.png"
+    },
+    {
+      "example_id": "a91b54d2c19ce1d7",
+      "image": "images/a91b54d2c19ce1d7.png"
+    },
+    {
+      "example_id": "d968add5166c67ad",
+      "image": "images/d968add5166c67ad.png"
+    },
+    {
+      "example_id": "6bce0d5f41ea3774",
+      "image": "images/6bce0d5f41ea3774.png"
+    },
+    {
+      "example_id": "fd89a3a13baf66d3",
+      "image": "images/fd89a3a13baf66d3.png"
+    },
+    {
+      "example_id": "3f89f42fdd1752e5",
+      "image": "images/3f89f42fdd1752e5.png"
+    },
+    {
+      "example_id": "05a6287f3e35ca88",
+      "image": "images/05a6287f3e35ca88.png"
+    },
+    {
+      "example_id": "4526c68240a33153",
+      "image": "images/4526c68240a33153.png"
+    },
+    {
+      "example_id": "c1d03301e8f75965",
+      "image": "images/c1d03301e8f75965.png"
+    },
+    {
+      "example_id": "9255a5c3186682bf",
+      "image": "images/9255a5c3186682bf.png"
+    },
+    {
+      "example_id": "3c8b40ef011d4506",
+      "image": "images/3c8b40ef011d4506.png"
+    },
+    {
+      "example_id": "424d2637eea759e5",
+      "image": "images/424d2637eea759e5.png"
+    },
+    {
+      "example_id": "100497adf30d2e39",
+      "image": "images/100497adf30d2e39.png"
+    },
+    {
+      "example_id": "f538c94c29fc8ebb",
+      "image": "images/f538c94c29fc8ebb.png"
+    },
+    {
+      "example_id": "c2bb3dc7f78cca8c",
+      "image": "images/c2bb3dc7f78cca8c.png"
+    },
+    {
+      "example_id": "a0c09da74993bc4e",
+      "image": "images/a0c09da74993bc4e.png"
+    },
+    {
+      "example_id": "7effd1fe4c8a1f3a",
+      "image": "images/7effd1fe4c8a1f3a.png"
+    },
+    {
+      "example_id": "23008616aa1d0aaa",
+      "image": "images/23008616aa1d0aaa.png"
+    },
+    {
+      "example_id": "433b6bd037e55ab1",
+      "image": "images/433b6bd037e55ab1.png"
+    },
+    {
+      "example_id": "4dd6bfdd65fea628",
+      "image": "images/4dd6bfdd65fea628.png"
+    },
+    {
+      "example_id": "5dc0f58a1f80e918",
+      "image": "images/5dc0f58a1f80e918.png"
+    },
+    {
+      "example_id": "6f31cf2b9be21c68",
+      "image": "images/6f31cf2b9be21c68.png"
+    },
+    {
+      "example_id": "58f927aabd9595a1",
+      "image": "images/58f927aabd9595a1.png"
+    },
+    {
+      "example_id": "41d3cfaa21b3ee79",
+      "image": "images/41d3cfaa21b3ee79.png"
+    },
+    {
+      "example_id": "eef238ea7e0c6551",
+      "image": "images/eef238ea7e0c6551.png"
+    },
+    {
+      "example_id": "6d4f54b8a8ee3e1e",
+      "image": "images/6d4f54b8a8ee3e1e.png"
+    },
+    {
+      "example_id": "69082f4d7f1b0b13",
+      "image": "images/69082f4d7f1b0b13.png"
+    },
+    {
+      "example_id": "0a69b91dc7c0d816",
+      "image": "images/0a69b91dc7c0d816.png"
+    },
+    {
+      "example_id": "e20ebecad1bac0b3",
+      "image": "images/e20ebecad1bac0b3.png"
+    },
+    {
+      "example_id": "5b9865c75e6f9296",
+      "image": "images/5b9865c75e6f9296.png"
+    },
+    {
+      "example_id": "9d4aceda1e0ac730",
+      "image": "images/9d4aceda1e0ac730.png"
+    },
+    {
+      "example_id": "9e5ef473a9803655",
+      "image": "images/9e5ef473a9803655.png"
+    },
+    {
+      "example_id": "fb209001fb7bdd1d",
+      "image": "images/fb209001fb7bdd1d.png"
+    },
+    {
+      "example_id": "11a6e0e21229bc1b",
+      "image": "images/11a6e0e21229bc1b.png"
+    },
+    {
+      "example_id": "21072b6e044bfc83",
+      "image": "images/21072b6e044bfc83.png"
+    },
+    {
+      "example_id": "198fc0fa3d0941f0",
+      "image": "images/198fc0fa3d0941f0.png"
+    },
+    {
+      "example_id": "58cb15080facde6b",
+      "image": "images/58cb15080facde6b.png"
+    },
+    {
+      "example_id": "123de7b806143267",
+      "image": "images/123de7b806143267.png"
+    },
+    {
+      "example_id": "3db272dc2f014353",
+      "image": "images/3db272dc2f014353.png"
+    },
+    {
+      "example_id": "6586cc85851cce9f",
+      "image": "images/6586cc85851cce9f.png"
+    },
+    {
+      "example_id": "cb286a21f9dbfd59",
+      "image": "images/cb286a21f9dbfd59.png"
+    },
+    {
+      "example_id": "9faa80df7d21eb0a",
+      "image": "images/9faa80df7d21eb0a.png"
+    },
+    {
+      "example_id": "7a0fa69faf6a880d",
+      "image": "images/7a0fa69faf6a880d.png"
+    },
+    {
+      "example_id": "69ca8a95d2b4c8b4",
+      "image": "images/69ca8a95d2b4c8b4.png"
+    },
+    {
+      "example_id": "36ab9b442bfb9119",
+      "image": "images/36ab9b442bfb9119.png"
+    },
+    {
+      "example_id": "60bf3cf52844ba41",
+      "image": "images/60bf3cf52844ba41.png"
+    },
+    {
+      "example_id": "9a3fdd7a9daba6cd",
+      "image": "images/9a3fdd7a9daba6cd.png"
+    },
+    {
+      "example_id": "d7a5489d74415464",
+      "image": "images/d7a5489d74415464.png"
+    },
+    {
+      "example_id": "66ba23ad733da28b",
+      "image": "images/66ba23ad733da28b.png"
+    },
+    {
+      "example_id": "54f25944342ef2d2",
+      "image": "images/54f25944342ef2d2.png"
+    },
+    {
+      "example_id": "75d59b8ddd843e7a",
+      "image": "images/75d59b8ddd843e7a.png"
+    },
+    {
+      "example_id": "40e820ac0d4040f8",
+      "image": "images/40e820ac0d4040f8.png"
+    },
+    {
+      "example_id": "0695dbb8fe8bd2ca",
+      "image": "images/0695dbb8fe8bd2ca.png"
+    },
+    {
+      "example_id": "1157b4a83c75b173",
+      "image": "images/1157b4a83c75b173.png"
+    },
+    {
+      "example_id": "369e06fa114bc659",
+      "image": "images/369e06fa114bc659.png"
+    },
+    {
+      "example_id": "d7c737292adadf31",
+      "image": "images/d7c737292adadf31.png"
+    },
+    {
+      "example_id": "fbc50dfaf6a47971",
+      "image": "images/fbc50dfaf6a47971.png"
+    },
+    {
+      "example_id": "33cfcd70df6fee24",
+      "image": "images/33cfcd70df6fee24.png"
+    },
+    {
+      "example_id": "91c0415baff9e0cf",
+      "image": "images/91c0415baff9e0cf.png"
+    },
+    {
+      "example_id": "f9ea96043ee98a44",
+      "image": "images/f9ea96043ee98a44.png"
+    },
+    {
+      "example_id": "a28e6a4e188d168e",
+      "image": "images/a28e6a4e188d168e.png"
+    },
+    {
+      "example_id": "7ed497cba39d440b",
+      "image": "images/7ed497cba39d440b.png"
+    },
+    {
+      "example_id": "719193a7f2cb46b1",
+      "image": "images/719193a7f2cb46b1.png"
+    },
+    {
+      "example_id": "e825371efbcaccd2",
+      "image": "images/e825371efbcaccd2.png"
+    },
+    {
+      "example_id": "9de55d14cf6665d1",
+      "image": "images/9de55d14cf6665d1.png"
+    },
+    {
+      "example_id": "76d45b9a66b1a774",
+      "image": "images/76d45b9a66b1a774.png"
+    }
+  ]
+}

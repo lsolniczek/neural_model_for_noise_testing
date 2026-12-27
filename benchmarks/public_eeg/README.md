@@ -1,5 +1,19 @@
 # Stage 8c: Public EEG Benchmark Layer
 
+**Current P-12 path:** [ds005048 empirical audit and commands](../p12/README.md).
+It verifies full source files, runs a rendered-audio bridge with actual P-04
+dynamics, compares simple baselines in grouped nested CV, and keeps a separate
+participant holdout closed. The historical tools below retain their original
+condition-level proxy contract. Their registry/evidence labels do not promote
+the P-12 development report into final biological validation.
+
+**ASSR2 development pilot:** [three-person QC report](../p12/assr2_qc_v1/README.md).
+The offline runner separates stimulus-blind artifact detection, reviewed/frozen
+masks, and measurement of unchanged retained samples. It reports all three fixed
+threshold variants, missing conditions and matched comparisons. The primary
+variant retains 774/972 time windows and 23/27 complete conditions. This does not
+validate a preset model or open the confirmatory holdout.
+
 This benchmark layer is offline-only and does not change runtime NMM scoring behavior.
 
 It exists to test selected NMM subcomponents against public EEG datasets when stronger external validation is desired. It is **optional validation infrastructure**, not a prerequisite for using the NMM as a practical preset-design tool.

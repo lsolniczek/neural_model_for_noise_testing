@@ -1,0 +1,367 @@
+{
+  "revision": "assr2_independent_review_v1",
+  "reviewer_id": "",
+  "independent_blind_review": false,
+  "ratings": [
+    {
+      "example_id": "618e3034000bd649",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "c3d67edd9651d9d7",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "b169d33aff4ebab2",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "067ead6bffac502a",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "7e5d8c1137b90d89",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "c5e3ef6154e44964",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "7a4c25fc1c609757",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "a91b54d2c19ce1d7",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "d968add5166c67ad",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "6bce0d5f41ea3774",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "fd89a3a13baf66d3",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "3f89f42fdd1752e5",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "05a6287f3e35ca88",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "4526c68240a33153",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "c1d03301e8f75965",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "9255a5c3186682bf",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "3c8b40ef011d4506",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "424d2637eea759e5",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "100497adf30d2e39",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "f538c94c29fc8ebb",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "c2bb3dc7f78cca8c",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "a0c09da74993bc4e",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "7effd1fe4c8a1f3a",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "23008616aa1d0aaa",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "433b6bd037e55ab1",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "4dd6bfdd65fea628",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "5dc0f58a1f80e918",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "6f31cf2b9be21c68",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "58f927aabd9595a1",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "41d3cfaa21b3ee79",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "eef238ea7e0c6551",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "6d4f54b8a8ee3e1e",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "69082f4d7f1b0b13",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "0a69b91dc7c0d816",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "e20ebecad1bac0b3",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "5b9865c75e6f9296",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "9d4aceda1e0ac730",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "9e5ef473a9803655",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "fb209001fb7bdd1d",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "11a6e0e21229bc1b",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "21072b6e044bfc83",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "198fc0fa3d0941f0",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "58cb15080facde6b",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "123de7b806143267",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "3db272dc2f014353",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "6586cc85851cce9f",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "cb286a21f9dbfd59",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "9faa80df7d21eb0a",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "7a0fa69faf6a880d",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "69ca8a95d2b4c8b4",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "36ab9b442bfb9119",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "60bf3cf52844ba41",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "9a3fdd7a9daba6cd",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "d7a5489d74415464",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "66ba23ad733da28b",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "54f25944342ef2d2",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "75d59b8ddd843e7a",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "40e820ac0d4040f8",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "0695dbb8fe8bd2ca",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "1157b4a83c75b173",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "369e06fa114bc659",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "d7c737292adadf31",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "fbc50dfaf6a47971",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "33cfcd70df6fee24",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "91c0415baff9e0cf",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "f9ea96043ee98a44",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "a28e6a4e188d168e",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "7ed497cba39d440b",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "719193a7f2cb46b1",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "e825371efbcaccd2",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "9de55d14cf6665d1",
+      "label": "",
+      "comment": ""
+    },
+    {
+      "example_id": "76d45b9a66b1a774",
+      "label": "",
+      "comment": ""
+    }
+  ]
+}

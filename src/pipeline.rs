@@ -1,3 +1,12 @@
+use crate::input_drive::{self, InputDriveRevision, InputDriveDiagnostics};
+use crate::model_signature::INPUT_DRIVE_MODEL_SIGNATURE_SCHEMA_VERSION;
+use crate::neural::candidate_dynamics::{self, CandidateDynamicsConfig, CandidateDynamicResponse};
+use crate::model_signature::DYNAMIC_CANDIDATE_MODEL_SIGNATURE_SCHEMA_VERSION;
+use crate::auditory::assr_analysis::{
+    self, AssrAnalysis, AssrAnalysisConfig, AssrInput, AssrTarget, AssrTrial,
+    ResponseSource, TargetOrigin,
+};
+use crate::model_signature::ASSR_ANALYSIS_MODEL_SIGNATURE_SCHEMA_VERSION;
 use crate::acoustic_score::{
     extract_features_v1, extract_score_result_v1, AcousticScoreResult, RenderedStereoAudio,
 };
@@ -195,6 +204,12 @@ pub struct SimulationConfig {
     pub candidate_auditory_feature_revision: CandidateAuditoryFeatureRevision,
     /// Versioned conversion of auditory envelopes from 48 kHz to 1 kHz.
     pub candidate_decimation_revision: AuditoryDecimationRevision,
+    /// Opt-in P-05A diagnostics; requires the P-15 candidate front-end.
+    pub assr_analysis_enabled: bool,
+    /// P-04 dynamics for new Candidate runs; None preserves historical schema 4–7.
+    pub candidate_dynamics: Option<CandidateDynamicsConfig>,
+    /// Fixed engineering input contract; None replays historical schema 8.
+    pub candidate_input_drive_revision: Option<InputDriveRevision>,
 
     // ── Priority 18 — Theta-Alpha Coexistence parameters ───────────────
     //
@@ -282,6 +297,9 @@ impl Default for SimulationConfig {
             candidate_auditory_feature_revision:
                 CandidateAuditoryFeatureRevision::CochlearModulationV1,
             candidate_decimation_revision: AuditoryDecimationRevision::LinearPhaseFirV1,
+            assr_analysis_enabled: false,
+            candidate_dynamics: Some(CandidateDynamicsConfig::default()),
+            candidate_input_drive_revision: Some(InputDriveRevision::FixedPressureMeanV1),
             jr_stochastic_sigma: 15.0,
             cet_b_slow_rate: 5.0,
             cet_b_slow_gain: 10.0,
@@ -290,7 +308,13 @@ impl Default for SimulationConfig {
 }
 
 impl SimulationConfig {
+    pub fn dynamic_candidate(&self) -> bool {
+        self.model_version == ModelVersion::CandidateV2 && self.candidate_dynamics.is_some()
+    }
     fn candidate_fhn_eeg_gain(&self) -> f64 {
+        if self.dynamic_candidate() {
+            return candidate_dynamics::FHN_READOUT_GAIN;
+        }
         match self.candidate_decimation_revision {
             AuditoryDecimationRevision::BlockAverageV0 => FHN_EEG_GAIN_V1,
             AuditoryDecimationRevision::LinearPhaseFirV1 => FHN_EEG_GAIN_FIR_V1,
@@ -332,12 +356,17 @@ impl SimulationConfig {
                 ),
             };
         let candidate = self.model_version == ModelVersion::CandidateV2;
+        let dynamic = self.dynamic_candidate();
         let level_profile_hash = self
             .level_calibration_profile
             .as_ref()
             .and_then(|profile| profile.hash().ok());
         ModelSignature {
-            schema_version: if candidate {
+            schema_version: if dynamic && self.candidate_input_drive_revision.is_some() {
+                INPUT_DRIVE_MODEL_SIGNATURE_SCHEMA_VERSION
+            } else if dynamic {
+                DYNAMIC_CANDIDATE_MODEL_SIGNATURE_SCHEMA_VERSION
+            } else if candidate {
                 match self.candidate_auditory_feature_revision {
                     CandidateAuditoryFeatureRevision::StandardizedBandsV0 => {
                         CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION
@@ -348,7 +377,11 @@ impl SimulationConfig {
                                 COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
                             }
                             AuditoryDecimationRevision::LinearPhaseFirV1 => {
-                                ANTIALIAS_DECIMATION_MODEL_SIGNATURE_SCHEMA_VERSION
+                                if self.assr_analysis_enabled {
+                                    ASSR_ANALYSIS_MODEL_SIGNATURE_SCHEMA_VERSION
+                                } else {
+                                    ANTIALIAS_DECIMATION_MODEL_SIGNATURE_SCHEMA_VERSION
+                                }
                             }
                         }
                     }
@@ -381,27 +414,45 @@ impl SimulationConfig {
             neural_decimation_factor: DECIMATION_FACTOR,
             neural_sample_rate_hz: NEURAL_SR,
             auditory_flags: AuditoryFeatureFlags {
-                assr_enabled: self.assr_enabled,
-                thalamic_gate_enabled: self.thalamic_gate_enabled,
-                physiological_thalamic_gate_enabled: self.physiological_thalamic_gate_enabled,
-                cet_enabled: self.cet_enabled,
-                habituation_enabled: self.habituation_enabled,
+                assr_enabled: !dynamic && self.assr_enabled,
+                thalamic_gate_enabled: !dynamic && self.thalamic_gate_enabled,
+                physiological_thalamic_gate_enabled: !dynamic
+                    && self.physiological_thalamic_gate_enabled,
+                cet_enabled: !dynamic && self.cet_enabled,
+                habituation_enabled: !dynamic && self.habituation_enabled,
                 acoustic_scoring_enabled: self.acoustic_scoring_enabled,
                 acoustic_score_fusion_enabled: self.acoustic_score_fusion_enabled,
                 acoustic_constraints_enabled: self.acoustic_constraints_enabled,
-                arousal_model: self.arousal_model,
+                arousal_model: if dynamic {
+                    ArousalModel::Fixed
+                } else {
+                    self.arousal_model
+                },
             },
             neural_flags: NeuralFeatureFlags {
-                stochastic_jr_enabled: self.stochastic_jr_enabled,
+                stochastic_jr_enabled: !dynamic && self.stochastic_jr_enabled,
             },
             numeric_params: NumericParamsSnapshot::from_runtime(
-                self.brain_type,
-                self.jr_stochastic_sigma,
-                self.cet_b_slow_rate,
-                self.cet_b_slow_gain,
-                self.fixed_arousal,
-                self.habituation_enabled,
-                self.cet_enabled,
+                // Schema 8 uses the neutral FHN readout; JR fields are inactive.
+                if dynamic {
+                    BrainType::Normal
+                } else {
+                    self.brain_type
+                },
+                if dynamic {
+                    0.0
+                } else {
+                    self.jr_stochastic_sigma
+                },
+                if dynamic { 0.0 } else { self.cet_b_slow_rate },
+                if dynamic { 0.0 } else { self.cet_b_slow_gain },
+                if dynamic {
+                    Some(self.fixed_arousal.unwrap_or(0.5))
+                } else {
+                    self.fixed_arousal
+                },
+                !dynamic && self.habituation_enabled,
+                !dynamic && self.cet_enabled,
                 legacy_fixed_rng,
             ),
             warmup_discard_secs: self.warmup_discard_secs,
@@ -437,6 +488,16 @@ impl SimulationConfig {
                 && self.candidate_decimation_revision
                     == AuditoryDecimationRevision::LinearPhaseFirV1)
                 .then(AuditoryDecimationSnapshot::linear_phase_fir_v1),
+            candidate_input_drive: if dynamic { self.candidate_input_drive_revision.map(|r| r.snapshot()) } else { None },
+            candidate_dynamics: if dynamic {
+                self.candidate_dynamics
+                    .as_ref()
+                    .map(|c| c.snapshot(self.brain_type))
+            } else {
+                None
+            },
+            assr_analysis: (candidate && (self.assr_analysis_enabled || dynamic))
+                .then(AssrAnalysisConfig::default),
         }
     }
 }
@@ -473,15 +534,21 @@ impl TryFrom<&ModelSignature> for SimulationConfig {
                 | CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION
                 | COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
                 | ANTIALIAS_DECIMATION_MODEL_SIGNATURE_SCHEMA_VERSION
+                | ASSR_ANALYSIS_MODEL_SIGNATURE_SCHEMA_VERSION
+                | DYNAMIC_CANDIDATE_MODEL_SIGNATURE_SCHEMA_VERSION
+                | INPUT_DRIVE_MODEL_SIGNATURE_SCHEMA_VERSION
         ) {
             return Err(SignatureReplayError::new(format!(
-                "unsupported model signature schema {}; expected {}, {}, {}, {}, or {}",
+                "unsupported model signature schema {}; expected {}, {}, {}, {}, {}, {}, {}, or {}",
                 signature.schema_version,
                 LEGACY_MODEL_SIGNATURE_SCHEMA_VERSION,
                 MODEL_SIGNATURE_SCHEMA_VERSION,
                 CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION,
                 COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION,
-                ANTIALIAS_DECIMATION_MODEL_SIGNATURE_SCHEMA_VERSION
+                ANTIALIAS_DECIMATION_MODEL_SIGNATURE_SCHEMA_VERSION,
+                ASSR_ANALYSIS_MODEL_SIGNATURE_SCHEMA_VERSION,
+                DYNAMIC_CANDIDATE_MODEL_SIGNATURE_SCHEMA_VERSION,
+                INPUT_DRIVE_MODEL_SIGNATURE_SCHEMA_VERSION
             )));
         }
         let is_calibrated = matches!(
@@ -489,14 +556,25 @@ impl TryFrom<&ModelSignature> for SimulationConfig {
             CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION
                 | COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
                 | ANTIALIAS_DECIMATION_MODEL_SIGNATURE_SCHEMA_VERSION
+                | ASSR_ANALYSIS_MODEL_SIGNATURE_SCHEMA_VERSION
+                | DYNAMIC_CANDIDATE_MODEL_SIGNATURE_SCHEMA_VERSION
+                | INPUT_DRIVE_MODEL_SIGNATURE_SCHEMA_VERSION
         );
         let is_cochlear_modulation = matches!(
             signature.schema_version,
             COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION
                 | ANTIALIAS_DECIMATION_MODEL_SIGNATURE_SCHEMA_VERSION
+                | ASSR_ANALYSIS_MODEL_SIGNATURE_SCHEMA_VERSION
+                | DYNAMIC_CANDIDATE_MODEL_SIGNATURE_SCHEMA_VERSION
+                | INPUT_DRIVE_MODEL_SIGNATURE_SCHEMA_VERSION
         );
-        let has_antialias_decimation =
-            signature.schema_version == ANTIALIAS_DECIMATION_MODEL_SIGNATURE_SCHEMA_VERSION;
+        let has_antialias_decimation = matches!(
+            signature.schema_version,
+            ANTIALIAS_DECIMATION_MODEL_SIGNATURE_SCHEMA_VERSION
+                | ASSR_ANALYSIS_MODEL_SIGNATURE_SCHEMA_VERSION
+                | DYNAMIC_CANDIDATE_MODEL_SIGNATURE_SCHEMA_VERSION
+                | INPUT_DRIVE_MODEL_SIGNATURE_SCHEMA_VERSION
+        );
         let is_seeded = signature.schema_version == MODEL_SIGNATURE_SCHEMA_VERSION || is_calibrated;
         let expected_renderer = if is_seeded {
             RendererRevision::DspBrownHfV2BinauralBeatV1SeededV1
@@ -624,7 +702,7 @@ impl TryFrom<&ModelSignature> for SimulationConfig {
         }
         if !is_calibrated && signature.version == ModelVersion::CandidateV2 {
             return Err(SignatureReplayError::new(
-                "candidate_v2 requires schema 4, 5, or 6",
+                "candidate_v2 requires schema 4, 5, 6, 7, or 8",
             ));
         }
         let level_calibration_profile = if is_calibrated {
@@ -700,11 +778,34 @@ impl TryFrom<&ModelSignature> for SimulationConfig {
             } else {
                 AuditoryDecimationRevision::BlockAverageV0
             },
+            assr_analysis_enabled: signature.assr_analysis.is_some(),
+            candidate_input_drive_revision: if signature.schema_version == INPUT_DRIVE_MODEL_SIGNATURE_SCHEMA_VERSION {
+                Some(signature.candidate_input_drive.as_ref().ok_or_else(|| SignatureReplayError::new("schema 9 requires input drive contract"))?.revision)
+            } else { None },
+            candidate_dynamics: if matches!(signature.schema_version, DYNAMIC_CANDIDATE_MODEL_SIGNATURE_SCHEMA_VERSION | INPUT_DRIVE_MODEL_SIGNATURE_SCHEMA_VERSION)
+            {
+                Some(
+                    signature
+                        .candidate_dynamics
+                        .as_ref()
+                        .ok_or_else(|| {
+                            SignatureReplayError::new("schemas 8 and 9 require candidate dynamics")
+                        })?
+                        .config
+                        .clone(),
+                )
+            } else {
+                None
+            },
             jr_stochastic_sigma: signature.numeric_params.jr_stochastic_sigma,
             cet_b_slow_rate: signature.numeric_params.cet_b_slow_rate,
             cet_b_slow_gain: signature.numeric_params.cet_b_slow_gain,
         };
 
+        if config.dynamic_candidate() {
+            validate_evaluation_config(&config)
+                .map_err(|e| SignatureReplayError::new(e.to_string()))?;
+        }
         let rebuilt = config.model_signature();
         let mut normalized_signature = signature.clone();
         if !is_seeded {
@@ -712,9 +813,18 @@ impl TryFrom<&ModelSignature> for SimulationConfig {
             normalized_signature.seeds.primary_seed = None;
         }
         if rebuilt != normalized_signature {
-            return Err(SignatureReplayError::new(
-                "signature contains derived rates, flags, or numeric parameters that do not match this binary",
-            ));
+            let expected = serde_json::to_value(&normalized_signature).unwrap();
+            let actual = serde_json::to_value(&rebuilt).unwrap();
+            let fields: Vec<_> = expected
+                .as_object()
+                .unwrap()
+                .iter()
+                .filter(|(key, value)| actual.get(*key) != Some(*value))
+                .map(|(key, _)| key.as_str())
+                .collect();
+            return Err(SignatureReplayError::new(format!(
+                "signature contains derived rates, flags, or numeric parameters that do not match this binary: {}", fields.join(", ")
+            )));
         }
         Ok(config)
     }
@@ -754,6 +864,8 @@ pub struct SimulationResult {
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct MultiScoreResult {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub candidate_dynamic: Option<f64>,
     pub legacy_v1_neural: Option<f64>,
     pub legacy_v1_fused: Option<f64>,
     pub candidate_research_v2: Option<f64>,
@@ -792,6 +904,8 @@ pub(crate) struct AuditoryPreparedState {
 }
 
 pub(crate) struct CanonicalCorticalStageOutput {
+    pub candidate_input_drive: Option<InputDriveDiagnostics>,
+    pub candidate_dynamic: Option<CandidateDynamicResponse>,
     pub bilateral: BilateralResult,
     pub fhn: FhnResult,
     pub performance: PerformanceVector,
@@ -816,6 +930,12 @@ pub struct ArousalSensitivityDiagnostics {
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ScientificDiagnostics {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub candidate_input_drive: Option<InputDriveDiagnostics>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub candidate_dynamic: Option<CandidateDynamicResponse>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub rendered_assr_v1: Option<Vec<AssrAnalysis>>,
     pub spectral_parameterization: SpectralParameterization,
     pub assr: AssrDiagnostics,
     pub arousal_sensitivity: ArousalSensitivityDiagnostics,
@@ -1072,6 +1192,43 @@ pub fn measure_candidate_eeg_scale(
 }
 
 fn validate_evaluation_config(config: &SimulationConfig) -> Result<(), EvaluationError> {
+    if config.dynamic_candidate() {
+        config
+            .candidate_dynamics
+            .as_ref()
+            .unwrap()
+            .validate()
+            .map_err(EvaluationError::new)?;
+        if config.candidate_auditory_feature_revision
+            != CandidateAuditoryFeatureRevision::CochlearModulationV1
+            || config.candidate_decimation_revision != AuditoryDecimationRevision::LinearPhaseFirV1
+        {
+            return Err(EvaluationError::new(
+                "P-04 dynamics require the P-03/P-15 front-end",
+            ));
+        }
+        if config.duration_secs as f64 - config.warmup_discard_secs as f64 <= 1.006 {
+            return Err(EvaluationError::new(
+                "P-04 needs more than 1.006s after auditory warm-up for cortical guards",
+            ));
+        }
+        if config
+            .fixed_arousal
+            .is_some_and(|a| !a.is_finite() || !(0.0..=1.0).contains(&a))
+        {
+            return Err(EvaluationError::new(
+                "candidate fixed arousal must be finite and within [0,1]",
+            ));
+        }
+    }
+    if config.assr_analysis_enabled
+        && (config.model_version != ModelVersion::CandidateV2
+            || config.candidate_auditory_feature_revision
+                != CandidateAuditoryFeatureRevision::CochlearModulationV1
+            || config.candidate_decimation_revision != AuditoryDecimationRevision::LinearPhaseFirV1)
+    {
+        return Err(EvaluationError::new("P-05A analysis requires candidate_v2 with cochlear_modulation_v1 and linear_phase_fir_v1"));
+    }
     validate_analysis_window(config.duration_secs, config.warmup_discard_secs)
         .map_err(EvaluationError::new)?;
     match config.model_version {
@@ -1190,7 +1347,7 @@ pub fn try_evaluate_preset(
     config: &SimulationConfig,
 ) -> Result<SimulationResult, EvaluationError> {
     validate_evaluation_config(config)?;
-    let detailed = evaluate_preset_detailed_internal(preset, goal, config, false);
+    let detailed = evaluate_preset_detailed_internal(preset, goal, config, false)?;
     validate_candidate_result(&detailed, config)?;
     Ok(detailed.summary)
 }
@@ -1348,6 +1505,9 @@ fn extract_target_lfo_frequency_from_preset(preset: &Preset) -> Option<f64> {
 }
 
 fn compute_thalamic_band_shifts_for_arousal(config: &SimulationConfig, arousal: f64) -> [f64; 4] {
+    if config.dynamic_candidate() {
+        return [0.0; 4];
+    }
     if config.physiological_thalamic_gate_enabled {
         let gate = PhysiologicalThalamicGate::new(arousal);
         gate.band_offset_shifts()
@@ -1644,7 +1804,7 @@ pub(crate) fn prepare_canonical_auditory_state(
     // 5d. (Optional) Cortical Envelope Tracking crossover (Priority 13a).
     let mut cet_slow_left: Option<[Vec<f64>; 4]> = None;
     let mut cet_slow_right: Option<[Vec<f64>; 4]> = None;
-    if config.cet_enabled {
+    if config.cet_enabled && !config.dynamic_candidate() {
         let mut slow_l: [Vec<f64>; 4] = [vec![], vec![], vec![], vec![]];
         let mut slow_r: [Vec<f64>; 4] = [vec![], vec![], vec![], vec![]];
         for b in 0..4 {
@@ -1663,7 +1823,7 @@ pub(crate) fn prepare_canonical_auditory_state(
 
     // 5e. (Optional) ASSR attenuation on AC component only.
     let mut assr_effective_gain = None;
-    if config.assr_enabled {
+    if config.assr_enabled && !config.dynamic_candidate() {
         let assr = AssrTransfer::new();
         let assr_summary = assr.summarize_preset_modulation(preset);
         let assr_mod = assr_summary.effective_amplitude_gain.unwrap_or(1.0);
@@ -1713,12 +1873,19 @@ pub(crate) fn prepare_canonical_auditory_state(
         };
 
     // 5g. Thalamic gating control signals.
-    let arousal_estimate = estimate_arousal(
-        preset,
-        brightness,
-        config.arousal_model,
-        config.fixed_arousal,
-    );
+    let arousal_estimate = if config.dynamic_candidate() {
+        crate::auditory::ArousalEstimate {
+            value: config.fixed_arousal.unwrap_or(0.5),
+            source: ArousalSource::Fixed,
+        }
+    } else {
+        estimate_arousal(
+            preset,
+            brightness,
+            config.arousal_model,
+            config.fixed_arousal,
+        )
+    };
     let arousal = arousal_estimate.value;
 
     let thalamic_band_shifts = compute_thalamic_band_shifts_for_arousal(config, arousal);
@@ -1735,7 +1902,11 @@ pub(crate) fn prepare_canonical_auditory_state(
         arousal,
         arousal_source: arousal_estimate.source,
         thalamic_band_shifts,
-        target_lfo_freq: extract_target_lfo_frequency_from_preset(preset),
+        target_lfo_freq: if config.dynamic_candidate() {
+            None
+        } else {
+            extract_target_lfo_frequency_from_preset(preset)
+        },
         assr_effective_gain,
         level_diagnostics,
         candidate_left_channels,
@@ -1747,6 +1918,52 @@ pub(crate) fn run_canonical_cortical_stage(
     auditory: &AuditoryPreparedState,
     config: &SimulationConfig,
 ) -> CanonicalCorticalStageOutput {
+    if config.dynamic_candidate() {
+        let snapshot = config
+            .candidate_dynamics
+            .as_ref()
+            .unwrap()
+            .snapshot(config.brain_type);
+        let (response, input_diagnostics) = if let Some(revision) = config.candidate_input_drive_revision {
+            let (response, diagnostics) = input_drive::simulate(
+                auditory.candidate_left_channels.as_ref().unwrap(),
+                auditory.candidate_right_channels.as_ref().unwrap(), &snapshot,
+                auditory.arousal, config.seed_policy.evaluation_plan().unwrap(),
+                config.warmup_discard_secs as f64, NEURAL_SR, revision,
+            ).expect("validated candidate input drive");
+            (response, Some(diagnostics))
+        } else {
+        let response = candidate_dynamics::simulate(
+            auditory.candidate_left_channels.as_ref().unwrap(),
+            auditory.candidate_right_channels.as_ref().unwrap(),
+            &snapshot,
+            auditory.arousal,
+            config.seed_policy.evaluation_plan().unwrap(),
+            config.warmup_discard_secs as f64,
+        );
+            (response, None)
+        };
+        let bilateral = response.bilateral_adapter();
+        let valid = response.valid_start_sample..response.valid_end_sample;
+        let eeg = &bilateral.combined.eeg[valid];
+        // Existing FHN activity readout and goal weights are provisional until P-08.
+        // It consumes only the new WC output; no legacy cortical simulation occurs.
+        let input: Vec<_> = eeg
+            .iter()
+            .map(|x| x * candidate_dynamics::FHN_READOUT_GAIN)
+            .collect();
+        let fhn =
+            FhnModel::new(NEURAL_SR).simulate(&input, candidate_dynamics::FHN_READOUT_INPUT_SCALE);
+        let performance = PerformanceVector::compute(eeg, &[], NEURAL_SR, None);
+        return CanonicalCorticalStageOutput {
+            bilateral,
+            fhn,
+            performance,
+            candidate_dynamic: Some(response),
+            candidate_input_drive: input_diagnostics,
+            fhn_limit_exceeded: false,
+        };
+    }
     let neural_params = config.brain_type.params();
     let mut bilateral = config.brain_type.bilateral_params();
     for b in 0..4 {
@@ -1855,6 +2072,8 @@ pub(crate) fn run_canonical_cortical_stage(
     );
 
     CanonicalCorticalStageOutput {
+        candidate_dynamic: None,
+        candidate_input_drive: None,
         bilateral: bilateral_result,
         fhn: fhn_result,
         performance,
@@ -1993,6 +2212,96 @@ fn local_derivative_at_arousal(
     (s_right - s_left) / (right - left).max(1e-9)
 }
 
+fn measure_rendered_assr(
+    auditory: &AuditoryPreparedState,
+    cortical: &CanonicalCorticalStageOutput,
+    config: &SimulationConfig,
+    features: &CandidateStimulusFeaturesV1,
+) -> Vec<AssrAnalysis> {
+    let targets: Vec<_> = features
+        .peaks
+        .iter()
+        .filter(|p| {
+            p.status == crate::auditory::candidate_features_v1::ModulationPeakStatusV1::Reliable
+        })
+        .map(|p| AssrTarget {
+            frequency_hz: p.frequency_hz,
+            origin: TargetOrigin::AudioPeak,
+        })
+        .collect();
+    let mut analysis_config = AssrAnalysisConfig::default();
+    let sides = [
+        ("left", auditory.candidate_left_channels.as_ref().unwrap()),
+        ("right", auditory.candidate_right_channels.as_ref().unwrap()),
+    ];
+    analysis_config.family_comparisons =
+        (sides.iter().map(|(_, x)| x.envelopes.len()).sum::<usize>() * targets.len()).max(1);
+    let mut results = Vec::new();
+    for (ear, channels) in sides {
+        // Preserve every channel: no cancellation across ears or carrier groups.
+        for (index, (reference, carrier)) in channels
+            .envelopes
+            .iter()
+            .zip(&channels.center_frequencies_hz)
+            .enumerate()
+        {
+            let response = match &cortical.candidate_dynamic {
+                Some(dynamic) => {
+                    if ear == "left" {
+                        &dynamic.left.response
+                    } else {
+                        &dynamic.right.response
+                    }
+                }
+                None => &cortical.bilateral.combined.eeg,
+            };
+            assert_eq!(reference.len(), response.len(), "P-05A signal alignment");
+            let start = ((analysis_config.pipeline_start_guard_secs * NEURAL_SR) as usize)
+                .min(reference.len());
+            let end = reference
+                .len()
+                .saturating_sub(
+                    (analysis_config.pipeline_end_guard_secs * NEURAL_SR).ceil() as usize
+                )
+                .max(start);
+            let trials = [AssrTrial {
+                id: "single_pipeline_realization",
+                reference,
+                response: Some(response),
+                valid: start..end,
+                time_origin_secs: config.warmup_discard_secs as f64,
+                independent: false,
+                timing_markers: None,
+            }];
+            let id = format!("{ear}_cochlear_{index}");
+            let input = AssrInput {
+                reference_id: &id,
+                ear,
+                carrier_hz: Some(*carrier),
+                level_profile_id: Some(&config.level_calibration_profile.as_ref().unwrap().id),
+                sample_rate_hz: NEURAL_SR,
+                response_source: if config.dynamic_candidate() {
+                    ResponseSource::CandidateDynamic
+                } else {
+                    ResponseSource::LegacyModel
+                },
+                response_unit: if config.dynamic_candidate() {
+                    candidate_dynamics::OUTPUT_UNIT
+                } else {
+                    "calibrated_model_eeg"
+                },
+                targets: &targets,
+                trials: &trials,
+            };
+            results.push(
+                assr_analysis::analyze_assr(&input, &analysis_config)
+                    .expect("validated canonical ASSR input"),
+            );
+        }
+    }
+    results
+}
+
 fn build_scientific_diagnostics(
     goal: &Goal,
     config: &SimulationConfig,
@@ -2001,8 +2310,14 @@ fn build_scientific_diagnostics(
     acoustic_score: Option<&AcousticScoreResult>,
     estimated_score: f64,
 ) -> ScientificDiagnostics {
+    let spectral_signal = match &cortical.candidate_dynamic {
+        Some(response) => {
+            &cortical.bilateral.combined.eeg[response.valid_start_sample..response.valid_end_sample]
+        }
+        None => &cortical.bilateral.combined.eeg[..],
+    };
     let spectral_parameterization = aperiodic::parameterize_signal_psd(
-        &cortical.bilateral.combined.eeg,
+        spectral_signal,
         NEURAL_SR,
         DIAGNOSTIC_PSD_MIN_HZ,
         DIAGNOSTIC_PSD_MAX_HZ,
@@ -2012,7 +2327,7 @@ fn build_scientific_diagnostics(
             dominant_modulation_hz: auditory.target_lfo_freq,
             effective_amplitude_gain: auditory.assr_effective_gain,
         },
-        config.assr_enabled,
+        config.assr_enabled && !config.dynamic_candidate(),
     );
     let spectral_tilt_db_per_oct = acoustic_score
         .and_then(|a| a.features.spectral_tilt_db_per_oct)
@@ -2027,17 +2342,18 @@ fn build_scientific_diagnostics(
         auditory.arousal_source,
         NEURAL_SR,
     ));
-    let candidate_cortical_response = if config.model_version == ModelVersion::CandidateV2 {
-        candidate_features.as_ref().map(|candidate| {
-            simulate_candidate_v2(
-                &candidate.temporal_modulation,
-                &candidate.latent_state,
-                &config.brain_type,
-            )
-        })
-    } else {
-        None
-    };
+    let candidate_cortical_response =
+        if config.model_version == ModelVersion::CandidateV2 && !config.dynamic_candidate() {
+            candidate_features.as_ref().map(|candidate| {
+                simulate_candidate_v2(
+                    &candidate.temporal_modulation,
+                    &candidate.latent_state,
+                    &config.brain_type,
+                )
+            })
+        } else {
+            None
+        };
     let candidate_stimulus_features_v1 = if config.model_version == ModelVersion::CandidateV2
         && config.candidate_auditory_feature_revision
             == CandidateAuditoryFeatureRevision::CochlearModulationV1
@@ -2104,7 +2420,19 @@ fn build_scientific_diagnostics(
         0.0
     };
 
+    let rendered_assr_v1 =
+        (config.assr_analysis_enabled || config.dynamic_candidate()).then(|| {
+            measure_rendered_assr(
+                auditory,
+                cortical,
+                config,
+                candidate_stimulus_features_v1.as_ref().unwrap(),
+            )
+        });
     ScientificDiagnostics {
+        candidate_dynamic: cortical.candidate_dynamic.clone(),
+        candidate_input_drive: cortical.candidate_input_drive.clone(),
+        rendered_assr_v1,
         spectral_parameterization,
         assr,
         arousal_sensitivity: ArousalSensitivityDiagnostics {
@@ -2149,7 +2477,7 @@ pub fn try_evaluate_preset_detailed(
     config: &SimulationConfig,
 ) -> Result<DetailedSimulationResult, EvaluationError> {
     validate_evaluation_config(config)?;
-    let result = evaluate_preset_detailed_internal(preset, goal, config, true);
+    let result = evaluate_preset_detailed_internal(preset, goal, config, true)?;
     validate_candidate_result(&result, config)?;
     Ok(result)
 }
@@ -2159,7 +2487,7 @@ fn evaluate_preset_detailed_internal(
     goal: &Goal,
     config: &SimulationConfig,
     include_scientific_diagnostics: bool,
-) -> DetailedSimulationResult {
+) -> Result<DetailedSimulationResult, EvaluationError> {
     validate_arousal_model_config(config);
     validate_analysis_window(config.duration_secs, config.warmup_discard_secs)
         .unwrap_or_else(|message| panic!("invalid SimulationConfig: {message}"));
@@ -2182,6 +2510,15 @@ fn evaluate_preset_detailed_internal(
         panic!("invalid SimulationConfig: product_acoustic scoring requires acoustic scoring");
     }
     let auditory = prepare_canonical_auditory_state(preset, config);
+    if config.dynamic_candidate() && config.candidate_input_drive_revision.is_some() {
+        for channels in [&auditory.candidate_left_channels, &auditory.candidate_right_channels] {
+            input_drive::validate_channels(channels.as_ref().ok_or_else(||
+                EvaluationError::new("missing candidate input channels"))?, NEURAL_SR)
+                .map_err(EvaluationError::new)?;
+        }
+        validate_candidate_level_diagnostics(auditory.level_diagnostics.as_ref().ok_or_else(||
+            EvaluationError::new("missing candidate level diagnostics"))?, config)?;
+    }
     let mut acoustic_score = config
         .acoustic_scoring_enabled
         .then(|| extract_score_result_v1(&auditory.rendered_audio));
@@ -2222,15 +2559,16 @@ fn evaluate_preset_detailed_internal(
         None
     };
     let candidate_research_v2 = match goal.kind() {
-        crate::scoring::GoalKind::Ignition => {
+        crate::scoring::GoalKind::Ignition if !config.dynamic_candidate() => {
             Some(compute_candidate_research_forty_hz_score(&cortical))
         }
         _ => None,
     };
     let product_acoustic = compute_product_acoustic_score(acoustic_score.as_ref());
     let multi_score = MultiScoreResult {
-        legacy_v1_neural: Some(neural_score),
-        legacy_v1_fused: if config.acoustic_score_fusion_enabled {
+        candidate_dynamic: config.dynamic_candidate().then_some(score),
+        legacy_v1_neural: (!config.dynamic_candidate()).then_some(neural_score),
+        legacy_v1_fused: if config.acoustic_score_fusion_enabled && !config.dynamic_candidate() {
             Some(score)
         } else {
             None
@@ -2281,12 +2619,12 @@ fn evaluate_preset_detailed_internal(
         level_diagnostics,
     };
 
-    DetailedSimulationResult {
+    Ok(DetailedSimulationResult {
         summary,
         fhn: cortical.fhn,
         bilateral: cortical.bilateral,
         acoustic_render,
-    }
+    })
 }
 
 #[cfg(test)]
@@ -2298,6 +2636,7 @@ mod tests {
         SimulationConfig {
             duration_secs: 2.1,
             model_version: ModelVersion::CandidateV2,
+            candidate_dynamics: None, // Frozen pre-P-04 compatibility case.
             scoring_profile: ScoringProfile::LegacyV1,
             seed_policy: SeedPolicy::domain_separated(
                 42,

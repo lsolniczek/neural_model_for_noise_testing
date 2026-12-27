@@ -1,0 +1,168 @@
+{
+  "max_relative_amplitude_change": 9.27999038254728e-12,
+  "rows": [
+    {
+      "early_absolute_error": 0.0,
+      "gain": 1.0,
+      "level_db": 40,
+      "relative_amplitude_change": 3.5992636668703855e-13
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 1.4142135623730951,
+      "level_db": 40,
+      "relative_amplitude_change": 2.531385669735565e-13
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 2.0,
+      "level_db": 40,
+      "relative_amplitude_change": 4.1099998735374045e-13
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 2.8284271247461903,
+      "level_db": 40,
+      "relative_amplitude_change": 3.4163583928950213e-13
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 4.0,
+      "level_db": 40,
+      "relative_amplitude_change": 3.686411615497432e-13
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 5.656854249492381,
+      "level_db": 40,
+      "relative_amplitude_change": 2.798004068088933e-13
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 8.0,
+      "level_db": 40,
+      "relative_amplitude_change": 3.3774520909966696e-13
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 11.313708498984761,
+      "level_db": 40,
+      "relative_amplitude_change": 2.9409143602627806e-13
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 16.0,
+      "level_db": 40,
+      "relative_amplitude_change": 3.3762954371792336e-13
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 1.0,
+      "level_db": 60,
+      "relative_amplitude_change": 9.038711257150427e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 1.4142135623730951,
+      "level_db": 60,
+      "relative_amplitude_change": 9.103873976029253e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 2.0,
+      "level_db": 60,
+      "relative_amplitude_change": 9.098159003077112e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 2.8284271247461903,
+      "level_db": 60,
+      "relative_amplitude_change": 9.132668907267416e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 4.0,
+      "level_db": 60,
+      "relative_amplitude_change": 9.147350692810567e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 5.656854249492381,
+      "level_db": 60,
+      "relative_amplitude_change": 9.139907991232775e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 8.0,
+      "level_db": 60,
+      "relative_amplitude_change": 9.189034543755904e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 11.313708498984761,
+      "level_db": 60,
+      "relative_amplitude_change": 9.215672364458086e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 16.0,
+      "level_db": 60,
+      "relative_amplitude_change": 9.27999038254728e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 1.0,
+      "level_db": 80,
+      "relative_amplitude_change": 3.2683471398473684e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 1.4142135623730951,
+      "level_db": 80,
+      "relative_amplitude_change": 3.293919745480992e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 2.0,
+      "level_db": 80,
+      "relative_amplitude_change": 3.316107155677383e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 2.8284271247461903,
+      "level_db": 80,
+      "relative_amplitude_change": 3.3441037766730443e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 4.0,
+      "level_db": 80,
+      "relative_amplitude_change": 3.386986461420493e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 5.656854249492381,
+      "level_db": 80,
+      "relative_amplitude_change": 3.4509837048969565e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 8.0,
+      "level_db": 80,
+      "relative_amplitude_change": 3.5367476046356317e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 11.313708498984761,
+      "level_db": 80,
+      "relative_amplitude_change": 3.652647427969767e-12
+    },
+    {
+      "early_absolute_error": 0.0,
+      "gain": 16.0,
+      "level_db": 80,
+      "relative_amplitude_change": 3.797394643357405e-12
+    }
+  ],
+  "status": "steady_state_passed"
+}

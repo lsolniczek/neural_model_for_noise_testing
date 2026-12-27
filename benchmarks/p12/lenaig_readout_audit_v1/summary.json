@@ -1,0 +1,243 @@
+{
+  "rows": [
+    {
+      "readout": "power40",
+      "profile_id": "g50_flat",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 30,
+      "NMM_correct_development": 29,
+      "NMM_correct_confirmation": 0,
+      "worst_false_NMM": 38,
+      "worst_source": "res_f60_q1"
+    },
+    {
+      "readout": "power40",
+      "profile_id": "g50_bass",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 26,
+      "NMM_correct_development": 23,
+      "NMM_correct_confirmation": 0,
+      "worst_false_NMM": 35,
+      "worst_source": "lp_o1_tau0.01"
+    },
+    {
+      "readout": "power40",
+      "profile_id": "g50_treble",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 32,
+      "NMM_correct_development": 37,
+      "NMM_correct_confirmation": 10,
+      "worst_false_NMM": 41,
+      "worst_source": "res_f60_q1"
+    },
+    {
+      "readout": "power40",
+      "profile_id": "g60_flat",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 39,
+      "NMM_correct_development": 63,
+      "NMM_correct_confirmation": 59,
+      "worst_false_NMM": 46,
+      "worst_source": "res_f20_q0.5"
+    },
+    {
+      "readout": "power40",
+      "profile_id": "g60_bass",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 39,
+      "NMM_correct_development": 56,
+      "NMM_correct_confirmation": 41,
+      "worst_false_NMM": 42,
+      "worst_source": "lp_o2_tau0.005"
+    },
+    {
+      "readout": "power40",
+      "profile_id": "g60_treble",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": true,
+      "passed": false,
+      "NMM_correct_clean": 40,
+      "NMM_correct_development": 87,
+      "NMM_correct_confirmation": 90,
+      "worst_false_NMM": 48,
+      "worst_source": "res_f60_q1"
+    },
+    {
+      "readout": "power40",
+      "profile_id": "g70_flat",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 47,
+      "NMM_correct_development": 78,
+      "NMM_correct_confirmation": 81,
+      "worst_false_NMM": 51,
+      "worst_source": "res_f20_q0.5"
+    },
+    {
+      "readout": "power40",
+      "profile_id": "g70_bass",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 46,
+      "NMM_correct_development": 76,
+      "NMM_correct_confirmation": 82,
+      "worst_false_NMM": 46,
+      "worst_source": "lp_o2_tau0.005"
+    },
+    {
+      "readout": "power40",
+      "profile_id": "g70_treble",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 44,
+      "NMM_correct_development": 77,
+      "NMM_correct_confirmation": 87,
+      "worst_false_NMM": 51,
+      "worst_source": "res_f60_q1"
+    },
+    {
+      "readout": "power40_80",
+      "profile_id": "g50_flat",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 17,
+      "NMM_correct_development": 70,
+      "NMM_correct_confirmation": 66,
+      "worst_false_NMM": 26,
+      "worst_source": "lp_o1_tau0.04"
+    },
+    {
+      "readout": "power40_80",
+      "profile_id": "g50_bass",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 17,
+      "NMM_correct_development": 47,
+      "NMM_correct_confirmation": 38,
+      "worst_false_NMM": 26,
+      "worst_source": "res_f10_q2"
+    },
+    {
+      "readout": "power40_80",
+      "profile_id": "g50_treble",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 18,
+      "NMM_correct_development": 86,
+      "NMM_correct_confirmation": 74,
+      "worst_false_NMM": 31,
+      "worst_source": "lp_o1_tau0.04"
+    },
+    {
+      "readout": "power40_80",
+      "profile_id": "g60_flat",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 17,
+      "NMM_correct_development": 55,
+      "NMM_correct_confirmation": 41,
+      "worst_false_NMM": 27,
+      "worst_source": "lp_o1_tau0.04"
+    },
+    {
+      "readout": "power40_80",
+      "profile_id": "g60_bass",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 17,
+      "NMM_correct_development": 28,
+      "NMM_correct_confirmation": 19,
+      "worst_false_NMM": 26,
+      "worst_source": "lp_o1_tau0.04"
+    },
+    {
+      "readout": "power40_80",
+      "profile_id": "g60_treble",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 20,
+      "NMM_correct_development": 80,
+      "NMM_correct_confirmation": 67,
+      "worst_false_NMM": 32,
+      "worst_source": "lp_o1_tau0.04"
+    },
+    {
+      "readout": "power40_80",
+      "profile_id": "g70_flat",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 19,
+      "NMM_correct_development": 35,
+      "NMM_correct_confirmation": 29,
+      "worst_false_NMM": 28,
+      "worst_source": "lp_o1_tau0.04"
+    },
+    {
+      "readout": "power40_80",
+      "profile_id": "g70_bass",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 22,
+      "NMM_correct_development": 10,
+      "NMM_correct_confirmation": 17,
+      "worst_false_NMM": 28,
+      "worst_source": "lp_o1_tau0.04"
+    },
+    {
+      "readout": "power40_80",
+      "profile_id": "g70_treble",
+      "clean_source_gate_passed": false,
+      "cached_noisy_NMM_gate_passed": false,
+      "passed": false,
+      "NMM_correct_clean": 25,
+      "NMM_correct_development": 61,
+      "NMM_correct_confirmation": 55,
+      "worst_false_NMM": 34,
+      "worst_source": "lp_o1_tau0.04"
+    }
+  ],
+  "all_profiles_passed": {
+    "power40": false,
+    "power40_80": false
+  },
+  "waveform_error_range": {
+    "wc_tangent": [
+      0.00011792168109050768,
+      0.05898201875896318
+    ],
+    "wc_static_linear": [
+      0.00019142977013073784,
+      0.1089910025258793
+    ]
+  },
+  "noise_nonpositive_debiased_power": {
+    "40": 25,
+    "80": 36
+  },
+  "new_NMM_simulations": 0,
+  "human_EEG_analysis_allowed": false,
+  "physical_calibration_qualified": false,
+  "promotion_allowed": false,
+  "next_step": "audit_input_operating_range_and_physical_calibration_before_neural_tuning"
+}

@@ -1,0 +1,90 @@
+{
+  "revision": "assr2_validation_design_v1",
+  "scope": "development_design_audit_not_confirmatory_validation",
+  "participants": [
+    "fp05",
+    "fp06",
+    "fp07"
+  ],
+  "additional_human_subjects_to_open": [],
+  "participant_role": "permanent_development_exclude_from_future_confirmatory_holdout",
+  "model_families": [
+    "constant_mean",
+    "acoustic_envelope",
+    "linear",
+    "candidate"
+  ],
+  "observation_model": "shared_intercept_and_gain_per_family_fitted_on_training_people_only",
+  "identifiability": {
+    "supported_rates_hz": [
+      20.48,
+      40.96
+    ],
+    "projection_tolerance": 1e-10,
+    "check_raw_and_log_power": true,
+    "repeat_count_for_design_check": 18,
+    "synthetic_recovery_seed": 20260923,
+    "runs_per_family": 100,
+    "ties_are_not_winners": true
+  },
+  "review": {
+    "seed": 20260922,
+    "per_person_per_automatic_decision": 12,
+    "required_independent_human_raters": 2,
+    "variant": "primary",
+    "sampling_frame": "all_972_original_windows_including_failed_retention_blocks",
+    "selection": "uniform_without_replacement_within_person_and_keep_reject_stratum",
+    "labels": [
+      "usable",
+      "unusable",
+      "uncertain"
+    ],
+    "inference": "inverse_probability_weights_then_equal_people",
+    "uncertainty": "report_unresolved_mass_no_independence_assumption_for_windows",
+    "threshold_tuning_allowed": false
+  },
+  "future_measurement_contract": {
+    "primary_EEG": "Fz_minus_Nz_target_SNR_dB",
+    "secondary_EEG": "FCz_minus_Nz_descriptive",
+    "estimator": "6.25s_linear_detrend_periodic_Hann_one_sided_PSD",
+    "noise_bin_offsets": [
+      -10,
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "aggregation": "mean_window_PSD_equal_blocks_then_ratio_equal_person_scoring",
+    "mask": "frozen_primary_QC_at_least_9_of_18_windows_both_blocks",
+    "model_predictor": "log_target_PSD_after_common_window_estimator_requires_new_timeseries_export",
+    "direct_comparison_of_current_model_SNR_to_EEG_SNR": false,
+    "individual_SPL_known": false,
+    "absolute_acoustic_phase_available": false,
+    "proposed_error_metric": "MAE_dB_with_equal_person_weight",
+    "practical_improvement_margin_dB": null,
+    "confirmatory_sample_size": null,
+    "readiness": "incomplete_until_identifiable_design_and_reliability_analysis"
+  },
+  "gates_before_new_confirmatory_protocol": [
+    "distinguishable_predictions_after_allowed_calibration",
+    "successful_synthetic_model_recovery_with_realistic_noise_and_strong_baselines",
+    "independent_QC_review_interpreted_and_ambiguities_resolved",
+    "aligned_measurement_estimator_and_supported_stimulus_domain",
+    "prespecified_practical_effect_and_participant_level_sample_size",
+    "participant_level_split_freeze_before_new_holdout_access"
+  ],
+  "model_ranking_allowed": false,
+  "confirmatory_holdout_release_allowed": false,
+  "promotion_allowed": false
+}

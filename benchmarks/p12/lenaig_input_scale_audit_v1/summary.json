@@ -1,0 +1,119 @@
+{
+  "reference_profile": "g60_flat",
+  "reference_rows": [
+    {
+      "carrier": "brownnoise",
+      "digital_RMS_dBFS_range": [
+        -45.402975618770725,
+        -45.36143991279161
+      ],
+      "virtual_band_level_db_range": [
+        34.47506159529925,
+        34.60806685471299
+      ],
+      "mean_pool_to_strongest_channel_range": [
+        0.5303287625156005,
+        0.5384346605631125
+      ],
+      "pooled_peak_range": [
+        0.0005791521273692139,
+        0.0005935895411595408
+      ],
+      "drive_AC_RMS_over_total_OU_SD_range": [
+        0.011252145015862912,
+        0.011276289464096288
+      ]
+    },
+    {
+      "carrier": "catspurring",
+      "digital_RMS_dBFS_range": [
+        -52.06235710328797,
+        -51.93308392921968
+      ],
+      "virtual_band_level_db_range": [
+        27.919937525891008,
+        28.054494510048258
+      ],
+      "mean_pool_to_strongest_channel_range": [
+        0.19144317048597057,
+        0.19195872789372626
+      ],
+      "pooled_peak_range": [
+        0.0003833063013272866,
+        0.0003845777224859686
+      ],
+      "drive_AC_RMS_over_total_OU_SD_range": [
+        0.017751225717721832,
+        0.017873674391048977
+      ]
+    },
+    {
+      "carrier": "cicadas",
+      "digital_RMS_dBFS_range": [
+        -35.57888106789488,
+        -31.426637705375256
+      ],
+      "virtual_band_level_db_range": [
+        44.219196320128056,
+        48.56347331338937
+      ],
+      "mean_pool_to_strongest_channel_range": [
+        0.10432468493002875,
+        0.11068404748934349
+      ],
+      "pooled_peak_range": [
+        0.0013407641119008225,
+        0.002060255439799099
+      ],
+      "drive_AC_RMS_over_total_OU_SD_range": [
+        0.04812941982874068,
+        0.0750702575273246
+      ]
+    },
+    {
+      "carrier": "sinusoid",
+      "digital_RMS_dBFS_range": [
+        -10.980159083383754,
+        -9.09057825347351
+      ],
+      "virtual_band_level_db_range": [
+        69.01768486019641,
+        70.90911188455934
+      ],
+      "mean_pool_to_strongest_channel_range": [
+        0.07065252505144302,
+        0.07183514643922144
+      ],
+      "pooled_peak_range": [
+        0.012279734119628096,
+        0.015284096552256323
+      ],
+      "drive_AC_RMS_over_total_OU_SD_range": [
+        0.9790402098932295,
+        1.214679667698767
+      ]
+    }
+  ],
+  "inputs_reconstructed": 72,
+  "max_abs_input_error": 3.608224830031759e-16,
+  "max_relative_RMS_input_error": 7.625983846164383e-15,
+  "max_virtual_level_error_db": 1.3642420526593924e-12,
+  "profile_scale_checks_passed": 48,
+  "pooled_peak_range": [
+    0.00011498791317110412,
+    0.04889646553988082
+  ],
+  "compression_fraction_range": [
+    0.00011497469247114939,
+    0.046617056255131115
+  ],
+  "negative_FIR_samples_in_window": 18,
+  "arithmetic_mismatch_found": false,
+  "physiological_input_mapping_validated": false,
+  "physical_calibration_qualified": false,
+  "promotion_allowed": false,
+  "holdout_release_allowed": false,
+  "new_neural_simulations": 0,
+  "new_human_EEG_samples": 0,
+  "next_step": "versioned_input_contract_and_independent_drive_validation_before_tuning"
+}

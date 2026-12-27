@@ -1,0 +1,44 @@
+{
+  "revision": "assr2_pilot_audio_v1",
+  "protocol_sha256": "7ad5ff1e9995b934bab35e61af5cec05cbce9e4229cd8abf46914caa5b57eb1d",
+  "amendment_sha256": "edbc0803b3af32a82c577bcdf9c46f5795d8abe8815fac79779a21d085d35091",
+  "source_gain_status": "unavailable_in_inspected_source_files",
+  "physical_spl": null,
+  "digital_gain_db_rms": -30.2,
+  "audio_origin": "reconstructed_shape_with_fixed_engineering_level_not_original_waveform",
+  "conditions": [
+    {
+      "rate_hz": 20.48,
+      "audio_file": "reference_20.48Hz.f32",
+      "audio_sha256": "5732b451e7718287b3c4e335ce5e6539616c3569a46df2e277c95c7195e71d4b",
+      "source_duration_seconds": 140.0,
+      "source_rms_dbfs": -30.199999999999996,
+      "resampled_rms_dbfs": -30.196629290612368,
+      "resampled_peak": 0.07140837609767914,
+      "carrier_inversion_changes_envelope": false,
+      "model_supported": true
+    },
+    {
+      "rate_hz": 40.96,
+      "audio_file": "reference_40.96Hz.f32",
+      "audio_sha256": "3f93384b45ff3c0d8b5f39a5d5312390a172fc0338deaa4d46a9da856c224202",
+      "source_duration_seconds": 140.0,
+      "source_rms_dbfs": -30.200000000000003,
+      "resampled_rms_dbfs": -30.199474994091965,
+      "resampled_peak": 0.07140852510929108,
+      "carrier_inversion_changes_envelope": false,
+      "model_supported": true
+    },
+    {
+      "rate_hz": 81.92,
+      "audio_file": "reference_81.92Hz.f32",
+      "audio_sha256": "7d6f91d2a093f5b2af9347e7b6b2a417eda06cf7834d0950d163cefd9deb4118",
+      "source_duration_seconds": 140.0,
+      "source_rms_dbfs": -30.200000000000003,
+      "resampled_rms_dbfs": -30.199846158115427,
+      "resampled_peak": 0.07140954583883286,
+      "carrier_inversion_changes_envelope": false,
+      "model_supported": false
+    }
+  ]
+}

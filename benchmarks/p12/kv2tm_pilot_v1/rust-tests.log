@@ -1,0 +1,150 @@
+   Compiling noise_generator_core v0.4.0 (ssh://git@github.com/lsolniczek/noise_generator_dsp.git?rev=81b51fad005bb6522cbbf42ef08ca4a3c6c9ab06#81b51fad)
+   Compiling neural_preset_optimizer v0.1.0 (/Users/lukasz/Developer/noise_generator/neural_model_for_noise_testing)
+warning: unnecessary parentheses around method argument
+   --> src/auditory/room_impulse.rs:297:21
+    |
+297 |         result.push((dry_mix as f32 * dry + wet_mix as f32 * wet));
+    |                     ^                                           ^
+    |
+    = note: `#[warn(unused_parens)]` (part of `#[warn(unused)]`) on by default
+help: remove these parentheses
+    |
+297 -         result.push((dry_mix as f32 * dry + wet_mix as f32 * wet));
+297 +         result.push(dry_mix as f32 * dry + wet_mix as f32 * wet);
+    |
+
+warning: unnecessary parentheses around block return value
+  --> src/validate.rs:47:13
+   |
+47 |             (state as f64 / u64::MAX as f64)
+   |             ^                              ^
+   |
+help: remove these parentheses
+   |
+47 -             (state as f64 / u64::MAX as f64)
+47 +             state as f64 / u64::MAX as f64
+   |
+
+warning: unused variable: `v0`
+    --> src/neural/jansen_rit.rs:1060:5
+     |
+1060 |     v0: f64,
+     |     ^^ help: if this is intentional, prefix it with an underscore: `_v0`
+     |
+     = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+    --> src/neural/jansen_rit.rs:1407:9
+     |
+1407 |     let mut analysis = JansenRitModel::new(sample_rate);
+     |         ----^^^^^^^^
+     |         |
+     |         help: remove this `mut`
+     |
+     = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `v0`
+    --> src/neural/jansen_rit.rs:1458:5
+     |
+1458 |     v0: f64,
+     |     ^^ help: if this is intentional, prefix it with an underscore: `_v0`
+
+warning: unused variable: `brightness`
+    --> src/scoring.rs:1342:9
+     |
+1342 |         brightness: f64,
+     |         ^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_brightness`
+
+warning: unused variable: `peak_f`
+   --> src/validate.rs:161:14
+    |
+161 |         let (peak_f, peak_p) = peak_in_range(&freqs, &powers, freq - tolerance, freq + tolerance);
+    |              ^^^^^^ help: if this is intentional, prefix it with an underscore: `_peak_f`
+
+warning: unused variable: `n`
+   --> src/validate.rs:550:9
+    |
+550 |     let n = (SAMPLE_RATE * duration) as usize;
+    |         ^ help: if this is intentional, prefix it with an underscore: `_n`
+
+warning: unused variable: `n`
+    --> src/validate.rs:1181:9
+     |
+1181 |     let n = (SAMPLE_RATE * duration) as usize;
+     |         ^ help: if this is intentional, prefix it with an underscore: `_n`
+
+warning: unused variable: `n`
+    --> src/validate.rs:1746:9
+     |
+1746 |     let n = (SAMPLE_RATE * duration) as usize;
+     |         ^ help: if this is intentional, prefix it with an underscore: `_n`
+
+warning: unused variable: `bt_i`
+    --> src/validate.rs:1813:18
+     |
+1813 |             let (bt_i, di, ti, ai, bi_v, gi) = spectral_profiles[i];
+     |                  ^^^^ help: if this is intentional, prefix it with an underscore: `_bt_i`
+
+warning: unused variable: `bt_j`
+    --> src/validate.rs:1814:18
+     |
+1814 |             let (bt_j, dj, tj, aj, bj, gj) = spectral_profiles[j];
+     |                  ^^^^ help: if this is intentional, prefix it with an underscore: `_bt_j`
+
+warning: fields `mean_rate_hz` and `isi_cv` are never read
+   --> src/auditory/physiological_thalamic_gate.rs:340:5
+    |
+339 | struct TcFiringStats {
+    |        ------------- fields in this struct
+340 |     mean_rate_hz: f64,
+    |     ^^^^^^^^^^^^
+341 |     isi_cv: f64,
+    |     ^^^^^^
+    |
+    = note: `TcFiringStats` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `cached_stats` is never read
+   --> src/auditory/physiological_thalamic_gate.rs:422:5
+    |
+416 | pub struct PhysiologicalThalamicGate {
+    |            ------------------------- field in this struct
+...
+422 |     cached_stats: Option<TcFiringStats>,
+    |     ^^^^^^^^^^^^
+
+warning: field `c7` is never read
+   --> src/neural/jansen_rit.rs:178:5
+    |
+157 | pub struct JansenRitModel {
+    |            -------------- field in this struct
+...
+178 |     c7: f64,
+    |     ^^
+
+warning: function `render_preset_ear_signals` is never used
+    --> src/pipeline.rs:1440:15
+     |
+1440 | pub(crate) fn render_preset_ear_signals(
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: method `brightness_modifier` is never used
+    --> src/scoring.rs:1238:8
+     |
+1158 | impl Goal {
+     | --------- method in this implementation
+...
+1238 |     fn brightness_modifier(&self, brightness: f64) -> f64 {
+     |        ^^^^^^^^^^^^^^^^^^^
+
+warning: `neural_preset_optimizer` (lib) generated 17 warnings (run `cargo fix --lib -p neural_preset_optimizer` to apply 12 suggestions)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.52s
+     Running unittests src/bin/p12_kv2tm_bridge.rs (target/debug/deps/p12_kv2tm_bridge-2f6c264493e4f8bf)
+
+running 3 tests
+test tests::virtual_level_anchor_preserves_uncompensated_modulation_energy ... ok
+test tests::unexpected_protocol_rejected_before_simulation ... ok
+test tests::seeds_repeat_and_separate_levels_ears_and_panels ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,63 @@
+{
+  "sha": "f1a7dc5de70b5fe975b403225cbd03691c420410",
+  "url": "https://api.github.com/repos/lenaiggueho/Supplementary-material-BIOSIGNALS/git/trees/f1a7dc5de70b5fe975b403225cbd03691c420410",
+  "tree": [
+    {
+      "path": "Questionnaires.docx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4344951d409d3f6cd1247b111aa04c17697dfa20",
+      "size": 445257,
+      "url": "https://api.github.com/repos/lenaiggueho/Supplementary-material-BIOSIGNALS/git/blobs/4344951d409d3f6cd1247b111aa04c17697dfa20"
+    },
+    {
+      "path": "Questionnaires.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ac9272ac308ac97632c463493e6611a9ba62d6f",
+      "size": 373867,
+      "url": "https://api.github.com/repos/lenaiggueho/Supplementary-material-BIOSIGNALS/git/blobs/6ac9272ac308ac97632c463493e6611a9ba62d6f"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82b0b0673b8f6b49d050c9e4a777819bec71bbaa",
+      "size": 609,
+      "url": "https://api.github.com/repos/lenaiggueho/Supplementary-material-BIOSIGNALS/git/blobs/82b0b0673b8f6b49d050c9e4a777819bec71bbaa"
+    },
+    {
+      "path": "stimulus_brownnoise.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b68ae17d3b04e7ab137f92526eab41d8a62cc233",
+      "size": 1920044,
+      "url": "https://api.github.com/repos/lenaiggueho/Supplementary-material-BIOSIGNALS/git/blobs/b68ae17d3b04e7ab137f92526eab41d8a62cc233"
+    },
+    {
+      "path": "stimulus_catspurring.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8ffc8f35a56b3dffd25916ca3a07607199c39f1",
+      "size": 1920044,
+      "url": "https://api.github.com/repos/lenaiggueho/Supplementary-material-BIOSIGNALS/git/blobs/a8ffc8f35a56b3dffd25916ca3a07607199c39f1"
+    },
+    {
+      "path": "stimulus_cicadas.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "159d15eccc090670734808b67ba699392eed143e",
+      "size": 1920044,
+      "url": "https://api.github.com/repos/lenaiggueho/Supplementary-material-BIOSIGNALS/git/blobs/159d15eccc090670734808b67ba699392eed143e"
+    },
+    {
+      "path": "stimulus_sinusoid.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b40b1c5d119dcc34d96e85f0d2b6d4baf8c91e16",
+      "size": 1920044,
+      "url": "https://api.github.com/repos/lenaiggueho/Supplementary-material-BIOSIGNALS/git/blobs/b40b1c5d119dcc34d96e85f0d2b6d4baf8c91e16"
+    }
+  ],
+  "truncated": false
+}

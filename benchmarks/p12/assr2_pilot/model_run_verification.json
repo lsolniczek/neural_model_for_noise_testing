@@ -1,0 +1,26 @@
+{
+  "command": [
+    "target/release/p12_assr2_pilot_bridge",
+    "--protocol",
+    "benchmarks/p12/assr2_pilot/protocol.json",
+    "--audio-manifest",
+    "/Users/lukasz/Library/Caches/nmm/assr2_pilot_v1/audio_manifest.json",
+    "--output",
+    "benchmarks/p12/assr2_pilot/model_descriptors.json"
+  ],
+  "first_run_seconds": 1.2224082079999998,
+  "second_run_byte_identical": true,
+  "output_sha256": "afce694e09c28a68dc9d48805a587de1d3d3c56acc5733d6e269e39c501b79ee",
+  "negative_checks": [
+    {
+      "case": "unsupported_rate",
+      "rejected": true,
+      "message": "Error: \"unsupported or duplicate model rate; do not round 81.92 to 80\""
+    },
+    {
+      "case": "incorrect_audio_hash",
+      "rejected": true,
+      "message": "Error: \"audio length/hash mismatch\""
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "complete_48_ids_two_runs": true,
+  "files": [
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 1,
+      "path": "EXP1/S1/R1/01_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 2,
+      "path": "EXP1/S1/R1/02_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 3,
+      "path": "EXP1/S1/R1/03_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 4,
+      "path": "EXP1/S1/R1/04_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 5,
+      "path": "EXP1/S1/R1/05_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 6,
+      "path": "EXP1/S1/R1/06_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 7,
+      "path": "EXP1/S1/R1/07_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 8,
+      "path": "EXP1/S1/R1/08_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 9,
+      "path": "EXP1/S1/R1/09_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 10,
+      "path": "EXP1/S1/R1/10_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 11,
+      "path": "EXP1/S1/R1/11_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 12,
+      "path": "EXP1/S1/R1/12_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 13,
+      "path": "EXP1/S1/R1/13_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 14,
+      "path": "EXP1/S1/R1/14_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 15,
+      "path": "EXP1/S1/R1/15_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 16,
+      "path": "EXP1/S1/R1/16_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 17,
+      "path": "EXP1/S1/R1/17_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 18,
+      "path": "EXP1/S1/R1/18_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 19,
+      "path": "EXP1/S1/R1/19_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 20,
+      "path": "EXP1/S1/R1/20_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 21,
+      "path": "EXP1/S1/R1/21_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 22,
+      "path": "EXP1/S1/R1/22_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 23,
+      "path": "EXP1/S1/R1/23_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 1,
+      "source_participant_id": 24,
+      "path": "EXP1/S1/R1/24_R1.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 1,
+      "path": "EXP1/S1/R2/01_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 2,
+      "path": "EXP1/S1/R2/02_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 3,
+      "path": "EXP1/S1/R2/03_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 4,
+      "path": "EXP1/S1/R2/04_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 5,
+      "path": "EXP1/S1/R2/05_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 6,
+      "path": "EXP1/S1/R2/06_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 7,
+      "path": "EXP1/S1/R2/07_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 8,
+      "path": "EXP1/S1/R2/08_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 9,
+      "path": "EXP1/S1/R2/09_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 10,
+      "path": "EXP1/S1/R2/10_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 11,
+      "path": "EXP1/S1/R2/11_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 12,
+      "path": "EXP1/S1/R2/12_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 13,
+      "path": "EXP1/S1/R2/13_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 14,
+      "path": "EXP1/S1/R2/14_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 15,
+      "path": "EXP1/S1/R2/15_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 16,
+      "path": "EXP1/S1/R2/16_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 17,
+      "path": "EXP1/S1/R2/17_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 18,
+      "path": "EXP1/S1/R2/18_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 19,
+      "path": "EXP1/S1/R2/19_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 20,
+      "path": "EXP1/S1/R2/20_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 21,
+      "path": "EXP1/S1/R2/21_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 22,
+      "path": "EXP1/S1/R2/22_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 23,
+      "path": "EXP1/S1/R2/23_R2.gdf"
+    },
+    {
+      "experiment": 1,
+      "run": 2,
+      "source_participant_id": 24,
+      "path": "EXP1/S1/R2/24_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 25,
+      "path": "EXP2/S1/R1/25_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 26,
+      "path": "EXP2/S1/R1/26_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 27,
+      "path": "EXP2/S1/R1/27_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 28,
+      "path": "EXP2/S1/R1/28_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 29,
+      "path": "EXP2/S1/R1/29_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 30,
+      "path": "EXP2/S1/R1/30_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 31,
+      "path": "EXP2/S1/R1/31_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 32,
+      "path": "EXP2/S1/R1/32_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 33,
+      "path": "EXP2/S1/R1/33_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 34,
+      "path": "EXP2/S1/R1/34_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 35,
+      "path": "EXP2/S1/R1/35_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 36,
+      "path": "EXP2/S1/R1/36_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 37,
+      "path": "EXP2/S1/R1/37_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 38,
+      "path": "EXP2/S1/R1/38_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 39,
+      "path": "EXP2/S1/R1/39_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 40,
+      "path": "EXP2/S1/R1/40_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 41,
+      "path": "EXP2/S1/R1/41_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 42,
+      "path": "EXP2/S1/R1/42_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 43,
+      "path": "EXP2/S1/R1/43_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 44,
+      "path": "EXP2/S1/R1/44_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 45,
+      "path": "EXP2/S1/R1/45_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 46,
+      "path": "EXP2/S1/R1/46_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 47,
+      "path": "EXP2/S1/R1/47_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 1,
+      "source_participant_id": 48,
+      "path": "EXP2/S1/R1/48_R1.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 25,
+      "path": "EXP2/S1/R2/25_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 26,
+      "path": "EXP2/S1/R2/26_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 27,
+      "path": "EXP2/S1/R2/27_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 28,
+      "path": "EXP2/S1/R2/28_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 29,
+      "path": "EXP2/S1/R2/29_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 30,
+      "path": "EXP2/S1/R2/30_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 31,
+      "path": "EXP2/S1/R2/31_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 32,
+      "path": "EXP2/S1/R2/32_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 33,
+      "path": "EXP2/S1/R2/33_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 34,
+      "path": "EXP2/S1/R2/34_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 35,
+      "path": "EXP2/S1/R2/35_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 36,
+      "path": "EXP2/S1/R2/36_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 37,
+      "path": "EXP2/S1/R2/37_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 38,
+      "path": "EXP2/S1/R2/38_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 39,
+      "path": "EXP2/S1/R2/39_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 40,
+      "path": "EXP2/S1/R2/40_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 41,
+      "path": "EXP2/S1/R2/41_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 42,
+      "path": "EXP2/S1/R2/42_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 43,
+      "path": "EXP2/S1/R2/43_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 44,
+      "path": "EXP2/S1/R2/44_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 45,
+      "path": "EXP2/S1/R2/45_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 46,
+      "path": "EXP2/S1/R2/46_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 47,
+      "path": "EXP2/S1/R2/47_R2.gdf"
+    },
+    {
+      "experiment": 2,
+      "run": 2,
+      "source_participant_id": 48,
+      "path": "EXP2/S1/R2/48_R2.gdf"
+    }
+  ],
+  "adapter_expected_root_present": false,
+  "unique_human_count_verified": false,
+  "note": "Logical coverage is separate from MOABB's extra extraction-root convention; 48 IDs do not prove 48 unique people"
+}

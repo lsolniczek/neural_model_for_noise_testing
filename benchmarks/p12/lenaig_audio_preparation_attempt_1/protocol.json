@@ -1,0 +1,13 @@
+{
+  "repository": "lenaiggueho/Supplementary-material-BIOSIGNALS",
+  "commit": "017d44e63bab649d66768fdd145123328cb8b940",
+  "files": [
+    "stimulus_brownnoise.wav",
+    "stimulus_catspurring.wav",
+    "stimulus_cicadas.wav",
+    "stimulus_sinusoid.wav"
+  ],
+  "maximum_audio_bytes": 8388608,
+  "NMM_simulations": 0,
+  "new_EEG_samples": 0
+}

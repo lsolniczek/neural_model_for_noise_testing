@@ -1,0 +1,3790 @@
+{
+  "positive_cases": 24,
+  "negative_cases": 480,
+  "all_passed": true,
+  "reference_excludes_tested_block": true,
+  "positive_details": [
+    {
+      "block": 1,
+      "deleted_sync": [
+        0
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 1,
+      "deleted_sync": [
+        1
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 1,
+      "deleted_sync": [
+        2
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 1,
+      "deleted_sync": [
+        0,
+        1
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 1,
+      "deleted_sync": [
+        0,
+        2
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 1,
+      "deleted_sync": [
+        1,
+        2
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 2,
+      "deleted_sync": [
+        0
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 2,
+      "deleted_sync": [
+        1
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 2,
+      "deleted_sync": [
+        2
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 2,
+      "deleted_sync": [
+        0,
+        1
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 2,
+      "deleted_sync": [
+        0,
+        2
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 2,
+      "deleted_sync": [
+        1,
+        2
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 4,
+      "deleted_sync": [
+        0
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 4,
+      "deleted_sync": [
+        1
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 4,
+      "deleted_sync": [
+        2
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 4,
+      "deleted_sync": [
+        0,
+        1
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 4,
+      "deleted_sync": [
+        0,
+        2
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 4,
+      "deleted_sync": [
+        1,
+        2
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 5,
+      "deleted_sync": [
+        0
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 5,
+      "deleted_sync": [
+        1
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 5,
+      "deleted_sync": [
+        2
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 5,
+      "deleted_sync": [
+        0,
+        1
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 5,
+      "deleted_sync": [
+        0,
+        2
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    },
+    {
+      "block": 5,
+      "deleted_sync": [
+        1,
+        2
+      ],
+      "all_60_stimulus_boundaries_preserved": true
+    }
+  ],
+  "negative_details": [
+    {
+      "block": 1,
+      "deleted_rows": [
+        3
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        3
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        4
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        4
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        5
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        5
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        6
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        6
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        7
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        7
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        8
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        8
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        9
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        9
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        10
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        10
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        11
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        11
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        12
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        12
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        13
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        13
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        14
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        14
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        15
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        15
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        16
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        16
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        17
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        17
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        18
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        18
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        19
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        19
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        20
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        20
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        21
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        21
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        22
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        22
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        23
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        23
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        24
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        24
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        25
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        25
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        26
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        26
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        27
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        27
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        28
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        28
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        29
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        29
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        30
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        30
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        31
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        31
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        32
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        32
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        33
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        33
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        34
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        34
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        35
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        35
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        36
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        36
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        37
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        37
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        38
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        38
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        39
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        39
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        40
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        40
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        41
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        41
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        42
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        42
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        43
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        43
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        44
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        44
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        45
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        45
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        46
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        46
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        47
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        47
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        48
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        48
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        49
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        49
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        50
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        50
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        51
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        51
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        52
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        52
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        53
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        53
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        54
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        54
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        55
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        55
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        56
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        56
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        57
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        57
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        58
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        58
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        59
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        59
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        60
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        60
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        61
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        61
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        62
+      ],
+      "rejected": true
+    },
+    {
+      "block": 1,
+      "deleted_rows": [
+        0,
+        62
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        3
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        3
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        4
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        4
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        5
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        5
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        6
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        6
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        7
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        7
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        8
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        8
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        9
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        9
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        10
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        10
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        11
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        11
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        12
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        12
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        13
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        13
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        14
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        14
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        15
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        15
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        16
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        16
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        17
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        17
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        18
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        18
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        19
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        19
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        20
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        20
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        21
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        21
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        22
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        22
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        23
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        23
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        24
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        24
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        25
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        25
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        26
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        26
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        27
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        27
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        28
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        28
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        29
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        29
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        30
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        30
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        31
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        31
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        32
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        32
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        33
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        33
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        34
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        34
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        35
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        35
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        36
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        36
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        37
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        37
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        38
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        38
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        39
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        39
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        40
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        40
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        41
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        41
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        42
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        42
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        43
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        43
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        44
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        44
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        45
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        45
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        46
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        46
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        47
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        47
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        48
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        48
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        49
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        49
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        50
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        50
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        51
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        51
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        52
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        52
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        53
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        53
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        54
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        54
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        55
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        55
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        56
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        56
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        57
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        57
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        58
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        58
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        59
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        59
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        60
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        60
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        61
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        61
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        62
+      ],
+      "rejected": true
+    },
+    {
+      "block": 2,
+      "deleted_rows": [
+        0,
+        62
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        3
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        3
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        4
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        4
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        5
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        5
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        6
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        6
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        7
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        7
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        8
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        8
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        9
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        9
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        10
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        10
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        11
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        11
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        12
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        12
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        13
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        13
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        14
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        14
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        15
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        15
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        16
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        16
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        17
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        17
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        18
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        18
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        19
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        19
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        20
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        20
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        21
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        21
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        22
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        22
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        23
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        23
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        24
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        24
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        25
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        25
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        26
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        26
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        27
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        27
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        28
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        28
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        29
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        29
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        30
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        30
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        31
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        31
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        32
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        32
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        33
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        33
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        34
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        34
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        35
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        35
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        36
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        36
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        37
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        37
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        38
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        38
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        39
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        39
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        40
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        40
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        41
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        41
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        42
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        42
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        43
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        43
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        44
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        44
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        45
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        45
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        46
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        46
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        47
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        47
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        48
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        48
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        49
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        49
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        50
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        50
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        51
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        51
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        52
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        52
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        53
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        53
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        54
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        54
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        55
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        55
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        56
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        56
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        57
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        57
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        58
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        58
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        59
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        59
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        60
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        60
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        61
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        61
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        62
+      ],
+      "rejected": true
+    },
+    {
+      "block": 4,
+      "deleted_rows": [
+        0,
+        62
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        3
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        3
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        4
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        4
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        5
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        5
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        6
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        6
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        7
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        7
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        8
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        8
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        9
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        9
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        10
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        10
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        11
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        11
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        12
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        12
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        13
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        13
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        14
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        14
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        15
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        15
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        16
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        16
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        17
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        17
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        18
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        18
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        19
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        19
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        20
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        20
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        21
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        21
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        22
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        22
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        23
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        23
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        24
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        24
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        25
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        25
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        26
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        26
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        27
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        27
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        28
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        28
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        29
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        29
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        30
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        30
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        31
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        31
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        32
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        32
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        33
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        33
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        34
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        34
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        35
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        35
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        36
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        36
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        37
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        37
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        38
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        38
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        39
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        39
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        40
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        40
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        41
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        41
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        42
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        42
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        43
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        43
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        44
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        44
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        45
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        45
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        46
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        46
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        47
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        47
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        48
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        48
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        49
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        49
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        50
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        50
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        51
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        51
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        52
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        52
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        53
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        53
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        54
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        54
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        55
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        55
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        56
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        56
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        57
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        57
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        58
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        58
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        59
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        59
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        60
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        60
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        61
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        61
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        62
+      ],
+      "rejected": true
+    },
+    {
+      "block": 5,
+      "deleted_rows": [
+        0,
+        62
+      ],
+      "rejected": true
+    }
+  ]
+}

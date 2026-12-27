@@ -5,6 +5,7 @@ mod brain_type;
 mod disturb;
 mod export;
 mod genome_v2;
+mod input_drive;
 mod level_calibration;
 mod model_signature;
 mod movement;
@@ -447,6 +448,10 @@ enum Commands {
         /// Write a self-contained replayable preset export (single goal/brain only).
         #[arg(long)]
         export: Option<PathBuf>,
+
+        /// Analyze rendered envelope/response timing (candidate-v2, single goal/brain).
+        #[arg(long, default_value_t = false)]
+        assr_analysis: bool,
 
         /// Enable ASSR transfer function (auditory pathway filtering)
         #[arg(long, default_value_t = false)]
@@ -2418,6 +2423,7 @@ fn main() {
             replicates,
             model_version,
             level_profile,
+            assr_analysis,
             export,
             assr,
             no_assr,
@@ -2454,6 +2460,7 @@ fn main() {
                 replicates,
                 &model_version,
                 level_profile.as_deref(),
+                assr_analysis,
                 export.as_deref(),
                 flags,
                 acoustic_score,
@@ -3961,6 +3968,7 @@ fn run_evaluate(
     replicates: usize,
     model_version_str: &str,
     level_profile_selector: Option<&str>,
+    assr_analysis: bool,
     export_path: Option<&Path>,
     flags: EvaluateFeatureFlags,
     acoustic_score: bool,
@@ -4071,6 +4079,13 @@ fn run_evaluate(
     };
 
     let output_mode = evaluate_output_mode(&goals, &brain_types);
+    if assr_analysis
+        && (model_version != model_signature::ModelVersion::CandidateV2
+            || matches!(output_mode, EvaluateOutputMode::Matrix))
+    {
+        eprintln!("--assr-analysis requires candidate-v2 and a single goal/brain evaluation");
+        std::process::exit(2);
+    }
     if let Err(msg) = validate_json_report_mode(output_mode, json_report_path) {
         eprintln!("{msg}");
         std::process::exit(2);
@@ -4086,20 +4101,30 @@ fn run_evaluate(
     println!("  Preset: {}", preset_path.display());
     println!("  Audio:  {:.1}s per evaluation", duration);
     println!("  Run seed: {run_seed}  replicates: {replicates}  panel: direct");
-    println!(
-        "  Features: assr={}  thalamic_gate={}  cet={}  phys_gate={}",
-        flags.assr, flags.thalamic_gate, flags.cet, flags.phys_gate
-    );
-    println!(
-        "  Arousal:  model={}{}",
-        arousal_model_str,
-        fixed_arousal
-            .map(|v| format!(" ({v:.3})"))
-            .unwrap_or_default()
-    );
-    if (jr_sigma - 15.0).abs() > 1e-12
-        || (gaba_b_rate - 5.0).abs() > 1e-12
-        || (gaba_b_gain - 10.0).abs() > 1e-12
+    if model_version == model_signature::ModelVersion::CandidateV2 {
+        println!("  Candidate dynamics: Wilson-Cowan E/I per ear; rendered ASSR analysis enabled");
+        println!(
+            "  Arousal: fixed ({:.3}); parameter priors: engineering medians",
+            fixed_arousal.unwrap_or(0.5)
+        );
+        println!("  Score: provisional goal formula evaluated on the candidate response");
+    } else {
+        println!(
+            "  Features: assr={}  thalamic_gate={}  cet={}  phys_gate={}",
+            flags.assr, flags.thalamic_gate, flags.cet, flags.phys_gate
+        );
+        println!(
+            "  Arousal:  model={}{}",
+            arousal_model_str,
+            fixed_arousal
+                .map(|v| format!(" ({v:.3})"))
+                .unwrap_or_default()
+        );
+    }
+    if model_version == model_signature::ModelVersion::LegacyV1
+        && ((jr_sigma - 15.0).abs() > 1e-12
+            || (gaba_b_rate - 5.0).abs() > 1e-12
+            || (gaba_b_gain - 10.0).abs() > 1e-12)
     {
         println!(
             "  P18 retune: jr_sigma={:.1}  gaba_b_rate={:.1}  gaba_b_gain={:.1}",
@@ -4187,6 +4212,7 @@ fn run_evaluate(
         sim_config.seed_policy = SeedPolicy::domain_separated(run_seed, SeedPanel::Direct, 0);
         sim_config.model_version = model_version;
         sim_config.level_calibration_profile = level_profile.clone();
+        sim_config.assr_analysis_enabled = assr_analysis;
         let detailed =
             try_evaluate_preset_detailed(&preset, &goal, &sim_config).unwrap_or_else(|error| {
                 eprintln!("Evaluation failed: {error}");
@@ -4292,7 +4318,14 @@ fn run_evaluate(
         println!();
 
         // EEG Band Powers
-        println!("  EEG Band Powers:");
+        println!(
+            "  {} Band Powers:",
+            if sim_config.dynamic_candidate() {
+                "Candidate population response"
+            } else {
+                "EEG"
+            }
+        );
         println!(
             "    {:<8} {:<8} {:<8} {:<6} {}",
             "Band", "Target", "Actual", "Status", ""
@@ -4417,21 +4450,36 @@ fn run_evaluate(
         // Bilateral hemispheric info
         let bi = &detailed.bilateral;
         println!();
-        println!("  Bilateral Cortical Model:");
+        println!(
+            "  {}:",
+            if sim_config.dynamic_candidate() {
+                "Candidate monaural populations"
+            } else {
+                "Bilateral Cortical Model"
+            }
+        );
         let lh_bp = &bi.left_band_powers;
         let rh_bp = &bi.right_band_powers;
-        let coupling = bt.bilateral_params();
-        println!(
-            "    Callosal: coupling={:.0}%, delay={:.0}ms, contra={:.0}%",
-            coupling.callosal_coupling * 100.0,
-            coupling.callosal_delay_s * 1000.0,
-            coupling.contralateral_ratio * 100.0,
-        );
-        println!();
-        println!(
-            "    {:<8} {:<20} {:<20} {:<20}",
-            "Band", "Left (fast α/β)", "Right (slow δ/θ)", "Combined"
-        );
+        if sim_config.dynamic_candidate() {
+            println!("    Separate ear pathways; no callosal or central binaural mechanism");
+            println!(
+                "    {:<8} {:<20} {:<20} {:<20}",
+                "Band", "Left ear", "Right ear", "Combined"
+            );
+        } else {
+            let coupling = bt.bilateral_params();
+            println!(
+                "    Callosal: coupling={:.0}%, delay={:.0}ms, contra={:.0}%",
+                coupling.callosal_coupling * 100.0,
+                coupling.callosal_delay_s * 1000.0,
+                coupling.contralateral_ratio * 100.0,
+            );
+            println!();
+            println!(
+                "    {:<8} {:<20} {:<20} {:<20}",
+                "Band", "Left (fast α/β)", "Right (slow δ/θ)", "Combined"
+            );
+        }
         println!("    {}", "\u{2500}".repeat(72));
         let cb = &bi.combined.band_powers.normalized();
         let bands = [
@@ -4478,11 +4526,15 @@ fn run_evaluate(
         );
         if let Some(er) = result.performance.entrainment_ratio {
             println!("    Entrainment ratio:  {:.3}", er);
+        } else if sim_config.dynamic_candidate() {
+            println!("    Entrainment: see measured per-rate rendered ASSR diagnostics");
         } else {
             println!("    Entrainment ratio:  N/A (no NeuralLFO)");
         }
         if let Some(ei) = result.performance.ei_stability {
             println!("    E/I stability (CV): {:.3}", ei);
+        } else if sim_config.dynamic_candidate() {
+            println!("    E/I states: exported per ear; legacy PSP metric unavailable");
         } else {
             println!("    E/I stability:      N/A (G=0)");
         }
@@ -4520,7 +4572,7 @@ fn run_evaluate(
                     science.assr.implied_latency_jitter_ms_heuristic.unwrap_or(0.0),
                     science.assr.expected_plv_ceiling.unwrap_or(0.0),
                 );
-            } else {
+            } else if !sim_config.dynamic_candidate() {
                 println!("    ASSR: N/A (no modulation target)");
             }
 
@@ -4570,6 +4622,17 @@ fn run_evaluate(
                     candidate_cortical.beta.response_strength,
                     candidate_cortical.gamma.response_strength
                 );
+            }
+            if let Some(dynamic) = science.candidate_dynamic.as_ref() {
+                println!("    P-04 dynamic E/I: {} samples/ear, arousal={:.3}, units={}; engineering model, not validated human EEG", dynamic.left.response.len(), dynamic.arousal, dynamic.output_unit);
+            }
+            if let Some(analyses) = science.rendered_assr_v1.as_ref() {
+                let available = analyses
+                    .iter()
+                    .flat_map(|a| &a.rates)
+                    .filter(|r| r.status == auditory::assr_analysis::MeasurementStatus::Available)
+                    .count();
+                println!("    P-05A: {} cochlear references, {} measurable responses; source={:?}, independent trials/control unavailable", analyses.len(), available, analyses.first().map(|a| a.response_source));
             }
             if let Some(features) = science.candidate_stimulus_features_v1.as_ref() {
                 let primary = features
@@ -7455,6 +7518,7 @@ mod tests {
             1,
             "legacy-v1",
             None,
+            false,
             None,
             flags,
             false,

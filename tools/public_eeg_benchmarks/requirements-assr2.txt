@@ -1,0 +1,3 @@
+-r requirements-p12.txt
+mne==1.8.0
+matplotlib==3.9.4

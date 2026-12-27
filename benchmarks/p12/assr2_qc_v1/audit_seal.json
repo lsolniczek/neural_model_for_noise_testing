@@ -1,0 +1,25 @@
+{
+  "completed_at_utc": "2026-09-22T06:16:27.642433+00:00",
+  "artifacts_sha256": {
+    "QC_AUDIT.md": "062f2e201b5bafa26f388e60442b1d2764d0d359fadf8d6034b9bc2c22e4cd8f",
+    "diagnostics_fp05_EEG_without_EOG.png": "73e7f423d4d7985aee06d0d4ee12b2e2fb47de62c9fd673d713c1ced7cb89297",
+    "diagnostics_fp05_EOG.png": "00265e8fd6ac3ded6d8bf0726d1ebe75aaf2e2ec3cce88924b8892c2868fe577",
+    "diagnostics_fp05_slow_only.png": "e326b9fb6fc648f01ca0ee4a9c36e9c2a610f389045ef6e4c4a60d83db7e4be6",
+    "diagnostics_fp05_unflagged.png": "df9fcc5da08b3d38cd7b4bb826d9078d49881865f052ee21958da43124b5f9a5",
+    "diagnostics_fp06_EEG_without_EOG.png": "1504e02a5c71d4f61a27dc652116cd64ced085769623b7576621af128c215ff4",
+    "diagnostics_fp06_EOG.png": "8bc9a1684875ee787d4926fa731e6e78a62426edbecfbd2b1e5eb1d4b3cdc456",
+    "diagnostics_fp06_slow_only.png": "a0424837f46d4d500c06d83809060aaac860506a9c77f568fd51595f6dfd4c8d",
+    "diagnostics_fp06_unflagged.png": "6db59472aa831dae9dad3edb92ab83be475f73e0a465b2e1614c87f5b3d2b202",
+    "diagnostics_fp07_EEG_without_EOG.png": "4358874f3a289f8d2f9eb426bf4152091747178345893345570e7e955968b363",
+    "diagnostics_fp07_EOG.png": "cbbe44f0c3ac36663bb3231b95bc346aefaf10b1fbb774006e92a1a0b6cedd08",
+    "diagnostics_fp07_slow_only.png": "574b3862abe07d2bf3064d2f3c5cb992971d74acd34cd021d2037a2582e387f3",
+    "diagnostics_fp07_unflagged.png": "3c79f2136809ce1bf9e9496605b030b4be81a8990527e994aa4660a54cb9ca58",
+    "input_manifest.json": "379bfecfbbab2411b0fe61f4e6114d3c17c06becb4bf6b1b2c4e0967344eecab",
+    "protocol.json": "0a2eae2bd11444b6a69bb79f3817fb0a5eed68391fd8292efe1f32bb16d36250",
+    "qc_intervals.json": "01c1b9fcddcff7e9cdf64f129ba750dc49ff7a8f3f9a851f8c4a2ee5f24f62a2",
+    "qc_summary.json": "d7684349b87aac0702fe80d1af5bad5ee584db20e9497466d7af09629c63894f",
+    "qc_windows.jsonl": "bdcd6fccd5031798994f07d639800b738cc464bb930865665a0489c48a50ef4b",
+    "retention_by_condition.csv": "3eca8b2f2d3e0f5ef063a2225d622ac07a48b6b947226ec5a66fc110ff7cdc9c",
+    "review_selection.json": "d9e9b953dd2065bf3ccb2a8c4eef331ee0e8138c0ed7219ffdef7437a79b8bf1"
+  }
+}

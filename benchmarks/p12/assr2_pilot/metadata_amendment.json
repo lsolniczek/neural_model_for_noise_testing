@@ -1,0 +1,10 @@
+{
+  "recorded_at_utc": "2026-09-21T19:19:18.427327+00:00",
+  "before_first_eeg_signal_analysis": true,
+  "reason": "The published data_log.zip contains trial logs only; individual gain/threshold/readme tables are absent from raw archive and experiment/EEG script archives inspected.",
+  "source_gain_status": "unavailable_in_inspected_source_files",
+  "model_gain_db_rms": -30.2,
+  "model_gain_scope": "fixed_engineering_reference_from_author_table_not_measured_subject_gain_or_headphone_SPL",
+  "changes_to_eeg_metrics_or_participant_selection": false,
+  "protocol_sha256": "7ad5ff1e9995b934bab35e61af5cec05cbce9e4229cd8abf46914caa5b57eb1d"
+}

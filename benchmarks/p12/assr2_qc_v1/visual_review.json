@@ -1,0 +1,39 @@
+{
+  "status": "reviewed",
+  "reviewer": "Codex assistant visual inspection; not independent clinical annotation",
+  "completed_at_utc": "2026-09-22T06:18:06.617251+00:00",
+  "reviewed_files": [
+    "diagnostics_fp05_EOG.png",
+    "diagnostics_fp05_EEG_without_EOG.png",
+    "diagnostics_fp05_slow_only.png",
+    "diagnostics_fp05_unflagged.png",
+    "diagnostics_fp06_EOG.png",
+    "diagnostics_fp06_EEG_without_EOG.png",
+    "diagnostics_fp06_slow_only.png",
+    "diagnostics_fp06_unflagged.png",
+    "diagnostics_fp07_EOG.png",
+    "diagnostics_fp07_EEG_without_EOG.png",
+    "diagnostics_fp07_slow_only.png",
+    "diagnostics_fp07_unflagged.png"
+  ],
+  "examples_reviewed": 58,
+  "examples_per_participant": {
+    "fp05": 19,
+    "fp06": 19,
+    "fp07": 20
+  },
+  "stimulus_and_outcome_labels_hidden": true,
+  "new_ASSR_results_existed_during_review": false,
+  "manual_window_overrides": 0,
+  "threshold_changes": 0,
+  "notes": [
+    "Obejrzano wszystkie 58 deterministycznie wybranych przyk\u0142ad\u00f3w na 12 planszach: fp05 19, fp06 19, fp07 20. W grupie EEG bez EOG fp05 i fp06 by\u0142y po cztery okna, pokazano wszystkie.",
+    "Du\u017ce przej\u015bciowe wychylenia EOG proxy zwykle wsp\u00f3\u0142wyst\u0119puj\u0105 z mniejszymi wychyleniami Fz/FCz. Nazwa EOG nie oznacza potwierdzonego mrugni\u0119cia.",
+    "Przyk\u0142ady EEG bez przekroczenia EOG obejmuj\u0105 serie szybkich zmian, wychylenia zwi\u0105zane tak\u017ce z referencj\u0105 i bardzo kr\u00f3tki impuls FCz (bbc3f7b1cb). Nie przypisano im rozpoznania fizjologicznego.",
+    "Grupa slow_only obejmuje widoczne wolne zmiany Fz/FCz/Nz, czasami znaczny dryf EOG; brak przekroczenia w pomocniczym detektorze nie gwarantuje braku zak\u0142\u00f3ce\u0144.",
+    "W grupie unflagged s\u0105 r\u00f3wnie\u017c kr\u00f3tkie wychylenia EOG poni\u017cej ustalonego progu, np. fp06 7dea16836d oraz fp07 0d3e26684d i 8744a1614c. Zachowane okna nie s\u0105 zbiorem potwierdzonych czystych etykiet.",
+    "Zacienienie na kraw\u0119dzi przyk\u0142adu mo\u017ce pochodzi\u0107 z marginesu zdarzenia w s\u0105siednim oknie. To oczekiwane przy wsp\u00f3lnej masce czasu.",
+    "Przed zamro\u017ceniem poprawiono tylko prezentacj\u0119: usuni\u0119cie mediany ka\u017cdego przebiegu na wykresie i rysowanie wszystkich pr\u00f3bek, aby nie ukrywa\u0107 kr\u00f3tkich impuls\u00f3w. Pr\u00f3bki analizy, regu\u0142y, maski oraz wyb\u00f3r przyk\u0142ad\u00f3w pozosta\u0142y identyczne.",
+    "Przegl\u0105d sprawdza zgodno\u015b\u0107 dzia\u0142ania narz\u0119dzia i wskazuje niepewno\u015b\u0107; nie ocenia czu\u0142o\u015bci/swoisto\u015bci detektora ani jego skuteczno\u015bci klinicznej."
+  ]
+}

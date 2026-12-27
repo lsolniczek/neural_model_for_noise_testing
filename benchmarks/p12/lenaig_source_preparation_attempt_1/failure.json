@@ -1,0 +1,9 @@
+{
+  "stage": "metadata_before_archive_inspection",
+  "error": "HTTP 403 for explicit Mozilla/5.0 user agent; default urllib user agent succeeds",
+  "EEG_samples_decoded": 0,
+  "archive_ranges_read": 0,
+  "neural_simulations": 0,
+  "snapshot_code_root": "code_snapshot",
+  "retry": "new preparation with default HTTP user agent"
+}

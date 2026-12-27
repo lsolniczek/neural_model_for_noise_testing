@@ -1,0 +1,327 @@
+{
+  "arousal": 0.5,
+  "compressor_c": [
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0
+  ],
+  "conditions": [
+    {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c00",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c01",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c02",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c03",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c04",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c05",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c06",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c07",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c08",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c09",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c00",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c01",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c02",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c03",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c04",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c05",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c06",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c07",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c08",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c09",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c00",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c01",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c02",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c03",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c04",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c05",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c06",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c07",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c08",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c09",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    }
+  ],
+  "fit_to_humans": false,
+  "folds": "leave_one_depth_out_both_rates_together",
+  "gains": [
+    1.0,
+    1.4142135623730951,
+    2.0,
+    2.8284271247461903,
+    4.0,
+    5.656854249492381,
+    8.0,
+    11.313708498984761,
+    16.0
+  ],
+  "hard_limit": 1000,
+  "linear_orders": [
+    1,
+    2
+  ],
+  "linear_tau_seconds": [
+    0.0025,
+    0.005,
+    0.01,
+    0.02,
+    0.04
+  ],
+  "max_cache_bytes": 536870912,
+  "max_simulation_seconds": 900,
+  "measurement": "squared_magnitude_FFT_over_N_of_mean_independent_ears; no_detrend_no_taper",
+  "new_eeg": false,
+  "noise_std": 0.0,
+  "physical_calibration": false,
+  "planned_trajectories": 594,
+  "promotion_allowed": false,
+  "readout": "one_nonnegative_power_scale_no_offset",
+  "revision": "p12_kv2tm_gain_screen_v1",
+  "run_seed": 2026092304,
+  "sample_rate_hz": 1000,
+  "samples": 14000,
+  "shape_threshold": 0.01,
+  "simple_imitation_threshold": 0.01,
+  "tie_rule": "first_minimum_training_SSE",
+  "trajectories_per_execution": 297,
+  "upstream_model_sha256": "03900cd5cb65dec57c9569e1f7571da5bbc5f2768b83dc33da24f264de957561",
+  "window_samples": [
+    1000,
+    11000
+  ]
+}

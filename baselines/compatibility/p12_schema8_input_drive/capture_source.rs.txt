@@ -1,0 +1,35 @@
+//! One-off capture before input-drive integration; refuses to overwrite evidence.
+use neural_preset_optimizer::{brain_type::BrainType, export::export_preset,
+    level_calibration::LevelCalibrationProfile, model_signature::ModelVersion,
+    pipeline::{SimulationConfig, evaluate_preset_detailed}, preset::Preset,
+    reproducibility::{SeedPanel, SeedPolicy}, scoring::{Goal, GoalKind}};
+fn main() {
+    let dir = std::path::Path::new("baselines/compatibility/p12_schema8_input_drive");
+    std::fs::create_dir_all(dir).unwrap();
+    let preset: Preset = serde_json::from_str(include_str!("../../presets/isolation_normal_clean.json")).unwrap();
+    for name in ["normal", "aging_seeded", "asymmetric_zero_noise"] {
+        let path = dir.join(format!("{name}.json"));
+        assert!(!path.exists());
+        let mut cfg = SimulationConfig { duration_secs: 5.0,
+            model_version: ModelVersion::CandidateV2,
+            seed_policy: SeedPolicy::domain_separated(42, SeedPanel::Direct, 0),
+            level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
+            ..Default::default() };
+        if name == "aging_seeded" {
+            cfg.brain_type = BrainType::Aging;
+            cfg.fixed_arousal = Some(0.7);
+            cfg.candidate_dynamics.as_mut().unwrap().parameter_seed = Some(19);
+        }
+        if name == "asymmetric_zero_noise" {
+            cfg.candidate_dynamics.as_mut().unwrap().noise_std = 0.;
+            let p = cfg.level_calibration_profile.as_mut().unwrap();
+            p.id = "schema8-asymmetric".into();
+            p.reference_signal.left_level_db_spl = 65.;
+            p.reference_signal.right_level_db_spl = 75.;
+        }
+        assert_eq!(cfg.model_signature().schema_version, 8);
+        let result = evaluate_preset_detailed(&preset, &Goal::new(GoalKind::Isolation), &cfg);
+        export_preset(&preset, &result.summary, GoalKind::Isolation, 0, 5., &path).unwrap();
+        println!("captured {name}");
+    }
+}

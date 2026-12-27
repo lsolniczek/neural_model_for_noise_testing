@@ -1,0 +1,44 @@
+{
+  "audio": [
+    {
+      "condition": {
+        "id": "l40",
+        "level_db": 40,
+        "offset_db": 0,
+        "seconds": 20.48
+      },
+      "file": "l40.f32",
+      "peak": 0.002311843680217862,
+      "rms": 0.001000547829446239,
+      "sha256": "c5e70f9124c2d21d7ef083042762e73a574f6bff563b331f1f957b678e4a168c",
+      "virtual_level_db": 40.0095065449426
+    },
+    {
+      "condition": {
+        "id": "l60",
+        "level_db": 60,
+        "offset_db": 0,
+        "seconds": 20.48
+      },
+      "file": "l60.f32",
+      "peak": 0.023118436336517334,
+      "rms": 0.010005478297838188,
+      "sha256": "4715f4ad2d8ca94045824cd5f83604c3a2f65d0ae8588dcb654aa273f6517566",
+      "virtual_level_db": 60.00950654786289
+    },
+    {
+      "condition": {
+        "id": "l80",
+        "level_db": 80,
+        "offset_db": 0,
+        "seconds": 20.48
+      },
+      "file": "l80.f32",
+      "peak": 0.23118436336517334,
+      "rms": 0.10005478295751191,
+      "sha256": "108310a036219f84a62922a94d1b585e27d2c7ba6848dd0398dbd49583639306",
+      "virtual_level_db": 80.00950654609177
+    }
+  ],
+  "protocol_sha256": "97984a12efaaca50619cd8fa2e3299be239ff9afdc4b1918cba41efaadcc982e"
+}

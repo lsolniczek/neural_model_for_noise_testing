@@ -1,0 +1,2744 @@
+{
+  "conditions": [
+    {
+      "condition_id": "c00",
+      "rate_hz": 10.24,
+      "depth": 0.25,
+      "audio_rms_dbfs": -30.200000000366963,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 9.285700592117593e-07,
+          "neighbor_noise_psd": 5.88049581064046e-22,
+          "target_log_power_db": -60.321853238237864,
+          "snr_db_diagnostic_only": 151.9840073126549,
+          "window_target_psd": [
+            9.285700592122482e-07,
+            9.285700592112706e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 4.972885440077925e-08,
+          "neighbor_noise_psd": 1.8800883719140313e-23,
+          "target_log_power_db": -73.03391545456107,
+          "snr_db_diagnostic_only": 154.22430191167123,
+          "window_target_psd": [
+            4.9728854400804616e-08,
+            4.972885440075389e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 9.05461301270267e-07,
+          "neighbor_noise_psd": 8.640914569479788e-22,
+          "target_log_power_db": -60.43130106370272,
+          "snr_db_diagnostic_only": 150.203101822321,
+          "window_target_psd": [
+            9.054613012707442e-07,
+            9.054613012697898e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 8.417743521187534e-07,
+          "neighbor_noise_psd": 1.0049314754908294e-21,
+          "target_log_power_db": -60.748043108319834,
+          "snr_db_diagnostic_only": 149.23059240178495,
+          "window_target_psd": [
+            8.417743521191989e-07,
+            8.417743521183081e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 6.569418738276643e-07,
+          "neighbor_noise_psd": 9.986129172993564e-22,
+          "target_log_power_db": -61.82473055086574,
+          "snr_db_diagnostic_only": 148.1812976545395,
+          "window_target_psd": [
+            6.56941873828016e-07,
+            6.569418738273127e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 3.497532830125642e-07,
+          "neighbor_noise_psd": 5.828938719800758e-22,
+          "target_log_power_db": -64.56238200245573,
+          "snr_db_diagnostic_only": 147.78172310191076,
+          "window_target_psd": [
+            3.49753283012755e-07,
+            3.4975328301237347e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 1.2184759943981267e-07,
+          "neighbor_noise_psd": 1.8262518610202211e-22,
+          "target_log_power_db": -69.14183022575381,
+          "snr_db_diagnostic_only": 148.2425630591942,
+          "window_target_psd": [
+            1.2184759943988009e-07,
+            1.2184759943974528e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 8.82927636397635e-07,
+          "neighbor_noise_psd": 1.1101272571186751e-21,
+          "target_log_power_db": -60.54074889175574,
+          "snr_db_diagnostic_only": 149.00552344743542,
+          "window_target_psd": [
+            8.829276363981009e-07,
+            8.829276363971691e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 7.630916463014883e-07,
+          "neighbor_noise_psd": 1.213265084587091e-21,
+          "target_log_power_db": -61.1742330071763,
+          "snr_db_diagnostic_only": 147.9862099965589,
+          "window_target_psd": [
+            7.63091646301894e-07,
+            7.630916463010825e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 4.647711877931844e-07,
+          "neighbor_noise_psd": 7.0694333953066415e-22,
+          "target_log_power_db": -63.327608026708184,
+          "snr_db_diagnostic_only": 148.17854590201688,
+          "window_target_psd": [
+            4.6477118779343717e-07,
+            4.6477118779293154e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 1.3173733759732535e-07,
+          "neighbor_noise_psd": 6.872077294826254e-23,
+          "target_log_power_db": -68.80291117867893,
+          "snr_db_diagnostic_only": 152.82620846482416,
+          "window_target_psd": [
+            1.3173733759739962e-07,
+            1.3173733759725107e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 1.5988923806367713e-08,
+          "neighbor_noise_psd": 7.470738082455193e-27,
+          "target_log_power_db": -77.96180767065844,
+          "snr_db_diagnostic_only": 183.30455722242905,
+          "window_target_psd": [
+            1.5988923806376964e-08,
+            1.598892380635846e-08
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        3.5425684384929194e-08,
+        8.044345385761324e-08,
+        5.7315699986483596e-08,
+        8.376683228805286e-08,
+        6.285956154596152e-08,
+        1.6696602525772637e-07,
+        5.0549266300919794e-08,
+        7.82664738983953e-08
+      ],
+      "candidate_development_log_power_db": -71.92208545823638,
+      "candidate_confirmation_log_power_db": -70.4739965854123
+    },
+    {
+      "condition_id": "c01",
+      "rate_hz": 10.24,
+      "depth": 1.0,
+      "audio_rms_dbfs": -30.199999999679843,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 9.93819588145933e-06,
+          "neighbor_noise_psd": 6.308750776172582e-21,
+          "target_log_power_db": -50.0269244757856,
+          "snr_db_diagnostic_only": 151.97364181247966,
+          "window_target_psd": [
+            9.93819588145955e-06,
+            9.938195881459108e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 5.316071611185752e-07,
+          "neighbor_noise_psd": 2.0122882202573005e-22,
+          "target_log_power_db": -62.744091774408666,
+          "snr_db_diagnostic_only": 154.21900637674918,
+          "window_target_psd": [
+            5.316071611185827e-07,
+            5.316071611185678e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 9.690870048510951e-06,
+          "neighbor_noise_psd": 9.243495630312771e-21,
+          "target_log_power_db": -50.13637230141729,
+          "snr_db_diagnostic_only": 150.20526529605502,
+          "window_target_psd": [
+            9.690870048511173e-06,
+            9.690870048510729e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 9.00924848457705e-06,
+          "neighbor_noise_psd": 1.0742017327790628e-20,
+          "target_log_power_db": -50.45311434616218,
+          "snr_db_diagnostic_only": 149.23602716789676,
+          "window_target_psd": [
+            9.009248484577266e-06,
+            9.009248484576836e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 7.031044086794898e-06,
+          "neighbor_noise_psd": 1.0668081626837561e-20,
+          "target_log_power_db": -51.52980178897,
+          "snr_db_diagnostic_only": 148.18933491067773,
+          "window_target_psd": [
+            7.0310440867950795e-06,
+            7.031044086794717e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 3.743300358961019e-06,
+          "neighbor_noise_psd": 6.221597054700596e-21,
+          "target_log_power_db": -54.26745324099615,
+          "snr_db_diagnostic_only": 147.79352795547953,
+          "window_target_psd": [
+            3.743300358961125e-06,
+            3.7433003589609136e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 1.3040968729593432e-06,
+          "neighbor_noise_psd": 1.9469842321425014e-21,
+          "target_log_power_db": -58.84690146465262,
+          "snr_db_diagnostic_only": 148.25947419180207,
+          "window_target_psd": [
+            1.3040968729593815e-06,
+            1.3040968729593046e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 9.449699257324782e-06,
+          "neighbor_noise_psd": 1.186028595276153e-20,
+          "target_log_power_db": -50.2458201296827,
+          "snr_db_diagnostic_only": 149.01322826990895,
+          "window_target_psd": [
+            9.449699257325004e-06,
+            9.44969925732456e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 8.167132011226669e-06,
+          "neighbor_noise_psd": 1.295654797156724e-20,
+          "target_log_power_db": -50.87930424540805,
+          "snr_db_diagnostic_only": 147.99580268106592,
+          "window_target_psd": [
+            8.167132011226877e-06,
+            8.16713201122646e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 4.974301138859827e-06,
+          "neighbor_noise_psd": 7.543182814273748e-21,
+          "target_log_power_db": -53.03267926547727,
+          "snr_db_diagnostic_only": 148.19177440180422,
+          "window_target_psd": [
+            4.974301138859972e-06,
+            4.974301138859682e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 1.4099436575119142e-06,
+          "neighbor_noise_psd": 7.299484143262235e-22,
+          "target_log_power_db": -58.507982417563724,
+          "snr_db_diagnostic_only": 152.8590958876026,
+          "window_target_psd": [
+            1.4099436575119623e-06,
+            1.409943657511866e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 1.7112446726292558e-07,
+          "neighbor_noise_psd": 4.158832024337954e-26,
+          "target_log_power_db": -67.66687890882099,
+          "snr_db_diagnostic_only": 186.14340729598445,
+          "window_target_psd": [
+            1.7112446726293188e-07,
+            1.7112446726291928e-07
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        6.857307353295552e-07,
+        6.120895578656238e-07,
+        5.427116793664424e-07,
+        5.217301030178573e-07,
+        5.381670687900471e-07,
+        5.830865695336385e-07,
+        4.476895816825855e-07,
+        5.548311439171001e-07
+      ],
+      "candidate_development_log_power_db": -62.28731913603327,
+      "candidate_confirmation_log_power_db": -62.749516171992845
+    },
+    {
+      "condition_id": "c02",
+      "rate_hz": 20.48,
+      "depth": 0.25,
+      "audio_rms_dbfs": -30.200000001871302,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 8.337059846770386e-07,
+          "neighbor_noise_psd": 4.407425940670737e-24,
+          "target_log_power_db": -60.789870809512266,
+          "snr_db_diagnostic_only": 172.76827895599425,
+          "window_target_psd": [
+            8.337059846774348e-07,
+            8.337059846766424e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 5.51091901378227e-08,
+          "neighbor_noise_psd": 2.821175251927177e-25,
+          "target_log_power_db": -72.58775971142177,
+          "snr_db_diagnostic_only": 172.90793963411122,
+          "window_target_psd": [
+            5.5109190137847943e-08,
+            5.510919013779746e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 7.565523489366607e-07,
+          "neighbor_noise_psd": 4.227728257832562e-24,
+          "target_log_power_db": -61.21161015998034,
+          "snr_db_diagnostic_only": 172.52731919254126,
+          "window_target_psd": [
+            7.565523489370193e-07,
+            7.56552348936302e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 5.904370183899874e-07,
+          "neighbor_noise_psd": 2.9007346180944744e-24,
+          "target_log_power_db": -62.28826421546622,
+          "snr_db_diagnostic_only": 173.08665580491518,
+          "window_target_psd": [
+            5.904370183902692e-07,
+            5.904370183897056e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 3.1434696468022125e-07,
+          "neighbor_noise_psd": 1.0304867068414854e-24,
+          "target_log_power_db": -65.02590728821015,
+          "snr_db_diagnostic_only": 174.8436687737586,
+          "window_target_psd": [
+            3.143469646803738e-07,
+            3.143469646800687e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 1.0951274423114425e-07,
+          "neighbor_noise_psd": 1.8749961624550835e-25,
+          "target_log_power_db": -69.60535338109668,
+          "snr_db_diagnostic_only": 177.66464278693945,
+          "window_target_psd": [
+            1.0951274423119825e-07,
+            1.0951274423109025e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 3.0365605380343276e-08,
+          "neighbor_noise_psd": 2.767952262507941e-26,
+          "target_log_power_db": -75.1761805619392,
+          "snr_db_diagnostic_only": 180.40223348017082,
+          "window_target_psd": [
+            3.0365605380358363e-08,
+            3.036560538032818e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 6.8653873967386e-07,
+          "neighbor_noise_psd": 3.0227519607965e-24,
+          "target_log_power_db": -61.633349515781376,
+          "snr_db_diagnostic_only": 173.5626253686328,
+          "window_target_psd": [
+            6.865387396741845e-07,
+            6.865387396735355e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 4.181520562789917e-07,
+          "neighbor_noise_psd": 6.937439479668154e-25,
+          "target_log_power_db": -63.78665763213942,
+          "snr_db_diagnostic_only": 177.8013502930553,
+          "window_target_psd": [
+            4.181520562791921e-07,
+            4.181520562787914e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 1.1852381522966412e-07,
+          "neighbor_noise_psd": 2.482096532224258e-26,
+          "target_log_power_db": -69.26194377217956,
+          "snr_db_diagnostic_only": 186.7898695496781,
+          "window_target_psd": [
+            1.1852381522972283e-07,
+            1.185238152296054e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 1.4385216618833452e-08,
+          "neighbor_noise_psd": 3.5061596750390154e-26,
+          "target_log_power_db": -78.42083593929671,
+          "snr_db_diagnostic_only": 176.13084715530675,
+          "window_target_psd": [
+            1.4385216618840791e-08,
+            1.4385216618826115e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 1.1059894166614762e-09,
+          "neighbor_noise_psd": 4.796792555206064e-27,
+          "target_log_power_db": -89.5624902882473,
+          "snr_db_diagnostic_only": 173.62800034047157,
+          "window_target_psd": [
+            1.1059894166620482e-09,
+            1.1059894166609042e-09
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        6.035062060136522e-08,
+        1.086478750045325e-07,
+        3.771300093794884e-08,
+        5.349269886471565e-08,
+        1.143078164231144e-07,
+        8.453812359043876e-08,
+        7.20554037964979e-08,
+        2.4775578724543877e-08
+      ],
+      "candidate_development_log_power_db": -71.86745696688487,
+      "candidate_confirmation_log_power_db": -71.31242561989515
+    },
+    {
+      "condition_id": "c03",
+      "rate_hz": 20.48,
+      "depth": 1.0,
+      "audio_rms_dbfs": -30.199999997155167,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 8.257173182591617e-06,
+          "neighbor_noise_psd": 4.283025749040326e-23,
+          "target_log_power_db": -50.83168606592757,
+          "snr_db_diagnostic_only": 172.85080708076163,
+          "window_target_psd": [
+            8.25717318259621e-06,
+            8.257173182587024e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 5.446061781855057e-07,
+          "neighbor_noise_psd": 2.6643354340839984e-24,
+          "target_log_power_db": -62.63917436193531,
+          "snr_db_diagnostic_only": 173.10493663127605,
+          "window_target_psd": [
+            5.446061781858167e-07,
+            5.446061781851949e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 7.4930297747737314e-06,
+          "neighbor_noise_psd": 4.063469442252451e-23,
+          "target_log_power_db": -51.253425416586396,
+          "snr_db_diagnostic_only": 172.65760460183614,
+          "window_target_psd": [
+            7.49302977477792e-06,
+            7.493029774769543e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 5.8477938307664225e-06,
+          "neighbor_noise_psd": 2.751423982674424e-23,
+          "target_log_power_db": -52.33007947223047,
+          "snr_db_diagnostic_only": 173.27434534307255,
+          "window_target_psd": [
+            5.847793830769707e-06,
+            5.847793830763138e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 3.113348559574092e-06,
+          "neighbor_noise_psd": 9.525918034218299e-24,
+          "target_log_power_db": -55.06772254510071,
+          "snr_db_diagnostic_only": 175.1432090518606,
+          "window_target_psd": [
+            3.1133485595758494e-06,
+            3.113348559572334e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 1.084633805367988e-06,
+          "neighbor_noise_psd": 1.6522351612930138e-24,
+          "target_log_power_db": -59.647168637987924,
+          "snr_db_diagnostic_only": 178.172112760355,
+          "window_target_psd": [
+            1.0846338053686015e-06,
+            1.0846338053673746e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 3.0074638661985994e-07,
+          "neighbor_noise_psd": 2.260047227363896e-25,
+          "target_log_power_db": -65.21799581878335,
+          "snr_db_diagnostic_only": 181.2408290358965,
+          "window_target_psd": [
+            3.0074638662003e-07,
+            3.0074638661968984e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 6.7996024662234705e-06,
+          "neighbor_noise_psd": 2.8443654449401414e-23,
+          "target_log_power_db": -51.67516477260271,
+          "snr_db_diagnostic_only": 173.7849812880967,
+          "window_target_psd": [
+            6.799602466227292e-06,
+            6.799602466219649e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 4.1414527524342355e-06,
+          "neighbor_noise_psd": 6.044026050471844e-24,
+          "target_log_power_db": -53.82847288904631,
+          "snr_db_diagnostic_only": 178.35826383563426,
+          "window_target_psd": [
+            4.1414527524365834e-06,
+            4.141452752431888e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 1.1738810642608563e-06,
+          "neighbor_noise_psd": 1.5898351711770037e-25,
+          "target_log_power_db": -59.30375902877016,
+          "snr_db_diagnostic_only": 188.68271996676097,
+          "window_target_psd": [
+            1.1738810642615289e-06,
+            1.1738810642601838e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 1.4247375822603241e-07,
+          "neighbor_noise_psd": 3.3950344155710035e-25,
+          "target_log_power_db": -68.46265119565095,
+          "snr_db_diagnostic_only": 176.228906993392,
+          "window_target_psd": [
+            1.4247375822611434e-07,
+            1.424737582259505e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 1.0953916991622318e-08,
+          "neighbor_noise_psd": 4.6435767656407964e-26,
+          "target_log_power_db": -79.60430554462279,
+          "snr_db_diagnostic_only": 173.72716816022222,
+          "window_target_psd": [
+            1.0953916991628611e-08,
+            1.0953916991616027e-08
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        5.396527089838376e-07,
+        5.687595190870644e-07,
+        4.833081405546818e-07,
+        4.349105340704536e-07,
+        6.475160018112938e-07,
+        6.44525814797632e-07,
+        6.571413125693493e-07,
+        4.5009223349483345e-07
+      ],
+      "candidate_development_log_power_db": -62.95285330705223,
+      "candidate_confirmation_log_power_db": -62.219798969130046
+    },
+    {
+      "condition_id": "c04",
+      "rate_hz": 30.72,
+      "depth": 0.25,
+      "audio_rms_dbfs": -30.20000000071821,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 7.058767591458167e-07,
+          "neighbor_noise_psd": 3.897568413370102e-25,
+          "target_log_power_db": -61.512711169297674,
+          "snr_db_diagnostic_only": 182.57935136043642,
+          "window_target_psd": [
+            7.0587675913973e-07,
+            7.058767591519035e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 2.6351993244543776e-08,
+          "neighbor_noise_psd": 1.0015589687644209e-26,
+          "target_log_power_db": -75.7918652950772,
+          "snr_db_diagnostic_only": 184.2013694616367,
+          "window_target_psd": [
+            2.635199324431813e-08,
+            2.6351993244769425e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 5.743221483829475e-07,
+          "neighbor_noise_psd": 2.51938952361879e-25,
+          "target_log_power_db": -62.408444350943846,
+          "snr_db_diagnostic_only": 183.5786024580767,
+          "window_target_psd": [
+            5.743221483780021e-07,
+            5.74322148387893e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 3.666062581510023e-07,
+          "neighbor_noise_psd": 1.4232892181077848e-25,
+          "target_log_power_db": -64.35800125687906,
+          "snr_db_diagnostic_only": 184.1090671487039,
+          "window_target_psd": [
+            3.6660625814784844e-07,
+            3.6660625815415614e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 1.4983571623352158e-07,
+          "neighbor_noise_psd": 5.623583008138059e-26,
+          "target_log_power_db": -68.24384651828345,
+          "snr_db_diagnostic_only": 184.25602238147565,
+          "window_target_psd": [
+            1.4983571623223335e-07,
+            1.4983571623480978e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 4.4525546257912584e-08,
+          "neighbor_noise_psd": 1.7503446472375396e-26,
+          "target_log_power_db": -73.51390743726776,
+          "snr_db_diagnostic_only": 184.05485685497513,
+          "window_target_psd": [
+            4.452554625752981e-08,
+            4.452554625829536e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 1.1682354023646115e-08,
+          "neighbor_noise_psd": 4.803640180049912e-27,
+          "target_log_power_db": -79.32469636977825,
+          "snr_db_diagnostic_only": 183.8595989419791,
+          "window_target_psd": [
+            1.1682354023545673e-08,
+            1.1682354023746557e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 4.672854374132932e-07,
+          "neighbor_noise_psd": 1.7343477558107106e-25,
+          "target_log_power_db": -63.3041775321407,
+          "snr_db_diagnostic_only": 184.30446064091416,
+          "window_target_psd": [
+            4.6728543740927506e-07,
+            4.672854374173114e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 1.9040171939079453e-07,
+          "neighbor_noise_psd": 8.511715695888528e-26,
+          "target_log_power_db": -67.20329134110354,
+          "snr_db_diagnostic_only": 183.4965375678558,
+          "window_target_psd": [
+            1.9040171938916045e-07,
+            1.904017193924286e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 3.180546972655747e-08,
+          "neighbor_noise_psd": 1.868488554913991e-26,
+          "target_log_power_db": -74.97498186059921,
+          "snr_db_diagnostic_only": 182.3101137193795,
+          "window_target_psd": [
+            3.1805469726284834e-08,
+            3.180546972683012e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 2.808598309990005e-09,
+          "neighbor_noise_psd": 1.7163154221248e-27,
+          "target_log_power_db": -85.51510369815638,
+          "snr_db_diagnostic_only": 182.13892525284763,
+          "window_target_psd": [
+            2.8085983099659323e-09,
+            2.8085983100140775e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 1.9334450945582076e-10,
+          "neighbor_noise_psd": 1.1314573622174024e-28,
+          "target_log_power_db": -97.13668156391002,
+          "snr_db_diagnostic_only": 182.32693650941405,
+          "window_target_psd": [
+            1.9334450945416412e-10,
+            1.933445094574774e-10
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        2.235338256734089e-08,
+        4.92955427134117e-08,
+        2.210976474757645e-08,
+        3.933089581588124e-08,
+        1.8241267831903513e-08,
+        4.3688907062545484e-08,
+        3.77814010597177e-08,
+        1.5803028278033332e-08
+      ],
+      "candidate_development_log_power_db": -74.77915917726628,
+      "candidate_confirmation_log_power_db": -75.39423096827035
+    },
+    {
+      "condition_id": "c05",
+      "rate_hz": 30.72,
+      "depth": 1.0,
+      "audio_rms_dbfs": -30.199999998089808,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 6.219962576887915e-06,
+          "neighbor_noise_psd": 1.2934182039416547e-24,
+          "target_log_power_db": -52.06212228283452,
+          "snr_db_diagnostic_only": 186.82048802676366,
+          "window_target_psd": [
+            6.219962576886353e-06,
+            6.2199625768894764e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 2.3192186368758123e-07,
+          "neighbor_noise_psd": 9.75935561746421e-27,
+          "target_log_power_db": -66.34658307716958,
+          "snr_db_diagnostic_only": 193.75920548901004,
+          "window_target_psd": [
+            2.319218636875224e-07,
+            2.3192186368764007e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 5.060744986609848e-06,
+          "neighbor_noise_psd": 5.2408051957509605e-25,
+          "target_log_power_db": -52.95785546449067,
+          "snr_db_diagnostic_only": 189.84816436565904,
+          "window_target_psd": [
+            5.060744986608575e-06,
+            5.060744986611121e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 3.230418308330603e-06,
+          "neighbor_noise_psd": 1.7337203610885233e-25,
+          "target_log_power_db": -54.907412370382445,
+          "snr_db_diagnostic_only": 192.70279713322077,
+          "window_target_psd": [
+            3.23041830832979e-06,
+            3.2304183083314156e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 1.3203049053561968e-06,
+          "neighbor_noise_psd": 4.897640916284589e-26,
+          "target_log_power_db": -58.79325763171099,
+          "snr_db_diagnostic_only": 194.30687296340918,
+          "window_target_psd": [
+            1.320304905355865e-06,
+            1.3203049053565287e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 3.9234502037631745e-07,
+          "neighbor_noise_psd": 1.9809232804875906e-26,
+          "target_log_power_db": -64.06331855063955,
+          "snr_db_diagnostic_only": 192.9680048893616,
+          "window_target_psd": [
+            3.923450203762186e-07,
+            3.9234502037641623e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 1.0294120595240932e-07,
+          "neighbor_noise_psd": 6.787547934087734e-27,
+          "target_log_power_db": -69.87410748312301,
+          "snr_db_diagnostic_only": 191.8087634206519,
+          "window_target_psd": [
+            1.0294120595238341e-07,
+            1.0294120595243522e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 4.1175713689905064e-06,
+          "neighbor_noise_psd": 1.5231506442405415e-25,
+          "target_log_power_db": -53.85358864558903,
+          "snr_db_diagnostic_only": 194.3189827693304,
+          "window_target_psd": [
+            4.117571368989472e-06,
+            4.1175713689915415e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 1.677759685246639e-06,
+          "neighbor_noise_psd": 1.6586702119281182e-25,
+          "target_log_power_db": -57.75270245441469,
+          "snr_db_diagnostic_only": 190.04969709328242,
+          "window_target_psd": [
+            1.6777596852462168e-06,
+            1.6777596852470611e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 2.802597321497253e-07,
+          "neighbor_noise_psd": 6.238298666507675e-26,
+          "target_log_power_db": -65.52439297392985,
+          "snr_db_diagnostic_only": 186.52494539285738,
+          "window_target_psd": [
+            2.802597321496547e-07,
+            2.8025973214979585e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 2.4748479328284366e-08,
+          "neighbor_noise_psd": 6.065182707954045e-27,
+          "target_log_power_db": -76.06451481159674,
+          "snr_db_diagnostic_only": 186.10704630725766,
+          "window_target_psd": [
+            2.4748479328278142e-08,
+            2.474847932829059e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 1.703690619771284e-09,
+          "neighbor_noise_psd": 3.796085020494079e-28,
+          "target_log_power_db": -87.6860926774132,
+          "snr_db_diagnostic_only": 186.5205480154928,
+          "window_target_psd": [
+            1.7036906197708538e-09,
+            1.7036906197717139e-09
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        1.6592785912750614e-07,
+        2.668467577172072e-07,
+        2.4345244422057304e-07,
+        2.437842016812335e-07,
+        2.283683235776177e-07,
+        2.5118926059974684e-07,
+        1.8466881903920344e-07,
+        2.854939309249443e-07
+      ],
+      "candidate_development_log_power_db": -66.3826684733162,
+      "candidate_confirmation_log_power_db": -66.24464254692002
+    },
+    {
+      "condition_id": "c06",
+      "rate_hz": 40.96,
+      "depth": 0.25,
+      "audio_rms_dbfs": -30.199999998568067,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 5.679382968550771e-07,
+          "neighbor_noise_psd": 5.381361146426628e-26,
+          "target_log_power_db": -62.45698845259034,
+          "snr_db_diagnostic_only": 190.2340901594904,
+          "window_target_psd": [
+            5.679382968559915e-07,
+            5.679382968541628e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 1.2400076546393579e-08,
+          "neighbor_noise_psd": 1.2183965526015787e-27,
+          "target_log_power_db": -79.06575633904399,
+          "snr_db_diagnostic_only": 190.07635704582643,
+          "window_target_psd": [
+            1.2400076546413465e-08,
+            1.2400076546373694e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 4.038712686898895e-07,
+          "neighbor_noise_psd": 3.5803459011494173e-26,
+          "target_log_power_db": -63.93757041341683,
+          "snr_db_diagnostic_only": 190.5231797232069,
+          "window_target_psd": [
+            4.0387126869054046e-07,
+            4.038712686892385e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 2.150265369131599e-07,
+          "neighbor_noise_psd": 2.0257707157744766e-26,
+          "target_log_power_db": -66.67507939508721,
+          "snr_db_diagnostic_only": 190.25901771741925,
+          "window_target_psd": [
+            2.150265369135066e-07,
+            2.150265369128132e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 7.491190218784313e-08,
+          "neighbor_noise_psd": 7.605322504472034e-27,
+          "target_log_power_db": -71.25449175039586,
+          "snr_db_diagnostic_only": 189.9343318987937,
+          "window_target_psd": [
+            7.491190218796387e-08,
+            7.491190218772238e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 2.0771552221410606e-08,
+          "neighbor_noise_psd": 2.2038322242178668e-27,
+          "target_log_power_db": -76.82531048192645,
+          "snr_db_diagnostic_only": 189.7429042282082,
+          "window_target_psd": [
+            2.0771552221444093e-08,
+            2.077155222137712e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 5.338521108147194e-09,
+          "neighbor_noise_psd": 5.781466075979871e-28,
+          "target_log_power_db": -82.72579035766412,
+          "snr_db_diagnostic_only": 189.65382982565248,
+          "window_target_psd": [
+            5.3385211081557935e-09,
+            5.338521108138595e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 2.872002163183039e-07,
+          "neighbor_noise_psd": 3.0027002300738873e-26,
+          "target_log_power_db": -65.4181523732037,
+          "snr_db_diagnostic_only": 189.806727854334,
+          "window_target_psd": [
+            2.872002163187675e-07,
+            2.872002163178403e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 8.141097694252782e-08,
+          "neighbor_noise_psd": 9.245023332586911e-27,
+          "target_log_power_db": -70.89317033634603,
+          "snr_db_diagnostic_only": 189.44774954796546,
+          "window_target_psd": [
+            8.14109769426593e-08,
+            8.141097694239634e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 9.880990806483018e-09,
+          "neighbor_noise_psd": 1.0254472819919431e-27,
+          "target_log_power_db": -80.0519950478348,
+          "snr_db_diagnostic_only": 189.83887156917305,
+          "window_target_psd": [
+            9.880990806498964e-09,
+            9.880990806467071e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 7.596905931999201e-10,
+          "neighbor_noise_psd": 7.113461358586133e-29,
+          "target_log_power_db": -91.19363251174575,
+          "snr_db_diagnostic_only": 190.28555772126668,
+          "window_target_psd": [
+            7.59690593201146e-10,
+            7.596905931986941e-10
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 5.0181168929516254e-11,
+          "neighbor_noise_psd": 4.464299890063539e-30,
+          "target_log_power_db": -102.99459226366848,
+          "snr_db_diagnostic_only": 190.50787412922,
+          "window_target_psd": [
+            5.0181168929597195e-11,
+            5.0181168929435313e-11
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        2.134770054333817e-08,
+        1.6536437012834257e-08,
+        1.1648974415556676e-08,
+        2.127428387442747e-08,
+        9.082780296861578e-09,
+        1.5519394909225962e-08,
+        1.4094297175128776e-08,
+        1.4233307835357216e-08
+      ],
+      "candidate_development_log_power_db": -77.51981369126565,
+      "candidate_confirmation_log_power_db": -78.78359900679365
+    },
+    {
+      "condition_id": "c07",
+      "rate_hz": 40.96,
+      "depth": 1.0,
+      "audio_rms_dbfs": -30.20000000130963,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 4.334353661196279e-06,
+          "neighbor_noise_psd": 1.5300152190255136e-25,
+          "target_log_power_db": -53.63075655351312,
+          "snr_db_diagnostic_only": 194.52228593892573,
+          "window_target_psd": [
+            4.334353661193346e-06,
+            4.334353661199212e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 9.459794963010781e-08,
+          "neighbor_noise_psd": 4.145197599318875e-27,
+          "target_log_power_db": -70.24118276642395,
+          "snr_db_diagnostic_only": 193.5833648539571,
+          "window_target_psd": [
+            9.459794963004386e-08,
+            9.459794963017176e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 3.0822378449027296e-06,
+          "neighbor_noise_psd": 1.025245852601158e-25,
+          "target_log_power_db": -55.11133851424457,
+          "snr_db_diagnostic_only": 194.78038127451987,
+          "window_target_psd": [
+            3.082237844900646e-06,
+            3.0822378449048133e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 1.6410252006517444e-06,
+          "neighbor_noise_psd": 6.486592862079766e-26,
+          "target_log_power_db": -57.848847495867865,
+          "snr_db_diagnostic_only": 194.0309861058397,
+          "window_target_psd": [
+            1.6410252006506354e-06,
+            1.6410252006528536e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 5.717076649435801e-07,
+          "neighbor_noise_psd": 2.6514041358317065e-26,
+          "target_log_power_db": -62.42825985115821,
+          "snr_db_diagnostic_only": 193.33698085497082,
+          "window_target_psd": [
+            5.717076649431938e-07,
+            5.717076649439665e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 1.585229485693016e-07,
+          "neighbor_noise_psd": 7.969428553400472e-27,
+          "target_log_power_db": -67.99907858269037,
+          "snr_db_diagnostic_only": 192.98664960234774,
+          "window_target_psd": [
+            1.585229485691944e-07,
+            1.5852294856940879e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 4.0742169773412396e-08,
+          "neighbor_noise_psd": 2.1197179658943344e-27,
+          "target_log_power_db": -73.89955845843284,
+          "snr_db_diagnostic_only": 192.83766073418516,
+          "window_target_psd": [
+            4.0742169773384835e-08,
+            4.074216977343996e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 2.1918354793708822e-06,
+          "neighbor_noise_psd": 1.0591964224352246e-25,
+          "target_log_power_db": -56.59192047397009,
+          "snr_db_diagnostic_only": 193.15831447387336,
+          "window_target_psd": [
+            2.1918354793694025e-06,
+            2.1918354793723624e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 6.213068707170496e-07,
+          "neighbor_noise_psd": 3.400177745608143e-26,
+          "target_log_power_db": -62.066938437182834,
+          "snr_db_diagnostic_only": 192.61804535733847,
+          "window_target_psd": [
+            6.213068707166302e-07,
+            6.21306870717469e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 7.540908742297983e-08,
+          "neighbor_noise_psd": 3.4187517457006254e-27,
+          "target_log_power_db": -71.22576314874985,
+          "snr_db_diagnostic_only": 193.4355611968577,
+          "window_target_psd": [
+            7.540908742292888e-08,
+            7.540908742303077e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 5.797756063014582e-09,
+          "neighbor_noise_psd": 2.1385278280499857e-28,
+          "target_log_power_db": -82.36740061267216,
+          "snr_db_diagnostic_only": 194.3314503275351,
+          "window_target_psd": [
+            5.7977560630106585e-09,
+            5.797756063018505e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 3.829693022595464e-10,
+          "neighbor_noise_psd": 1.2750981597990075e-29,
+          "target_log_power_db": -94.16836036458514,
+          "snr_db_diagnostic_only": 194.77620344561217,
+          "window_target_psd": [
+            3.8296930225928844e-10,
+            3.829693022598044e-10
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        1.029708653918391e-07,
+        9.956967391145572e-08,
+        8.389831958188373e-08,
+        1.1429538788550712e-07,
+        1.2985949828882643e-07,
+        1.0948898252455981e-07,
+        1.0192307799419021e-07,
+        9.364392037279637e-08
+      ],
+      "candidate_development_log_power_db": -69.99203532479035,
+      "candidate_confirmation_log_power_db": -69.6365512630924
+    },
+    {
+      "condition_id": "c08",
+      "rate_hz": 61.44,
+      "depth": 0.25,
+      "audio_rms_dbfs": -30.200000000785607,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 3.088479831787334e-07,
+          "neighbor_noise_psd": 1.7500776344765505e-25,
+          "target_log_power_db": -65.10255230321776,
+          "snr_db_diagnostic_only": 182.46687455005116,
+          "window_target_psd": [
+            3.088479831781917e-07,
+            3.088479831792751e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 3.0377651325385234e-09,
+          "neighbor_noise_psd": 1.703036642585188e-27,
+          "target_log_power_db": -85.17445807032011,
+          "snr_db_diagnostic_only": 182.51330200612347,
+          "window_target_psd": [
+            3.037765132533207e-09,
+            3.0377651325438397e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 1.6189248850316748e-07,
+          "neighbor_noise_psd": 9.131810451209538e-26,
+          "target_log_power_db": -67.9077330119909,
+          "snr_db_diagnostic_only": 182.48669810530248,
+          "window_target_psd": [
+            1.6189248850288407e-07,
+            1.618924885034509e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 6.617172336641697e-08,
+          "neighbor_noise_psd": 3.719690093446764e-26,
+          "target_log_power_db": -71.79327554508907,
+          "snr_db_diagnostic_only": 182.50165687413642,
+          "window_target_psd": [
+            6.617172336630109e-08,
+            6.617172336653285e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 1.9664095260963384e-08,
+          "neighbor_noise_psd": 1.1034193621089227e-26,
+          "target_log_power_db": -77.06326030551472,
+          "snr_db_diagnostic_only": 182.50933369033544,
+          "window_target_psd": [
+            1.9664095260928947e-08,
+            1.9664095260997824e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 5.159373671752946e-09,
+          "neighbor_noise_psd": 2.893273474353153e-27,
+          "target_log_power_db": -82.87403016863377,
+          "snr_db_diagnostic_only": 182.5120749771218,
+          "window_target_psd": [
+            5.159373671743906e-09,
+            5.159373671761986e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 1.3060055865436536e-09,
+          "neighbor_noise_psd": 7.322262204362061e-28,
+          "target_log_power_db": -88.8405496532749,
+          "snr_db_diagnostic_only": 182.51299758109968,
+          "window_target_psd": [
+            1.3060055865413657e-09,
+            1.3060055865459418e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 8.486109432215138e-08,
+          "neighbor_noise_psd": 4.7535606907805256e-26,
+          "target_log_power_db": -70.71291372109735,
+          "snr_db_diagnostic_only": 182.51689584782008,
+          "window_target_psd": [
+            8.48610943220031e-08,
+            8.486109432229968e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 1.4177515189920338e-08,
+          "neighbor_noise_psd": 7.88167505355956e-27,
+          "target_log_power_db": -78.48399878734608,
+          "snr_db_diagnostic_only": 182.5498159550047,
+          "window_target_psd": [
+            1.4177515189895553e-08,
+            1.4177515189945126e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 1.2519966568300593e-09,
+          "neighbor_noise_psd": 6.940982837996638e-28,
+          "target_log_power_db": -89.02396830807854,
+          "snr_db_diagnostic_only": 182.56182198608053,
+          "window_target_psd": [
+            1.2519966568278701e-09,
+            1.2519966568322484e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 8.618847502201831e-11,
+          "neighbor_noise_psd": 4.7762358888613357e-29,
+          "target_log_power_db": -100.64550803420906,
+          "snr_db_diagnostic_only": 182.5636342898102,
+          "window_target_psd": [
+            8.618847502186773e-11,
+            8.61884750221689e-11
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 5.5226217587356795e-12,
+          "neighbor_noise_psd": 3.060694917710596e-30,
+          "target_log_power_db": -112.57854700343063,
+          "snr_db_diagnostic_only": 182.5632525727228,
+          "window_target_psd": [
+            5.522621758725974e-12,
+            5.522621758745385e-12
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        4.358203729088797e-09,
+        3.9996413018751325e-09,
+        2.6748272036323423e-09,
+        3.401796728693707e-09,
+        2.9326720808948925e-09,
+        2.5999794770214836e-09,
+        4.1106403521558964e-09,
+        3.782188745043989e-09
+      ],
+      "candidate_development_log_power_db": -84.42659180288578,
+      "candidate_confirmation_log_power_db": -84.74130148194513
+    },
+    {
+      "condition_id": "c09",
+      "rate_hz": 61.44,
+      "depth": 1.0,
+      "audio_rms_dbfs": -30.200000001806746,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 1.800569725968483e-06,
+          "neighbor_noise_psd": 1.8772556799861533e-25,
+          "target_log_power_db": -57.44590056177155,
+          "snr_db_diagnostic_only": 189.8188651678222,
+          "window_target_psd": [
+            1.8005697259695698e-06,
+            1.8005697259673965e-06
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 1.772413990064019e-08,
+          "neighbor_noise_psd": 1.829813337624333e-27,
+          "target_log_power_db": -77.51434830642442,
+          "snr_db_diagnostic_only": 189.86158380487484,
+          "window_target_psd": [
+            1.7724139900650862e-08,
+            1.7724139900629515e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 9.438258610518463e-07,
+          "neighbor_noise_psd": 9.846317173947842e-26,
+          "target_log_power_db": -60.251081270585054,
+          "snr_db_diagnostic_only": 189.81618051592434,
+          "window_target_psd": [
+            9.438258610524155e-07,
+            9.43825861051277e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 3.857781442533325e-07,
+          "neighbor_noise_psd": 3.9989723139289363e-26,
+          "target_log_power_db": -64.1366238037032,
+          "snr_db_diagnostic_only": 189.84389222235222,
+          "window_target_psd": [
+            3.857781442535652e-07,
+            3.857781442530998e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 1.1464078298479857e-07,
+          "neighbor_noise_psd": 1.1829616673939031e-26,
+          "target_log_power_db": -69.40660856413781,
+          "snr_db_diagnostic_only": 189.86368471577921,
+          "window_target_psd": [
+            1.1464078298486764e-07,
+            1.1464078298472949e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 3.007891436606112e-08,
+          "neighbor_noise_psd": 3.0968699195679576e-27,
+          "target_log_power_db": -75.21737842725925,
+          "snr_db_diagnostic_only": 189.87339193570594,
+          "window_target_psd": [
+            3.0078914366079236e-08,
+            3.0078914366043e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 7.61395330102021e-09,
+          "neighbor_noise_psd": 7.831245251267811e-28,
+          "target_log_power_db": -81.18389791190083,
+          "snr_db_diagnostic_only": 189.87779383820305,
+          "window_target_psd": [
+            7.613953301024797e-09,
+            7.613953301015623e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 4.947363287725385e-07,
+          "neighbor_noise_psd": 5.0737312580045296e-26,
+          "target_log_power_db": -63.056261979718556,
+          "snr_db_diagnostic_only": 189.89046341952172,
+          "window_target_psd": [
+            4.947363287728368e-07,
+            4.947363287722402e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 8.265427016072815e-08,
+          "neighbor_noise_psd": 8.260143529818118e-27,
+          "target_log_power_db": -70.8273470459301,
+          "snr_db_diagnostic_only": 190.00277701637887,
+          "window_target_psd": [
+            8.265427016077795e-08,
+            8.265427016067836e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 7.299083691910057e-09,
+          "neighbor_noise_psd": 7.230513650613487e-28,
+          "target_log_power_db": -81.36731656663763,
+          "snr_db_diagnostic_only": 190.0409919297071,
+          "window_target_psd": [
+            7.2990836919144525e-09,
+            7.299083691905661e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 5.024748980219685e-10,
+          "neighbor_noise_psd": 4.9765902292002057e-29,
+          "target_log_power_db": -92.98885629276319,
+          "snr_db_diagnostic_only": 190.0418248817207,
+          "window_target_psd": [
+            5.024748980222715e-10,
+            5.024748980216657e-10
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 3.2196634228940915e-11,
+          "neighbor_noise_psd": 3.1923599319532205e-30,
+          "target_log_power_db": -104.92189526198551,
+          "snr_db_diagnostic_only": 190.03698622561157,
+          "window_target_psd": [
+            3.21966342289603e-11,
+            3.219663422892153e-11
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        2.1256329787761636e-08,
+        2.0182295158200833e-08,
+        1.5625383778560824e-08,
+        1.862146679367407e-08,
+        1.7161997041890207e-08,
+        1.9065261784983528e-08,
+        1.6300425732700685e-08,
+        1.5651392652123054e-08
+      ],
+      "candidate_development_log_power_db": -77.23047447462265,
+      "candidate_confirmation_log_power_db": -77.68408872472342
+    },
+    {
+      "condition_id": "c10",
+      "rate_hz": 76.8,
+      "depth": 0.25,
+      "audio_rms_dbfs": -30.199999998711032,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 1.66778676212828e-07,
+          "neighbor_noise_psd": 2.6563154715815247e-19,
+          "target_log_power_db": -67.7785947764975,
+          "snr_db_diagnostic_only": 117.97860870543191,
+          "window_target_psd": [
+            1.667786762128502e-07,
+            1.6677867621280578e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 1.0559635612149216e-09,
+          "neighbor_noise_psd": 1.6636913508624611e-21,
+          "target_log_power_db": -89.76351068010851,
+          "snr_db_diagnostic_only": 118.02576173165774,
+          "window_target_psd": [
+            1.0559635612150595e-09,
+            1.0559635612147837e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 6.924784607789816e-08,
+          "neighbor_noise_psd": 1.0957492730526889e-19,
+          "target_log_power_db": -71.59593730581655,
+          "snr_db_diagnostic_only": 118.00695078214008,
+          "window_target_psd": [
+            6.924784607790737e-08,
+            6.924784607788896e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 2.4928615425501857e-08,
+          "neighbor_noise_psd": 3.934350925743981e-20,
+          "target_log_power_db": -76.03301842224785,
+          "snr_db_diagnostic_only": 118.01825063422946,
+          "window_target_psd": [
+            2.4928615425505165e-08,
+            2.492861542549855e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 7.0022260077547385e-09,
+          "neighbor_noise_psd": 1.1040330263596479e-20,
+          "target_log_power_db": -81.54763875813674,
+          "snr_db_diagnostic_only": 118.02254058989506,
+          "window_target_psd": [
+            7.002226007755669e-09,
+            7.002226007753807e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 1.80635474711685e-09,
+          "neighbor_noise_psd": 2.847263755375986e-21,
+          "target_log_power_db": -87.4319695524839,
+          "snr_db_diagnostic_only": 118.0237534500941,
+          "window_target_psd": [
+            1.80635474711709e-09,
+            1.8063547471166098e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 4.552161088535605e-10,
+          "neighbor_noise_psd": 7.174819511129127e-22,
+          "target_log_power_db": -93.41782377846673,
+          "snr_db_diagnostic_only": 118.02406641668074,
+          "window_target_psd": [
+            4.5521610885362155e-10,
+            4.552161088534994e-10
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 2.8752261951386247e-08,
+          "neighbor_noise_psd": 4.522456382964608e-20,
+          "target_log_power_db": -75.41327983518235,
+          "snr_db_diagnostic_only": 118.03297629502512,
+          "window_target_psd": [
+            2.8752261951390055e-08,
+            2.8752261951382442e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 3.7261110420259206e-09,
+          "neighbor_noise_psd": 5.8338774784881994e-21,
+          "target_log_power_db": -84.28744206814834,
+          "snr_db_diagnostic_only": 118.0529848923854,
+          "window_target_psd": [
+            3.726111042026412e-09,
+            3.726111042025429e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 2.939894366289899e-10,
+          "neighbor_noise_psd": 4.595235136576396e-22,
+          "target_log_power_db": -95.31668273996544,
+          "snr_db_diagnostic_only": 118.06023987015843,
+          "window_target_psd": [
+            2.9398943662902877e-10,
+            2.93989436628951e-10
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 1.9564356465577644e-11,
+          "neighbor_noise_psd": 3.0566119772256446e-23,
+          "target_log_power_db": -107.0853443286655,
+          "snr_db_diagnostic_only": 118.06225256587106,
+          "window_target_psd": [
+            1.9564356465580206e-11,
+            1.956435646557508e-11
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 1.2424952065581172e-12,
+          "neighbor_noise_psd": 1.9409652640482447e-24,
+          "target_log_power_db": -119.05705278062939,
+          "snr_db_diagnostic_only": 118.06276958711067,
+          "window_target_psd": [
+            1.2424952065582719e-12,
+            1.2424952065579625e-12
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        7.52259912018292e-10,
+        1.163523137760315e-09,
+        1.677557568419311e-09,
+        8.805841242149856e-10,
+        9.407574713541938e-10,
+        1.399107102242085e-09,
+        9.180767379271824e-10,
+        8.945765376897667e-10
+      ],
+      "candidate_development_log_power_db": -89.51371316938315,
+      "candidate_confirmation_log_power_db": -89.83748483425927
+    },
+    {
+      "condition_id": "c11",
+      "rate_hz": 76.8,
+      "depth": 1.0,
+      "audio_rms_dbfs": -30.200000009712515,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 8.609851920096278e-07,
+          "neighbor_noise_psd": 1.2244102411430872e-19,
+          "target_log_power_db": -60.65004317865521,
+          "snr_db_diagnostic_only": 128.4706872869258,
+          "window_target_psd": [
+            8.609851920107806e-07,
+            8.609851920084749e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 5.458766777685272e-09,
+          "neighbor_noise_psd": 7.59386047475148e-22,
+          "target_log_power_db": -82.62905460251288,
+          "snr_db_diagnostic_only": 128.56631926350013,
+          "window_target_psd": [
+            5.4587667776925415e-09,
+            5.458766777678002e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 3.574879679216461e-07,
+          "neighbor_noise_psd": 5.0226117380788336e-20,
+          "target_log_power_db": -64.46738570794848,
+          "snr_db_diagnostic_only": 128.52331821924983,
+          "window_target_psd": [
+            3.574879679221247e-07,
+            3.574879679211675e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 1.2869252368535777e-07,
+          "neighbor_noise_psd": 1.7987613632119384e-20,
+          "target_log_power_db": -68.90446682439097,
+          "snr_db_diagnostic_only": 128.54579767063967,
+          "window_target_psd": [
+            1.2869252368553e-07,
+            1.286925236851855e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 3.6148583504136756e-08,
+          "neighbor_noise_psd": 5.042289580389661e-21,
+          "target_log_power_db": -74.41908716028921,
+          "snr_db_diagnostic_only": 128.55463500235984,
+          "window_target_psd": [
+            3.614858350418513e-08,
+            3.614858350408838e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 9.325201063469589e-09,
+          "neighbor_noise_psd": 1.2999942405691748e-21,
+          "target_log_power_db": -80.30341795464156,
+          "snr_db_diagnostic_only": 128.5571677630175,
+          "window_target_psd": [
+            9.325201063482064e-09,
+            9.325201063457111e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 2.35002662082997e-09,
+          "neighbor_noise_psd": 3.275596664224826e-22,
+          "target_log_power_db": -86.289272180627,
+          "snr_db_diagnostic_only": 128.55782361768794,
+          "window_target_psd": [
+            2.3500266208331134e-09,
+            2.3500266208268264e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 1.484318759384822e-07,
+          "neighbor_noise_psd": 2.061213801918716e-20,
+          "target_log_power_db": -68.28472823736087,
+          "snr_db_diagnostic_only": 128.57404134422737,
+          "window_target_psd": [
+            1.4843187593868097e-07,
+            1.4843187593828347e-07
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 1.9235831005540575e-08,
+          "neighbor_noise_psd": 2.644977907023361e-21,
+          "target_log_power_db": -77.15889047031979,
+          "snr_db_diagnostic_only": 128.61688904157464,
+          "window_target_psd": [
+            1.9235831005566317e-08,
+            1.9235831005514833e-08
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 1.5177033257059503e-09,
+          "neighbor_noise_psd": 2.0789204600785992e-22,
+          "target_log_power_db": -88.18813114211918,
+          "snr_db_diagnostic_only": 128.6334901233433,
+          "window_target_psd": [
+            1.517703325707981e-09,
+            1.5177033257039196e-09
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 1.0099984956481526e-10,
+          "neighbor_noise_psd": 1.3819686028718337e-23,
+          "target_log_power_db": -99.95679273080916,
+          "snr_db_diagnostic_only": 128.63822550562818,
+          "window_target_psd": [
+            1.0099984956495053e-10,
+            1.0099984956468e-10
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 6.414309060882393e-12,
+          "neighbor_noise_psd": 8.774142038413927e-25,
+          "target_log_power_db": -111.92850118276911,
+          "snr_db_diagnostic_only": 128.6394522110936,
+          "window_target_psd": [
+            6.414309060890904e-12,
+            6.414309060873882e-12
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        6.227261434523012e-09,
+        4.8263878382150636e-09,
+        5.413988512983823e-09,
+        5.742201109557226e-09,
+        5.28345006957378e-09,
+        6.412855084905224e-09,
+        5.890951630139827e-09,
+        5.79861214821969e-09
+      ],
+      "candidate_development_log_power_db": -82.55514583033656,
+      "candidate_confirmation_log_power_db": -82.3310647999873
+    }
+  ],
+  "unmodulated_control_diagnostics": [
+    {
+      "condition_id": "c12",
+      "rate_hz": 10.24,
+      "depth": 0.0,
+      "audio_rms_dbfs": -30.200000015527518,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 2.7708316852909443e-38,
+          "neighbor_noise_psd": 2.208764167472393e-38,
+          "target_log_power_db": -375.57389854719213,
+          "snr_db_diagnostic_only": 0.9846079710197169,
+          "window_target_psd": [
+            3.5795380310956277e-38,
+            1.962125339486261e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 3.557825987017911e-40,
+          "neighbor_noise_psd": 5.795025101748312e-40,
+          "target_log_power_db": -394.4881529704074,
+          "snr_db_diagnostic_only": -2.1187061853572424,
+          "window_target_psd": [
+            3.557825987017911e-40,
+            3.557825987017911e-40
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 3.189724798538816e-38,
+          "neighbor_noise_psd": 2.0243673265827374e-38,
+          "target_log_power_db": -374.9624678516593,
+          "snr_db_diagnostic_only": 1.9746389568128018,
+          "window_target_psd": [
+            3.8004319541185533e-38,
+            2.57901764295908e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 2.581496282882807e-38,
+          "neighbor_noise_psd": 2.0228421768194031e-38,
+          "target_log_power_db": -375.8812849596041,
+          "snr_db_diagnostic_only": 1.059095038244955,
+          "window_target_psd": [
+            3.865146576353325e-38,
+            1.2978459894122892e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 4.266273980362577e-38,
+          "neighbor_noise_psd": 1.808243714369743e-38,
+          "target_log_power_db": -373.69951257574155,
+          "snr_db_diagnostic_only": 3.727917783037365,
+          "window_target_psd": [
+            5.311507003571522e-38,
+            3.221040957153632e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 1.1236061826669977e-38,
+          "neighbor_noise_psd": 7.981162374153944e-39,
+          "target_log_power_db": -379.4938587974923,
+          "snr_db_diagnostic_only": 1.485479737723718,
+          "window_target_psd": [
+            2.2366796530646582e-38,
+            1.0532712269337258e-40
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 5.947741149860887e-39,
+          "neighbor_noise_psd": 6.8105008165614005e-40,
+          "target_log_power_db": -382.2564794055917,
+          "snr_db_diagnostic_only": 9.41173010101939,
+          "window_target_psd": [
+            3.492678652933353e-41,
+            1.186055551319244e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 3.0538871577397684e-38,
+          "neighbor_noise_psd": 2.119222033336034e-38,
+          "target_log_power_db": -375.15147014324896,
+          "snr_db_diagnostic_only": 1.5867652504687968,
+          "window_target_psd": [
+            3.2423439500971594e-38,
+            2.8654303653823774e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 3.464508624837424e-38,
+          "neighbor_noise_psd": 1.8214203450636128e-38,
+          "target_log_power_db": -374.60358353160234,
+          "snr_db_diagnostic_only": 2.7923146355156527,
+          "window_target_psd": [
+            4.841791431683179e-38,
+            2.0872258179916692e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 5.995164157441488e-39,
+          "neighbor_noise_psd": 5.843641129073572e-39,
+          "target_log_power_db": -382.2219892070609,
+          "snr_db_diagnostic_only": 0.11117542197404368,
+          "window_target_psd": [
+            2.5472218678119167e-39,
+            9.44310644707106e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 4.995048170163694e-40,
+          "neighbor_noise_psd": 8.970602031254509e-40,
+          "target_log_power_db": -393.01460319262736,
+          "snr_db_diagnostic_only": -2.542819094727321,
+          "window_target_psd": [
+            9.258357374518624e-40,
+            7.317389658087644e-41
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 2.1167174494693116e-39,
+          "neighbor_noise_psd": 1.8072071352679439e-40,
+          "target_log_power_db": -386.7433711001364,
+          "snr_db_diagnostic_only": 10.686549573765241,
+          "window_target_psd": [
+            4.1314024715409766e-39,
+            1.0203242739764656e-40
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        7.580543243601977e-09,
+        1.194217645519014e-08,
+        2.1532960769208297e-08,
+        1.955368570851368e-08,
+        6.048566601672745e-08,
+        1.5420776063251826e-08,
+        3.465246407927376e-08,
+        2.765774697643484e-08
+      ],
+      "candidate_development_log_power_db": -78.19520248936196,
+      "candidate_confirmation_log_power_db": -74.61499618845356
+    },
+    {
+      "condition_id": "c12",
+      "rate_hz": 20.48,
+      "depth": 0.0,
+      "audio_rms_dbfs": -30.200000015527518,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 2.847903839709701e-37,
+          "neighbor_noise_psd": 1.7481123258203013e-38,
+          "target_log_power_db": -365.4547467886541,
+          "snr_db_diagnostic_only": 12.119559861333274,
+          "window_target_psd": [
+            1.3704634200085248e-37,
+            4.325344259410877e-37
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 1.682666692037986e-42,
+          "neighbor_noise_psd": 1.8312791246055398e-40,
+          "target_log_power_db": -417.7400190193527,
+          "snr_db_diagnostic_only": -20.367564466941502,
+          "window_target_psd": [
+            1.682666692037986e-42,
+            1.682666692037986e-42
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 2.4748883707895457e-37,
+          "neighbor_noise_psd": 1.7021063437509903e-38,
+          "target_log_power_db": -366.0644438503079,
+          "snr_db_diagnostic_only": 11.625689246369378,
+          "window_target_psd": [
+            1.2579146781883977e-37,
+            3.6918620633906935e-37
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 2.0284922299100878e-37,
+          "neighbor_noise_psd": 1.443623309949257e-38,
+          "target_log_power_db": -366.9282665151087,
+          "snr_db_diagnostic_only": 11.477194625631439,
+          "window_target_psd": [
+            1.1590496230096043e-37,
+            2.8979348368105713e-37
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 7.797011633072815e-38,
+          "neighbor_noise_psd": 1.009457556943588e-38,
+          "target_log_power_db": -371.08071817815295,
+          "snr_db_diagnostic_only": 8.878401186105439,
+          "window_target_psd": [
+            1.4010606483420787e-38,
+            1.4192962617803551e-37
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 2.0902318893315588e-38,
+          "neighbor_noise_psd": 3.692636887526138e-39,
+          "target_log_power_db": -376.7980553079295,
+          "snr_db_diagnostic_only": 7.5285786545452975,
+          "window_target_psd": [
+            2.365094037643255e-38,
+            1.8153697410198628e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 5.8399471949684877e-39,
+          "neighbor_noise_psd": 4.09071523462376e-40,
+          "target_log_power_db": -382.3359107977758,
+          "snr_db_diagnostic_only": 11.546096720454845,
+          "window_target_psd": [
+            2.83487732317997e-40,
+            1.1396406657618978e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 2.005221552369267e-37,
+          "neighbor_noise_psd": 1.613176435067658e-38,
+          "target_log_power_db": -366.9783763618309,
+          "snr_db_diagnostic_only": 10.944804945148224,
+          "window_target_psd": [
+            1.0324713090986248e-37,
+            2.9779717956399086e-37
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 1.6323404971536182e-37,
+          "neighbor_noise_psd": 9.424344649649528e-39,
+          "target_log_power_db": -367.871892447177,
+          "snr_db_diagnostic_only": 12.385595953367176,
+          "window_target_psd": [
+            1.175015351747315e-37,
+            2.0896656425599213e-37
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 7.660395079987111e-39,
+          "neighbor_noise_psd": 2.718132619453269e-39,
+          "target_log_power_db": -381.1574883132906,
+          "snr_db_diagnostic_only": 4.499805262481004,
+          "window_target_psd": [
+            9.88240653941208e-41,
+            1.5221966094580102e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 1.8796922981215595e-40,
+          "neighbor_noise_psd": 2.776748181201567e-40,
+          "target_log_power_db": -397.2591323805814,
+          "snr_db_diagnostic_only": -1.6944973413052944,
+          "window_target_psd": [
+            2.1928545925847686e-41,
+            3.5400991369846426e-40
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 9.120283212531552e-40,
+          "neighbor_noise_psd": 8.023626691567094e-41,
+          "target_log_power_db": -390.39991675297694,
+          "snr_db_diagnostic_only": 10.556376102687054,
+          "window_target_psd": [
+            1.5388724517065338e-39,
+            2.851841907997767e-40
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        3.2788052898777635e-09,
+        8.532137101827132e-09,
+        1.478471899504329e-09,
+        2.1838343182203934e-09,
+        6.639928172608717e-09,
+        2.9331881169588355e-09,
+        1.1268943288657253e-08,
+        2.1657592540426984e-09
+      ],
+      "candidate_development_log_power_db": -84.12478487904326,
+      "candidate_confirmation_log_power_db": -82.40184542325117
+    },
+    {
+      "condition_id": "c12",
+      "rate_hz": 30.72,
+      "depth": 0.0,
+      "audio_rms_dbfs": -30.200000015527518,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 1.041301992444655e-38,
+          "neighbor_noise_psd": 2.2487283269135345e-38,
+          "target_log_power_db": -379.82423300621804,
+          "snr_db_diagnostic_only": -3.343602912957144,
+          "window_target_psd": [
+            1.5643935859284e-38,
+            5.1821039896090986e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 4.1042945995810893e-44,
+          "neighbor_noise_psd": 9.76825598956912e-41,
+          "target_log_power_db": -433.867614738269,
+          "snr_db_diagnostic_only": -33.76578506151991,
+          "window_target_psd": [
+            4.1042945995810893e-44,
+            4.1042945995810893e-44
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 5.994360266066266e-39,
+          "neighbor_noise_psd": 1.7572431616433465e-38,
+          "target_log_power_db": -382.22257159144334,
+          "snr_db_diagnostic_only": -4.670890210682142,
+          "window_target_psd": [
+            9.138039335350157e-39,
+            2.850681196782377e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 5.331204682476145e-39,
+          "neighbor_noise_psd": 1.2940674948805088e-38,
+          "target_log_power_db": -382.7317464316187,
+          "snr_db_diagnostic_only": -3.8513157165044003,
+          "window_target_psd": [
+            8.373198554109232e-39,
+            2.289210810843058e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 1.546812925179389e-39,
+          "neighbor_noise_psd": 6.406225783458954e-39,
+          "target_log_power_db": -388.10562207616147,
+          "snr_db_diagnostic_only": -6.1716444865365006,
+          "window_target_psd": [
+            2.375943487562062e-39,
+            7.176823627967159e-40
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 3.664121157003277e-39,
+          "neighbor_noise_psd": 2.2239920706941627e-39,
+          "target_log_power_db": -384.3603017448344,
+          "snr_db_diagnostic_only": 2.168365910147769,
+          "window_target_psd": [
+            3.7263956457392317e-39,
+            3.601846668267322e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 2.529426663494087e-39,
+          "neighbor_noise_psd": 2.8906665650178334e-40,
+          "target_log_power_db": -385.9697790771679,
+          "snr_db_diagnostic_only": 9.420240930803079,
+          "window_target_psd": [
+            1.0097284747431774e-40,
+            4.9578804795138566e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 4.748223208906629e-39,
+          "neighbor_noise_psd": 1.621242425028295e-38,
+          "target_log_power_db": -383.2346887351738,
+          "snr_db_diagnostic_only": -5.333168334492354,
+          "window_target_psd": [
+            7.565339392220283e-39,
+            1.9311070255929746e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 4.121338531889088e-39,
+          "neighbor_noise_psd": 8.197604180627351e-39,
+          "target_log_power_db": -383.849617105196,
+          "snr_db_diagnostic_only": -2.986486552003213,
+          "window_target_psd": [
+            7.001870968532263e-39,
+            1.2408060952459128e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 1.6284003122120348e-39,
+          "neighbor_noise_psd": 1.334271584797605e-39,
+          "target_log_power_db": -387.8823882302566,
+          "snr_db_diagnostic_only": 0.8651693976690643,
+          "window_target_psd": [
+            1.0184271521612572e-39,
+            2.2383734722628125e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 1.3206067295597933e-40,
+          "neighbor_noise_psd": 1.0193388254608992e-40,
+          "target_log_power_db": -398.7922649397559,
+          "snr_db_diagnostic_only": 1.1245493971262805,
+          "window_target_psd": [
+            5.463516904629899e-41,
+            2.0948617686565967e-40
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 3.01026026202686e-40,
+          "neighbor_noise_psd": 3.5493201305109776e-41,
+          "target_log_power_db": -395.2139595441421,
+          "snr_db_diagnostic_only": 9.2845887333195,
+          "window_target_psd": [
+            5.7941351695118525e-40,
+            2.2638535454186693e-41
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        1.0291083370863078e-09,
+        3.1309131031330786e-09,
+        3.2461186851248528e-09,
+        2.074385113517595e-09,
+        2.884604573715699e-09,
+        2.0715935400915746e-09,
+        1.202351426087593e-09,
+        8.158254955327912e-10
+      ],
+      "candidate_development_log_power_db": -86.25227592595336,
+      "candidate_confirmation_log_power_db": -87.58554694196022
+    },
+    {
+      "condition_id": "c12",
+      "rate_hz": 40.96,
+      "depth": 0.0,
+      "audio_rms_dbfs": -30.200000015527518,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 1.563007082973628e-37,
+          "neighbor_noise_psd": 5.875723597419238e-38,
+          "target_log_power_db": -368.0603905391338,
+          "snr_db_diagnostic_only": 4.248995883317391,
+          "window_target_psd": [
+            2.8337586119014526e-37,
+            2.922555540458033e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 2.9546937483253247e-43,
+          "neighbor_noise_psd": 5.420911883795331e-41,
+          "target_log_power_db": -425.2948752673027,
+          "snr_db_diagnostic_only": -22.63559874668959,
+          "window_target_psd": [
+            2.9546937483253247e-43,
+            2.9546937483253247e-43
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 1.1166018029642196e-37,
+          "neighbor_noise_psd": 4.22271756461097e-38,
+          "target_log_power_db": -369.52101675234667,
+          "snr_db_diagnostic_only": 4.223062900448777,
+          "window_target_psd": [
+            2.0671672197598666e-37,
+            1.6603638616857254e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 5.599680966484718e-38,
+          "neighbor_noise_psd": 2.373830725526097e-38,
+          "target_log_power_db": -372.5183671557275,
+          "snr_db_diagnostic_only": 3.7271353762291697,
+          "window_target_psd": [
+            9.302342766259715e-38,
+            1.8970191667097217e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 2.7446638239380955e-38,
+          "neighbor_noise_psd": 8.109554397583588e-39,
+          "target_log_power_db": -375.61510841869455,
+          "snr_db_diagnostic_only": 5.2949216680314946,
+          "window_target_psd": [
+            4.617793890995376e-38,
+            8.715337568808151e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 2.380846776890878e-39,
+          "neighbor_noise_psd": 2.863703391951892e-39,
+          "target_log_power_db": -386.23268553394786,
+          "snr_db_diagnostic_only": -0.8019658731364997,
+          "window_target_psd": [
+            3.029199012510591e-39,
+            1.732494541271165e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 8.622268295783454e-40,
+          "neighbor_noise_psd": 6.156935082732867e-40,
+          "target_log_power_db": -390.6437846749867,
+          "snr_db_diagnostic_only": 1.462569579839971,
+          "window_target_psd": [
+            1.0906636361793977e-40,
+            1.615387295538751e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 8.504170887513456e-38,
+          "neighbor_noise_psd": 3.02265134301444e-38,
+          "target_log_power_db": -370.7036802144355,
+          "snr_db_diagnostic_only": 4.4924392351808455,
+          "window_target_psd": [
+            1.6081874323471754e-37,
+            9.264674515551592e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 2.870787896902316e-38,
+          "neighbor_noise_psd": 9.240688164154531e-39,
+          "target_log_power_db": -375.419988933996,
+          "snr_db_diagnostic_only": 4.922967917908731,
+          "window_target_psd": [
+            4.219438198590836e-38,
+            1.522137595213796e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 6.990881142996469e-40,
+          "neighbor_noise_psd": 9.395934355293067e-40,
+          "target_log_power_db": -391.5546808156139,
+          "snr_db_diagnostic_only": -1.284080554786253,
+          "window_target_psd": [
+            1.2320132322766208e-39,
+            1.6616299632267303e-40
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 1.1858392833828567e-40,
+          "neighbor_noise_psd": 7.69439197467586e-41,
+          "target_log_power_db": -399.25974166848346,
+          "snr_db_diagnostic_only": 1.8785152639496359,
+          "window_target_psd": [
+            1.8320288837932844e-40,
+            5.39649682972429e-41
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 1.6333497373903043e-40,
+          "neighbor_noise_psd": 7.8247667946743e-41,
+          "target_log_power_db": -397.86920812963206,
+          "snr_db_diagnostic_only": 3.196077841148412,
+          "window_target_psd": [
+            2.0879634879013747e-40,
+            1.178735986879234e-40
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        1.4140297662082086e-09,
+        8.946143985724282e-10,
+        2.563736933292366e-10,
+        9.372510743137534e-10,
+        2.4290691610091474e-10,
+        1.4272648215648841e-09,
+        8.556516851645808e-10,
+        2.4093467626265613e-09
+      ],
+      "candidate_development_log_power_db": -90.57710499670996,
+      "candidate_confirmation_log_power_db": -89.08757857760916
+    },
+    {
+      "condition_id": "c12",
+      "rate_hz": 61.44,
+      "depth": 0.0,
+      "audio_rms_dbfs": -30.200000015527518,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 1.3132517656136893e-37,
+          "neighbor_noise_psd": 5.86958249815482e-37,
+          "target_log_power_db": -368.8165200663316,
+          "snr_db_diagnostic_only": -6.5025921772813895,
+          "window_target_psd": [
+            2.423567404364549e-37,
+            2.0293612686282954e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 6.1119762396755644e-43,
+          "neighbor_noise_psd": 2.2165380815276925e-41,
+          "target_log_power_db": -422.1381834275008,
+          "snr_db_diagnostic_only": -15.594935399037102,
+          "window_target_psd": [
+            6.1119762396755644e-43,
+            6.1119762396755644e-43
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 6.031138584511302e-38,
+          "neighbor_noise_psd": 3.130942406323277e-37,
+          "target_log_power_db": -372.1960069212314,
+          "snr_db_diagnostic_only": -7.152757709677608,
+          "window_target_psd": [
+            1.1133738752132822e-37,
+            9.285384168897809e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 3.2722605863114306e-38,
+          "neighbor_noise_psd": 1.268507572424928e-37,
+          "target_log_power_db": -374.8515211860377,
+          "snr_db_diagnostic_only": -5.88445182713782,
+          "window_target_psd": [
+            6.077764427757473e-38,
+            4.667567448653878e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 9.232152797519438e-39,
+          "neighbor_noise_psd": 4.2204986387835807e-38,
+          "target_log_power_db": -380.346970163016,
+          "snr_db_diagnostic_only": -6.600607808364884,
+          "window_target_psd": [
+            1.3466585834391101e-38,
+            4.997719760647775e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 1.1975493381072169e-39,
+          "neighbor_noise_psd": 1.0288903073489245e-38,
+          "target_log_power_db": -389.21706584947793,
+          "snr_db_diagnostic_only": -9.34075660922636,
+          "window_target_psd": [
+            1.767680666533982e-39,
+            6.27418009680452e-40
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 8.2313383383659e-40,
+          "neighbor_noise_psd": 2.667110681759757e-39,
+          "target_log_power_db": -390.845295468396,
+          "snr_db_diagnostic_only": -5.105705855816286,
+          "window_target_psd": [
+            1.7913218055123722e-40,
+            1.467135487121943e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 3.2752453748020413e-38,
+          "neighbor_noise_psd": 1.6926545041343223e-37,
+          "target_log_power_db": -374.84756157983463,
+          "snr_db_diagnostic_only": -7.133244791991045,
+          "window_target_psd": [
+            5.720267369468679e-38,
+            8.302233801354036e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 4.421368407249115e-39,
+          "neighbor_noise_psd": 2.981102576916366e-38,
+          "target_log_power_db": -383.5444329632023,
+          "snr_db_diagnostic_only": -8.288202162717862,
+          "window_target_psd": [
+            5.0233570120774356e-39,
+            3.819379802420794e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 4.339175513896753e-40,
+          "neighbor_noise_psd": 1.9208740411678882e-39,
+          "target_log_power_db": -393.6259278287949,
+          "snr_db_diagnostic_only": -6.460916703756237,
+          "window_target_psd": [
+            5.5546842426185215e-40,
+            3.1236667851749852e-40
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 4.736580606348851e-41,
+          "neighbor_noise_psd": 1.4285609598558569e-40,
+          "target_log_power_db": -403.2453506754392,
+          "snr_db_diagnostic_only": -4.7943384496421775,
+          "window_target_psd": [
+            9.23734547652377e-41,
+            2.3581573617393257e-42
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 2.8582306321191667e-40,
+          "neighbor_noise_psd": 1.487483867854619e-40,
+          "target_log_power_db": -395.4390273068307,
+          "snr_db_diagnostic_only": 2.836450049262287,
+          "window_target_psd": [
+            5.197854889783912e-40,
+            5.186063744544218e-41
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        5.599005895534936e-11,
+        1.0375854044645999e-10,
+        8.765223883089454e-11,
+        1.5764760199212213e-10,
+        1.8905014700751235e-10,
+        4.530953802908795e-10,
+        6.297289659696938e-11,
+        1.7177010385990388e-10
+      ],
+      "candidate_development_log_power_db": -99.94553027213652,
+      "candidate_confirmation_log_power_db": -96.59115603044881
+    },
+    {
+      "condition_id": "c12",
+      "rate_hz": 76.8,
+      "depth": 0.0,
+      "audio_rms_dbfs": -30.200000015527518,
+      "variants": {
+        "acoustic_envelope": {
+          "target_psd": 1.2284450160613115e-37,
+          "neighbor_noise_psd": 6.7089882398193975e-37,
+          "target_log_power_db": -369.10644277324366,
+          "snr_db_diagnostic_only": -7.373013079264216,
+          "window_target_psd": [
+            4.724425249091349e-38,
+            1.9844475072134882e-37
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "candidate": {
+          "target_psd": 1.4642159416721776e-41,
+          "neighbor_noise_psd": 7.002782091397776e-42,
+          "target_log_power_db": -408.3439486906941,
+          "snr_db_diagnostic_only": 3.203345185017592,
+          "window_target_psd": [
+            1.4642159416721776e-41,
+            1.4642159416721776e-41
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.0025": {
+          "target_psd": 4.916932177071518e-38,
+          "neighbor_noise_psd": 2.685977706269068e-37,
+          "target_log_power_db": -373.08305782217616,
+          "snr_db_diagnostic_only": -7.3740818590231925,
+          "window_target_psd": [
+            1.9630792551631992e-38,
+            7.870785098979837e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.005": {
+          "target_psd": 1.9933001609246975e-38,
+          "neighbor_noise_psd": 9.798076426999842e-38,
+          "target_log_power_db": -377.004272981797,
+          "snr_db_diagnostic_only": -6.915681208989915,
+          "window_target_psd": [
+            7.55107726510115e-39,
+            3.23149259533928e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.01": {
+          "target_psd": 6.159792463945396e-39,
+          "neighbor_noise_psd": 2.602699152303455e-38,
+          "target_log_power_db": -382.1043391986182,
+          "snr_db_diagnostic_only": -6.258578904890912,
+          "window_target_psd": [
+            1.1333648693885824e-39,
+            1.118622005850221e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.02": {
+          "target_psd": 8.520390776813477e-40,
+          "neighbor_noise_psd": 6.724247949069387e-39,
+          "target_log_power_db": -390.6954048641618,
+          "snr_db_diagnostic_only": -8.971842055987311,
+          "window_target_psd": [
+            8.355640321996982e-40,
+            8.68514123162997e-40
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o1_tau0.04": {
+          "target_psd": 4.763645856415053e-40,
+          "neighbor_noise_psd": 1.1644864592580623e-39,
+          "target_log_power_db": -393.2206053273117,
+          "snr_db_diagnostic_only": -3.881949756201682,
+          "window_target_psd": [
+            5.365604948808918e-41,
+            8.990731217949214e-40
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.0025": {
+          "target_psd": 1.9631076078613168e-38,
+          "neighbor_noise_psd": 1.0712133357727297e-37,
+          "target_log_power_db": -377.07055893869426,
+          "snr_db_diagnostic_only": -7.3693186453549275,
+          "window_target_psd": [
+            1.0602896626462177e-38,
+            2.865925553076416e-38
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.005": {
+          "target_psd": 4.287177338365761e-39,
+          "neighbor_noise_psd": 1.3573392139968039e-38,
+          "target_log_power_db": -383.6782855159999,
+          "snr_db_diagnostic_only": -5.005169477911738,
+          "window_target_psd": [
+            1.9864882514618316e-39,
+            6.58786642526969e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.01": {
+          "target_psd": 5.455077760008653e-40,
+          "neighbor_noise_psd": 7.056869253503763e-40,
+          "target_log_power_db": -392.63199054332836,
+          "snr_db_diagnostic_only": -1.1181112542888874,
+          "window_target_psd": [
+            1.2976340627359607e-41,
+            1.078039211374371e-39
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.02": {
+          "target_psd": 5.340152315403834e-41,
+          "neighbor_noise_psd": 1.2352843952087483e-40,
+          "target_log_power_db": -402.7244635555646,
+          "snr_db_diagnostic_only": -3.6421331076426315,
+          "window_target_psd": [
+            3.029405436971404e-41,
+            7.650899193836263e-41
+          ],
+          "windows_are_not_independent_people": true
+        },
+        "o2_tau0.04": {
+          "target_psd": 3.0063514724667344e-41,
+          "neighbor_noise_psd": 1.363500095415626e-40,
+          "target_log_power_db": -405.21960247425164,
+          "snr_db_diagnostic_only": -6.566154200940714,
+          "window_target_psd": [
+            4.865733301724726e-41,
+            1.1469696432087427e-41
+          ],
+          "windows_are_not_independent_people": true
+        }
+      },
+      "candidate_noisy_target_psd": [
+        3.8172338336902264e-11,
+        1.3269016657339085e-11,
+        2.2869660580014992e-11,
+        4.934790218816242e-11,
+        3.805890824661149e-11,
+        3.490614261841457e-11,
+        3.9182153061273374e-11,
+        1.211616781445499e-11
+      ],
+      "candidate_development_log_power_db": -105.0983455000504,
+      "candidate_confirmation_log_power_db": -105.07716857819918
+    }
+  ],
+  "common_estimator_applied_to_all_traces": true,
+  "log_power_not_direct_EEG_SNR_prediction": true
+}

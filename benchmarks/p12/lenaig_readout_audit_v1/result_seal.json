@@ -1,0 +1,15 @@
+{
+  "created_at_utc": "2026-09-22T19:38:56.496960+00:00",
+  "artifacts_sha256": {
+    "summary.json": "e16057bbb767830ec26388bbdca86688e83f998ee95686356fc5c15382fa7a46",
+    "model_design.json": "25bae3edfecc95005416761b61f90de845b13c50c2140b46988b80f3c7901592",
+    "design_seal.json": "81620009885ee28cb17a1940521625aa6cceaff5a83165b395b2b7f837030737",
+    "README.md": "a8f28ce6a42bd962846f5c610b944224356e6dd4f92e152b0dea111f51776fb1",
+    "protocol.json": "52500787b5fc353b1f752e9d359172598dc5b5a54461ee5ab46a0b1a95f6d70a",
+    "audit_features.json": "f19140d41f8f2faed9d2c2daec75d7ee45a1ca45551fa72aacbb69f30dabd3b2"
+  },
+  "execution": {
+    "seconds": 8.387491207999998,
+    "peak_rss_mib": 182.40625
+  }
+}

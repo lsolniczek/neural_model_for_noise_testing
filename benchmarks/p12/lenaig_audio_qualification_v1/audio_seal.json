@@ -1,0 +1,11 @@
+{
+  "created_at_utc": "2026-09-22T18:35:32.960322+00:00",
+  "artifacts_sha256": {
+    "preparation_seal.json": "87b7b761ab697b1f2b607d392b2dc90c7f0003be219ea86bb6585cd0270d2faf",
+    "git_commit.json": "a97fa9a5b00baea01e24a3e17b475005752f3a61fb1b0a4940d3e3e0d53c981b",
+    "git_tree.json": "a11b4ba161c6b7e9694fd99e98db900dc3e4deafc31a743cb287efcabee83c22",
+    "logical_EEG_inventory.json": "a250f6a06ee4b24dd7502facbbe0def2f2f1ac18a72911420528d9422e535b5a",
+    "source_receipts.json": "d8495062f255b1c30553a7db46fc5c452d83892ff34f48d7510622b256c99084",
+    "audio_audit.json": "eb8388ad29fd7a36304de9202704af575909567e64a8e43fd5376d80cc8d9d8a"
+  }
+}

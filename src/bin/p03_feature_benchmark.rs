@@ -122,6 +122,7 @@ fn config(
         warmup_discard_secs: WARMUP_SECS,
         brain_type: BrainType::Normal,
         model_version: ModelVersion::CandidateV2,
+        candidate_dynamics: None, // Frozen pre-P-04 compatibility case.
         seed_policy: SeedPolicy::domain_separated(RUN_SEED, SeedPanel::Direct, replicate),
         level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
         cet_enabled,

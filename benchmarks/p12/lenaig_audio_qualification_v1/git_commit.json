@@ -1,0 +1,35 @@
+{
+  "sha": "017d44e63bab649d66768fdd145123328cb8b940",
+  "node_id": "C_kwDOODgWhdoAKDAxN2Q0NGU2M2JhYjY0OWQ2Njc2OGZkZDE0NTEyMzMyOGNiOGI5NDA",
+  "url": "https://api.github.com/repos/lenaiggueho/Supplementary-material-BIOSIGNALS/git/commits/017d44e63bab649d66768fdd145123328cb8b940",
+  "html_url": "https://github.com/lenaiggueho/Supplementary-material-BIOSIGNALS/commit/017d44e63bab649d66768fdd145123328cb8b940",
+  "author": {
+    "name": "lenaiggueho",
+    "email": "lenaig.gueho@orange.com",
+    "date": "2025-03-06T12:34:19Z"
+  },
+  "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2025-03-06T12:34:19Z"
+  },
+  "tree": {
+    "sha": "f1a7dc5de70b5fe975b403225cbd03691c420410",
+    "url": "https://api.github.com/repos/lenaiggueho/Supplementary-material-BIOSIGNALS/git/trees/f1a7dc5de70b5fe975b403225cbd03691c420410"
+  },
+  "message": "Add files via upload",
+  "parents": [
+    {
+      "sha": "a77fdd2edef6aa9f86ab9cfff50301d897388035",
+      "url": "https://api.github.com/repos/lenaiggueho/Supplementary-material-BIOSIGNALS/git/commits/a77fdd2edef6aa9f86ab9cfff50301d897388035",
+      "html_url": "https://github.com/lenaiggueho/Supplementary-material-BIOSIGNALS/commit/a77fdd2edef6aa9f86ab9cfff50301d897388035"
+    }
+  ],
+  "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJnyZZLCRC1aQ7uu5UhlAAAFu0QAJgzTARqWebX7bh9Lj3jqhiH\nVi3azPm1N7yydpZct+liz/ya3aZxel8nEVaePzFG2vcMBN/m3sibM+rUscSeCQIQ\nxvPCYhNNOujxkX06jR1OhD+8VDN31q6etijZft3ZhI8k7j/TOUNW4DG3URXwhgP1\nehKLy3bLBGQ95q8S8eD/qFSyrlB+2Ch/iHHUeyPJeH0jaNkE5eHvGEJBb30ZbY4c\n2Qj39B9QZhe27LNr38qiCBUknKkCjQrdYj4/ONks5oF67nvqh+S9qJhfjUq2y8JX\n0NVvAcPYVrwd9y4ofdvpab2xi9OsbwlTMAZwJGOQwkIoXCrytc/QlnH4yl2Tq/S9\nFYiocJD8b0IErqQSMMdMGImpX2Bz47Kym0njprCmXfq3WVAmM9JvNOA7dKA9Q5XC\nLz5R6fjNzDKCC0EFQ9BK7MW/oimo0KvN8wR4Yf2qr1rK4oM3WP3e8WryaeZtPhfV\nYFd5w8NyFueUJG2RKJ/YdaVLoy4YM0SjW8NKzxR9G8pDgx8ZJBTaqpEcwnoOiafD\njvMe3/WkjVjt0IpKv8LeiFb4dP4Jcf/NEnMxYtLUh2rZaqDnAIb8xzF3p/gic67Q\niRVH0dBX613Ia6YXX6ya5hmae5R7zNDYbHhi8X7J2fBnpXeB0nUPv39OE3O4zVqM\nKFfRyOq47pXP1mB44AFi\n=CdXC\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree f1a7dc5de70b5fe975b403225cbd03691c420410\nparent a77fdd2edef6aa9f86ab9cfff50301d897388035\nauthor lenaiggueho <lenaig.gueho@orange.com> 1741264459 +0100\ncommitter GitHub <noreply@github.com> 1741264459 +0100\n\nAdd files via upload",
+    "verified_at": "2025-03-06T12:39:21Z"
+  }
+}

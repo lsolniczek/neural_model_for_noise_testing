@@ -1,0 +1,1411 @@
+{
+  "audio": [
+    {
+      "active_band_level_db": 66.99693885390334,
+      "active_level_db": 67.00000000083242,
+      "active_rms": 0.022387211387828905,
+      "condition": {
+        "gap_ms": null,
+        "id": "d_l67_a",
+        "kind": "a",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l67_a.f32",
+      "out_of_band_power_fraction": 0.0007046067766159902,
+      "peak": 0.07756076753139496,
+      "sha256": "b3a0ec6d73afee937f1326abad405dc2326364712b15f4edddd6d145ee7dd2d0",
+      "whole_rms": 0.0025029663244921416
+    },
+    {
+      "active_band_level_db": 66.99693885390334,
+      "active_level_db": 67.00000000083242,
+      "active_rms": 0.022387211387828905,
+      "condition": {
+        "gap_ms": 25,
+        "id": "d_l67_b_g25",
+        "kind": "b",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l67_b_g25.f32",
+      "out_of_band_power_fraction": 0.0007046067766159902,
+      "peak": 0.07756076753139496,
+      "sha256": "1ca3a9b5bcdccf1cd607022f8dd83244e0d17d06bb0eab09f060a5dccee9b1de",
+      "whole_rms": 0.002502966324492142
+    },
+    {
+      "active_band_level_db": 66.99693885390334,
+      "active_level_db": 67.00000000083242,
+      "active_rms": 0.022387211387828905,
+      "condition": {
+        "gap_ms": 25,
+        "id": "d_l67_pair_g25",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l67_pair_g25.f32",
+      "out_of_band_power_fraction": 0.0007046067766159902,
+      "peak": 0.07756076753139496,
+      "sha256": "b341ed89275dfc149c7aaa95bb0a198a72a5251d8960d2624e0905d0ace49506",
+      "whole_rms": 0.0035397289222599245
+    },
+    {
+      "active_band_level_db": 66.99693885390334,
+      "active_level_db": 67.00000000083242,
+      "active_rms": 0.022387211387828905,
+      "condition": {
+        "gap_ms": 50,
+        "id": "d_l67_b_g50",
+        "kind": "b",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l67_b_g50.f32",
+      "out_of_band_power_fraction": 0.0007046067766159902,
+      "peak": 0.07756076753139496,
+      "sha256": "e3bb572c1d7eb7029ee361f8f9815eac0d6ccd411525a1134104b5192dcef95b",
+      "whole_rms": 0.002502966324492142
+    },
+    {
+      "active_band_level_db": 66.99693885390334,
+      "active_level_db": 67.00000000083242,
+      "active_rms": 0.022387211387828905,
+      "condition": {
+        "gap_ms": 50,
+        "id": "d_l67_pair_g50",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l67_pair_g50.f32",
+      "out_of_band_power_fraction": 0.0007046067766159902,
+      "peak": 0.07756076753139496,
+      "sha256": "2a5b477034337172c5d271602bdb3922c8089bf7790f6467b2b7ead5808b75a6",
+      "whole_rms": 0.0035397289222599245
+    },
+    {
+      "active_band_level_db": 66.99693885390334,
+      "active_level_db": 67.00000000083242,
+      "active_rms": 0.022387211387828905,
+      "condition": {
+        "gap_ms": 100,
+        "id": "d_l67_b_g100",
+        "kind": "b",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l67_b_g100.f32",
+      "out_of_band_power_fraction": 0.0007046067766159902,
+      "peak": 0.07756076753139496,
+      "sha256": "bd5dd1705b9e66308f2965327e34eeff17fbbbefb179825c4b769ecf9eaf6635",
+      "whole_rms": 0.002502966324492142
+    },
+    {
+      "active_band_level_db": 66.99693885390334,
+      "active_level_db": 67.00000000083242,
+      "active_rms": 0.022387211387828905,
+      "condition": {
+        "gap_ms": 100,
+        "id": "d_l67_pair_g100",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l67_pair_g100.f32",
+      "out_of_band_power_fraction": 0.0007046067766159902,
+      "peak": 0.07756076753139496,
+      "sha256": "40adc7a623a5a6c1ce7d994caead8a85324f573aec98c6c0f6c08a5f6ca90fa1",
+      "whole_rms": 0.0035397289222599245
+    },
+    {
+      "active_band_level_db": 66.99693885390334,
+      "active_level_db": 67.00000000083242,
+      "active_rms": 0.022387211387828905,
+      "condition": {
+        "gap_ms": 250,
+        "id": "d_l67_b_g250",
+        "kind": "b",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l67_b_g250.f32",
+      "out_of_band_power_fraction": 0.0007046067766159902,
+      "peak": 0.07756076753139496,
+      "sha256": "bfb59591992eb69facfaf0d6e518bb289be52936b55e229287f50d8bb610fef7",
+      "whole_rms": 0.002502966324492142
+    },
+    {
+      "active_band_level_db": 66.99693885390334,
+      "active_level_db": 67.00000000083242,
+      "active_rms": 0.022387211387828905,
+      "condition": {
+        "gap_ms": 250,
+        "id": "d_l67_pair_g250",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l67_pair_g250.f32",
+      "out_of_band_power_fraction": 0.0007046067766159902,
+      "peak": 0.07756076753139496,
+      "sha256": "eb504d211377f5290eb1a37ae47bc7f2dd05e995b89ced7b77b4e940eeb84d3b",
+      "whole_rms": 0.0035397289222599245
+    },
+    {
+      "active_band_level_db": 66.99693885390334,
+      "active_level_db": 67.00000000083242,
+      "active_rms": 0.022387211387828905,
+      "condition": {
+        "gap_ms": 500,
+        "id": "d_l67_b_g500",
+        "kind": "b",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l67_b_g500.f32",
+      "out_of_band_power_fraction": 0.0007046067766159902,
+      "peak": 0.07756076753139496,
+      "sha256": "459dcf139d477dc465eace808ff567f677203d5676c0a3784823ccb164550584",
+      "whole_rms": 0.002502966324492142
+    },
+    {
+      "active_band_level_db": 66.99693885390334,
+      "active_level_db": 67.00000000083242,
+      "active_rms": 0.022387211387828905,
+      "condition": {
+        "gap_ms": 500,
+        "id": "d_l67_pair_g500",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l67_pair_g500.f32",
+      "out_of_band_power_fraction": 0.0007046067766159902,
+      "peak": 0.07756076753139496,
+      "sha256": "e89aeec16d031a5524ed3a6c9db25025a43f19947aef8ea8311a26bb6fbbfb17",
+      "whole_rms": 0.0035397289222599245
+    },
+    {
+      "active_band_level_db": 69.9969388509106,
+      "active_level_db": 69.99999999781447,
+      "active_rms": 0.031622776593726906,
+      "condition": {
+        "gap_ms": null,
+        "id": "d_l70_a",
+        "kind": "a",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l70_a.f32",
+      "out_of_band_power_fraction": 0.0007046067708127435,
+      "peak": 0.10955749452114105,
+      "sha256": "bd62f9e86e43178fcd564aeef99c5061a46b8d521092f28fe14706310ba0ea9e",
+      "whole_rms": 0.0035355339050431307
+    },
+    {
+      "active_band_level_db": 69.9969388509106,
+      "active_level_db": 69.99999999781447,
+      "active_rms": 0.031622776593726906,
+      "condition": {
+        "gap_ms": 25,
+        "id": "d_l70_b_g25",
+        "kind": "b",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l70_b_g25.f32",
+      "out_of_band_power_fraction": 0.0007046067708127435,
+      "peak": 0.10955749452114105,
+      "sha256": "014198f24a193356ab0a018fcc7a94bac73c79af1fe785ddd07785b0c3061054",
+      "whole_rms": 0.0035355339050431303
+    },
+    {
+      "active_band_level_db": 69.9969388509106,
+      "active_level_db": 69.99999999781447,
+      "active_rms": 0.031622776593726906,
+      "condition": {
+        "gap_ms": 25,
+        "id": "d_l70_pair_g25",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l70_pair_g25.f32",
+      "out_of_band_power_fraction": 0.0007046067708127435,
+      "peak": 0.10955749452114105,
+      "sha256": "b9edb7834b928d2e7f6330132715bf8924f81922e1cd4312c0fa7ab1a2a97002",
+      "whole_rms": 0.004999999998741906
+    },
+    {
+      "active_band_level_db": 69.9969388509106,
+      "active_level_db": 69.99999999781447,
+      "active_rms": 0.031622776593726906,
+      "condition": {
+        "gap_ms": 50,
+        "id": "d_l70_b_g50",
+        "kind": "b",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l70_b_g50.f32",
+      "out_of_band_power_fraction": 0.0007046067708127435,
+      "peak": 0.10955749452114105,
+      "sha256": "0df4b181cffa8255a82e307f951126b16e611dc03a6af622496072c06af44f9e",
+      "whole_rms": 0.0035355339050431307
+    },
+    {
+      "active_band_level_db": 69.9969388509106,
+      "active_level_db": 69.99999999781447,
+      "active_rms": 0.031622776593726906,
+      "condition": {
+        "gap_ms": 50,
+        "id": "d_l70_pair_g50",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l70_pair_g50.f32",
+      "out_of_band_power_fraction": 0.0007046067708127435,
+      "peak": 0.10955749452114105,
+      "sha256": "72ba18f9d6e6e43dd8d5582f516bb64e56e14c301d99da7e10bc345ae5e661b8",
+      "whole_rms": 0.004999999998741906
+    },
+    {
+      "active_band_level_db": 69.9969388509106,
+      "active_level_db": 69.99999999781447,
+      "active_rms": 0.031622776593726906,
+      "condition": {
+        "gap_ms": 100,
+        "id": "d_l70_b_g100",
+        "kind": "b",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l70_b_g100.f32",
+      "out_of_band_power_fraction": 0.0007046067708127435,
+      "peak": 0.10955749452114105,
+      "sha256": "3a1f1c25e2392b40e1adfe7d0c84740607612357a3ff36c239893f3f115312ca",
+      "whole_rms": 0.0035355339050431303
+    },
+    {
+      "active_band_level_db": 69.9969388509106,
+      "active_level_db": 69.99999999781447,
+      "active_rms": 0.031622776593726906,
+      "condition": {
+        "gap_ms": 100,
+        "id": "d_l70_pair_g100",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l70_pair_g100.f32",
+      "out_of_band_power_fraction": 0.0007046067708127435,
+      "peak": 0.10955749452114105,
+      "sha256": "415f5840ff7161cfe1ade074ff77caa9e328cddde986a409d768774b6f94c6f0",
+      "whole_rms": 0.004999999998741906
+    },
+    {
+      "active_band_level_db": 69.9969388509106,
+      "active_level_db": 69.99999999781447,
+      "active_rms": 0.031622776593726906,
+      "condition": {
+        "gap_ms": 250,
+        "id": "d_l70_b_g250",
+        "kind": "b",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l70_b_g250.f32",
+      "out_of_band_power_fraction": 0.0007046067708127435,
+      "peak": 0.10955749452114105,
+      "sha256": "989faf5af014822f21a7db214aad4a5b7c89ee62b9a8ae3baebc3bbfcbcb6137",
+      "whole_rms": 0.0035355339050431307
+    },
+    {
+      "active_band_level_db": 69.9969388509106,
+      "active_level_db": 69.99999999781447,
+      "active_rms": 0.031622776593726906,
+      "condition": {
+        "gap_ms": 250,
+        "id": "d_l70_pair_g250",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l70_pair_g250.f32",
+      "out_of_band_power_fraction": 0.0007046067708127435,
+      "peak": 0.10955749452114105,
+      "sha256": "c6bc55d3a948443ad9c9a391b82b6027eb5f6e2193869fdb36755a2730b4934d",
+      "whole_rms": 0.004999999998741906
+    },
+    {
+      "active_band_level_db": 69.9969388509106,
+      "active_level_db": 69.99999999781447,
+      "active_rms": 0.031622776593726906,
+      "condition": {
+        "gap_ms": 500,
+        "id": "d_l70_b_g500",
+        "kind": "b",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l70_b_g500.f32",
+      "out_of_band_power_fraction": 0.0007046067708127435,
+      "peak": 0.10955749452114105,
+      "sha256": "160dcbe12ec56ca1c005388bce164889d1e56768c0a56ca50bc94ea7c380e0b2",
+      "whole_rms": 0.0035355339050431307
+    },
+    {
+      "active_band_level_db": 69.9969388509106,
+      "active_level_db": 69.99999999781447,
+      "active_rms": 0.031622776593726906,
+      "condition": {
+        "gap_ms": 500,
+        "id": "d_l70_pair_g500",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l70_pair_g500.f32",
+      "out_of_band_power_fraction": 0.0007046067708127435,
+      "peak": 0.10955749452114105,
+      "sha256": "f24531f289697e847dc96e35905b25e7198a6bac7657cb4dcd422b3cea0f08ae",
+      "whole_rms": 0.004999999998741906
+    },
+    {
+      "active_band_level_db": 72.99693884994117,
+      "active_level_db": 72.99999999693462,
+      "active_rms": 0.04466835919933216,
+      "condition": {
+        "gap_ms": null,
+        "id": "d_l73_a",
+        "kind": "a",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l73_a.f32",
+      "out_of_band_power_fraction": 0.000704606791424367,
+      "peak": 0.15475407242774963,
+      "sha256": "94f2e13ef52bbc40e876b52b155b31d5a89df0738ea9090d3229e73d5086d4d1",
+      "whole_rms": 0.004994074380654239
+    },
+    {
+      "active_band_level_db": 72.99693884994117,
+      "active_level_db": 72.99999999693462,
+      "active_rms": 0.04466835919933216,
+      "condition": {
+        "gap_ms": 25,
+        "id": "d_l73_b_g25",
+        "kind": "b",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l73_b_g25.f32",
+      "out_of_band_power_fraction": 0.000704606791424367,
+      "peak": 0.15475407242774963,
+      "sha256": "048d7a011432ca3b97dc29920731a58daa785568f2fad42f162f2578abbca76f",
+      "whole_rms": 0.004994074380654239
+    },
+    {
+      "active_band_level_db": 72.99693884994117,
+      "active_level_db": 72.99999999693462,
+      "active_rms": 0.04466835919933216,
+      "condition": {
+        "gap_ms": 25,
+        "id": "d_l73_pair_g25",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l73_pair_g25.f32",
+      "out_of_band_power_fraction": 0.000704606791424367,
+      "peak": 0.15475407242774963,
+      "sha256": "e0af3e4e56bee4e15b02528c6e12d453d83aded7f5cbbf998f8d9d80d344bbb2",
+      "whole_rms": 0.00706268772062124
+    },
+    {
+      "active_band_level_db": 72.99693884994117,
+      "active_level_db": 72.99999999693462,
+      "active_rms": 0.04466835919933216,
+      "condition": {
+        "gap_ms": 50,
+        "id": "d_l73_b_g50",
+        "kind": "b",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l73_b_g50.f32",
+      "out_of_band_power_fraction": 0.000704606791424367,
+      "peak": 0.15475407242774963,
+      "sha256": "7435c6238e7579b2415c4b63227b4287dac30d064850c77a80dc021dd7904bb0",
+      "whole_rms": 0.004994074380654239
+    },
+    {
+      "active_band_level_db": 72.99693884994117,
+      "active_level_db": 72.99999999693462,
+      "active_rms": 0.04466835919933216,
+      "condition": {
+        "gap_ms": 50,
+        "id": "d_l73_pair_g50",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l73_pair_g50.f32",
+      "out_of_band_power_fraction": 0.000704606791424367,
+      "peak": 0.15475407242774963,
+      "sha256": "beb743e567b1491584ae4dd24746b878ba94948ede60a4e1fae1c66ae1b12452",
+      "whole_rms": 0.00706268772062124
+    },
+    {
+      "active_band_level_db": 72.99693884994117,
+      "active_level_db": 72.99999999693462,
+      "active_rms": 0.04466835919933216,
+      "condition": {
+        "gap_ms": 100,
+        "id": "d_l73_b_g100",
+        "kind": "b",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l73_b_g100.f32",
+      "out_of_band_power_fraction": 0.000704606791424367,
+      "peak": 0.15475407242774963,
+      "sha256": "0ddbd0d58a6f8a546edacedc8e4504db8344bdda9a147e26931412174d8556e7",
+      "whole_rms": 0.004994074380654239
+    },
+    {
+      "active_band_level_db": 72.99693884994117,
+      "active_level_db": 72.99999999693462,
+      "active_rms": 0.04466835919933216,
+      "condition": {
+        "gap_ms": 100,
+        "id": "d_l73_pair_g100",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l73_pair_g100.f32",
+      "out_of_band_power_fraction": 0.000704606791424367,
+      "peak": 0.15475407242774963,
+      "sha256": "ef339b9f5cdae2aafea12f53e3746970219d93fc29fefb7a8e1789ffe3cfec40",
+      "whole_rms": 0.00706268772062124
+    },
+    {
+      "active_band_level_db": 72.99693884994117,
+      "active_level_db": 72.99999999693462,
+      "active_rms": 0.04466835919933216,
+      "condition": {
+        "gap_ms": 250,
+        "id": "d_l73_b_g250",
+        "kind": "b",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l73_b_g250.f32",
+      "out_of_band_power_fraction": 0.000704606791424367,
+      "peak": 0.15475407242774963,
+      "sha256": "4a1c68e0c272add7a83618c092f0fb5c4c2bb10e581166218b7131c17841d34c",
+      "whole_rms": 0.004994074380654239
+    },
+    {
+      "active_band_level_db": 72.99693884994117,
+      "active_level_db": 72.99999999693462,
+      "active_rms": 0.04466835919933216,
+      "condition": {
+        "gap_ms": 250,
+        "id": "d_l73_pair_g250",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l73_pair_g250.f32",
+      "out_of_band_power_fraction": 0.000704606791424367,
+      "peak": 0.15475407242774963,
+      "sha256": "4e42c0d4250c244791707674e2ec3d884ac0f2fdfb43fe3094d4b0ecdd4729d4",
+      "whole_rms": 0.00706268772062124
+    },
+    {
+      "active_band_level_db": 72.99693884994117,
+      "active_level_db": 72.99999999693462,
+      "active_rms": 0.04466835919933216,
+      "condition": {
+        "gap_ms": 500,
+        "id": "d_l73_b_g500",
+        "kind": "b",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l73_b_g500.f32",
+      "out_of_band_power_fraction": 0.000704606791424367,
+      "peak": 0.15475407242774963,
+      "sha256": "76250c69ba24668b12527a0dd3e4e03c29f44445b581b2f06ee91a9fb2a205f8",
+      "whole_rms": 0.004994074380654239
+    },
+    {
+      "active_band_level_db": 72.99693884994117,
+      "active_level_db": 72.99999999693462,
+      "active_rms": 0.04466835919933216,
+      "condition": {
+        "gap_ms": 500,
+        "id": "d_l73_pair_g500",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "d_l73_pair_g500.f32",
+      "out_of_band_power_fraction": 0.000704606791424367,
+      "peak": 0.15475407242774963,
+      "sha256": "d658c625593abbc3c87d2d1bd1c704a8286bb30131cd177be75fac7537fe90ad",
+      "whole_rms": 0.00706268772062124
+    },
+    {
+      "active_band_level_db": null,
+      "active_level_db": null,
+      "active_rms": null,
+      "condition": {
+        "gap_ms": null,
+        "id": "silence4",
+        "kind": "silence",
+        "level_db": null,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "file": "silence4.f32",
+      "out_of_band_power_fraction": null,
+      "peak": 0.0,
+      "sha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a",
+      "whole_rms": 0.0
+    },
+    {
+      "active_band_level_db": 66.99693885390334,
+      "active_level_db": 67.00000000083242,
+      "active_rms": 0.022387211387828905,
+      "condition": {
+        "gap_ms": 25,
+        "id": "d_long_l67_pair_g25",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 4000,
+        "realization": 0,
+        "samples": 6000
+      },
+      "file": "d_long_l67_pair_g25.f32",
+      "out_of_band_power_fraction": 0.0007046067766159902,
+      "peak": 0.07756076753139496,
+      "sha256": "2a88ec19de6db13502720e8f61d7bddab4723be6965e7843fa3d845a389cdbe8",
+      "whole_rms": 0.0028901765624362126
+    },
+    {
+      "active_band_level_db": 69.9969388509106,
+      "active_level_db": 69.99999999781447,
+      "active_rms": 0.031622776593726906,
+      "condition": {
+        "gap_ms": 25,
+        "id": "d_long_l70_pair_g25",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 4000,
+        "realization": 0,
+        "samples": 6000
+      },
+      "file": "d_long_l70_pair_g25.f32",
+      "out_of_band_power_fraction": 0.0007046067708127435,
+      "peak": 0.10955749452114105,
+      "sha256": "c61b79803d4530aca96b5fb2dfa39eb38624ec4558a75bf0281258bb27a35bcc",
+      "whole_rms": 0.0040824829036114
+    },
+    {
+      "active_band_level_db": 72.99693884994117,
+      "active_level_db": 72.99999999693462,
+      "active_rms": 0.04466835919933216,
+      "condition": {
+        "gap_ms": 25,
+        "id": "d_long_l73_pair_g25",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 4000,
+        "realization": 0,
+        "samples": 6000
+      },
+      "file": "d_long_l73_pair_g25.f32",
+      "out_of_band_power_fraction": 0.000704606791424367,
+      "peak": 0.15475407242774963,
+      "sha256": "b264a19c5d3f62d232531ffaf12aea1b50333aa1e04634c7bdf5eb8006f00e12",
+      "whole_rms": 0.005766660376047477
+    },
+    {
+      "active_band_level_db": null,
+      "active_level_db": null,
+      "active_rms": null,
+      "condition": {
+        "gap_ms": null,
+        "id": "silence6",
+        "kind": "silence",
+        "level_db": null,
+        "onset_a_ms": 4000,
+        "realization": 0,
+        "samples": 6000
+      },
+      "file": "silence6.f32",
+      "out_of_band_power_fraction": null,
+      "peak": 0.0,
+      "sha256": "87b70eb78776e7b61f70a6fdbd06bddbfb7e877812b593071945976f73a89269",
+      "whole_rms": 0.0
+    },
+    {
+      "active_band_level_db": 66.99789868102928,
+      "active_level_db": 66.99999999542628,
+      "active_rms": 0.022387211373894995,
+      "condition": {
+        "gap_ms": null,
+        "id": "c_l67_a",
+        "kind": "a",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l67_a.f32",
+      "out_of_band_power_fraction": 0.00048372848625377607,
+      "peak": 0.08184558898210526,
+      "sha256": "91a88ead8ce28ca437bb842392969748f185ecd0d994f7d47d1fa98fde2c8b4b",
+      "whole_rms": 0.002502966322934283
+    },
+    {
+      "active_band_level_db": 66.99789868102928,
+      "active_level_db": 66.99999999542628,
+      "active_rms": 0.022387211373894995,
+      "condition": {
+        "gap_ms": 25,
+        "id": "c_l67_b_g25",
+        "kind": "b",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l67_b_g25.f32",
+      "out_of_band_power_fraction": 0.00048372848625377607,
+      "peak": 0.08184558898210526,
+      "sha256": "29a86777aab859e97d41bc4e2b712947111c7f17e5350cfb23a44db76d59233a",
+      "whole_rms": 0.0025029663229342836
+    },
+    {
+      "active_band_level_db": 66.99789868102928,
+      "active_level_db": 66.99999999542628,
+      "active_rms": 0.022387211373894995,
+      "condition": {
+        "gap_ms": 25,
+        "id": "c_l67_pair_g25",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l67_pair_g25.f32",
+      "out_of_band_power_fraction": 0.00048372848625377607,
+      "peak": 0.08184558898210526,
+      "sha256": "35ef747fab382f936a3a483bc2fd32ac288089227936a03dddc4c427f1f5d859",
+      "whole_rms": 0.0035397289200567797
+    },
+    {
+      "active_band_level_db": 66.99789868102928,
+      "active_level_db": 66.99999999542628,
+      "active_rms": 0.022387211373894995,
+      "condition": {
+        "gap_ms": 50,
+        "id": "c_l67_b_g50",
+        "kind": "b",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l67_b_g50.f32",
+      "out_of_band_power_fraction": 0.00048372848625377607,
+      "peak": 0.08184558898210526,
+      "sha256": "9a99c06369d67364d312fa196106118e22af014fe7de35861fd68932d2a3d562",
+      "whole_rms": 0.0025029663229342836
+    },
+    {
+      "active_band_level_db": 66.99789868102928,
+      "active_level_db": 66.99999999542628,
+      "active_rms": 0.022387211373894995,
+      "condition": {
+        "gap_ms": 50,
+        "id": "c_l67_pair_g50",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l67_pair_g50.f32",
+      "out_of_band_power_fraction": 0.00048372848625377607,
+      "peak": 0.08184558898210526,
+      "sha256": "4047f703a37f6ad16079be527b0887c730e45a57d0e8e52e4c5381692862a373",
+      "whole_rms": 0.0035397289200567797
+    },
+    {
+      "active_band_level_db": 66.99789868102928,
+      "active_level_db": 66.99999999542628,
+      "active_rms": 0.022387211373894995,
+      "condition": {
+        "gap_ms": 100,
+        "id": "c_l67_b_g100",
+        "kind": "b",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l67_b_g100.f32",
+      "out_of_band_power_fraction": 0.00048372848625377607,
+      "peak": 0.08184558898210526,
+      "sha256": "22d034e24fce6d952c37152f611cfbdde2f1ed5702fc67e14d8e680d9ef6e595",
+      "whole_rms": 0.0025029663229342836
+    },
+    {
+      "active_band_level_db": 66.99789868102928,
+      "active_level_db": 66.99999999542628,
+      "active_rms": 0.022387211373894995,
+      "condition": {
+        "gap_ms": 100,
+        "id": "c_l67_pair_g100",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l67_pair_g100.f32",
+      "out_of_band_power_fraction": 0.00048372848625377607,
+      "peak": 0.08184558898210526,
+      "sha256": "07034b379bbdfe7fb47d9103d083ee083940e1c98548024956e6bceb8a4908b4",
+      "whole_rms": 0.0035397289200567797
+    },
+    {
+      "active_band_level_db": 66.99789868102928,
+      "active_level_db": 66.99999999542628,
+      "active_rms": 0.022387211373894995,
+      "condition": {
+        "gap_ms": 250,
+        "id": "c_l67_b_g250",
+        "kind": "b",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l67_b_g250.f32",
+      "out_of_band_power_fraction": 0.00048372848625377607,
+      "peak": 0.08184558898210526,
+      "sha256": "aa14185952abbb8bb1b3d684ed153dec30bd199abaeb48aa4fdada6a38c74849",
+      "whole_rms": 0.002502966322934283
+    },
+    {
+      "active_band_level_db": 66.99789868102928,
+      "active_level_db": 66.99999999542628,
+      "active_rms": 0.022387211373894995,
+      "condition": {
+        "gap_ms": 250,
+        "id": "c_l67_pair_g250",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l67_pair_g250.f32",
+      "out_of_band_power_fraction": 0.00048372848625377607,
+      "peak": 0.08184558898210526,
+      "sha256": "a8cd4fe098348b3bf66993041ba86ffef4b10f9a7d12e03c2a87fe0413d253b6",
+      "whole_rms": 0.0035397289200567793
+    },
+    {
+      "active_band_level_db": 66.99789868102928,
+      "active_level_db": 66.99999999542628,
+      "active_rms": 0.022387211373894995,
+      "condition": {
+        "gap_ms": 500,
+        "id": "c_l67_b_g500",
+        "kind": "b",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l67_b_g500.f32",
+      "out_of_band_power_fraction": 0.00048372848625377607,
+      "peak": 0.08184558898210526,
+      "sha256": "ac0d1cd0486709dfcf6917635af87e16d3e1d13b2e3004c354d68a402ecfb27b",
+      "whole_rms": 0.0025029663229342836
+    },
+    {
+      "active_band_level_db": 66.99789868102928,
+      "active_level_db": 66.99999999542628,
+      "active_rms": 0.022387211373894995,
+      "condition": {
+        "gap_ms": 500,
+        "id": "c_l67_pair_g500",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l67_pair_g500.f32",
+      "out_of_band_power_fraction": 0.00048372848625377607,
+      "peak": 0.08184558898210526,
+      "sha256": "07e92194603963bb5842f38eed06e85ed55723119b91aa5176c890b7f8db10be",
+      "whole_rms": 0.0035397289200567797
+    },
+    {
+      "active_band_level_db": 69.99789868846275,
+      "active_level_db": 70.00000000278479,
+      "active_rms": 0.03162277661182238,
+      "condition": {
+        "gap_ms": null,
+        "id": "c_l70_a",
+        "kind": "a",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l70_a.f32",
+      "out_of_band_power_fraction": 0.0004837284690034638,
+      "peak": 0.11560996621847153,
+      "sha256": "b0ee579dcf16a701762460238301a48d6e705615973a1cd6cc855f26a46c9e73",
+      "whole_rms": 0.0035355339070662663
+    },
+    {
+      "active_band_level_db": 69.99789868846275,
+      "active_level_db": 70.00000000278479,
+      "active_rms": 0.03162277661182238,
+      "condition": {
+        "gap_ms": 25,
+        "id": "c_l70_b_g25",
+        "kind": "b",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l70_b_g25.f32",
+      "out_of_band_power_fraction": 0.0004837284690034638,
+      "peak": 0.11560996621847153,
+      "sha256": "37e0ce0163b5b756ba580c4a35555a5105a7446be15240572a4c16e72be894e0",
+      "whole_rms": 0.0035355339070662667
+    },
+    {
+      "active_band_level_db": 69.99789868846275,
+      "active_level_db": 70.00000000278479,
+      "active_rms": 0.03162277661182238,
+      "condition": {
+        "gap_ms": 25,
+        "id": "c_l70_pair_g25",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l70_pair_g25.f32",
+      "out_of_band_power_fraction": 0.0004837284690034638,
+      "peak": 0.11560996621847153,
+      "sha256": "b2ffef0e387f5d0785b936b11c041c312fe055cb20ea08fafb5b301cdb819284",
+      "whole_rms": 0.005000000001603052
+    },
+    {
+      "active_band_level_db": 69.99789868846275,
+      "active_level_db": 70.00000000278479,
+      "active_rms": 0.03162277661182238,
+      "condition": {
+        "gap_ms": 50,
+        "id": "c_l70_b_g50",
+        "kind": "b",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l70_b_g50.f32",
+      "out_of_band_power_fraction": 0.0004837284690034638,
+      "peak": 0.11560996621847153,
+      "sha256": "d3909573c990ba5766f75b2f875d8c942c5f90f9e5666bf2539110f4fc08f380",
+      "whole_rms": 0.0035355339070662667
+    },
+    {
+      "active_band_level_db": 69.99789868846275,
+      "active_level_db": 70.00000000278479,
+      "active_rms": 0.03162277661182238,
+      "condition": {
+        "gap_ms": 50,
+        "id": "c_l70_pair_g50",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l70_pair_g50.f32",
+      "out_of_band_power_fraction": 0.0004837284690034638,
+      "peak": 0.11560996621847153,
+      "sha256": "d548fc97f1aeb72a2562b00c18daceaeb46da946af75c8de10f863b7909f5ae8",
+      "whole_rms": 0.005000000001603052
+    },
+    {
+      "active_band_level_db": 69.99789868846275,
+      "active_level_db": 70.00000000278479,
+      "active_rms": 0.03162277661182238,
+      "condition": {
+        "gap_ms": 100,
+        "id": "c_l70_b_g100",
+        "kind": "b",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l70_b_g100.f32",
+      "out_of_band_power_fraction": 0.0004837284690034638,
+      "peak": 0.11560996621847153,
+      "sha256": "79c8501b24ad8274922b5b4543c7d9acdf8683cc567376173b681075fdd8a52f",
+      "whole_rms": 0.0035355339070662667
+    },
+    {
+      "active_band_level_db": 69.99789868846275,
+      "active_level_db": 70.00000000278479,
+      "active_rms": 0.03162277661182238,
+      "condition": {
+        "gap_ms": 100,
+        "id": "c_l70_pair_g100",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l70_pair_g100.f32",
+      "out_of_band_power_fraction": 0.0004837284690034638,
+      "peak": 0.11560996621847153,
+      "sha256": "b5992dc9db482743ee0ef1804bba09da2cafad0d2e181c702c54ec600098b29e",
+      "whole_rms": 0.005000000001603051
+    },
+    {
+      "active_band_level_db": 69.99789868846275,
+      "active_level_db": 70.00000000278479,
+      "active_rms": 0.03162277661182238,
+      "condition": {
+        "gap_ms": 250,
+        "id": "c_l70_b_g250",
+        "kind": "b",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l70_b_g250.f32",
+      "out_of_band_power_fraction": 0.0004837284690034638,
+      "peak": 0.11560996621847153,
+      "sha256": "887ec1b7789675305189c675d6bee2a9670ffa8d5c79c106c6b969bc3c12f65a",
+      "whole_rms": 0.0035355339070662667
+    },
+    {
+      "active_band_level_db": 69.99789868846275,
+      "active_level_db": 70.00000000278479,
+      "active_rms": 0.03162277661182238,
+      "condition": {
+        "gap_ms": 250,
+        "id": "c_l70_pair_g250",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l70_pair_g250.f32",
+      "out_of_band_power_fraction": 0.0004837284690034638,
+      "peak": 0.11560996621847153,
+      "sha256": "a350149763279554831ef8367790cfdcaea595df86acc1616e8bbf953c01a263",
+      "whole_rms": 0.005000000001603051
+    },
+    {
+      "active_band_level_db": 69.99789868846275,
+      "active_level_db": 70.00000000278479,
+      "active_rms": 0.03162277661182238,
+      "condition": {
+        "gap_ms": 500,
+        "id": "c_l70_b_g500",
+        "kind": "b",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l70_b_g500.f32",
+      "out_of_band_power_fraction": 0.0004837284690034638,
+      "peak": 0.11560996621847153,
+      "sha256": "9751bc1def1a7178fe5fcf0f8e970db7463fa3f91f35b0ea887bda8cbe3f0c3c",
+      "whole_rms": 0.0035355339070662667
+    },
+    {
+      "active_band_level_db": 69.99789868846275,
+      "active_level_db": 70.00000000278479,
+      "active_rms": 0.03162277661182238,
+      "condition": {
+        "gap_ms": 500,
+        "id": "c_l70_pair_g500",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l70_pair_g500.f32",
+      "out_of_band_power_fraction": 0.0004837284690034638,
+      "peak": 0.11560996621847153,
+      "sha256": "bf1f1f7c1c807d53837a3722f9eeeab4c5357c115f6e852cbed2a19eae769092",
+      "whole_rms": 0.005000000001603051
+    },
+    {
+      "active_band_level_db": 72.99789867077166,
+      "active_level_db": 72.99999998503374,
+      "active_rms": 0.04466835913813032,
+      "condition": {
+        "gap_ms": null,
+        "id": "c_l73_a",
+        "kind": "a",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l73_a.f32",
+      "out_of_band_power_fraction": 0.00048372845520527896,
+      "peak": 0.1633034199476242,
+      "sha256": "80183411be7fdc72851ca3d9dad96d0d8cb82cb82203036e89874fcc130710e4",
+      "whole_rms": 0.004994074373811666
+    },
+    {
+      "active_band_level_db": 72.99789867077166,
+      "active_level_db": 72.99999998503374,
+      "active_rms": 0.04466835913813032,
+      "condition": {
+        "gap_ms": 25,
+        "id": "c_l73_b_g25",
+        "kind": "b",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l73_b_g25.f32",
+      "out_of_band_power_fraction": 0.00048372845520527896,
+      "peak": 0.1633034199476242,
+      "sha256": "766a6a2fa412610e998b71021028083e62dc1ac250f13d750dcf58ac862d7bea",
+      "whole_rms": 0.004994074373811666
+    },
+    {
+      "active_band_level_db": 72.99789867077166,
+      "active_level_db": 72.99999998503374,
+      "active_rms": 0.04466835913813032,
+      "condition": {
+        "gap_ms": 25,
+        "id": "c_l73_pair_g25",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l73_pair_g25.f32",
+      "out_of_band_power_fraction": 0.00048372845520527896,
+      "peak": 0.1633034199476242,
+      "sha256": "95a416093854e587b0588c0f88db3c5d624b07f523d8fc7d04766134282955e4",
+      "whole_rms": 0.0070626877109443795
+    },
+    {
+      "active_band_level_db": 72.99789867077166,
+      "active_level_db": 72.99999998503374,
+      "active_rms": 0.04466835913813032,
+      "condition": {
+        "gap_ms": 50,
+        "id": "c_l73_b_g50",
+        "kind": "b",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l73_b_g50.f32",
+      "out_of_band_power_fraction": 0.00048372845520527896,
+      "peak": 0.1633034199476242,
+      "sha256": "c1863892c69ebde12929f104c7e7659acb0c30a3fce25a17527be1bc51f23508",
+      "whole_rms": 0.004994074373811665
+    },
+    {
+      "active_band_level_db": 72.99789867077166,
+      "active_level_db": 72.99999998503374,
+      "active_rms": 0.04466835913813032,
+      "condition": {
+        "gap_ms": 50,
+        "id": "c_l73_pair_g50",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l73_pair_g50.f32",
+      "out_of_band_power_fraction": 0.00048372845520527896,
+      "peak": 0.1633034199476242,
+      "sha256": "3c293e7692359730545fdea117173a38b25cbd1385681490eecce3271a3f97e6",
+      "whole_rms": 0.0070626877109443795
+    },
+    {
+      "active_band_level_db": 72.99789867077166,
+      "active_level_db": 72.99999998503374,
+      "active_rms": 0.04466835913813032,
+      "condition": {
+        "gap_ms": 100,
+        "id": "c_l73_b_g100",
+        "kind": "b",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l73_b_g100.f32",
+      "out_of_band_power_fraction": 0.00048372845520527896,
+      "peak": 0.1633034199476242,
+      "sha256": "dd620893d41244f84f18224d579a6df647a60b497c74ddd53e2d438f7cd2c45a",
+      "whole_rms": 0.004994074373811665
+    },
+    {
+      "active_band_level_db": 72.99789867077166,
+      "active_level_db": 72.99999998503374,
+      "active_rms": 0.04466835913813032,
+      "condition": {
+        "gap_ms": 100,
+        "id": "c_l73_pair_g100",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l73_pair_g100.f32",
+      "out_of_band_power_fraction": 0.00048372845520527896,
+      "peak": 0.1633034199476242,
+      "sha256": "6fc467198327f7cdeaca35af465cd92a0da8ef07b5b8ace664b82c0627d79291",
+      "whole_rms": 0.0070626877109443795
+    },
+    {
+      "active_band_level_db": 72.99789867077166,
+      "active_level_db": 72.99999998503374,
+      "active_rms": 0.04466835913813032,
+      "condition": {
+        "gap_ms": 250,
+        "id": "c_l73_b_g250",
+        "kind": "b",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l73_b_g250.f32",
+      "out_of_band_power_fraction": 0.00048372845520527896,
+      "peak": 0.1633034199476242,
+      "sha256": "4a148e94e92b55902eaaa70953a255ffaa6e1d8beb8589c0b2f5ab627a4b8c29",
+      "whole_rms": 0.004994074373811666
+    },
+    {
+      "active_band_level_db": 72.99789867077166,
+      "active_level_db": 72.99999998503374,
+      "active_rms": 0.04466835913813032,
+      "condition": {
+        "gap_ms": 250,
+        "id": "c_l73_pair_g250",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l73_pair_g250.f32",
+      "out_of_band_power_fraction": 0.00048372845520527896,
+      "peak": 0.1633034199476242,
+      "sha256": "7d9be717be22884c2298a5a97eb07623c9907064f2b547e100a229e64434db11",
+      "whole_rms": 0.0070626877109443795
+    },
+    {
+      "active_band_level_db": 72.99789867077166,
+      "active_level_db": 72.99999998503374,
+      "active_rms": 0.04466835913813032,
+      "condition": {
+        "gap_ms": 500,
+        "id": "c_l73_b_g500",
+        "kind": "b",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l73_b_g500.f32",
+      "out_of_band_power_fraction": 0.00048372845520527896,
+      "peak": 0.1633034199476242,
+      "sha256": "e56e59b8f6b15b339f722a1f013c014f127354ff52db35c108832a37188079df",
+      "whole_rms": 0.004994074373811665
+    },
+    {
+      "active_band_level_db": 72.99789867077166,
+      "active_level_db": 72.99999998503374,
+      "active_rms": 0.04466835913813032,
+      "condition": {
+        "gap_ms": 500,
+        "id": "c_l73_pair_g500",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 1,
+        "samples": 4000
+      },
+      "file": "c_l73_pair_g500.f32",
+      "out_of_band_power_fraction": 0.00048372845520527896,
+      "peak": 0.1633034199476242,
+      "sha256": "2a03fdfb66ce114a478ccc79e67c5a93c583f5744748b6a1ad0e5302ba270c36",
+      "whole_rms": 0.0070626877109443795
+    },
+    {
+      "active_band_level_db": 66.99789868102928,
+      "active_level_db": 66.99999999542628,
+      "active_rms": 0.022387211373894995,
+      "condition": {
+        "gap_ms": 25,
+        "id": "c_long_l67_pair_g25",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 4000,
+        "realization": 1,
+        "samples": 6000
+      },
+      "file": "c_long_l67_pair_g25.f32",
+      "out_of_band_power_fraction": 0.00048372848625377607,
+      "peak": 0.08184558898210526,
+      "sha256": "5201fc866360b6095713669db0d60ee6ebe060dd671f6d3a519ddc29e8f873d7",
+      "whole_rms": 0.0028901765606373525
+    },
+    {
+      "active_band_level_db": 69.99789868846275,
+      "active_level_db": 70.00000000278479,
+      "active_rms": 0.03162277661182238,
+      "condition": {
+        "gap_ms": 25,
+        "id": "c_long_l70_pair_g25",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 4000,
+        "realization": 1,
+        "samples": 6000
+      },
+      "file": "c_long_l70_pair_g25.f32",
+      "out_of_band_power_fraction": 0.0004837284690034638,
+      "peak": 0.11560996621847153,
+      "sha256": "5bdc3090566fa4b960fead8c345ad7eb4247d111006ae361a143bda30c3f1f9b",
+      "whole_rms": 0.004082482905947516
+    },
+    {
+      "active_band_level_db": 72.99789867077166,
+      "active_level_db": 72.99999998503374,
+      "active_rms": 0.04466835913813032,
+      "condition": {
+        "gap_ms": 25,
+        "id": "c_long_l73_pair_g25",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 4000,
+        "realization": 1,
+        "samples": 6000
+      },
+      "file": "c_long_l73_pair_g25.f32",
+      "out_of_band_power_fraction": 0.00048372845520527896,
+      "peak": 0.1633034199476242,
+      "sha256": "01f5eb7fb7d77e96642eb1dc23166cf9638a1437cdd4f13004c9cfe4e44c3be8",
+      "whole_rms": 0.0057666603681463535
+    }
+  ],
+  "protocol_sha256": "6cb71465a23425f952a34941f0f5836db481c2485cc496baccf3a61acd28b486"
+}

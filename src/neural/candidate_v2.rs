@@ -1,3 +1,5 @@
+//! Historical algebraic candidate descriptor, retained for schema 4–7 replay.
+//! New CandidateV2 evaluations use `candidate_dynamics` (schema 8).
 use crate::auditory::{LatentStateEstimate, TemporalModulationFeatures};
 use crate::brain_type::BrainType;
 use serde::{Deserialize, Serialize};

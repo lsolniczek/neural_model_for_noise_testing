@@ -1,0 +1,19 @@
+{
+  "python": {
+    "command": "python -m unittest discover -s tests -p test_*.py -v",
+    "passed": 190,
+    "new_KV2TM_tests": 27,
+    "log": "python-tests.log",
+    "log_sha256": "60376699a717dfa901d854f234d38770909f225f9f95e22c6374aa8b0961efd9"
+  },
+  "rust": {
+    "command": "cargo test --locked --offline --bin p12_kv2tm_bridge",
+    "passed": 3,
+    "log": "rust-tests.log",
+    "log_sha256": "b6f2fcc0db1b40f96fa2d70773d2cf4e4698876808f71c697a7cb1fac14fb6e9"
+  },
+  "release_build": "passed",
+  "model_replay": "replay_verification.json",
+  "scope": "software_and_reproducibility_not_human_validation",
+  "network_used_by_unit_tests": false
+}

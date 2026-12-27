@@ -1,0 +1,621 @@
+{
+  "absolute_latency": null,
+  "candidate_snapshot": {
+    "config": {
+      "integration_substeps": 4,
+      "noise_std": 0.015,
+      "parameter_seed": null
+    },
+    "end_guard_secs": 0.006,
+    "evidence": "engineering_prior_unvalidated",
+    "fhn_readout_a_b_epsilon_timescale_inputscale": [
+      0.7,
+      0.8,
+      0.08,
+      300.0,
+      1.5
+    ],
+    "fhn_readout_gain": 2.0,
+    "initial_e_i": [
+      0.1,
+      0.1
+    ],
+    "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+    "integrator": "rk4_zero_order_hold_v1",
+    "neutral_arousal": 0.5,
+    "noise_tau_secs": 0.02,
+    "output_unit": "dimensionless_population_difference",
+    "parameters": {
+      "arousal_gain": 0.8,
+      "baseline_excitation": 0.8,
+      "input_gain": 4.0,
+      "tau_e_secs": 0.008,
+      "tau_i_secs": 0.012
+    },
+    "priors": {
+      "arousal_gain": {
+        "high": 0.96,
+        "low": 0.6400000000000001
+      },
+      "baseline_excitation": {
+        "high": 0.96,
+        "low": 0.6400000000000001
+      },
+      "input_gain": {
+        "high": 4.8,
+        "low": 3.2
+      },
+      "tau_e_secs": {
+        "high": 0.0096,
+        "low": 0.0064
+      },
+      "tau_i_secs": {
+        "high": 0.0144,
+        "low": 0.009600000000000001
+      }
+    },
+    "revision": "candidate_wc_ei_v1",
+    "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+    "sigmoid_thresholds": [
+      3.0,
+      3.0
+    ],
+    "start_guard_secs": 1.0,
+    "weights_ee_ei_ie_ii": [
+      8.0,
+      10.0,
+      10.0,
+      2.0
+    ]
+  },
+  "conditions": [
+    {
+      "assr": {
+        "carrier_hz": 5000.0,
+        "config": {
+          "cycles_per_window": 4.0,
+          "estimator": "hann_complex_demodulation_nonoverlapping_v1",
+          "family_alpha": 0.05,
+          "family_comparisons": 1,
+          "minimum_independent_trials": 8,
+          "minimum_snr_db": 6.0,
+          "minimum_window_secs": 0.5,
+          "minimum_windows": 2,
+          "pipeline_end_guard_secs": 0.006,
+          "pipeline_start_guard_secs": 1.0,
+          "revision": "rendered_assr_v1",
+          "surrogate_count": 999,
+          "surrogate_seed": 505
+        },
+        "ear": "protocol",
+        "level_profile_id": "virtual-reference-v1",
+        "rates": [
+          {
+            "absolute_latency_ms": null,
+            "analyzed_trials": 16,
+            "control_status": "missing_matched_control",
+            "control_total_power_delta": null,
+            "cycle_jitter_ms": null,
+            "duration_secs": 16.0,
+            "evoked_power": null,
+            "independent_trial_status": "no_reference",
+            "independent_trials": 0,
+            "itpc": null,
+            "lag_modulo_period_ms": null,
+            "latency_status": "phase_modulo_period_only_no_cycle_markers",
+            "mean_phase_rad": null,
+            "phase_randomization_p": null,
+            "ppc": null,
+            "ppc_jackknife_standard_error": null,
+            "rayleigh_resolution_hz": 0.0625,
+            "reference_peak_amplitude": 0.0,
+            "reference_snr_db": null,
+            "response_peak_amplitude": 0.000011529779047530376,
+            "response_snr_db": -3.306052288899377,
+            "status": "no_reference",
+            "synchronized_after_family_correction": null,
+            "target": {
+              "frequency_hz": 40.0,
+              "origin": "protocol"
+            },
+            "time_plv": null,
+            "total_power": 8.584022033033116e-11,
+            "trial_lag_circular_sd_ms": null,
+            "valid_windows": 0,
+            "window_secs": 0.5
+          }
+        ],
+        "reference_id": "reconstructed_pooled_audio_envelope",
+        "response_source": "candidate_dynamic",
+        "response_unit": "dimensionless_population_difference",
+        "sample_rate_hz": 1000.0,
+        "scope": "monaural_envelopes_only_central_binaural_beats_not_modeled",
+        "stimulus_status": "targets_supplied",
+        "trials": [
+          {
+            "id": "model_replica_0",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "476c63c37bb5c2c898eaf890c76d9834dbd7a1303ed45e6c21554f7014d765ad",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_1",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "3f78e18b90c14349624bd9e70faca819e526d6ba5bacc7927f78c91d105c2762",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_2",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "8891585faf62ed0ed20e992914d46247fec850a32a910dfc3bf5c9226fff2694",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_3",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "80f0cd1214c40e7da75e6cabeb0041c386a4f18d43f15b9085fef3f754f714b2",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_4",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "35ddaa0f592c365e6be4c4d0841ec4becc577f26d57ace248a191e6d74672678",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_5",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "c2a8d9b85c4476ffd947ce6cf77f6c2674c345870eda82ef3dbd29cd5bd78fbd",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_6",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "0f551bc8fe46a17cfaee6dc49502ae3ba879ed7ca07985f0227fd0a7c5f39075",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_7",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "bc7981c8c05e0f89598f6eb4f5b02eae648a08938c9984b3741bb1f285f56e6c",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_8",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "321a19f12235fec4dc354bdd11ee0976a3d0b67c88cde4da6e6a5a9e29fe1020",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_9",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "d8f71e04043ca9eb1069e30545f8e0c5dbacb4ba4b8057e50fb1922cab39ad4d",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_10",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "ea746b3ad93df12c14bc1a2fc98e970c1459ec1efc06e10123aaeccb06afbc95",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_11",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "85fce31a477ec1f1f670f0285282e0503edaeac0796b39045a165f82548d2d3b",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_12",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "1ad412b872eb909ab03184627c84eda1285d0d577b3feb3cfeafffa957136e37",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_13",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "e81643b789d6baa38ed1282d27b7352ee921e361b8490f1e5897eb173dbef165",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_14",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "1d177f437a4d44e0b355bc747de0fdacef51c925cb67fc25e20ab30cc1321b43",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_15",
+            "independent": true,
+            "reference_blake3": "4d9571613bb52d6cdee0e7b112ea30fa6b94390fdeafcf6525988d7a6353aadd",
+            "response_blake3": "22216669e41ef0e5d7bf08a1416e7612f94b4d6c8ae7a037cac88f6c4520d61d",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          }
+        ]
+      },
+      "audio_blake3": "3ff7cbd67261b103e438e64c0d07314f5a7e742a1d31cb76ad5279af59209d26",
+      "condition": "Rest",
+      "features": {
+        "acoustic_power": 0.0,
+        "candidate_power": 8.584022033033116e-11,
+        "linear_power": 0.0
+      },
+      "input_blake3": "3ff01d98d494716a39103c05052389756005f75cfc5d24c065cb7b81967aee44",
+      "response_blake3": [
+        "0e7c91dde0f6474fc507860f799b62c4cd923498eb010fe9a89a4e302b439ba9",
+        "6ccb3880602fc0e0429f7fb30a701b7d79903b8b1f840aa42c3e28e7b25cd47b",
+        "2dcd42e30eed78c0848df182f7fdeaff1faa9314cbec92a5c4e91bdb25c4f24b",
+        "652b9ae79c0ab22aa8b459afa13784e93d5c976db684c050148733d29be59dc7",
+        "2370215aee131b3338751119572c6d01db123456b769ed131620c027bdf13954",
+        "5a86158eb0d3d69e23ebf971ce9fe55dd78af26d2e7e9462e8062c97a2659c81",
+        "5397ac992d72ef4097512eae96e0dca412787ed2a0cee2d89409b53cb707c54a",
+        "1ed2c768a0d222fd82b3ce5c18cbfd194cc69be63d44ae2cd8f8c732ab06ef1e",
+        "32a9e7adce4c3a7a6bb4a86dc3ad516f98dce5c78405f709aa722b5559979b3f",
+        "4548fd89e312090e37d5bab6f03a3dc80fd90594c684cf9c1cbc33d8c9399400",
+        "8570fa2c74c0808afd23b160d41fdb68a11f827895c5fcc7a5b555c8e6d281a8",
+        "13be574834245fd6b0d93cb41bd395949110fc1931667b267b46c81cbd94e4fb",
+        "b0914830d8c8d849b6a49481d79012b6f1037a4c57b4268b7011b2e03db066f6",
+        "d1963ae02b685db2757725a0c8f821036ebf155f0e440ce62d8e2462a4b1788a",
+        "b2f7b497678968b2ef593aac6a6c3edb58414a758684dbc166a8c31b88b6dd71",
+        "fe70066a13892dd9cb61cb6ab17e301a9768f9e53c991f9a93721d1d6ed2e371"
+      ]
+    },
+    {
+      "assr": {
+        "carrier_hz": 5000.0,
+        "config": {
+          "cycles_per_window": 4.0,
+          "estimator": "hann_complex_demodulation_nonoverlapping_v1",
+          "family_alpha": 0.05,
+          "family_comparisons": 1,
+          "minimum_independent_trials": 8,
+          "minimum_snr_db": 6.0,
+          "minimum_window_secs": 0.5,
+          "minimum_windows": 2,
+          "pipeline_end_guard_secs": 0.006,
+          "pipeline_start_guard_secs": 1.0,
+          "revision": "rendered_assr_v1",
+          "surrogate_count": 999,
+          "surrogate_seed": 505
+        },
+        "ear": "protocol",
+        "level_profile_id": "virtual-reference-v1",
+        "rates": [
+          {
+            "absolute_latency_ms": null,
+            "analyzed_trials": 16,
+            "control_status": "missing_matched_control",
+            "control_total_power_delta": null,
+            "cycle_jitter_ms": null,
+            "duration_secs": 16.0,
+            "evoked_power": null,
+            "independent_trial_status": "low_snr",
+            "independent_trials": 12,
+            "itpc": null,
+            "lag_modulo_period_ms": null,
+            "latency_status": "phase_modulo_period_only_no_cycle_markers",
+            "mean_phase_rad": null,
+            "phase_randomization_p": null,
+            "ppc": null,
+            "ppc_jackknife_standard_error": null,
+            "rayleigh_resolution_hz": 0.0625,
+            "reference_peak_amplitude": 0.00023452861775358514,
+            "reference_snr_db": 107.40391687911637,
+            "response_peak_amplitude": 0.00003716710632149266,
+            "response_snr_db": 8.3783051171512,
+            "status": "low_snr",
+            "synchronized_after_family_correction": null,
+            "target": {
+              "frequency_hz": 40.0,
+              "origin": "protocol"
+            },
+            "time_plv": null,
+            "total_power": 7.351199412880591e-10,
+            "trial_lag_circular_sd_ms": null,
+            "valid_windows": 384,
+            "window_secs": 0.5
+          }
+        ],
+        "reference_id": "reconstructed_pooled_audio_envelope",
+        "response_source": "candidate_dynamic",
+        "response_unit": "dimensionless_population_difference",
+        "sample_rate_hz": 1000.0,
+        "scope": "monaural_envelopes_only_central_binaural_beats_not_modeled",
+        "stimulus_status": "targets_supplied",
+        "trials": [
+          {
+            "id": "model_replica_0",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "3f9a8f9b818d3e5bcd7873c7d84b4fcaba22de18e855deef2c4a984d703ff84c",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_1",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "b328d630ede2f3d49f057aecd76750575429b08a2e053e95f0233082ac909c38",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_2",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "5bd322cf284c572988c4edf042b429d3a3313c1324fb81f3abc13269cf2708fa",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_3",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "091dd18e7082ccd461e8a85a9cb31f3cd74ae40248bdd0b57831fb5eaae9bd78",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_4",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "703646efd163d073ab0611b85e0ade4e63ef3c4c1c3a9c2b5771ed604409a9ff",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_5",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "97a3030af722f4bcabca05adac7cf1301f1aa8bf4526caf00be91fdb8f96593f",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_6",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "e348a6dbeba8b17992c7602e39c0124b88cb12020e78d4b9e21011dbaf750d57",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_7",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "c91f38604079518b648e3c1037792ec7153fde5e596d3f4cedfddc956aea4dcf",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_8",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "3dc1ad0531720fdd502f3e2ad150424c0cee414bb0957256814fb4ab4c2259ce",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_9",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "db0c65faca91b420aee26c34a0957890c6afb1f1e5f45e76fc07a554672cdb93",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_10",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "90c431730f234126cf4410d4a0eec837374b08f30c2c0c21a9f3f31a06092a43",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_11",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "271caeef9d4c255c59da7d8deb591c5ff57010dfa4285f1d915e11453669c71f",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_12",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "07d07424a7ce5272e2d01c8cad6bd14b03a891f31bbdc1d5b98c2393522eedf5",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_13",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "aca892cfcc9ffa9192f336c573c426e8574848fd8f5b2af735cb8e497c4445ba",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_14",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "1486920f05ef41cb948ba218369e5da6043515bc7aa2e8987207d37129d78453",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "model_replica_15",
+            "independent": true,
+            "reference_blake3": "017dbd050435097820e6e69838ee20e5080ab339fcd1c548605f1290cb2b7c28",
+            "response_blake3": "b82fed5fae62b94dbed9397d4f57efe04d4aa6abe9b8279dbe900a7b37eb1cba",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          }
+        ]
+      },
+      "audio_blake3": "ffc166bb869cb2fa3c3660006f63c5bea32719a13d83374f762673edc7e4ca0b",
+      "condition": "Stimulus",
+      "features": {
+        "acoustic_power": 8.000000076420418e-6,
+        "candidate_power": 7.351199412880591e-10,
+        "linear_power": 3.778693181845803e-9
+      },
+      "input_blake3": "ff3d81834a842107ea49060f6ab30d19f2f9590c148188b10d7255bff83cdd4c",
+      "response_blake3": [
+        "bcb7f441d4ffe23ff7ac6b4d21a7cc7f73852a934e6d303576ff2f349fec97c8",
+        "52951b8e5079e352923fe300f933d2157189c24c082823cb59ea768ec2f6d342",
+        "54f3aee96ad0576fdee4ff01684c10bdf70d4df13b9a74b41684e65993861398",
+        "5a36fd585369b8746f503f96e25befaa6badbb32fb7f20264d9f2da3f35a0f3b",
+        "057612c6e0b9964f182a7aaf350c0b73aed10e66584117ed11e573d642932261",
+        "9fd1b42306b9187667f6b1bf9fa46bff6ff8ff0e41f61e7c7be175071d969288",
+        "487d608c01288d1f7dc78aaadde215931e88e5f418b167a8f31ab7ec3dc6a5c5",
+        "35954b74a3ef8a8fdfa43b6126369469b8fc240b197a7adfc2e9a00cbcae3fb5",
+        "cbed154ad94255a809fb2f66f65553b827d6ab74c82f2a6474a067ebc47a112e",
+        "bf21908f1751e0e234c66f410daadc96fd5292bc076a4b442829eaaac131bcdd",
+        "8c6111831de781c48719d550a1a1e8c5db73457ec90615cc3b7f15d444578296",
+        "1f8df28a638800ace770378cd97286052d4f0d5d8bbbf7c43eaff9472169d9de",
+        "a0383b1fbf31829c49c9fd613e8520821a48a678d12e8d6545beb1b38da380aa",
+        "4f447db5770ac56f16c76b0651c2524ebf304c1fcd3eecefd02bf7ee8430d9fa",
+        "e3c71dfb891922d0362858374093723790dac43aaa053e0d5fc4ec3239d8ef32",
+        "e1a09b6430da161a7fa775a689320d2ab2bc999b4ad0e236b81b1b569d331783"
+      ]
+    }
+  ],
+  "level_profile": {
+    "frequency_response": [
+      {
+        "frequency_hz": 50.0,
+        "left_offset_db": 0.0,
+        "right_offset_db": 0.0
+      },
+      {
+        "frequency_hz": 8000.0,
+        "left_offset_db": 0.0,
+        "right_offset_db": 0.0
+      }
+    ],
+    "id": "virtual-reference-v1",
+    "kind": "virtual_reference",
+    "reference_point": "virtual_model",
+    "reference_signal": {
+      "frequency_hz": 1000.0,
+      "left_level_db_spl": 70.0,
+      "right_level_db_spl": 70.0,
+      "rms_dbfs": -20.0
+    },
+    "sample_rate_hz": 48000,
+    "schema_version": 1,
+    "valid_range": {
+      "max_frequency_hz": 8000.0,
+      "max_level_db_spl": 90.0,
+      "min_frequency_hz": 50.0,
+      "min_level_db_spl": 0.0
+    }
+  },
+  "linear_model": "first_order_lowpass_10ms_on_same_pooled_input",
+  "physical_level": null,
+  "protocol_sha256": "04a3774215b0dc35d94c983d5340d9dcf015015b16a1412f6f2bd2775e15eb10",
+  "revision": "p12_reconstructed_audio_bridge_v1",
+  "scope": "condition_descriptors_not_subject_specific_eeg_or_preset_score",
+  "source_hashes": {
+    "assr": "8ec815956832b629ffb30d72a8d222fccd4969303840ac5c92557a572cae2d78",
+    "auditory": "feb618aa8428ee1e4edcc14e0b6b6d6968a70be1d3ff9642618d33cafeb8cc32",
+    "bridge": "68215047994daee4fd4627432c6a73049a87ee45f8befce221a4dd983d93595d",
+    "candidate": "3296dbccd7c3e39c1b9dfeaeeb373cb008f4f381ef72ecf3a19194689cbf0c39",
+    "cargo_lock": "2a15924dbb98e274e43e0c1da979d2bc33a3573be7e7aafb4aec4c64e616d82c"
+  },
+  "stimulus_origin": "reconstructed_not_original_audio"
+}

@@ -1,0 +1,6 @@
+{
+  "full_S3_source_reprocessed": true,
+  "all_trials_QC_measurements_and_block_audits_identical": true,
+  "coefficients_identical": true,
+  "replayed_coefficients_sha256": "47bd8be1011c57710f7668f6c2875380b7589e053e2f86395e3c932df69bc0f8"
+}

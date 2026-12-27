@@ -1,4 +1,5 @@
 pub mod assr;
+pub mod assr_analysis;
 pub mod candidate_features_v1;
 pub mod crossover;
 pub mod decimation;

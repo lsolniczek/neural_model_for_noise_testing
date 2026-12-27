@@ -1,0 +1,21 @@
+{
+  "artifacts_sha256": {
+    "INTERPRETATION.md": "1d2535899005c159da6b0e138f62d28c75fd9a94d179af50568c530c32413339",
+    "baseline_features.json": "b5fbee33bbc268aa44279c7034e574a1d76c0048859c35b931a9690ae82ec577",
+    "budget.json": "398c690ef78f029bf38d828b2ac41d30ce8ae138e53650ee4e4af0d72fbefa9d",
+    "build.log": "89e4cd928af24c3a6129ab97a311e7e1479ef1bcebe90fa3581ce3a3b5341b4b",
+    "comparison.json": "62dcdd0f81109877b1090994cf800c7696bfd221bcf5ac319f18c951a56e00ab",
+    "design_seal.json": "96a5a6049792105885dc9b3e71f3288937a54fd1a21d81e2e503820306a92468",
+    "environment.json": "f5ec8b5b76fb381dd38dc7560d8d6cceb37a677403a4b821a769434c564a1e65",
+    "execution.json": "c68961a0a6569c8c47caf297122d7617a10752e755fb7128b9dabf0cfa9c94e3",
+    "features.json": "405fe496802d360eb2f061d2eec21719023bc9caa985c5a6e2da3c25a0ac03c3",
+    "model_manifest.json": "4d8f4cc3a5c10d6dacc2b82138e25c18e11f6c8fed8c50b2d115715a1899240d",
+    "protocol.json": "19f433c64caeb39d0d14d20e2227851002799be92a15f589d47bb3f43464f179",
+    "replay_manifest.json": "a30ae5355ab0d5fac5a77a58b2a767006e4e764ba446c93955a17518093faf6c",
+    "resource_usage.json": "f3b99901102c085412a1f12f0aa13f31ba06588bde3f1c27b0dabd20e046ed4e",
+    "screen.png": "62d813a54b93bc1ca7ee8878eeaad06a75d12f50f24a410f4657a562031ebc35",
+    "screen.svg": "3384dbcfc5f6336326a86f0ab0a2cfb85eb629be0f2837b583357feb0897a528",
+    "source_manifest.json": "a1d48a966c4800dc7190e512fc2244271a882267b647f45646d5e3b7020876b9",
+    "verification.json": "0866fcae6e69f18587b83b2ebff929f5d994b261a409dfb280b6feeee6513d26"
+  }
+}

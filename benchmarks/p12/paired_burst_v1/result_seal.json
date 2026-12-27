@@ -1,0 +1,24 @@
+{
+  "artifacts_sha256": {
+    "INTERPRETATION.md": "cc63bd25ceffa86be3feea7f0323b8eabf67472479ddaadeef520e6808915611",
+    "audio_manifest.json": "91fb309d419206358a6d799543e728038eb7a40e2f6ab376ad6c7437035db035",
+    "budget.json": "a73e1804a8ca0fd54303096a0066aaaf3088c4484d65afffec3a09564b114150",
+    "build.log": "f923191f567323dd377851f73ce99f576f3d3c26de1c0010de5d61bd8cfc93e5",
+    "compatibility_manifest.json": "ee65d77e9446d6e5f3610408add1e9bd45c27ed39b98a06639a29ce1cb0a670b",
+    "compatibility_replay_manifest.json": "363021a2b8914be147646d4723eac4b1e845cc3c07c44ee04d3ec0666a94fe6c",
+    "confirmation.json": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed",
+    "decision.json": "b4cc9ef12f5e4daf18e2edd539d1c2365a9118bccb8a65541d0f0697c4d0a6be",
+    "design_seal.json": "043a9a76393555b7e969a543f05e4f08229fa63944f9d7c3822b6bade72e1a8b",
+    "development.json": "a2639484b0efd5746bf234678cd4716f53d726c41fd84858a473997916fc5567",
+    "development_manifest.json": "8c2608ab9981d24d1344d6c3a85b5593d7071fc9fc05f6e4a6d21d8aae68dbc2",
+    "development_replay_manifest.json": "708142466a206ed67b8297200bbab2d78d3466022c5046db46010994520e5d7f",
+    "environment.json": "718b1b3110005fd35d01a974991cb5e4aeac1041d574d6a78972c8f05166bc34",
+    "long_development_manifest.json": "d90195b80e9b3c0648a2777f42551c5f04d1ee5776c29887bbb305c80cc0118f",
+    "long_development_replay_manifest.json": "11979e3d6e6d3144905e1145a431976754d2c812cec23c22bd42c95c38070f28",
+    "protocol.json": "6cb71465a23425f952a34941f0f5836db481c2485cc496baccf3a61acd28b486",
+    "resource_usage.json": "58a529bb1bdee19f1672ee06822f3b83c72426b3fa4fe45fc7ea67a5db577c17",
+    "screen.png": "b7b091a54198db524d146174b7ff5ab02ee322cdbe0701b1e1f42b19dacc2c38",
+    "screen.svg": "073c411fea8d2ee10613b73f71e222956720b34253a9d20925e799cb05af0653",
+    "verification.json": "3945a29fbcfd325a4d9f3947302b78955789203b01d182ea472b0637a71f5d4b"
+  }
+}

@@ -1,5 +1,6 @@
 pub mod aperiodic;
 pub mod candidate_v2;
+pub mod candidate_dynamics;
 pub mod fhn;
 pub mod jansen_rit;
 pub mod performance;

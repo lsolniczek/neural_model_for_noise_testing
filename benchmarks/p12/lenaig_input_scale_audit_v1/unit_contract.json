@@ -1,0 +1,16 @@
+{
+  "digital_sample": "PCM16 / 32768; full-scale magnitude 1",
+  "digital_RMS_dBFS": "20*log10(RMS(sample)); reference RMS -20 dBFS = 0.1",
+  "pascals_per_digital_unit": "20e-6 * 10**(reference_level/20) / 0.1; virtual here",
+  "channel_filter_gain": "2*(1-decay)**4; approximately peak amplitude at channel centre",
+  "channel_profile_gain": "Pa_per_digital_unit * 10**(offset_at_CF/20) / peak_Pa_of_85dB_tone",
+  "channel_envelope_unit": "dimensionless pressure-amplitude ratio, not spikes/s",
+  "channel_frequency_response": "profile evaluated at centre; no measured outer/middle-ear reconstruction",
+  "pooling": "mean of positive FIR-decimated envelopes; one division by 32",
+  "compression": "x/(1+x); half saturation x=1 in pooled dimensionless units",
+  "neural_stimulus_increment": "input_gain*x/(1+x); frozen input_gain=4",
+  "neural_noise": "additive OU drive; SD=0.015, tau=0.02s; not EEG sensor noise",
+  "neural_drive_unit": "dimensionless sigmoid argument increment",
+  "reference_85dB_pool_gain_and_OU_evidence": "engineering assumptions; not a physiological calibration",
+  "measured_SPL_or_firing_rate_claim": false
+}

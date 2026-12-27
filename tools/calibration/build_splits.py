@@ -5,6 +5,7 @@ import argparse
 import csv
 import json
 import random
+import math
 from collections import defaultdict
 from pathlib import Path
 from typing import Dict, List, Set
@@ -20,6 +21,8 @@ def _participant_index(trials: List[Dict[str, str]]) -> Dict[str, str]:
     for row in trials:
         pid = row["participant_id"]
         cohort = row.get("cohort", "unknown")
+        if not pid or (pid in idx and idx[pid] != cohort):
+            raise ValueError("Empty participant or inconsistent cohort")
         if pid not in idx:
             idx[pid] = cohort
     return idx
@@ -33,12 +36,16 @@ def build_grouped_splits(
 ) -> Dict:
     if k_folds < 2:
         raise ValueError("k_folds must be >= 2")
+    if not math.isfinite(holdout_frac) or not 0 <= holdout_frac < 1:
+        raise ValueError("holdout_frac must be finite and in [0, 1)")
     rng = random.Random(seed)
     by_cohort: Dict[str, List[str]] = defaultdict(list)
     participants = _participant_index(trials)
     for pid, cohort in participants.items():
         by_cohort[cohort].append(pid)
-    for plist in by_cohort.values():
+    for cohort in sorted(by_cohort):
+        plist = by_cohort[cohort]
+        plist.sort()
         rng.shuffle(plist)
 
     holdout: Set[str] = set()
@@ -64,8 +71,10 @@ def build_grouped_splits(
     fold_buckets: List[Set[str]] = [set() for _ in range(effective_k)]
     for cohort in sorted(dev_by_cohort.keys()):
         plist = sorted(dev_by_cohort[cohort])
-        for i, pid in enumerate(plist):
-            fold_buckets[i % effective_k].add(pid)
+        rng.shuffle(plist)
+        for pid in plist:
+            bucket = min(range(effective_k), key=lambda i: (len(fold_buckets[i]), i))
+            fold_buckets[bucket].add(pid)
 
     non_empty_buckets = [b for b in fold_buckets if b]
     if not non_empty_buckets:

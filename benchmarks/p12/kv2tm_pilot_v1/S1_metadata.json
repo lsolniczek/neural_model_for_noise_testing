@@ -1,0 +1,2888 @@
+{
+  "participant": "S1",
+  "blocks": [
+    "S1/20160301_1229.csv.gz",
+    "S1/20160301_1317.csv.gz",
+    "S1/20160301_1332.csv.gz",
+    "S1/20160301_1348.csv.gz",
+    "S1/20160301_1405.csv.gz"
+  ],
+  "trials": [
+    {
+      "block": 1,
+      "condition": 0,
+      "level": 0,
+      "trigger_ordinal": 1,
+      "log_time_seconds": 0.0,
+      "target_side_code": 0,
+      "synchronization": true
+    },
+    {
+      "block": 1,
+      "condition": 0,
+      "level": 0,
+      "trigger_ordinal": 2,
+      "log_time_seconds": 0.152435529,
+      "target_side_code": 0,
+      "synchronization": true
+    },
+    {
+      "block": 1,
+      "condition": 0,
+      "level": 0,
+      "trigger_ordinal": 3,
+      "log_time_seconds": 0.304790692,
+      "target_side_code": 0,
+      "synchronization": true
+    },
+    {
+      "block": 1,
+      "condition": 1,
+      "level": 3,
+      "trigger_ordinal": 4,
+      "log_time_seconds": 1.511756182,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 1,
+      "level": 3,
+      "trigger_ordinal": 5,
+      "log_time_seconds": 15.617895733,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 3,
+      "level": 3,
+      "trigger_ordinal": 6,
+      "log_time_seconds": 29.724623153,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 1,
+      "level": 1,
+      "trigger_ordinal": 7,
+      "log_time_seconds": 43.831276159,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 5,
+      "level": 5,
+      "trigger_ordinal": 8,
+      "log_time_seconds": 57.937246124,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 1,
+      "level": 4,
+      "trigger_ordinal": 9,
+      "log_time_seconds": 72.043858428,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 4,
+      "level": 4,
+      "trigger_ordinal": 10,
+      "log_time_seconds": 86.149640302,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 2,
+      "level": 1,
+      "trigger_ordinal": 11,
+      "log_time_seconds": 100.255457547,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 2,
+      "level": 1,
+      "trigger_ordinal": 12,
+      "log_time_seconds": 114.361850623,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 6,
+      "level": 3,
+      "trigger_ordinal": 13,
+      "log_time_seconds": 128.468494322,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 4,
+      "level": 5,
+      "trigger_ordinal": 14,
+      "log_time_seconds": 142.574849958,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 2,
+      "level": 5,
+      "trigger_ordinal": 15,
+      "log_time_seconds": 156.681136107,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 1,
+      "level": 5,
+      "trigger_ordinal": 16,
+      "log_time_seconds": 170.787814123,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 6,
+      "level": 5,
+      "trigger_ordinal": 17,
+      "log_time_seconds": 184.894234602,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 5,
+      "level": 1,
+      "trigger_ordinal": 18,
+      "log_time_seconds": 199.000603293,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 6,
+      "level": 2,
+      "trigger_ordinal": 19,
+      "log_time_seconds": 213.107240431,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 2,
+      "level": 3,
+      "trigger_ordinal": 20,
+      "log_time_seconds": 227.213618006,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 3,
+      "level": 5,
+      "trigger_ordinal": 21,
+      "log_time_seconds": 241.320116338,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 1,
+      "level": 1,
+      "trigger_ordinal": 22,
+      "log_time_seconds": 255.426854905,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 5,
+      "level": 1,
+      "trigger_ordinal": 23,
+      "log_time_seconds": 269.533002351,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 2,
+      "level": 5,
+      "trigger_ordinal": 24,
+      "log_time_seconds": 283.639132036,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 2,
+      "level": 2,
+      "trigger_ordinal": 25,
+      "log_time_seconds": 297.745848556,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 5,
+      "level": 2,
+      "trigger_ordinal": 26,
+      "log_time_seconds": 311.854627384,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 6,
+      "level": 1,
+      "trigger_ordinal": 27,
+      "log_time_seconds": 325.963854764,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 6,
+      "level": 3,
+      "trigger_ordinal": 28,
+      "log_time_seconds": 340.072910017,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 4,
+      "level": 4,
+      "trigger_ordinal": 29,
+      "log_time_seconds": 354.182323794,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 4,
+      "level": 1,
+      "trigger_ordinal": 30,
+      "log_time_seconds": 368.291571655,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 1,
+      "level": 2,
+      "trigger_ordinal": 31,
+      "log_time_seconds": 382.40092494,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 4,
+      "level": 2,
+      "trigger_ordinal": 32,
+      "log_time_seconds": 396.510090271,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 4,
+      "level": 1,
+      "trigger_ordinal": 33,
+      "log_time_seconds": 410.619274178,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 2,
+      "level": 4,
+      "trigger_ordinal": 34,
+      "log_time_seconds": 424.727348659,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 3,
+      "level": 2,
+      "trigger_ordinal": 35,
+      "log_time_seconds": 438.835524313,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 1,
+      "level": 5,
+      "trigger_ordinal": 36,
+      "log_time_seconds": 452.944760482,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 6,
+      "level": 2,
+      "trigger_ordinal": 37,
+      "log_time_seconds": 467.054002684,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 5,
+      "level": 4,
+      "trigger_ordinal": 38,
+      "log_time_seconds": 481.163253848,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 4,
+      "level": 2,
+      "trigger_ordinal": 39,
+      "log_time_seconds": 495.272479331,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 6,
+      "level": 5,
+      "trigger_ordinal": 40,
+      "log_time_seconds": 509.381728,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 3,
+      "level": 4,
+      "trigger_ordinal": 41,
+      "log_time_seconds": 523.490950487,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 6,
+      "level": 4,
+      "trigger_ordinal": 42,
+      "log_time_seconds": 537.598015628,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 3,
+      "level": 1,
+      "trigger_ordinal": 43,
+      "log_time_seconds": 551.70778676,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 5,
+      "level": 3,
+      "trigger_ordinal": 44,
+      "log_time_seconds": 565.818443253,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 6,
+      "level": 1,
+      "trigger_ordinal": 45,
+      "log_time_seconds": 579.927820102,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 1,
+      "level": 2,
+      "trigger_ordinal": 46,
+      "log_time_seconds": 594.037156936,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 5,
+      "level": 5,
+      "trigger_ordinal": 47,
+      "log_time_seconds": 608.146147167,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 5,
+      "level": 2,
+      "trigger_ordinal": 48,
+      "log_time_seconds": 622.255527727,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 2,
+      "level": 4,
+      "trigger_ordinal": 49,
+      "log_time_seconds": 636.364865574,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 3,
+      "level": 4,
+      "trigger_ordinal": 50,
+      "log_time_seconds": 650.473288199,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 3,
+      "level": 5,
+      "trigger_ordinal": 51,
+      "log_time_seconds": 664.583335121,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 5,
+      "level": 4,
+      "trigger_ordinal": 52,
+      "log_time_seconds": 678.69258154,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 2,
+      "level": 3,
+      "trigger_ordinal": 53,
+      "log_time_seconds": 692.801819441,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 2,
+      "level": 2,
+      "trigger_ordinal": 54,
+      "log_time_seconds": 706.911057971,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 4,
+      "level": 3,
+      "trigger_ordinal": 55,
+      "log_time_seconds": 721.020300283,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 5,
+      "level": 3,
+      "trigger_ordinal": 56,
+      "log_time_seconds": 735.129546079,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 3,
+      "level": 2,
+      "trigger_ordinal": 57,
+      "log_time_seconds": 749.238762885,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 4,
+      "level": 3,
+      "trigger_ordinal": 58,
+      "log_time_seconds": 763.348011861,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 3,
+      "level": 1,
+      "trigger_ordinal": 59,
+      "log_time_seconds": 777.455531555,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 3,
+      "level": 3,
+      "trigger_ordinal": 60,
+      "log_time_seconds": 791.56623617,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 4,
+      "level": 5,
+      "trigger_ordinal": 61,
+      "log_time_seconds": 805.674441743,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 1,
+      "level": 4,
+      "trigger_ordinal": 62,
+      "log_time_seconds": 819.78495276,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 1,
+      "condition": 6,
+      "level": 4,
+      "trigger_ordinal": 63,
+      "log_time_seconds": 833.894171087,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 0,
+      "level": 0,
+      "trigger_ordinal": 64,
+      "log_time_seconds": 0.0,
+      "target_side_code": 0,
+      "synchronization": true
+    },
+    {
+      "block": 2,
+      "condition": 0,
+      "level": 0,
+      "trigger_ordinal": 65,
+      "log_time_seconds": 0.152445644,
+      "target_side_code": 0,
+      "synchronization": true
+    },
+    {
+      "block": 2,
+      "condition": 0,
+      "level": 0,
+      "trigger_ordinal": 66,
+      "log_time_seconds": 0.304850231,
+      "target_side_code": 0,
+      "synchronization": true
+    },
+    {
+      "block": 2,
+      "condition": 2,
+      "level": 1,
+      "trigger_ordinal": 67,
+      "log_time_seconds": 1.509692034,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 1,
+      "level": 1,
+      "trigger_ordinal": 68,
+      "log_time_seconds": 15.615257401,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 4,
+      "level": 3,
+      "trigger_ordinal": 69,
+      "log_time_seconds": 29.721607351,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 4,
+      "level": 4,
+      "trigger_ordinal": 70,
+      "log_time_seconds": 43.827530342,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 3,
+      "level": 2,
+      "trigger_ordinal": 71,
+      "log_time_seconds": 57.934268287,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 6,
+      "level": 4,
+      "trigger_ordinal": 72,
+      "log_time_seconds": 72.038678189,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 6,
+      "level": 5,
+      "trigger_ordinal": 73,
+      "log_time_seconds": 86.144776466,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 4,
+      "level": 1,
+      "trigger_ordinal": 74,
+      "log_time_seconds": 100.251110224,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 2,
+      "level": 4,
+      "trigger_ordinal": 75,
+      "log_time_seconds": 114.357769723,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 2,
+      "level": 4,
+      "trigger_ordinal": 76,
+      "log_time_seconds": 128.464157457,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 2,
+      "level": 5,
+      "trigger_ordinal": 77,
+      "log_time_seconds": 142.570543534,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 1,
+      "level": 5,
+      "trigger_ordinal": 78,
+      "log_time_seconds": 156.676734602,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 3,
+      "level": 3,
+      "trigger_ordinal": 79,
+      "log_time_seconds": 170.783510526,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 4,
+      "level": 3,
+      "trigger_ordinal": 80,
+      "log_time_seconds": 184.889903057,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 5,
+      "level": 1,
+      "trigger_ordinal": 81,
+      "log_time_seconds": 198.996624621,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 1,
+      "level": 4,
+      "trigger_ordinal": 82,
+      "log_time_seconds": 213.102919498,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 5,
+      "level": 4,
+      "trigger_ordinal": 83,
+      "log_time_seconds": 227.209320335,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 5,
+      "level": 2,
+      "trigger_ordinal": 84,
+      "log_time_seconds": 241.315766403,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 2,
+      "level": 3,
+      "trigger_ordinal": 85,
+      "log_time_seconds": 255.422303267,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 4,
+      "level": 5,
+      "trigger_ordinal": 86,
+      "log_time_seconds": 269.528007943,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 6,
+      "level": 3,
+      "trigger_ordinal": 87,
+      "log_time_seconds": 283.633712763,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 6,
+      "level": 3,
+      "trigger_ordinal": 88,
+      "log_time_seconds": 297.740394302,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 2,
+      "level": 1,
+      "trigger_ordinal": 89,
+      "log_time_seconds": 311.847209513,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 3,
+      "level": 2,
+      "trigger_ordinal": 90,
+      "log_time_seconds": 325.957432011,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 4,
+      "level": 4,
+      "trigger_ordinal": 91,
+      "log_time_seconds": 340.066621287,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 5,
+      "level": 3,
+      "trigger_ordinal": 92,
+      "log_time_seconds": 354.175754725,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 3,
+      "level": 1,
+      "trigger_ordinal": 93,
+      "log_time_seconds": 368.285159081,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 2,
+      "level": 2,
+      "trigger_ordinal": 94,
+      "log_time_seconds": 382.394255116,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 3,
+      "level": 4,
+      "trigger_ordinal": 95,
+      "log_time_seconds": 396.503546249,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 2,
+      "level": 2,
+      "trigger_ordinal": 96,
+      "log_time_seconds": 410.61112036,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 3,
+      "level": 4,
+      "trigger_ordinal": 97,
+      "log_time_seconds": 424.72184913,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 3,
+      "level": 5,
+      "trigger_ordinal": 98,
+      "log_time_seconds": 438.831231399,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 5,
+      "level": 1,
+      "trigger_ordinal": 99,
+      "log_time_seconds": 452.940438889,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 6,
+      "level": 2,
+      "trigger_ordinal": 100,
+      "log_time_seconds": 467.049755249,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 1,
+      "level": 2,
+      "trigger_ordinal": 101,
+      "log_time_seconds": 481.158960724,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 4,
+      "level": 5,
+      "trigger_ordinal": 102,
+      "log_time_seconds": 495.267289002,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 6,
+      "level": 4,
+      "trigger_ordinal": 103,
+      "log_time_seconds": 509.37724763,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 4,
+      "level": 2,
+      "trigger_ordinal": 104,
+      "log_time_seconds": 523.486480233,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 1,
+      "level": 5,
+      "trigger_ordinal": 105,
+      "log_time_seconds": 537.595653688,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 3,
+      "level": 3,
+      "trigger_ordinal": 106,
+      "log_time_seconds": 551.705108554,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 6,
+      "level": 5,
+      "trigger_ordinal": 107,
+      "log_time_seconds": 565.81443326,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 5,
+      "level": 3,
+      "trigger_ordinal": 108,
+      "log_time_seconds": 579.923700982,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 4,
+      "level": 2,
+      "trigger_ordinal": 109,
+      "log_time_seconds": 594.03279793,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 3,
+      "level": 1,
+      "trigger_ordinal": 110,
+      "log_time_seconds": 608.140888756,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 5,
+      "level": 2,
+      "trigger_ordinal": 111,
+      "log_time_seconds": 622.248117075,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 1,
+      "level": 4,
+      "trigger_ordinal": 112,
+      "log_time_seconds": 636.357339834,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 3,
+      "level": 5,
+      "trigger_ordinal": 113,
+      "log_time_seconds": 650.466550694,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 4,
+      "level": 1,
+      "trigger_ordinal": 114,
+      "log_time_seconds": 664.575777027,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 5,
+      "level": 5,
+      "trigger_ordinal": 115,
+      "log_time_seconds": 678.685027523,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 6,
+      "level": 2,
+      "trigger_ordinal": 116,
+      "log_time_seconds": 692.794251693,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 1,
+      "level": 3,
+      "trigger_ordinal": 117,
+      "log_time_seconds": 706.903283754,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 5,
+      "level": 4,
+      "trigger_ordinal": 118,
+      "log_time_seconds": 721.012807585,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 5,
+      "level": 5,
+      "trigger_ordinal": 119,
+      "log_time_seconds": 735.121996992,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 2,
+      "level": 5,
+      "trigger_ordinal": 120,
+      "log_time_seconds": 749.231194537,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 1,
+      "level": 2,
+      "trigger_ordinal": 121,
+      "log_time_seconds": 763.340438257,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 1,
+      "level": 3,
+      "trigger_ordinal": 122,
+      "log_time_seconds": 777.449714068,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 1,
+      "level": 1,
+      "trigger_ordinal": 123,
+      "log_time_seconds": 791.556689644,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 6,
+      "level": 1,
+      "trigger_ordinal": 124,
+      "log_time_seconds": 805.665929536,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 2,
+      "level": 3,
+      "trigger_ordinal": 125,
+      "log_time_seconds": 819.775173556,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 2,
+      "condition": 6,
+      "level": 1,
+      "trigger_ordinal": 126,
+      "log_time_seconds": 833.884415311,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 0,
+      "level": 0,
+      "trigger_ordinal": 127,
+      "log_time_seconds": 0.0,
+      "target_side_code": 0,
+      "synchronization": true
+    },
+    {
+      "block": 3,
+      "condition": 0,
+      "level": 0,
+      "trigger_ordinal": 128,
+      "log_time_seconds": 0.152429518,
+      "target_side_code": 0,
+      "synchronization": true
+    },
+    {
+      "block": 3,
+      "condition": 0,
+      "level": 0,
+      "trigger_ordinal": 129,
+      "log_time_seconds": 0.304788557,
+      "target_side_code": 0,
+      "synchronization": true
+    },
+    {
+      "block": 3,
+      "condition": 1,
+      "level": 2,
+      "trigger_ordinal": 130,
+      "log_time_seconds": 1.509659514,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 6,
+      "level": 3,
+      "trigger_ordinal": 131,
+      "log_time_seconds": 15.616432982,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 2,
+      "level": 5,
+      "trigger_ordinal": 132,
+      "log_time_seconds": 29.723178289,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 4,
+      "level": 5,
+      "trigger_ordinal": 133,
+      "log_time_seconds": 43.828378045,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 1,
+      "level": 3,
+      "trigger_ordinal": 134,
+      "log_time_seconds": 57.934741959,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 5,
+      "level": 5,
+      "trigger_ordinal": 135,
+      "log_time_seconds": 72.041082267,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 3,
+      "level": 4,
+      "trigger_ordinal": 136,
+      "log_time_seconds": 86.147737175,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 1,
+      "level": 5,
+      "trigger_ordinal": 137,
+      "log_time_seconds": 100.254117126,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 3,
+      "level": 1,
+      "trigger_ordinal": 138,
+      "log_time_seconds": 114.360498182,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 5,
+      "level": 3,
+      "trigger_ordinal": 139,
+      "log_time_seconds": 128.466951245,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 4,
+      "level": 2,
+      "trigger_ordinal": 140,
+      "log_time_seconds": 142.573509195,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 5,
+      "level": 2,
+      "trigger_ordinal": 141,
+      "log_time_seconds": 156.679775949,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 3,
+      "level": 5,
+      "trigger_ordinal": 142,
+      "log_time_seconds": 170.786509466,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 4,
+      "level": 4,
+      "trigger_ordinal": 143,
+      "log_time_seconds": 184.892889823,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 5,
+      "level": 1,
+      "trigger_ordinal": 144,
+      "log_time_seconds": 198.999231181,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 1,
+      "level": 4,
+      "trigger_ordinal": 145,
+      "log_time_seconds": 213.105841026,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 5,
+      "level": 1,
+      "trigger_ordinal": 146,
+      "log_time_seconds": 227.212277586,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 2,
+      "level": 1,
+      "trigger_ordinal": 147,
+      "log_time_seconds": 241.31862565,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 5,
+      "level": 4,
+      "trigger_ordinal": 148,
+      "log_time_seconds": 255.425012773,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 4,
+      "level": 2,
+      "trigger_ordinal": 149,
+      "log_time_seconds": 269.531659237,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 2,
+      "level": 2,
+      "trigger_ordinal": 150,
+      "log_time_seconds": 283.63761603,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 3,
+      "level": 5,
+      "trigger_ordinal": 151,
+      "log_time_seconds": 297.744373154,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 5,
+      "level": 5,
+      "trigger_ordinal": 152,
+      "log_time_seconds": 311.853275928,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 6,
+      "level": 5,
+      "trigger_ordinal": 153,
+      "log_time_seconds": 325.962590587,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 1,
+      "level": 2,
+      "trigger_ordinal": 154,
+      "log_time_seconds": 340.071499724,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 1,
+      "level": 4,
+      "trigger_ordinal": 155,
+      "log_time_seconds": 354.180801063,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 6,
+      "level": 4,
+      "trigger_ordinal": 156,
+      "log_time_seconds": 368.290218624,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 2,
+      "level": 2,
+      "trigger_ordinal": 157,
+      "log_time_seconds": 382.399529379,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 2,
+      "level": 4,
+      "trigger_ordinal": 158,
+      "log_time_seconds": 396.508740462,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 1,
+      "level": 5,
+      "trigger_ordinal": 159,
+      "log_time_seconds": 410.617929842,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 1,
+      "level": 3,
+      "trigger_ordinal": 160,
+      "log_time_seconds": 424.727236387,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 2,
+      "level": 4,
+      "trigger_ordinal": 161,
+      "log_time_seconds": 438.8364459,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 3,
+      "level": 3,
+      "trigger_ordinal": 162,
+      "log_time_seconds": 452.943428677,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 3,
+      "level": 1,
+      "trigger_ordinal": 163,
+      "log_time_seconds": 467.052677411,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 2,
+      "level": 3,
+      "trigger_ordinal": 164,
+      "log_time_seconds": 481.161907829,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 6,
+      "level": 3,
+      "trigger_ordinal": 165,
+      "log_time_seconds": 495.269067716,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 6,
+      "level": 1,
+      "trigger_ordinal": 166,
+      "log_time_seconds": 509.378312346,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 6,
+      "level": 4,
+      "trigger_ordinal": 167,
+      "log_time_seconds": 523.487342168,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 4,
+      "level": 1,
+      "trigger_ordinal": 168,
+      "log_time_seconds": 537.596713007,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 3,
+      "level": 3,
+      "trigger_ordinal": 169,
+      "log_time_seconds": 551.705678782,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 6,
+      "level": 5,
+      "trigger_ordinal": 170,
+      "log_time_seconds": 565.814557035,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 5,
+      "level": 3,
+      "trigger_ordinal": 171,
+      "log_time_seconds": 579.923506462,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 4,
+      "level": 3,
+      "trigger_ordinal": 172,
+      "log_time_seconds": 594.033001031,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 6,
+      "level": 2,
+      "trigger_ordinal": 173,
+      "log_time_seconds": 608.142302413,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 4,
+      "level": 1,
+      "trigger_ordinal": 174,
+      "log_time_seconds": 622.251488579,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 6,
+      "level": 2,
+      "trigger_ordinal": 175,
+      "log_time_seconds": 636.359426807,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 4,
+      "level": 4,
+      "trigger_ordinal": 176,
+      "log_time_seconds": 650.469946164,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 3,
+      "level": 2,
+      "trigger_ordinal": 177,
+      "log_time_seconds": 664.575682254,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 4,
+      "level": 3,
+      "trigger_ordinal": 178,
+      "log_time_seconds": 678.685139574,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 5,
+      "level": 2,
+      "trigger_ordinal": 179,
+      "log_time_seconds": 692.794471324,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 2,
+      "level": 1,
+      "trigger_ordinal": 180,
+      "log_time_seconds": 706.903680591,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 1,
+      "level": 1,
+      "trigger_ordinal": 181,
+      "log_time_seconds": 721.012626229,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 6,
+      "level": 1,
+      "trigger_ordinal": 182,
+      "log_time_seconds": 735.122133305,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 2,
+      "level": 3,
+      "trigger_ordinal": 183,
+      "log_time_seconds": 749.231374242,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 5,
+      "level": 4,
+      "trigger_ordinal": 184,
+      "log_time_seconds": 763.340641413,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 2,
+      "level": 5,
+      "trigger_ordinal": 185,
+      "log_time_seconds": 777.449856792,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 1,
+      "level": 1,
+      "trigger_ordinal": 186,
+      "log_time_seconds": 791.558853403,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 4,
+      "level": 5,
+      "trigger_ordinal": 187,
+      "log_time_seconds": 805.66815676,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 3,
+      "level": 2,
+      "trigger_ordinal": 188,
+      "log_time_seconds": 819.777591658,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 3,
+      "condition": 3,
+      "level": 4,
+      "trigger_ordinal": 189,
+      "log_time_seconds": 833.88656833,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 0,
+      "level": 0,
+      "trigger_ordinal": 190,
+      "log_time_seconds": 0.0,
+      "target_side_code": 0,
+      "synchronization": true
+    },
+    {
+      "block": 4,
+      "condition": 0,
+      "level": 0,
+      "trigger_ordinal": 191,
+      "log_time_seconds": 0.15177349,
+      "target_side_code": 0,
+      "synchronization": true
+    },
+    {
+      "block": 4,
+      "condition": 0,
+      "level": 0,
+      "trigger_ordinal": 192,
+      "log_time_seconds": 0.304127931,
+      "target_side_code": 0,
+      "synchronization": true
+    },
+    {
+      "block": 4,
+      "condition": 2,
+      "level": 5,
+      "trigger_ordinal": 193,
+      "log_time_seconds": 1.509704472,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 5,
+      "level": 2,
+      "trigger_ordinal": 194,
+      "log_time_seconds": 15.61629323,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 2,
+      "level": 3,
+      "trigger_ordinal": 195,
+      "log_time_seconds": 29.722833313,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 2,
+      "level": 4,
+      "trigger_ordinal": 196,
+      "log_time_seconds": 43.829288241,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 6,
+      "level": 1,
+      "trigger_ordinal": 197,
+      "log_time_seconds": 57.935798094,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 2,
+      "level": 3,
+      "trigger_ordinal": 198,
+      "log_time_seconds": 72.042506473,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 4,
+      "level": 5,
+      "trigger_ordinal": 199,
+      "log_time_seconds": 86.148915724,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 4,
+      "level": 4,
+      "trigger_ordinal": 200,
+      "log_time_seconds": 100.255288417,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 1,
+      "level": 5,
+      "trigger_ordinal": 201,
+      "log_time_seconds": 114.361641619,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 2,
+      "level": 2,
+      "trigger_ordinal": 202,
+      "log_time_seconds": 128.468292149,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 2,
+      "level": 2,
+      "trigger_ordinal": 203,
+      "log_time_seconds": 142.574561685,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 4,
+      "level": 4,
+      "trigger_ordinal": 204,
+      "log_time_seconds": 156.680805759,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 5,
+      "level": 4,
+      "trigger_ordinal": 205,
+      "log_time_seconds": 170.787449373,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 5,
+      "level": 5,
+      "trigger_ordinal": 206,
+      "log_time_seconds": 184.894112107,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 3,
+      "level": 4,
+      "trigger_ordinal": 207,
+      "log_time_seconds": 199.000621729,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 3,
+      "level": 3,
+      "trigger_ordinal": 208,
+      "log_time_seconds": 213.10707172,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 6,
+      "level": 2,
+      "trigger_ordinal": 209,
+      "log_time_seconds": 227.213429751,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 3,
+      "level": 1,
+      "trigger_ordinal": 210,
+      "log_time_seconds": 241.32020325,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 4,
+      "level": 1,
+      "trigger_ordinal": 211,
+      "log_time_seconds": 255.426451819,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 3,
+      "level": 2,
+      "trigger_ordinal": 212,
+      "log_time_seconds": 269.532695669,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 2,
+      "level": 5,
+      "trigger_ordinal": 213,
+      "log_time_seconds": 283.639358993,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 3,
+      "level": 1,
+      "trigger_ordinal": 214,
+      "log_time_seconds": 297.745846606,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 6,
+      "level": 4,
+      "trigger_ordinal": 215,
+      "log_time_seconds": 311.855081962,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 6,
+      "level": 1,
+      "trigger_ordinal": 216,
+      "log_time_seconds": 325.962093444,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 6,
+      "level": 5,
+      "trigger_ordinal": 217,
+      "log_time_seconds": 340.07047219,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 1,
+      "level": 5,
+      "trigger_ordinal": 218,
+      "log_time_seconds": 354.178976849,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 5,
+      "level": 3,
+      "trigger_ordinal": 219,
+      "log_time_seconds": 368.28595659,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 5,
+      "level": 4,
+      "trigger_ordinal": 220,
+      "log_time_seconds": 382.395217642,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 5,
+      "level": 2,
+      "trigger_ordinal": 221,
+      "log_time_seconds": 396.504456581,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 1,
+      "level": 3,
+      "trigger_ordinal": 222,
+      "log_time_seconds": 410.613538947,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 1,
+      "level": 1,
+      "trigger_ordinal": 223,
+      "log_time_seconds": 424.722919512,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 5,
+      "level": 1,
+      "trigger_ordinal": 224,
+      "log_time_seconds": 438.832188729,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 2,
+      "level": 4,
+      "trigger_ordinal": 225,
+      "log_time_seconds": 452.941438703,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 4,
+      "level": 5,
+      "trigger_ordinal": 226,
+      "log_time_seconds": 467.050646298,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 3,
+      "level": 5,
+      "trigger_ordinal": 227,
+      "log_time_seconds": 481.159862942,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 1,
+      "level": 3,
+      "trigger_ordinal": 228,
+      "log_time_seconds": 495.268900219,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 6,
+      "level": 5,
+      "trigger_ordinal": 229,
+      "log_time_seconds": 509.378416581,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 6,
+      "level": 3,
+      "trigger_ordinal": 230,
+      "log_time_seconds": 523.487625565,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 1,
+      "level": 2,
+      "trigger_ordinal": 231,
+      "log_time_seconds": 537.596822841,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 1,
+      "level": 1,
+      "trigger_ordinal": 232,
+      "log_time_seconds": 551.70611968,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 3,
+      "level": 2,
+      "trigger_ordinal": 233,
+      "log_time_seconds": 565.815330148,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 3,
+      "level": 5,
+      "trigger_ordinal": 234,
+      "log_time_seconds": 579.924572882,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 6,
+      "level": 3,
+      "trigger_ordinal": 235,
+      "log_time_seconds": 594.033781053,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 1,
+      "level": 2,
+      "trigger_ordinal": 236,
+      "log_time_seconds": 608.142871418,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 5,
+      "level": 1,
+      "trigger_ordinal": 237,
+      "log_time_seconds": 622.252276227,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 2,
+      "level": 1,
+      "trigger_ordinal": 238,
+      "log_time_seconds": 636.361541275,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 1,
+      "level": 4,
+      "trigger_ordinal": 239,
+      "log_time_seconds": 650.470731692,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 6,
+      "level": 4,
+      "trigger_ordinal": 240,
+      "log_time_seconds": 664.58000919,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 3,
+      "level": 4,
+      "trigger_ordinal": 241,
+      "log_time_seconds": 678.689225539,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 3,
+      "level": 3,
+      "trigger_ordinal": 242,
+      "log_time_seconds": 692.796232201,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 4,
+      "level": 1,
+      "trigger_ordinal": 243,
+      "log_time_seconds": 706.903878544,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 4,
+      "level": 3,
+      "trigger_ordinal": 244,
+      "log_time_seconds": 721.014501657,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 4,
+      "level": 2,
+      "trigger_ordinal": 245,
+      "log_time_seconds": 735.123953948,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 5,
+      "level": 5,
+      "trigger_ordinal": 246,
+      "log_time_seconds": 749.229849176,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 5,
+      "level": 3,
+      "trigger_ordinal": 247,
+      "log_time_seconds": 763.339625572,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 4,
+      "level": 2,
+      "trigger_ordinal": 248,
+      "log_time_seconds": 777.44860998,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 6,
+      "level": 2,
+      "trigger_ordinal": 249,
+      "log_time_seconds": 791.556448989,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 1,
+      "level": 4,
+      "trigger_ordinal": 250,
+      "log_time_seconds": 805.666545067,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 4,
+      "level": 3,
+      "trigger_ordinal": 251,
+      "log_time_seconds": 819.776456842,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 4,
+      "condition": 2,
+      "level": 1,
+      "trigger_ordinal": 252,
+      "log_time_seconds": 833.885788454,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 0,
+      "level": 0,
+      "trigger_ordinal": 253,
+      "log_time_seconds": 0.0,
+      "target_side_code": 0,
+      "synchronization": true
+    },
+    {
+      "block": 5,
+      "condition": 0,
+      "level": 0,
+      "trigger_ordinal": 254,
+      "log_time_seconds": 0.152457627,
+      "target_side_code": 0,
+      "synchronization": true
+    },
+    {
+      "block": 5,
+      "condition": 0,
+      "level": 0,
+      "trigger_ordinal": 255,
+      "log_time_seconds": 0.304288344,
+      "target_side_code": 0,
+      "synchronization": true
+    },
+    {
+      "block": 5,
+      "condition": 4,
+      "level": 1,
+      "trigger_ordinal": 256,
+      "log_time_seconds": 1.50981653,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 1,
+      "level": 5,
+      "trigger_ordinal": 257,
+      "log_time_seconds": 15.614714336,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 6,
+      "level": 5,
+      "trigger_ordinal": 258,
+      "log_time_seconds": 29.721470616,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 5,
+      "level": 2,
+      "trigger_ordinal": 259,
+      "log_time_seconds": 43.827860891,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 5,
+      "level": 3,
+      "trigger_ordinal": 260,
+      "log_time_seconds": 57.934076988,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 5,
+      "level": 4,
+      "trigger_ordinal": 261,
+      "log_time_seconds": 72.040590108,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 6,
+      "level": 4,
+      "trigger_ordinal": 262,
+      "log_time_seconds": 86.145783647,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 1,
+      "level": 2,
+      "trigger_ordinal": 263,
+      "log_time_seconds": 100.251165887,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 3,
+      "level": 4,
+      "trigger_ordinal": 264,
+      "log_time_seconds": 114.357810371,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 2,
+      "level": 3,
+      "trigger_ordinal": 265,
+      "log_time_seconds": 128.463632891,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 6,
+      "level": 2,
+      "trigger_ordinal": 266,
+      "log_time_seconds": 142.570363497,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 4,
+      "level": 5,
+      "trigger_ordinal": 267,
+      "log_time_seconds": 156.677001631,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 3,
+      "level": 5,
+      "trigger_ordinal": 268,
+      "log_time_seconds": 170.782890966,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 6,
+      "level": 5,
+      "trigger_ordinal": 269,
+      "log_time_seconds": 184.889126066,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 2,
+      "level": 2,
+      "trigger_ordinal": 270,
+      "log_time_seconds": 198.994991613,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 1,
+      "level": 4,
+      "trigger_ordinal": 271,
+      "log_time_seconds": 213.101167881,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 4,
+      "level": 4,
+      "trigger_ordinal": 272,
+      "log_time_seconds": 227.207313205,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 4,
+      "level": 5,
+      "trigger_ordinal": 273,
+      "log_time_seconds": 241.313687519,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 1,
+      "level": 3,
+      "trigger_ordinal": 274,
+      "log_time_seconds": 255.420396915,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 4,
+      "level": 2,
+      "trigger_ordinal": 275,
+      "log_time_seconds": 269.526236982,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 1,
+      "level": 1,
+      "trigger_ordinal": 276,
+      "log_time_seconds": 283.63194133,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 2,
+      "level": 5,
+      "trigger_ordinal": 277,
+      "log_time_seconds": 297.738682104,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 6,
+      "level": 4,
+      "trigger_ordinal": 278,
+      "log_time_seconds": 311.848416384,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 5,
+      "level": 4,
+      "trigger_ordinal": 279,
+      "log_time_seconds": 325.957037528,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 3,
+      "level": 2,
+      "trigger_ordinal": 280,
+      "log_time_seconds": 340.067675284,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 6,
+      "level": 1,
+      "trigger_ordinal": 281,
+      "log_time_seconds": 354.175936414,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 4,
+      "level": 1,
+      "trigger_ordinal": 282,
+      "log_time_seconds": 368.286137138,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 4,
+      "level": 3,
+      "trigger_ordinal": 283,
+      "log_time_seconds": 382.395387201,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 5,
+      "level": 2,
+      "trigger_ordinal": 284,
+      "log_time_seconds": 396.504619133,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 1,
+      "level": 5,
+      "trigger_ordinal": 285,
+      "log_time_seconds": 410.611890186,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 3,
+      "level": 5,
+      "trigger_ordinal": 286,
+      "log_time_seconds": 424.721260355,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 2,
+      "level": 3,
+      "trigger_ordinal": 287,
+      "log_time_seconds": 438.831453484,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 6,
+      "level": 3,
+      "trigger_ordinal": 288,
+      "log_time_seconds": 452.941559244,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 6,
+      "level": 1,
+      "trigger_ordinal": 289,
+      "log_time_seconds": 467.050838877,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 3,
+      "level": 1,
+      "trigger_ordinal": 290,
+      "log_time_seconds": 481.159200741,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 5,
+      "level": 1,
+      "trigger_ordinal": 291,
+      "log_time_seconds": 495.269312564,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 1,
+      "level": 3,
+      "trigger_ordinal": 292,
+      "log_time_seconds": 509.378559904,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 3,
+      "level": 3,
+      "trigger_ordinal": 293,
+      "log_time_seconds": 523.487794901,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 1,
+      "level": 4,
+      "trigger_ordinal": 294,
+      "log_time_seconds": 537.597047457,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 5,
+      "level": 5,
+      "trigger_ordinal": 295,
+      "log_time_seconds": 551.706285542,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 3,
+      "level": 3,
+      "trigger_ordinal": 296,
+      "log_time_seconds": 565.81551199,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 2,
+      "level": 4,
+      "trigger_ordinal": 297,
+      "log_time_seconds": 579.923744118,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 3,
+      "level": 4,
+      "trigger_ordinal": 298,
+      "log_time_seconds": 594.032849231,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 3,
+      "level": 1,
+      "trigger_ordinal": 299,
+      "log_time_seconds": 608.140995678,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 4,
+      "level": 2,
+      "trigger_ordinal": 300,
+      "log_time_seconds": 622.251733366,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 2,
+      "level": 1,
+      "trigger_ordinal": 301,
+      "log_time_seconds": 636.361718107,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 6,
+      "level": 3,
+      "trigger_ordinal": 302,
+      "log_time_seconds": 650.470963004,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 2,
+      "level": 2,
+      "trigger_ordinal": 303,
+      "log_time_seconds": 664.580025927,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 5,
+      "level": 5,
+      "trigger_ordinal": 304,
+      "log_time_seconds": 678.689455862,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 4,
+      "level": 4,
+      "trigger_ordinal": 305,
+      "log_time_seconds": 692.798688945,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 1,
+      "level": 1,
+      "trigger_ordinal": 306,
+      "log_time_seconds": 706.907735416,
+      "target_side_code": 0,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 6,
+      "level": 2,
+      "trigger_ordinal": 307,
+      "log_time_seconds": 721.01716606,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 5,
+      "level": 1,
+      "trigger_ordinal": 308,
+      "log_time_seconds": 735.126412753,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 4,
+      "level": 3,
+      "trigger_ordinal": 309,
+      "log_time_seconds": 749.235645551,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 2,
+      "level": 1,
+      "trigger_ordinal": 310,
+      "log_time_seconds": 763.342697469,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 2,
+      "level": 4,
+      "trigger_ordinal": 311,
+      "log_time_seconds": 777.453501725,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 3,
+      "level": 2,
+      "trigger_ordinal": 312,
+      "log_time_seconds": 791.562621664,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 5,
+      "level": 3,
+      "trigger_ordinal": 313,
+      "log_time_seconds": 805.672617315,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 1,
+      "level": 2,
+      "trigger_ordinal": 314,
+      "log_time_seconds": 819.780603213,
+      "target_side_code": 1,
+      "synchronization": false
+    },
+    {
+      "block": 5,
+      "condition": 2,
+      "level": 5,
+      "trigger_ordinal": 315,
+      "log_time_seconds": 833.890421276,
+      "target_side_code": 0,
+      "synchronization": false
+    }
+  ],
+  "stimulus_trials": 300,
+  "synchronization_markers": 15,
+  "trial_table_sha256": "2170ec4aee6f8e71379bba3dd5c3caba50c28cbe299203caeda11e8257628aac",
+  "trial_table_columns": [
+    "Block",
+    "Trigger",
+    "Time",
+    "Condition",
+    "Level",
+    "TargetSide"
+  ],
+  "archive_members": [
+    {
+      "name": "S1/20160301_1229.csv.gz",
+      "bytes": 284138879
+    },
+    {
+      "name": "S1/20160301_1317.csv.gz",
+      "bytes": 286413053
+    },
+    {
+      "name": "S1/20160301_1332.csv.gz",
+      "bytes": 286955418
+    },
+    {
+      "name": "S1/20160301_1348.csv.gz",
+      "bytes": 315036293
+    },
+    {
+      "name": "S1/20160301_1405.csv.gz",
+      "bytes": 284167768
+    },
+    {
+      "name": "S1/S1triggertimes.csv",
+      "bytes": 10907
+    }
+  ],
+  "block_order": "lexical_timestamp_order_as_R_dir",
+  "source_reference": "published_whole_head_average_not_referenced_again",
+  "amplitude_unit": "source_native_units_not_verified_microvolts",
+  "ear_assignment": "source_0_1_codes_preserved_physical_side_unverified_symmetric_model_swap_invariant"
+}

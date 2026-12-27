@@ -1,0 +1,56 @@
+{
+  "revision": "assr2_qc_v1",
+  "participants": [
+    "fp05",
+    "fp06",
+    "fp07"
+  ],
+  "participant_role": "development_only_excluded_from_future_confirmatory_holdout",
+  "scope": "descriptive_QC_no_model_fitting_or_promotion",
+  "thresholds_uv": {
+    "strict": {
+      "eeg": 100.0,
+      "eog": 150.0
+    },
+    "primary": {
+      "eeg": 150.0,
+      "eog": 200.0
+    },
+    "lenient": {
+      "eeg": 200.0,
+      "eog": 250.0
+    }
+  },
+  "detection_seconds": 0.5,
+  "stride_seconds": 0.25,
+  "interval_margin_seconds": 0.25,
+  "flat_seconds": 1.0,
+  "flat_ptp_uv": 0.1,
+  "slow_flag_raw_ptp_uv": 150.0,
+  "filter": {
+    "family": "butterworth",
+    "N": 4,
+    "eeg_highpass_hz": 1.0,
+    "eog_bandpass_hz": [
+      1.0,
+      10.0
+    ],
+    "method": "sosfiltfilt",
+    "padtype": "odd",
+    "padding_seconds": 3.0,
+    "guard_seconds": 5.0,
+    "guard_test_relative_tolerance": 0.0001
+  },
+  "minimum_clean_windows": 9,
+  "required_blocks_per_condition": 2,
+  "review_seed": 20260922,
+  "review_examples_per_group": 5,
+  "review_stream": "numpy_SeedSequence_review_seed_then_numeric_participant_id",
+  "window_policy": "18_original_6.25s_windows_starting_2s_after_recorded_audio_edge",
+  "measurement_policy": "original_samples_Nz_reference_linear_detrend_periodic_Hann",
+  "comparison_policy": "all_three_rates_complete_in_same_person_and_load",
+  "mask_policy": "common_Fz_FCz_union_including_reference_and_auxiliary_failures",
+  "threshold_selection": "fixed_before_new_QC_outcomes_no_search",
+  "confirmatory_holdout_opened": false,
+  "promotion_allowed": false
+}

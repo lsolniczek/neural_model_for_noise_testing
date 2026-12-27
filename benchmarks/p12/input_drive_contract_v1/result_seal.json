@@ -1,0 +1,14 @@
+{
+  "artifacts_sha256": {
+    "INTERPRETATION.md": "ec2f7a771c5ef7c2b4b5d0e2f4c8c28bf45b51b834f2ad3fede088c6ea05a566",
+    "audio_manifest.json": "2abac4d96cf1d0de94058517abd41f0d05027570bb3d7845863eca5bbeb0fb11",
+    "build.log": "a22a3066b1f2dd05390d75d2b60cea730139d8b4a438ec5a5ba867fbf508a479",
+    "design_seal.json": "59b6cc48b82c7491980e9fcbcc5699245599e054b6a4aeb0226c892a032af306",
+    "features.json": "53cf5bfdc6d4a065917a9919139dd6db3e8579de660e59687cf6bcae8fc11732",
+    "model_manifest.json": "1d4f17d242006fdbced95cba06609741f82e28a6ce0ff46678b0f7af0808fb66",
+    "protocol.json": "bae7c8e6561a98a9b7e959af1ac90f538e7ff4f92a73e51f19be0c7b9de3aa87",
+    "replay_manifest.json": "f959a52c6434f21dd683a57728fe3ef560a3899939221846cbed26342fed16ac",
+    "summary.json": "91d710c835736963ad7eff773d5fde187e84d15d7100186a3a605c6a8c63fd38"
+  },
+  "elapsed_run_and_analysis_seconds": 49.199160666
+}

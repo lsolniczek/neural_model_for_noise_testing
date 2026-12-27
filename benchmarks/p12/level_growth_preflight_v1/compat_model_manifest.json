@@ -1,0 +1,323 @@
+{
+  "conditions": [
+    {
+      "channels": {
+        "blake3": "1081d95a1ae98a61e1522f8b0a1a467e477508c6785f2b3f1126bb96aa50a42f",
+        "file": "s60_channels.f64",
+        "samples": 327680,
+        "sha256": "2d0ac220187a7d8be1928a748e3d4750fee0310d2670a64a7ac3766edb35f1de"
+      },
+      "condition": {
+        "id": "s60",
+        "level_db": 60,
+        "offset_db": 0,
+        "seconds": 10.24
+      },
+      "input": {
+        "blake3": "54886f5d368c46172696bab3c3ff86708c007edc52e00ed73d87ec05d6f57b12",
+        "file": "s60_input.f64",
+        "samples": 10240,
+        "sha256": "40524879614c46da1f2afb1ec55cdc04810faecc598d53417f3a08e06011a622"
+      },
+      "runs": [
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 4.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 4.0,
+          "gain_index": 4,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "3efb638272c6b1b2f073abc42df1051598fe4467bfc6a4b93d50e4553542d41a",
+              "file": "s60_left_excitation.f64",
+              "samples": 10240,
+              "sha256": "3a09a621599a0aa87fd84074e0853a3648ed0d7a99fdc9f12ac9d6ccb13b042c"
+            },
+            "inhibition": {
+              "blake3": "1ef1090f92f2a40b4d5a467a68948aeb4c687b986285eccce54b7246cb8bb045",
+              "file": "s60_left_inhibition.f64",
+              "samples": 10240,
+              "sha256": "fdb0dbfd66927130f0660d8ec811c3173be1280c66d944ede52a42e7166e0d88"
+            },
+            "response": {
+              "blake3": "b991f5ea4cce7943f1c4ba3a95d19eadce3cd8eee9b2773b954596bd7fa86e57",
+              "file": "s60_left_response.f64",
+              "samples": 10240,
+              "sha256": "46b5defae2d6b661dc36b4917ca28a5d57f1faf78e63c8da1148a9c476f9fb4a"
+            },
+            "solver_input_blake3": "54886f5d368c46172696bab3c3ff86708c007edc52e00ed73d87ec05d6f57b12"
+          }
+        },
+        {
+          "ear": "right",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 4.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 4.0,
+          "gain_index": 4,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "72644009276c4eac54b0f9c9525592ac1359194d34a512b83ec1bc4143f60200",
+          "traces": {
+            "excitation": {
+              "blake3": "3efb638272c6b1b2f073abc42df1051598fe4467bfc6a4b93d50e4553542d41a",
+              "file": "s60_right_excitation.f64",
+              "samples": 10240,
+              "sha256": "3a09a621599a0aa87fd84074e0853a3648ed0d7a99fdc9f12ac9d6ccb13b042c"
+            },
+            "inhibition": {
+              "blake3": "1ef1090f92f2a40b4d5a467a68948aeb4c687b986285eccce54b7246cb8bb045",
+              "file": "s60_right_inhibition.f64",
+              "samples": 10240,
+              "sha256": "fdb0dbfd66927130f0660d8ec811c3173be1280c66d944ede52a42e7166e0d88"
+            },
+            "response": {
+              "blake3": "b991f5ea4cce7943f1c4ba3a95d19eadce3cd8eee9b2773b954596bd7fa86e57",
+              "file": "s60_right_response.f64",
+              "samples": 10240,
+              "sha256": "46b5defae2d6b661dc36b4917ca28a5d57f1faf78e63c8da1148a9c476f9fb4a"
+            },
+            "solver_input_blake3": "54886f5d368c46172696bab3c3ff86708c007edc52e00ed73d87ec05d6f57b12"
+          }
+        }
+      ],
+      "virtual_level_db": 60.0095041062863
+    }
+  ],
+  "ear_simulations": 2,
+  "execution_seconds": 0.303548541,
+  "input_drive_contract": {
+    "channel_center_frequencies_hz": [
+      49.999999999999986,
+      82.16910588506992,
+      118.04957861622441,
+      158.06960055934655,
+      202.70675370748023,
+      252.49371894207505,
+      308.0246328210303,
+      369.96217775275534,
+      439.0454901673795,
+      516.098981057879,
+      602.0421741517209,
+      697.9006791176026,
+      804.8184307568804,
+      924.0713402370258,
+      1057.0825212751363,
+      1205.4392729743354,
+      1370.912021979035,
+      1555.4754499967162,
+      1761.3320588131342,
+      1990.9384540158524,
+      2247.034661084924,
+      2532.676823696554,
+      2851.273674447427,
+      3206.627213225879,
+      3602.9780786683955,
+      4045.0561541451525,
+      4538.137012185001,
+      5088.104870923781,
+      5701.522813871536,
+      6385.711110971606,
+      7148.834575601923,
+      7999.999999999997
+    ],
+    "compression": "x/(1+x); stimulus_increment=input_gain*x/(1+x); no_stimulus_normalization",
+    "envelope_reference_level_db": 85.0,
+    "envelope_reference_peak_pa": 0.5029733718731743,
+    "envelope_unit": "dimensionless_pressure_amplitude_ratio_to_reference_sine_peak",
+    "evidence": "engineering_prior_unvalidated",
+    "input_gain_source": "candidate_dynamics.parameters.input_gain",
+    "neural_drive_unit": "dimensionless_sigmoid_argument_not_spikes_per_second",
+    "noise_std_source": "candidate_dynamics.config.noise_std",
+    "noise_tau_source": "candidate_dynamics.noise_tau_secs",
+    "pooling": "clip_each_channel_at_zero_then_equal_mean_32_channels_per_ear",
+    "pressure_reference_rms_pa": 0.00002,
+    "revision": "fixed_pressure_mean_v1",
+    "sample_rate_hz": 1000.0
+  },
+  "level_profile": {
+    "frequency_response": [
+      {
+        "frequency_hz": 50.0,
+        "left_offset_db": 0.0,
+        "right_offset_db": 0.0
+      },
+      {
+        "frequency_hz": 8000.0,
+        "left_offset_db": 0.0,
+        "right_offset_db": 0.0
+      }
+    ],
+    "id": "level-growth-virtual80-flat",
+    "kind": "virtual_reference",
+    "reference_point": "virtual_model",
+    "reference_signal": {
+      "frequency_hz": 1000.0,
+      "left_level_db_spl": 80.0,
+      "right_level_db_spl": 80.0,
+      "rms_dbfs": -20.0
+    },
+    "sample_rate_hz": 48000,
+    "schema_version": 1,
+    "valid_range": {
+      "max_frequency_hz": 8000.0,
+      "max_level_db_spl": 90.0,
+      "min_frequency_hz": 50.0,
+      "min_level_db_spl": 0.0
+    }
+  },
+  "offline_parameters_only": true,
+  "phase": "compat",
+  "protocol_sha256": "97984a12efaaca50619cd8fa2e3299be239ff9afdc4b1918cba41efaadcc982e",
+  "source_sha256": {
+    "bridge": "3bc99776a71a7fc3ac2f11c31e2d55c369e7f119411441f4f8e9562886e79cc2",
+    "contract": "1a30845b392b41bdea7ca2443bc937e37bcff6cb5bcf7d5a355e1bcc04a85a8a",
+    "kernel": "8adb15d267c0d89735a075e2a631ab402f25f7171a04b868c44be7a33143c8b9"
+  }
+}

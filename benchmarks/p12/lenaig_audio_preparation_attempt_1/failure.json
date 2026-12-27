@@ -1,0 +1,7 @@
+{
+  "stage": "Git tree identity before audio download",
+  "reason": "GitHub tree queried by commit echoed the commit SHA; expected resolved tree SHA. Retry will query the tree SHA linked by the commit object.",
+  "audio_files_downloaded": 0,
+  "new_EEG_samples": 0,
+  "NMM_simulations": 0
+}

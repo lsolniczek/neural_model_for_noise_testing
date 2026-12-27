@@ -1,0 +1,79 @@
+{
+  "artifact_sha256": {
+    "development.json": "002425ef787aec902be1c3a5333ba3a7b398f595136afed2c95fded9127774c7",
+    "development.md": "2968154e14f65127ef9481fda00b38891603f85f1c735e3a154000de153c3caa",
+    "development_measurements.json": "fc808a4e6421d8f73e6df008006b86e654a3961245d24ff4dd3d08083f4b5c0e",
+    "model_features.json": "e31bf72519e4f409f881474fadf0c490aed032cc6c8741551a0d912ffed932d7",
+    "preparation.json": "fb6216ac48f2f5d774cd234bd485d974f036f1fd49b3e850782152454a3de048",
+    "source_audit.json": "4ca0cf5e354bb33a636ac0d99ffea64d957a4afebad4aad3a378f6f371427961",
+    "source_inventory.json": "a9b3a544caecbb6ddf4af53cef53cf327b632d2bae4716b1989b147855878926",
+    "splits.json": "a775352bf3dd275364b21c1abb8371c9813e7f09c7544407458a36c122715630"
+  },
+  "commands": [
+    {
+      "command": "cargo test --locked --all-targets",
+      "exit_code": 0,
+      "failed": 0,
+      "ignored": 11,
+      "note": "Full suite before adding the P-12 bridge integration test; that test ran separately below.",
+      "passed": 1403
+    },
+    {
+      "command": "cargo test --locked --test p12_bridge",
+      "exit_code": 0,
+      "failed": 0,
+      "ignored": 0,
+      "note": "Two complete deterministic bridge executions; silence phase stays unavailable.",
+      "passed": 1
+    },
+    {
+      "command": "/tmp/nmm-p12-venv/bin/python -m unittest discover -s tests",
+      "exit_code": 0,
+      "passed": 89,
+      "skipped": 0
+    },
+    {
+      "command": "/tmp/nmm-p12-venv/bin/python -m unittest tests.calibration.test_stage8_calibration",
+      "exit_code": 0,
+      "note": "After adding explicit common-support coverage counts and default-closed-holdout assertions.",
+      "passed": 15
+    },
+    {
+      "command": "run_p12_validation.py prepare",
+      "exit_code": 0,
+      "source_participants_verified": 35
+    },
+    {
+      "command": "run_p12_validation.py development",
+      "complete_stimulus_silence_pairs": 210,
+      "exit_code": 0,
+      "participants_evaluated": 26,
+      "physical_epochs_primary_channel": 446
+    }
+  ],
+  "environment": {
+    "h5py": "3.12.1",
+    "numpy": "2.0.2",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "python": "3.9.6",
+    "scipy": "1.13.1"
+  },
+  "evaluator_source_hashes": {
+    "tools/calibration/grouped_validation.py": "1369dcc1ef3b95bd4a75f058dfb33a2acdc9fdc74e4c24169d9c5705b395152b",
+    "tools/public_eeg_benchmarks/p12_source.py": "d4f22a6d758627b3a4db6fc8348bdf599b7b2a1f2bf883e8b2fefa9ba1b0c42c",
+    "tools/public_eeg_benchmarks/run_p12_validation.py": "ec78bf17e756c52931f72ab467479261417e23a085cad5cb647bceef1d66f23b"
+  },
+  "git_diff_check": "passed",
+  "holdout_participants": 7,
+  "json_and_internal_hashes": "passed",
+  "known_limitations": [
+    "Single modulation rate and silence control do not identify mechanism superiority.",
+    "Phase measurements unavailable because source markers disagree by up to 4 ms.",
+    "No phase/audio timing calibration or physical SPL available.",
+    "Participant bootstrap intervals condition on fitted models and omit retraining uncertainty."
+  ],
+  "real_holdout_evaluated": false,
+  "relative_documentation_links": "passed",
+  "runtime_scoring_changed_by_p12": false,
+  "scope": "engineering_and_development_component_audit_not_biological_promotion"
+}

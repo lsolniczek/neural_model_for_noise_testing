@@ -1,0 +1,20 @@
+{
+  "created_at_utc": "2026-09-22T17:38:18.736745+00:00",
+  "artifacts_sha256": {
+    "summary.json": "b6e6c8c6c49413907ab39e884e00db45d754121d9ab31d66fc8c7551b41f88fc",
+    "audio_manifest.json": "3c203de84657bcc1f8414ce2afd9451fd77b4d007ac886d1746179ed2cc4ada9",
+    "model_design.json": "fc5bb73df9cdc74f6a7c87d0f17692841e05f962b1adaf44c034d1b6f4d480c7",
+    "model_features.json": "6892368f3667bc7e4f46d10d00c0edcf35c5aa297c6a11952c8ce0a632038ea4",
+    "design_seal.json": "8f6562965ecb348110dc13b57b84fbcc81fad7cfc38fb97d2d6f844ff74c3f99",
+    "README.md": "1f05b33fc296823fa7d9b03e83ddaaab441c7f24dd0860ff0b6a6b4d47ba5540",
+    "replay_manifest.json": "95986145c05f1d4acc67e88d1c4376ff319347a00597f1ad6a7006d6aa9c31f3",
+    "model.log": "d99344e7e103355d439221d3058345eaaea2609d04cdb30cdabf828ffbb69a38",
+    "protocol.json": "b6ed2a3639a7c9388d83d162e466a17911dd7144b9be991d181107ed56fc06c6",
+    "replay.log": "d99344e7e103355d439221d3058345eaaea2609d04cdb30cdabf828ffbb69a38",
+    "model_manifest.json": "efaa1abf8de13497b044dad12b3198db459d615572ba830c7e714a0fb9d77476"
+  },
+  "execution": {
+    "seconds": 100.63402712499999,
+    "peak_rss_mib": 188.6875
+  }
+}

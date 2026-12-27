@@ -1,0 +1,2 @@
+# Additional dependency for header-only RAR qualification; no EEG decoder needed.
+rarfile==4.2

@@ -24,6 +24,9 @@ pub const CALIBRATED_MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 4;
 pub const COCHLEAR_MODULATION_MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 5;
 /// Candidate-v2 schema with controlled FIR antialias decimation.
 pub const ANTIALIAS_DECIMATION_MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 6;
+pub const ASSR_ANALYSIS_MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 7;
+pub const DYNAMIC_CANDIDATE_MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 8;
+pub const INPUT_DRIVE_MODEL_SIGNATURE_SCHEMA_VERSION: u32 = 9;
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct AuditoryDecimationSnapshot {
@@ -557,4 +560,10 @@ pub struct ModelSignature {
     pub candidate_feature_analysis: Option<CandidateFeatureAnalysisSnapshot>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub auditory_decimation: Option<AuditoryDecimationSnapshot>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub assr_analysis: Option<crate::auditory::assr_analysis::AssrAnalysisConfig>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub candidate_dynamics: Option<crate::neural::candidate_dynamics::CandidateDynamicsSnapshot>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub candidate_input_drive: Option<crate::input_drive::InputDriveSnapshot>,
 }

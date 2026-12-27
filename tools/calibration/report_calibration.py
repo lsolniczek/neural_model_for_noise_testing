@@ -12,6 +12,10 @@ def _load_csv(path: Path) -> List[Dict[str, str]]:
         return list(csv.DictReader(f))
 
 
+def _number(value):
+    return f"{float(value):.4f}" if value not in (None, "") else "n/a"
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Render calibration markdown report from artifact CSVs.")
     parser.add_argument("--run-dir", type=Path, required=True)
@@ -47,7 +51,7 @@ def main() -> int:
         else:
             ci = "n/a"
         lines.append(
-            f"| {row['outcome']} | {row['model_family']} | {float(row['mae']):.4f} | {float(row['rmse']):.4f} | {float(row['r2']):.4f} | {ci} |"
+            f"| {row['outcome']} | {row['model_family']} | {_number(row['mae'])} | {_number(row['rmse'])} | {_number(row['r2'])} | {ci} |"
         )
     lines.append("")
     lines.append("## Locked Holdout Metrics on Common Support")
@@ -61,10 +65,10 @@ def main() -> int:
             else:
                 ci = "n/a"
             lines.append(
-                f"| {row['outcome']} | {row['model_family']} | {float(row['mae']):.4f} | {float(row['rmse']):.4f} | {float(row['r2']):.4f} | {ci} |"
+                f"| {row['outcome']} | {row['model_family']} | {_number(row['mae'])} | {_number(row['rmse'])} | {_number(row['r2'])} | {ci} |"
             )
     else:
-        lines.append("Not available (no locked holdout participants in split manifest).")
+        lines.append("Not evaluated, no eligible observations, or no holdout participants; see run manifest.")
     lines.append("")
     lines.append("## Missingness Exclusions")
     lines.append("")
@@ -85,6 +89,8 @@ def main() -> int:
         lines.append("Failure rule: outcome-specific absolute-error thresholds from `calibration_run_manifest.json`.")
     lines.append("")
     lines.append("This report is offline calibration evidence only; it does not promote runtime defaults.")
+    if run_manifest.get("calibration_revision") == "p12_nested_ridge_v1":
+        lines.append("Metrics pool out-of-fold predictions with equal participant weight. CIs resample participants and are conditional on fitted models; they do not include retraining uncertainty. Common support applies to both training and test data.")
     out_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(out_path)
     return 0

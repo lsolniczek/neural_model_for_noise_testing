@@ -1,0 +1,33 @@
+{
+  "revision": "kv2tm_marker_repair_v1",
+  "created_at_utc": "2026-09-22T17:06:55.070833+00:00",
+  "base_result": "benchmarks/p12/kv2tm_pilot_v1",
+  "base_prediction_seal_sha256": "494131c003d157d1f435176df58f9985b3a56d146ea4afd2a6fa2b54094b5bb3",
+  "post_source_failure_amendment": true,
+  "previous_exposure": "S1/S2 outcomes and partial S3 processing in v1; no claim of a newly blind experiment",
+  "repair_scope": "S3 block 3 missing synchronization only; all 60 stimulus markers required",
+  "independent_clock_reference_blocks": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "max_reference_range_ms": 5.0,
+  "max_reference_difference_ms": 5.0,
+  "QC_measurement_models_splits_thresholds_unchanged": true,
+  "new_EEG_features_computed_before_qualification": false,
+  "new_NMM_simulations": 0,
+  "neural_parameter_fitting": false,
+  "confirmatory_holdout_opened": false,
+  "promotion_allowed": false,
+  "source_cache": "/Users/lukasz/Library/Caches/nmm/p12_kv2tm_v1",
+  "new_cache": "/Users/lukasz/Library/Caches/nmm/p12_kv2tm_marker_repair_v1",
+  "versions": {
+    "python": "3.9.6",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "mne": "1.8.0",
+    "matplotlib": "3.9.4"
+  }
+}

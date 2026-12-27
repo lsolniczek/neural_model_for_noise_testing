@@ -1,0 +1,239 @@
+{
+  "audio": [
+    {
+      "condition": {
+        "id": "o-3_40",
+        "level_db": 40,
+        "offset_db": -3,
+        "seconds": 10.24
+      },
+      "file": "o-3_40.f32",
+      "peak": 0.0016366599593311548,
+      "rms": 0.0007079457845948286,
+      "sha256": "bb4d988e04c150b56e3a6bf40fca73b6ab68426d562054fe1ba657bdd3885ce6",
+      "virtual_level_db": 37.009504110767224
+    },
+    {
+      "condition": {
+        "id": "o-3_45",
+        "level_db": 45,
+        "offset_db": -3,
+        "seconds": 10.24
+      },
+      "file": "o-3_45.f32",
+      "peak": 0.0029104386921972036,
+      "rms": 0.0012589254140595607,
+      "sha256": "f6f9ab3c0a5e09215f64e8407179126af069ed28e08557316d1de0d2d74b1644",
+      "virtual_level_db": 42.009504123840046
+    },
+    {
+      "condition": {
+        "id": "o-3_50",
+        "level_db": 50,
+        "offset_db": -3,
+        "seconds": 10.24
+      },
+      "file": "o-3_50.f32",
+      "peak": 0.005175573285669088,
+      "rms": 0.0022387211366574336,
+      "sha256": "cea3e6b36abfec5a9226f46ec861a5a59b223cc89e6fb507d8226e035d273700",
+      "virtual_level_db": 47.009504100827726
+    },
+    {
+      "condition": {
+        "id": "o-3_55",
+        "level_db": 55,
+        "offset_db": -3,
+        "seconds": 10.24
+      },
+      "file": "o-3_55.f32",
+      "peak": 0.009203615598380566,
+      "rms": 0.003981071709959504,
+      "sha256": "6c6d18cf5067d6b17f80d445eb24a9230bd52e6b468cc389e325f52d185c9258",
+      "virtual_level_db": 52.00950411788844
+    },
+    {
+      "condition": {
+        "id": "o-3_60",
+        "level_db": 60,
+        "offset_db": -3,
+        "seconds": 10.24
+      },
+      "file": "o-3_60.f32",
+      "peak": 0.01636659912765026,
+      "rms": 0.007079457842558091,
+      "sha256": "6a417370cf458098d3c9d9bc4fc54db5927bf59bdc7adcbaba47042b0e5b65c6",
+      "virtual_level_db": 57.00950410662533
+    },
+    {
+      "condition": {
+        "id": "o-3_65",
+        "level_db": 65,
+        "offset_db": -3,
+        "seconds": 10.24
+      },
+      "file": "o-3_65.f32",
+      "peak": 0.029104387387633324,
+      "rms": 0.012589254107094211,
+      "sha256": "cb2414bd11b506bab346f84d3e1ddecb3d04d9a4cb9c15e7742521b24a4ba184",
+      "virtual_level_db": 62.00950410071462
+    },
+    {
+      "condition": {
+        "id": "o-3_70",
+        "level_db": 70,
+        "offset_db": -3,
+        "seconds": 10.24
+      },
+      "file": "o-3_70.f32",
+      "peak": 0.05175573378801346,
+      "rms": 0.0223872113824552,
+      "sha256": "33e80866f8ad7923b42517f53408f8485990d69e37e9b80cc5659f3fef54a82b",
+      "virtual_level_db": 67.00950410695302
+    },
+    {
+      "condition": {
+        "id": "o-3_75",
+        "level_db": 75,
+        "offset_db": -3,
+        "seconds": 10.24
+      },
+      "file": "o-3_75.f32",
+      "peak": 0.09203615039587021,
+      "rms": 0.03981071708500639,
+      "sha256": "3b10befdcbe9a6045e58eada6043f5f6657b9a6b3e8b66b0419d1a83cb4aa1a0",
+      "virtual_level_db": 72.0095041146473
+    },
+    {
+      "condition": {
+        "id": "o-3_80",
+        "level_db": 80,
+        "offset_db": -3,
+        "seconds": 10.24
+      },
+      "file": "o-3_80.f32",
+      "peak": 0.1636659950017929,
+      "rms": 0.07079457849653638,
+      "sha256": "71d8f15757742d2850ec8514090f9aa28e5d1538c9f19badb55aa507816e4ed3",
+      "virtual_level_db": 77.00950411539162
+    },
+    {
+      "condition": {
+        "id": "o3_40",
+        "level_db": 40,
+        "offset_db": 3,
+        "seconds": 10.24
+      },
+      "file": "o3_40.f32",
+      "peak": 0.003265565959736705,
+      "rms": 0.001412537544866015,
+      "sha256": "539339bd485dd9f9c0a1916a703de6912d37852247f71b18c240804fb75a26b9",
+      "virtual_level_db": 43.00950410967075
+    },
+    {
+      "condition": {
+        "id": "o3_45",
+        "level_db": 45,
+        "offset_db": 3,
+        "seconds": 10.24
+      },
+      "file": "o3_45.f32",
+      "peak": 0.005807088688015938,
+      "rms": 0.0025118864256835054,
+      "sha256": "197cd1c538cfc6ec2e0f2201380e8ad60aab1983c881e1c2423b1efe1e1f80aa",
+      "virtual_level_db": 48.009504088069065
+    },
+    {
+      "condition": {
+        "id": "o3_50",
+        "level_db": 50,
+        "offset_db": 3,
+        "seconds": 10.24
+      },
+      "file": "o3_50.f32",
+      "peak": 0.0103266267105937,
+      "rms": 0.004466835922799763,
+      "sha256": "b9503b2fa4e3a7f1bcd5adb618658c28fa5693cb8a4443d76bf0792dbdf4fa4a",
+      "virtual_level_db": 53.009504110715596
+    },
+    {
+      "condition": {
+        "id": "o3_55",
+        "level_db": 55,
+        "offset_db": 3,
+        "seconds": 10.24
+      },
+      "file": "o3_55.f32",
+      "peak": 0.018363626673817635,
+      "rms": 0.007943282342086477,
+      "sha256": "8182dc2ef7a6d5afbeb7ad5694bb1a44779a7d6f0bbdf43a66dbc931643628db",
+      "virtual_level_db": 58.00950410258439
+    },
+    {
+      "condition": {
+        "id": "o3_60",
+        "level_db": 60,
+        "offset_db": 3,
+        "seconds": 10.24
+      },
+      "file": "o3_60.f32",
+      "peak": 0.032655660063028336,
+      "rms": 0.014125375452743175,
+      "sha256": "dfc197c77cf20c3ac695f43913c504a11309ef43db7b9a710f1abfdee0bdde1a",
+      "virtual_level_db": 63.00950411224847
+    },
+    {
+      "condition": {
+        "id": "o3_65",
+        "level_db": 65,
+        "offset_db": 3,
+        "seconds": 10.24
+      },
+      "file": "o3_65.f32",
+      "peak": 0.05807088688015938,
+      "rms": 0.025118864299386617,
+      "sha256": "137bb1c5d0d9dfeccc33addb2c49b4f31d4830decd94e33c061463c8a7d7ca9d",
+      "virtual_level_db": 68.00950410276715
+    },
+    {
+      "condition": {
+        "id": "o3_70",
+        "level_db": 70,
+        "offset_db": 3,
+        "seconds": 10.24
+      },
+      "file": "o3_70.f32",
+      "peak": 0.10326626151800156,
+      "rms": 0.044668359182275956,
+      "sha256": "656a6e6fb6d81a6ca93356acf97a9ac45002b751487fee24c3cd3924badc1b5b",
+      "virtual_level_db": 73.00950410185979
+    },
+    {
+      "condition": {
+        "id": "o3_75",
+        "level_db": 75,
+        "offset_db": 3,
+        "seconds": 10.24
+      },
+      "file": "o3_75.f32",
+      "peak": 0.18363626301288605,
+      "rms": 0.07943282347848366,
+      "sha256": "bbc0e9a69691a0524be45cc3eed0f00f5fb0613fa4cb8a8d8e7e628b4c3d1ee9",
+      "virtual_level_db": 78.00950410885463
+    },
+    {
+      "condition": {
+        "id": "o3_80",
+        "level_db": 80,
+        "offset_db": 3,
+        "seconds": 10.24
+      },
+      "file": "o3_80.f32",
+      "peak": 0.32655659317970276,
+      "rms": 0.1412537542491216,
+      "sha256": "55969176917f1f592e7e919550a5e26da90db89aec3457549f2b9df49af16ece",
+      "virtual_level_db": 83.00950409506353
+    }
+  ],
+  "protocol_sha256": "97984a12efaaca50619cd8fa2e3299be239ff9afdc4b1918cba41efaadcc982e"
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "examples": 72,
+  "checks": [
+    "initialization",
+    "image_paths",
+    "navigation",
+    "rating_persistence",
+    "progress",
+    "JSON_export",
+    "partial_JSON_import",
+    "reordered_import",
+    "unknown_ID_rejection",
+    "end_navigation"
+  ],
+  "scope": "JavaScript_logic_with_minimal_DOM_not_browser_rendering",
+  "writes_expert_ratings": false
+}

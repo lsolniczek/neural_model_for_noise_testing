@@ -1,0 +1,2944 @@
+{
+  "conditions": [
+    {
+      "channels": {
+        "blake3": "aaca998d94f14b1581ac82be42bf30dd6afa56fcea2eb34fd42c5bd41edbe4b7",
+        "file": "l40_channels.f64",
+        "samples": 655360,
+        "sha256": "a8186b82f84ab49a94f36e17ad5419fc38935140f6e89da1a8aba81703529ea1"
+      },
+      "condition": {
+        "id": "l40",
+        "level_db": 40,
+        "offset_db": 0,
+        "seconds": 20.48
+      },
+      "input": {
+        "blake3": "9de8b922d2a6b0a0bd019a3e5603af48026c3c03026d715d8615cab51a7dd332",
+        "file": "l40_input.f64",
+        "samples": 20480,
+        "sha256": "ded69c57a9756694ca9d287290714f9486323b31ca08947be6872eb467ddfcb4"
+      },
+      "runs": [
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 1.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 1.0,
+          "gain_index": 0,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "df12eaceb49626e9739cede01d82921954fba853a68c356c071e347ebceba6fe",
+              "file": "l40_g0_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "866447700796ca5e00b49fc14965ed94cf206c1b51da0f137fc093f759cfe62d"
+            },
+            "inhibition": {
+              "blake3": "6bf738cf9951cd223165ebf4d8fd38463fb16045f9e06baf0add3e5129a277df",
+              "file": "l40_g0_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "b234c21b123f096a87b3ef0b192d5cb824e7cc58d66b9138d78f8f7eb3168fa1"
+            },
+            "response": {
+              "blake3": "e79243c0bc2d47a014a944d87fd0a07ed4b0e3a3f79388186b480a7b1463ec8f",
+              "file": "l40_g0_r0_response.f64",
+              "samples": 20480,
+              "sha256": "94de6c0ed39f37ddef45bc48f7a9771d2b169c11a82ec1bd1199e85fbc581baa"
+            },
+            "solver_input_blake3": "9de8b922d2a6b0a0bd019a3e5603af48026c3c03026d715d8615cab51a7dd332"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 1.4142135623730951,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 1.4142135623730951,
+          "gain_index": 1,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "d70c1ea2656a0b826cc16ba59465015968d13572515d65f999f2da94f9fbd1b7",
+              "file": "l40_g1_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "d90a52462840aa678496a068576d96be77e5aa7452f55e43db0afbb4bae54748"
+            },
+            "inhibition": {
+              "blake3": "3be3a18fea96093750900705bbc8c10c87dd421510cc4eb79c20d595ebf61986",
+              "file": "l40_g1_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "c9b7e502377456010b65da97a3a0f976f8597c6ec13d66227e5b8ffc8e1be25b"
+            },
+            "response": {
+              "blake3": "5dee2b8fb72ca6a6ff018b857076c5c3948aff196a950f49999a6de13a0de43a",
+              "file": "l40_g1_r0_response.f64",
+              "samples": 20480,
+              "sha256": "e1eb931c58d9540e99b0f0f26c3aa2e7cc624be866bf6efc4437fb7affa3cc3f"
+            },
+            "solver_input_blake3": "9de8b922d2a6b0a0bd019a3e5603af48026c3c03026d715d8615cab51a7dd332"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 2.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 2.0,
+          "gain_index": 2,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "aab23d7728ce5d63db86b1f2d4d1b65591494180f8f16004bcec6896a9f49365",
+              "file": "l40_g2_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "05f78c14edcd4f2608d3ace7765e4e8b5f64a0514d4589acc1914a7353492314"
+            },
+            "inhibition": {
+              "blake3": "748f536d41ce184a465e3d0ec770a098b4e792f19787154d00d7ef96bad771e6",
+              "file": "l40_g2_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "a334209963f08487ac3be2dc66340c261f942a702861d6b045c364c0429f7f02"
+            },
+            "response": {
+              "blake3": "7b9a93535116e031cd01b960c5ef177569b95dc4e83ee9801410843b50c1d8c2",
+              "file": "l40_g2_r0_response.f64",
+              "samples": 20480,
+              "sha256": "f5c250007b911dea487c4d6526ccce7e1ff7a4b99dbce96cfd67a9ad17396409"
+            },
+            "solver_input_blake3": "9de8b922d2a6b0a0bd019a3e5603af48026c3c03026d715d8615cab51a7dd332"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 2.8284271247461903,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 2.8284271247461903,
+          "gain_index": 3,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "7ae116ad912dc917ae9d1dc3523e03dad4ca6150856c1a64a625ee0fa23fc1ab",
+              "file": "l40_g3_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "8f3a8e2147cc771a5b34b79ed2aebb9d5303737b83035aa3531612c267b03f67"
+            },
+            "inhibition": {
+              "blake3": "75140d911204e74bf18f30ac1e0729a3e5beae004c19e3c5d9c450d3fd92d028",
+              "file": "l40_g3_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "f479b889a91cc82059fbbf505aff3c922e7b89c0788b48b97b9ef31b467173f8"
+            },
+            "response": {
+              "blake3": "e5b380e6e7c6647aa3b993cc7af4b67824031c34e2f0149ba15680756f4e8a21",
+              "file": "l40_g3_r0_response.f64",
+              "samples": 20480,
+              "sha256": "74ba22bc59e43f188efb2226598b9afc1ae6436a65575f995b4286c5bb032b8e"
+            },
+            "solver_input_blake3": "9de8b922d2a6b0a0bd019a3e5603af48026c3c03026d715d8615cab51a7dd332"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 4.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 4.0,
+          "gain_index": 4,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "33d02fb47260990549761660f9e592c0636e7787fd98f151453b90ae6b4604c8",
+              "file": "l40_g4_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "afbdbcaa18ff5d2a4fa564f7e8112abe4ba82955eb578dbd6f9771a9c1080648"
+            },
+            "inhibition": {
+              "blake3": "94370a96aa95fda009346fa6837d0a428a9796527dc968758dd06b4439f31753",
+              "file": "l40_g4_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "80f646ebf7755824530b70e7961f9ae60e119b3a4f15372083e570860b16dc88"
+            },
+            "response": {
+              "blake3": "2bbe2df0113e39fc66c6256910182fda29d7425ea568056c2771c7f699a6a44b",
+              "file": "l40_g4_r0_response.f64",
+              "samples": 20480,
+              "sha256": "8cf01eb91870ceaf564e274e900386812fd76c0a90f4cc07565d90e3eb8e803c"
+            },
+            "solver_input_blake3": "9de8b922d2a6b0a0bd019a3e5603af48026c3c03026d715d8615cab51a7dd332"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 5.656854249492381,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 5.656854249492381,
+          "gain_index": 5,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "530b6800f28ca271fd4a75172adb16ffe8833ad9a94b7e0c2e8683cf99c34e11",
+              "file": "l40_g5_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "9b1984819988795418ff7fbcde936b2aed87880ae55da8823fbb13cf0406c399"
+            },
+            "inhibition": {
+              "blake3": "7d5cbd0494929f7e55237d9596694da19c6b016bb45de2d5f01d01ea1e462df9",
+              "file": "l40_g5_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "941725fd18c1496a1b2388460423cdba46e37a6ef9dbcbeb4c8c0c33df3ade57"
+            },
+            "response": {
+              "blake3": "2b3c36330c4a985b07d16e5f3a11bfbdced24ebd9472c63b084c08f9f6c328a1",
+              "file": "l40_g5_r0_response.f64",
+              "samples": 20480,
+              "sha256": "1fcdb5ce73177d3bd2fc5043f4c897f83adfb0e73d990174f6f1528e2f4d324b"
+            },
+            "solver_input_blake3": "9de8b922d2a6b0a0bd019a3e5603af48026c3c03026d715d8615cab51a7dd332"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 8.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 8.0,
+          "gain_index": 6,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "1053197ca1a346f20eb9c06a0af7a1e71c865d4597ac2a874336be0e556c1b28",
+              "file": "l40_g6_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "97cd9af33b81e0422a1dcaf5b96a2218ba1ca55326b338457a8ec988ffc04fc0"
+            },
+            "inhibition": {
+              "blake3": "c9e0e793ec6d155764d068c98d446e9a36192f8e2745be131d2bd1cabb85b886",
+              "file": "l40_g6_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "0a3e0618003bc47cf4648545a003cc3001a51872f0b8db3ad6111c475b6d9387"
+            },
+            "response": {
+              "blake3": "a680a58d5da06a017d24af485b85fc4e957997a9e6fe2e551e150d6c9c970dc5",
+              "file": "l40_g6_r0_response.f64",
+              "samples": 20480,
+              "sha256": "3b2f0308b45525682939a9b9a7cb758f22cd623f3932bd96965501ec44b6b6e3"
+            },
+            "solver_input_blake3": "9de8b922d2a6b0a0bd019a3e5603af48026c3c03026d715d8615cab51a7dd332"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 11.313708498984761,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 11.313708498984761,
+          "gain_index": 7,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "1cc4002488e92c1c122d420fe6cf9ee6452952659cfbc28a820dec8a1a7901c3",
+              "file": "l40_g7_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "7d3dee4c2f774411aaa4cc0fdd28f578d7768dc3b76dbfa1117a173ad59a798a"
+            },
+            "inhibition": {
+              "blake3": "ca125397bf4ff6772af62a33ccbacc28ea9b59edc8c939342ec58997e57fb91d",
+              "file": "l40_g7_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "cdd58c7a4ffe19a9cea60a0bf8a259c34134d232bfb173bb8d66474d328b60cf"
+            },
+            "response": {
+              "blake3": "6c926b7d7d1be3e4050a9ca5bdf141a454fda2f313bc8c80ac9c2ec6e265dfcd",
+              "file": "l40_g7_r0_response.f64",
+              "samples": 20480,
+              "sha256": "c5fe63bffcd8c10b3261c264285e6449a3c0abbddc0659b9e498824c915fba5f"
+            },
+            "solver_input_blake3": "9de8b922d2a6b0a0bd019a3e5603af48026c3c03026d715d8615cab51a7dd332"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 16.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 16.0,
+          "gain_index": 8,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "829d0ed706faad941bd24096072f9331328e01efd5355c48c2690b437fa31b3c",
+              "file": "l40_g8_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "2224284d4094db6e1a0d12f4f7729047b5df2f89a99465260766ba9b9856bcb1"
+            },
+            "inhibition": {
+              "blake3": "9569968f20652c170cc708af6fd06edde0c252493c354b2474f07030a359b25e",
+              "file": "l40_g8_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "60f37b32418c3f5742d52a6e6f4f17b2c8961850cfd098ea6f4d93bc86f33314"
+            },
+            "response": {
+              "blake3": "58fc4808b397d7cec43c4f9106bdfbde020c4d4e43a486af6325ccf7e7cc1fa6",
+              "file": "l40_g8_r0_response.f64",
+              "samples": 20480,
+              "sha256": "84225481d105a5685f2be1ce656933a7ffb3fc67ad3c70d72ecab1aea00668f0"
+            },
+            "solver_input_blake3": "9de8b922d2a6b0a0bd019a3e5603af48026c3c03026d715d8615cab51a7dd332"
+          }
+        }
+      ],
+      "virtual_level_db": 40.00950654494168
+    },
+    {
+      "channels": {
+        "blake3": "84ab1678c59c65bca2c9148ed1079d2ddb3179ebaf67678cf073803f17a628da",
+        "file": "l60_channels.f64",
+        "samples": 655360,
+        "sha256": "df0107824efcefc9af9479f50fcea31495162494674e8beeb08c8736cde93b14"
+      },
+      "condition": {
+        "id": "l60",
+        "level_db": 60,
+        "offset_db": 0,
+        "seconds": 20.48
+      },
+      "input": {
+        "blake3": "4f90ef3efd413eb69da5ebb0bd22b6e8ccb376bca413cdfbc981a964ead081fa",
+        "file": "l60_input.f64",
+        "samples": 20480,
+        "sha256": "1d2ae67f2107de8114e2a4e0c750885f3d878c18efc1cdbd3cb60b79791c6301"
+      },
+      "runs": [
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 1.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 1.0,
+          "gain_index": 0,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "7bd104771ae5f3ec9747517228e01a9111fe8134d05a053af6157b3d99a450c1",
+              "file": "l60_g0_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "a8ce07c57b250e040c2e479c16e8ba2de565e46c18659974303d25d03e2982b0"
+            },
+            "inhibition": {
+              "blake3": "64acf12189979512e4dbbab7c817919e87e1f37b3d3825549f142a89fae54cd1",
+              "file": "l60_g0_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "71ba6549ad5c0ca694389bd8d1c4b80d8d1a00bd53f424a02bd2b5789a68a704"
+            },
+            "response": {
+              "blake3": "2bed77111aa8dbe29f566015680c1fc56a1c4da3ae978c0d7ba1e64517b509aa",
+              "file": "l60_g0_r0_response.f64",
+              "samples": 20480,
+              "sha256": "264663224a6229a23431abb46ec4cbc7cca6da0ffcc9c9003959dc29e6a892f2"
+            },
+            "solver_input_blake3": "4f90ef3efd413eb69da5ebb0bd22b6e8ccb376bca413cdfbc981a964ead081fa"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 1.4142135623730951,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 1.4142135623730951,
+          "gain_index": 1,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "9e190daa520fd2c49e8bd04fc241e2a9ca272edf194d654a83f832268d8d5fc4",
+              "file": "l60_g1_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "240d340e4f626e4303f9c01d35fa06ae66dba28770abcf431cf84c413f7a0c6c"
+            },
+            "inhibition": {
+              "blake3": "40d7a4a4959fd00138e38a37e1c697540818561650fc87c62fcd3ef93a4dbb82",
+              "file": "l60_g1_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "7d121cc4b3d9fab78285404c340a1008b04cea5e0209709598da88e9b507f117"
+            },
+            "response": {
+              "blake3": "6c66b37d9ad6280e9a2ad6873629e7e544607899c8ebd0ec600f6ebe588b1d91",
+              "file": "l60_g1_r0_response.f64",
+              "samples": 20480,
+              "sha256": "d32dbf989893da4cf218d2f3d01f01ff10efd3bf53466c42eef61ce76f9b9b16"
+            },
+            "solver_input_blake3": "4f90ef3efd413eb69da5ebb0bd22b6e8ccb376bca413cdfbc981a964ead081fa"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 2.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 2.0,
+          "gain_index": 2,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "714a93ebaf9ef3a59cbd70dcc1e5a0c34993287a587d7b5383029b4faa2a9ad1",
+              "file": "l60_g2_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "54e21c8eb6e0a9cf2047e3c353d80db5962bbba3c6fe9b9572c2a2d7d40938a8"
+            },
+            "inhibition": {
+              "blake3": "bfefe3b66d6ee3966873e425871c575eb3c8eb7dbde56d97902ac4075b8cd44b",
+              "file": "l60_g2_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "5a5afa94b1d12efe916cde12c46ed740d60a27488e766e68597a003c27d9ace1"
+            },
+            "response": {
+              "blake3": "7d57357d9f9074ff088eabcc6d2fb4ddb58d59a10d39a5b30ebb646c9a5a8547",
+              "file": "l60_g2_r0_response.f64",
+              "samples": 20480,
+              "sha256": "8ff12577d3b269187e0573e40a3a396619322844d13742f473ea8c552e2d1f5d"
+            },
+            "solver_input_blake3": "4f90ef3efd413eb69da5ebb0bd22b6e8ccb376bca413cdfbc981a964ead081fa"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 2.8284271247461903,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 2.8284271247461903,
+          "gain_index": 3,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "29291f12b82eeb8d4d8bf480b37f2100b2846f2636089c1e56097b013be4a2b6",
+              "file": "l60_g3_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "edd977bda0e064f27e28194809862bcdc92a4dba41748fd2d5ba75ae07ceb98f"
+            },
+            "inhibition": {
+              "blake3": "ba6ded9c734e8c4940cf58ba74826a78f193d1ac773a85ecf89aa7d925317dc6",
+              "file": "l60_g3_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "6bb318f26e56c3077d44bbc65c9220d675f586f9618cba4b6500c347016d7428"
+            },
+            "response": {
+              "blake3": "6e6e535e611b93c3aa838d37fc6fbe69d020a6dbe70f485220aa779c171154b7",
+              "file": "l60_g3_r0_response.f64",
+              "samples": 20480,
+              "sha256": "23ec7da60c191d464fccea9428e45faa95f6ec1046ceabe19bdfa26b59555045"
+            },
+            "solver_input_blake3": "4f90ef3efd413eb69da5ebb0bd22b6e8ccb376bca413cdfbc981a964ead081fa"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 4.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 4.0,
+          "gain_index": 4,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "1c1992e6e57487faabae15192e12cc52bb884bf13d0e005e40b12bd6e8c31d25",
+              "file": "l60_g4_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "3708212c5391a4f27544b357de4d468ba0549203c22d574ed09cb6a126add06e"
+            },
+            "inhibition": {
+              "blake3": "650848f5f63847ce45c1531730d0c2a1c398504ba8da5725f86b28b81b1fdca8",
+              "file": "l60_g4_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "b468d9c7ca7dc6305a20977b436ec88a260df7021696a1e80060001337a63d46"
+            },
+            "response": {
+              "blake3": "7ca680f9a342cb08254b4e6c307a59de8ebb2c714cafe7ab55abfa89c928a217",
+              "file": "l60_g4_r0_response.f64",
+              "samples": 20480,
+              "sha256": "30c715d3866b5073a0fdd188ac765e9a0f6d52601e009e77dea5be8ad0532d07"
+            },
+            "solver_input_blake3": "4f90ef3efd413eb69da5ebb0bd22b6e8ccb376bca413cdfbc981a964ead081fa"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 5.656854249492381,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 5.656854249492381,
+          "gain_index": 5,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "ec13e9852b67fe8b8856559e3695189509dcc27eb49a27f6b8d4b42f94ba8c56",
+              "file": "l60_g5_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "1e355c96cf28e96fcf813aa80448b27255386fc88ae08493489d69523e4c26f1"
+            },
+            "inhibition": {
+              "blake3": "2c1579bd142f2f000edbbb7220e8f3d87d9c347905800f61b0d9ab342736e227",
+              "file": "l60_g5_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "ce577e229c8f2e303c4cb1426d3360abb11a62f9b754497f59516a890b851fce"
+            },
+            "response": {
+              "blake3": "74609855bc0801f4a472cf8bb94aa2264b59ed3580a194df623593e7b84d7f15",
+              "file": "l60_g5_r0_response.f64",
+              "samples": 20480,
+              "sha256": "28670e2b488bfe2d176b480c03bf17b10f0a4fd709a61f1f629e5860b8e9bf73"
+            },
+            "solver_input_blake3": "4f90ef3efd413eb69da5ebb0bd22b6e8ccb376bca413cdfbc981a964ead081fa"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 8.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 8.0,
+          "gain_index": 6,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "3607761fd6884fcb04a243a8e876159bc6fd3a02e44d493bb44562edc76470f0",
+              "file": "l60_g6_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "60e8cdae9c3cdd04a9d7919eb6044bebb8a6d3b8761d06fa02c2c99b219e4cde"
+            },
+            "inhibition": {
+              "blake3": "5352d618ebb42d67fc11fc5d7ad6948ac9d77201f0c3a10710facce8b8ea702e",
+              "file": "l60_g6_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "7a66ae2e6174a8d62e24bd3a59e9678a8071f8bf091f3520087b885093a80ad7"
+            },
+            "response": {
+              "blake3": "72900df79fac8e808d175f87fcf44e9b6852ec6674cb20bbefefe8daa7b0c664",
+              "file": "l60_g6_r0_response.f64",
+              "samples": 20480,
+              "sha256": "ec0f9c094a50c68d1cc91143c67529759b3e88efa106b339db7ddc6403faf240"
+            },
+            "solver_input_blake3": "4f90ef3efd413eb69da5ebb0bd22b6e8ccb376bca413cdfbc981a964ead081fa"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 11.313708498984761,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 11.313708498984761,
+          "gain_index": 7,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "87b41454cc391084c7fa5f6989852a1466e1bf17a4c3c8c1ea13225706d41da6",
+              "file": "l60_g7_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "f4de5944fc54674d3b538a4e6d72ae7687af3199b2d7671c08aad376cafd07a4"
+            },
+            "inhibition": {
+              "blake3": "cffc2bac78911d957cdebb79334e7e044e5287d993a576b0a9711c5170b15d1d",
+              "file": "l60_g7_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "d132c0b7bff6d2a4b20e4b3afe20618e3343b582a2d9f4a3ba0288114bee5f66"
+            },
+            "response": {
+              "blake3": "f98c259aaa520aa6612f82691eb2cff243edf7ed09ce72c3e525e0c644e8ef3d",
+              "file": "l60_g7_r0_response.f64",
+              "samples": 20480,
+              "sha256": "fe644aa87f2044187894a9a9e9df5be73e8d0276cebeb316196df9d98fa5c16c"
+            },
+            "solver_input_blake3": "4f90ef3efd413eb69da5ebb0bd22b6e8ccb376bca413cdfbc981a964ead081fa"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 16.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 16.0,
+          "gain_index": 8,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "d19d96f289aa20cb96eafe2e77636d81a1369e0f0640d8ec85b720adcb8eecef",
+              "file": "l60_g8_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "a2e85bec5780c74eddf1c67ff843d90a416a3f39f87aba3886f0415bb982bc3e"
+            },
+            "inhibition": {
+              "blake3": "88d17059532bdb510b9c6eac4c23dacf3aec9243beb75536ebe693bdfc4ae117",
+              "file": "l60_g8_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "931100a86c4e23c3a560e347e500c5d01a8604c4504b1ada8d652b8d0d12a470"
+            },
+            "response": {
+              "blake3": "e73e1329db3a2734522fd32e7448141b69c9a4a9184e30549eea2f750dc80435",
+              "file": "l60_g8_r0_response.f64",
+              "samples": 20480,
+              "sha256": "5ef72280b4416971d18d1eff27a44a8bc358d645c927a0d827cc5edab65b3080"
+            },
+            "solver_input_blake3": "4f90ef3efd413eb69da5ebb0bd22b6e8ccb376bca413cdfbc981a964ead081fa"
+          }
+        }
+      ],
+      "virtual_level_db": 60.00950654786206
+    },
+    {
+      "channels": {
+        "blake3": "14f1ce5bc7a81b906f1e94c195268e369eb07236fabfbca090ca6fe31d92b6dc",
+        "file": "l80_channels.f64",
+        "samples": 655360,
+        "sha256": "c456baa0d712e7e01efdbd92a0b261358318c57df9d54a926c065b27bf12f056"
+      },
+      "condition": {
+        "id": "l80",
+        "level_db": 80,
+        "offset_db": 0,
+        "seconds": 20.48
+      },
+      "input": {
+        "blake3": "b0120caedf14c272e83d998387b5d95c1f838c2c743f5772b34bd8edee558177",
+        "file": "l80_input.f64",
+        "samples": 20480,
+        "sha256": "6648b1f185cbed72172af0508c4044660c71e192b204c81ca750668fc0e14e6c"
+      },
+      "runs": [
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 1.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 1.0,
+          "gain_index": 0,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "a993291089a9cc2412fda260bcd780a88eee6fdc53a551150704db5655ef02c1",
+              "file": "l80_g0_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "565af1f157a93ec320529f5146cf3beb61609ef22728b8e0687a63351cca57f8"
+            },
+            "inhibition": {
+              "blake3": "55f6b6a79bae865d2d3e453ff92d4e0b0b64849964e893e42bf99112c4d522b6",
+              "file": "l80_g0_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "286f4eec542e3687cfdd77e432a6959b5ea956cd02e4b510f2ecbc0234301217"
+            },
+            "response": {
+              "blake3": "82a139d281f405b0c59bec3bbd083833710fec5210166d90492ff4d8be87c3e8",
+              "file": "l80_g0_r0_response.f64",
+              "samples": 20480,
+              "sha256": "ed564c9ae6f9d3431c2a53aeecfcf3281263c8e479689f0fc75d8a5346cb69aa"
+            },
+            "solver_input_blake3": "b0120caedf14c272e83d998387b5d95c1f838c2c743f5772b34bd8edee558177"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 1.4142135623730951,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 1.4142135623730951,
+          "gain_index": 1,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "bcc01cb0290bdde544d3e71222d52bc2f6382ce9fca0d5ad93f1a30fa410a498",
+              "file": "l80_g1_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "fb2d1292bf1fb871ae755192795cc1f0045efdd32ff9210381f62f178151688a"
+            },
+            "inhibition": {
+              "blake3": "8f1d0a92cc4f42c6c1c6a01832068d80ee76289d4d3cc1f25436dcb790f7179b",
+              "file": "l80_g1_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "36c8b12f0d937c1471d82f0fa0343c5adbaadf2c10a598ef0b789da209ccaad5"
+            },
+            "response": {
+              "blake3": "7100d393cc509dbd64085473aee08a784e26bc14fb7168401c672bec37da7ab6",
+              "file": "l80_g1_r0_response.f64",
+              "samples": 20480,
+              "sha256": "1974655dfa9b74c16f4e5bed27a744d3f3ddc9965c778642a3ad4c8f52b558cc"
+            },
+            "solver_input_blake3": "b0120caedf14c272e83d998387b5d95c1f838c2c743f5772b34bd8edee558177"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 2.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 2.0,
+          "gain_index": 2,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "da2e44955af4c3008e857bfce994a823473b88f88aa40d97509d9fb61cb589ec",
+              "file": "l80_g2_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "1e04c7860c9c1d0915bddde0463c6300a22f6de2cb2b2e86dc1a8dbef76d8772"
+            },
+            "inhibition": {
+              "blake3": "7922d4e490aea8d639055425758467bc06b3fd383d8aa8e7b07de53b3c302b32",
+              "file": "l80_g2_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "0f7d1e6f99f1539667983b2b4c8dfd6d79d72eef5bb32db8fbb888bcc85fed89"
+            },
+            "response": {
+              "blake3": "5268f0757cdf025811fad2467508b44df7a2e23b0a4e8db95273e0a5971bf1b7",
+              "file": "l80_g2_r0_response.f64",
+              "samples": 20480,
+              "sha256": "b39252138ae85ae4228ae5097ea3d5dfa602cb537aa40180507c785ab59a91ac"
+            },
+            "solver_input_blake3": "b0120caedf14c272e83d998387b5d95c1f838c2c743f5772b34bd8edee558177"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 2.8284271247461903,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 2.8284271247461903,
+          "gain_index": 3,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "b4bef22c5953837dd49651df3014287b32deec72d5f38fe9e153f5f1b134f3a1",
+              "file": "l80_g3_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "cb82de8c290d194259789ff9a08c4435594cb36224b28eaedff813075244aed0"
+            },
+            "inhibition": {
+              "blake3": "1f20f558bb52ea97519178afbf297ca427be1f94c0b209efac84a3a226af43d9",
+              "file": "l80_g3_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "d96539a291c00d32c92a99ca5e41ac43a77f83e74d899b767091aef6d2fe45f4"
+            },
+            "response": {
+              "blake3": "960664ffcde18e8d7bc02f327180e3eed763ba3bf5433e62e7e0689f0b778daa",
+              "file": "l80_g3_r0_response.f64",
+              "samples": 20480,
+              "sha256": "8c2d5fc4e73e12332229a9ac10373bb77aa49182310474ad6813627ae26d0417"
+            },
+            "solver_input_blake3": "b0120caedf14c272e83d998387b5d95c1f838c2c743f5772b34bd8edee558177"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 4.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 4.0,
+          "gain_index": 4,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "daecac001a62105ec607c1a7fb74c7bd4712f78cac2fe207837074e129002f83",
+              "file": "l80_g4_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "7c144106f974c4029bf3fbfb72c0e45b8b20311b68d50fb265bf8248c07f7553"
+            },
+            "inhibition": {
+              "blake3": "becdd872dd18bcf55dbb125dbd1f70f9265e7a7a85c8a7b40211634d5c08ab4f",
+              "file": "l80_g4_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "7231a67b21502eb3d22d11235b6509b9f3e7db87b3d82916b89b84e813f6645d"
+            },
+            "response": {
+              "blake3": "c146705213e6a0c6e86c4e7c3a815b103e213927d04e74060b1191f5282db18f",
+              "file": "l80_g4_r0_response.f64",
+              "samples": 20480,
+              "sha256": "53c6d481a9aee4a4186818ddd3beaa9103f879931927f84b1280566f2d242f9d"
+            },
+            "solver_input_blake3": "b0120caedf14c272e83d998387b5d95c1f838c2c743f5772b34bd8edee558177"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 5.656854249492381,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 5.656854249492381,
+          "gain_index": 5,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "5e188ab4f783d119b8e1ea080718569094ef64b5b5e41ff085712694c4e31d19",
+              "file": "l80_g5_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "aceaef325781be5bc4c6e74243dc973d6958c24cd55fd7b8854c5305d4d74097"
+            },
+            "inhibition": {
+              "blake3": "84d40ebe8c7d4aca6fef3c93be14b4bbf64314be8af444f8333f2a1c47930c37",
+              "file": "l80_g5_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "185b3e1bd6e1684ab3d03d52ee3e65aecd9709a3d0386f01f31dceb9f8f791a6"
+            },
+            "response": {
+              "blake3": "f856aa788244009563e110c1de3a1dba014b158168b146939e7a3df027a803aa",
+              "file": "l80_g5_r0_response.f64",
+              "samples": 20480,
+              "sha256": "c0591350ca008772e4b5ec1b72588a7083fcda4be95aa3afce14954c5b04c4ac"
+            },
+            "solver_input_blake3": "b0120caedf14c272e83d998387b5d95c1f838c2c743f5772b34bd8edee558177"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 8.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 8.0,
+          "gain_index": 6,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "90020d51355c5783f95fb1badf95d4f3a8d09e5f45af554187aca0f82aed3f66",
+              "file": "l80_g6_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "86e6bdc0158772cafccc504ded454677874cb929cb5357262e2a6bbd3dd152f2"
+            },
+            "inhibition": {
+              "blake3": "2170e0cf07b60b3af72c5ea9ecc35ff72d26bd768ac3344b0709d463dc1c8551",
+              "file": "l80_g6_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "74b413539431609a058d8d0c26c5df45b6d77d3a4e8652f149d5fcbf14dfb70f"
+            },
+            "response": {
+              "blake3": "7d0a481fef7f1f6eccd7e4f66c765135de7442eb7fdd44db7861112afd2f63bc",
+              "file": "l80_g6_r0_response.f64",
+              "samples": 20480,
+              "sha256": "b83e49dd0981550062ec719e39db0105170047e2c3238208c7652b669184e5bd"
+            },
+            "solver_input_blake3": "b0120caedf14c272e83d998387b5d95c1f838c2c743f5772b34bd8edee558177"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 11.313708498984761,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 11.313708498984761,
+          "gain_index": 7,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "fd12a1d8b05b5160d5313d413ca0bdd94b4aa2496f798f0dd2761323a1c6a962",
+              "file": "l80_g7_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "c0645d30a6b9737f34e68269d149073cd4f77c11feab2fb88f69c67083816510"
+            },
+            "inhibition": {
+              "blake3": "bee8d641b732c390f696bfa54a679aac76d1b0be48bf2b02635c8e0371903575",
+              "file": "l80_g7_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "abd81341f0ce9435576114344ff2ef02f2762c2c84317d469734d2e998c68f7e"
+            },
+            "response": {
+              "blake3": "a754350a12096700849282b80c974948ebf74263a79bd26baacbf8e9568a00ae",
+              "file": "l80_g7_r0_response.f64",
+              "samples": 20480,
+              "sha256": "4c1c60bc0aa94fbba533d5cc06ef59ebee4cf04687ce0b82cfa459bf454f277d"
+            },
+            "solver_input_blake3": "b0120caedf14c272e83d998387b5d95c1f838c2c743f5772b34bd8edee558177"
+          }
+        },
+        {
+          "ear": "left",
+          "effective_parameters": {
+            "arousal_gain": 0.8,
+            "baseline_excitation": 0.8,
+            "input_gain": 16.0,
+            "tau_e_secs": 0.008,
+            "tau_i_secs": 0.012
+          },
+          "gain": 16.0,
+          "gain_index": 8,
+          "production_snapshot": {
+            "config": {
+              "integration_substeps": 4,
+              "noise_std": 0.0,
+              "parameter_seed": null
+            },
+            "end_guard_secs": 0.006,
+            "evidence": "engineering_prior_unvalidated",
+            "fhn_readout_a_b_epsilon_timescale_inputscale": [
+              0.7,
+              0.8,
+              0.08,
+              300.0,
+              1.5
+            ],
+            "fhn_readout_gain": 2.0,
+            "initial_e_i": [
+              0.1,
+              0.1
+            ],
+            "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+            "integrator": "rk4_zero_order_hold_v1",
+            "neutral_arousal": 0.5,
+            "noise_tau_secs": 0.02,
+            "output_unit": "dimensionless_population_difference",
+            "parameters": {
+              "arousal_gain": 0.8,
+              "baseline_excitation": 0.8,
+              "input_gain": 4.0,
+              "tau_e_secs": 0.008,
+              "tau_i_secs": 0.012
+            },
+            "priors": {
+              "arousal_gain": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "baseline_excitation": {
+                "high": 0.96,
+                "low": 0.6400000000000001
+              },
+              "input_gain": {
+                "high": 4.8,
+                "low": 3.2
+              },
+              "tau_e_secs": {
+                "high": 0.0096,
+                "low": 0.0064
+              },
+              "tau_i_secs": {
+                "high": 0.0144,
+                "low": 0.009600000000000001
+              }
+            },
+            "revision": "candidate_wc_ei_v1",
+            "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+            "sigmoid_thresholds": [
+              3.0,
+              3.0
+            ],
+            "start_guard_secs": 1.0,
+            "weights_ee_ei_ie_ii": [
+              8.0,
+              10.0,
+              10.0,
+              2.0
+            ]
+          },
+          "replica": 0,
+          "seed_hex": "6dc3537d70d377c33bfccca20383d3646adb8e86ca168a4c3d62f489e84c3489",
+          "traces": {
+            "excitation": {
+              "blake3": "283208a1e7f1f214620aa94ed22fd886128bdfdcff8733753efb53ec0dce45e9",
+              "file": "l80_g8_r0_excitation.f64",
+              "samples": 20480,
+              "sha256": "7933153526b1022a3ee4eb6589b7f8d271a97a885c6f74f3848f9449868bb026"
+            },
+            "inhibition": {
+              "blake3": "10abdcdaac9106f0508a4474790eef1d962ebd63158e585e26532e652110c785",
+              "file": "l80_g8_r0_inhibition.f64",
+              "samples": 20480,
+              "sha256": "7b33d6da31d6310af8eb6960ff69adf8ecb503880b5789cae50fb52856cff57a"
+            },
+            "response": {
+              "blake3": "141e0ebe3c2e1f83441a9f80b9b217776a113e7539bb5b9946458e7fd6992016",
+              "file": "l80_g8_r0_response.f64",
+              "samples": 20480,
+              "sha256": "c5d8667e0debe9367fb8dd97e91712e9cecd88625edeb0324ea5b779105e8bb6"
+            },
+            "solver_input_blake3": "b0120caedf14c272e83d998387b5d95c1f838c2c743f5772b34bd8edee558177"
+          }
+        }
+      ],
+      "virtual_level_db": 80.00950654609062
+    }
+  ],
+  "ear_simulations": 27,
+  "execution_seconds": 1.806608166,
+  "input_drive_contract": {
+    "channel_center_frequencies_hz": [
+      49.999999999999986,
+      82.16910588506992,
+      118.04957861622441,
+      158.06960055934655,
+      202.70675370748023,
+      252.49371894207505,
+      308.0246328210303,
+      369.96217775275534,
+      439.0454901673795,
+      516.098981057879,
+      602.0421741517209,
+      697.9006791176026,
+      804.8184307568804,
+      924.0713402370258,
+      1057.0825212751363,
+      1205.4392729743354,
+      1370.912021979035,
+      1555.4754499967162,
+      1761.3320588131342,
+      1990.9384540158524,
+      2247.034661084924,
+      2532.676823696554,
+      2851.273674447427,
+      3206.627213225879,
+      3602.9780786683955,
+      4045.0561541451525,
+      4538.137012185001,
+      5088.104870923781,
+      5701.522813871536,
+      6385.711110971606,
+      7148.834575601923,
+      7999.999999999997
+    ],
+    "compression": "x/(1+x); stimulus_increment=input_gain*x/(1+x); no_stimulus_normalization",
+    "envelope_reference_level_db": 85.0,
+    "envelope_reference_peak_pa": 0.5029733718731743,
+    "envelope_unit": "dimensionless_pressure_amplitude_ratio_to_reference_sine_peak",
+    "evidence": "engineering_prior_unvalidated",
+    "input_gain_source": "candidate_dynamics.parameters.input_gain",
+    "neural_drive_unit": "dimensionless_sigmoid_argument_not_spikes_per_second",
+    "noise_std_source": "candidate_dynamics.config.noise_std",
+    "noise_tau_source": "candidate_dynamics.noise_tau_secs",
+    "pooling": "clip_each_channel_at_zero_then_equal_mean_32_channels_per_ear",
+    "pressure_reference_rms_pa": 0.00002,
+    "revision": "fixed_pressure_mean_v1",
+    "sample_rate_hz": 1000.0
+  },
+  "level_profile": {
+    "frequency_response": [
+      {
+        "frequency_hz": 50.0,
+        "left_offset_db": 0.0,
+        "right_offset_db": 0.0
+      },
+      {
+        "frequency_hz": 8000.0,
+        "left_offset_db": 0.0,
+        "right_offset_db": 0.0
+      }
+    ],
+    "id": "level-growth-virtual80-flat",
+    "kind": "virtual_reference",
+    "reference_point": "virtual_model",
+    "reference_signal": {
+      "frequency_hz": 1000.0,
+      "left_level_db_spl": 80.0,
+      "right_level_db_spl": 80.0,
+      "rms_dbfs": -20.0
+    },
+    "sample_rate_hz": 48000,
+    "schema_version": 1,
+    "valid_range": {
+      "max_frequency_hz": 8000.0,
+      "max_level_db_spl": 90.0,
+      "min_frequency_hz": 50.0,
+      "min_level_db_spl": 0.0
+    }
+  },
+  "offline_parameters_only": true,
+  "phase": "long",
+  "protocol_sha256": "97984a12efaaca50619cd8fa2e3299be239ff9afdc4b1918cba41efaadcc982e",
+  "source_sha256": {
+    "bridge": "3bc99776a71a7fc3ac2f11c31e2d55c369e7f119411441f4f8e9562886e79cc2",
+    "contract": "1a30845b392b41bdea7ca2443bc937e37bcff6cb5bcf7d5a355e1bcc04a85a8a",
+    "kernel": "8adb15d267c0d89735a075e2a631ab402f25f7171a04b868c44be7a33143c8b9"
+  }
+}

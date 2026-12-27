@@ -1,0 +1,189 @@
+{
+  "revision": "p12_lenaig_readout_audit_v1",
+  "scope": "exploratory_audit_of_previously_exposed_simulations",
+  "new_NMM_simulations": 0,
+  "new_EEG_samples": 0,
+  "profiles": [
+    {
+      "id": "g50_flat",
+      "reference_level_db": 50.0,
+      "shape": "flat",
+      "offsets_db": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "g50_bass",
+      "reference_level_db": 50.0,
+      "shape": "bass",
+      "offsets_db": [
+        6.0,
+        0.0,
+        -6.0
+      ]
+    },
+    {
+      "id": "g50_treble",
+      "reference_level_db": 50.0,
+      "shape": "treble",
+      "offsets_db": [
+        -6.0,
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "id": "g60_flat",
+      "reference_level_db": 60.0,
+      "shape": "flat",
+      "offsets_db": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "g60_bass",
+      "reference_level_db": 60.0,
+      "shape": "bass",
+      "offsets_db": [
+        6.0,
+        0.0,
+        -6.0
+      ]
+    },
+    {
+      "id": "g60_treble",
+      "reference_level_db": 60.0,
+      "shape": "treble",
+      "offsets_db": [
+        -6.0,
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "id": "g70_flat",
+      "reference_level_db": 70.0,
+      "shape": "flat",
+      "offsets_db": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "g70_bass",
+      "reference_level_db": 70.0,
+      "shape": "bass",
+      "offsets_db": [
+        6.0,
+        0.0,
+        -6.0
+      ]
+    },
+    {
+      "id": "g70_treble",
+      "reference_level_db": 70.0,
+      "shape": "treble",
+      "offsets_db": [
+        -6.0,
+        0.0,
+        6.0
+      ]
+    }
+  ],
+  "readouts": {
+    "power40": [
+      0
+    ],
+    "power40_80": [
+      0,
+      1
+    ]
+  },
+  "rates_hz": [
+    40.0,
+    80.0
+  ],
+  "window_seconds": [
+    1.0,
+    9.0
+  ],
+  "linearization_input": 0.0,
+  "equilibrium_initial_guess": [
+    0.1,
+    0.1
+  ],
+  "linearization_fit_to_data": false,
+  "discretization": "four_RK4_substeps_ZOH_previous_state",
+  "measurement": "10log10_mean_ear_power_of_replica_mean_complex_coefficient",
+  "noise_diagnostic": "signed_mean_power_minus_estimated_variance_of_replica_mean",
+  "recovery": {
+    "runs": 100,
+    "people": 3,
+    "noise_sd": [
+      0.0,
+      0.1,
+      0.3,
+      0.6
+    ],
+    "target_noise": 0.3,
+    "seed": 2026092208,
+    "person_offset_sd": 0.5,
+    "log_person_gain_sd": 0.15,
+    "within_person_carrier_feature_noise_correlation": 0.5,
+    "shared_carrier_noise_fraction": 0.1,
+    "folds": "leave_one_person_and_entire_carrier_out_all_features_together",
+    "readout": "one_shared_intercept_nonnegative_gain_all_features_train_only",
+    "minimum_NMM_recovery": 80,
+    "maximum_false_NMM": 20,
+    "tie_tolerance": 1e-10,
+    "sources": [
+      "constant_mean",
+      "acoustic_envelope",
+      "lp_o1_tau0.0025",
+      "lp_o1_tau0.005",
+      "lp_o1_tau0.01",
+      "lp_o1_tau0.02",
+      "lp_o1_tau0.04",
+      "lp_o2_tau0.0025",
+      "lp_o2_tau0.005",
+      "lp_o2_tau0.01",
+      "lp_o2_tau0.02",
+      "lp_o2_tau0.04",
+      "res_f10_q0.5",
+      "res_f10_q1",
+      "res_f10_q2",
+      "res_f20_q0.5",
+      "res_f20_q1",
+      "res_f20_q2",
+      "res_f40_q0.5",
+      "res_f40_q1",
+      "res_f40_q2",
+      "res_f60_q0.5",
+      "res_f60_q1",
+      "res_f60_q2",
+      "wc_tangent",
+      "wc_static_linear",
+      "candidate_clean",
+      "candidate_development",
+      "candidate_confirmation"
+    ],
+    "families": [
+      "constant_mean",
+      "acoustic_envelope",
+      "linear_filter",
+      "static_compression_linear",
+      "candidate"
+    ],
+    "mode": "matched_profile_only",
+    "paired_measurement_noise_across_profiles_and_readouts": true
+  },
+  "physical_calibration_qualified": false,
+  "human_EEG_analysis_allowed": false,
+  "promotion_allowed": false,
+  "feature_selection_after_outcomes": false
+}

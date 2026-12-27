@@ -2,6 +2,211 @@
 
 > **Status dokumentu:** uzasadnienie naukowe i historia planu. Aktualny status zadań znajduje się w [NMM — kanoniczny rejestr rozwoju](NMM_DEVELOPMENT_REGISTER.md).
 
+> **P-12 / P-05C, 2026-09-22:** wdrożono [QC pilotażu ASSR2](benchmarks/p12/assr2_qc_v1/README.md)
+> na trzech osobach development. Wariant podstawowy zachowuje 23/27 pełnych
+> warunków; [interpretacja](benchmarks/p12/assr2_qc_v1/INTERPRETATION.md)
+> opisuje zależność pokrycia i części wyników od progów. Potwierdzono działanie
+> narzędzia, bez promocji modelu i bez końcowego odbioru biologicznego.
+
+> **Audyt projektu ASSR2, 2026-09-22:** [protokół](P12_ASSR2_VALIDATION_PROTOCOL.md)
+> i [wyniki](benchmarks/p12/assr2_validation_design_v1/README.md) potwierdzają
+> nierozróżnialność trzech rodzin przy dwóch obsługiwanych bodźcach i afinicznej
+> kalibracji. Przygotowano paczkę 72 fragmentów do niezależnego audytu QC;
+> oceny ludzi oczekują. Przed nową kohortą potrzebny jest projekt rozróżniający
+> modele oraz wspólny estymator pomiaru. Holdout pozostaje zamknięty.
+
+> **Mały test projektu, 2026-09-22:** [wynik i interpretacja](benchmarks/p12/exploratory_screen_v1/INTERPRETATION.md)
+> wskazują 12 bodźców jako obiecujący kierunek: odzyskiwanie NMM 85–97/100,
+> najgorszy prosty filtr 79/100 przy ustalonym progu 80/100. Próg nie został
+> spełniony ani zmieniony; są to dane sztuczne, nie wiarygodność na ludziach.
+> Następnie wykonano [kwalifikację OSF KV2TM](benchmarks/p12/exploratory_screen_v1/DATASET_ACCESS.md)
+> i opisany poniżej pilotaż dokładnych warunków tego źródła.
+
+> **Pilotaż KV2TM, 2026-09-22:** [wdrożenie i wynik](benchmarks/p12/kv2tm_pilot_v1/INTERPRETATION.md).
+> S1–S2 mają komplet głównych warunków po QC (266/300 i 280/300 prób).
+> S3/block3 zawiera 61 znaczników wobec 63 w tabeli, więc zatrzymano tę osobę
+> i nie wykonano porównania wymagającego trzech osób. Przed EEG zamrożono
+> 1386 symulacji ucha bez strojenia NMM. Odzyskiwanie NMM przy 80 dB wynosi
+> 39–45/100, najgorsze błędne wskazanie NMM 46/100: progi niespełnione.
+> 190 testów Python, trzy Rust i dokładny replay 759 przebiegów przeszły.
+> Ten problem źródłowy rozwiązuje opisana poniżej osobna rewizja.
+
+> **Kwalifikacja S3, 2026-09-22:** [wyjaśnienie i domknięty pilotaż](benchmarks/p12/kv2tm_marker_repair_v1/INTERPRETATION.md).
+> W S3/block3 brakowało dwóch impulsów synchronizacji; wszystkie 60 bodźców
+> ma zachowane znaczniki. Jednoznaczne przypisanie wynika z czasów czterech
+> poprawnych bloków, bez użycia amplitud EEG. 24 kontrolowane usunięcia
+> synchronizacji i 480 braków obejmujących bodziec przeszły oczekiwane kontrole.
+> S3 zachowuje 271/300 prób i komplet 10 warunków. Pełny pilotaż trzech osób
+> daje opisowe MAE 4,3674 dla NMM i 4,3583 dla filtra przy 80 dB; brak dowodu
+> przewagi NMM. 203 testy Python przeszły, v1 pozostaje zachowane.
+> Przed strojeniem potrzebny jest projekt lepiej rozróżniający modele.
+> Brak promocji, S4–S12 i końcowe holdouty pozostają nieanalizowane.
+
+> **Test tonów i szumów, 2026-09-22:** [plan](P12_RICH_STIMULUS_SCREEN_PLAN.md)
+> i [interpretacja](benchmarks/p12/RICH_STIMULUS_SCREEN_INTERPRETATION.md).
+> Pełny panel 36 warunków spełnił robocze kryteria syntetyczne: NMM 92–94/100,
+> fałszywe NMM do 20/100. To wynik graniczny, nie potwierdzenie przewagi na EEG;
+> przedział Wilsona dla 20/100 sięga około 29%. Biblioteka odniesienia zawiera
+> 22 filtry, także rezonansowe. 1300 symulacji z pełnym replay, 780 identycznych
+> przebiegów, 220 testów Python i dwa Rust; starsze wyniki bez zmian.
+> Nie zakwalifikowano jeszcze EEG dla pełnej siatki. Następny etap wymaga
+> konkretnego źródła i jego bodźców, bez przenoszenia sukcesu tego panelu
+> na inny eksperyment. Parametry NMM i zasady promocji pozostają bez zmiany.
+
+> **Kwalifikacja Lenaig2026, 2026-09-22:** [raport](benchmarks/p12/lenaig_audio_qualification_v1/README.md)
+> potwierdza katalog 96 GDF i cztery oryginalne WAV autorów, w tym brązowy
+> szum, wszystkie przy AM40. Źródło pozostaje `not_qualified` do wiernego
+> porównania modeli: brakuje potwierdzonego przypisania plików/ustawień do
+> eksperymentów i kalibracji WAV → ciśnienie przy uchu. Korekcja słuchawek,
+> różne kanały stereo oraz wartości w phonach wymagają odtworzenia toru,
+> nie arbitralnego SPL. Wspólny estymator pomiaru będzie osobnym protokołem.
+> Pięć osób w obu grupach według publikacji oznacza potrzebę mapy ID albo
+> projektu ograniczonego do jednej grupy. To korekta wstępnych metadanych,
+> nie zmiana progów. 247 testów Python przeszło; katalog, WAV i decyzja
+> mają zgodny replay, 244 wcześniejsze artefakty pozostały bez zmiany.
+> Nie analizowano nowego EEG ani nie uruchamiano NMM. Następnie uzupełnić
+> metadane odtwarzania i sprawdzić rozróżnialność dokładnej siatki AM40
+> przed pilotażem. [Pytania do autorów](benchmarks/p12/lenaig_audio_qualification_v1/AUTHOR_REQUEST_DRAFT.md)
+> są przygotowane, nie wysłane. Wynik dla 36 warunków nie kwalifikuje tej siatki.
+
+> **Wrażliwość kalibracji Lenaig2026, 2026-09-22:** [interpretacja](benchmarks/p12/LENAIG_CALIBRATION_SENSITIVITY_INTERPRETATION.md).
+> Osobny, autoryzowany test dziewięciu wirtualnych profili na czterech WAV,
+> bez zmiany statusu `not_qualified` źródła fizycznego. Zarówno stała
+> kalibracja przewidywań, jak i znajomość profilu dały 0/9 przejść obu
+> bramek. Profil 60/treble odzyskiwał NMM 89–96/100, ale fałszywie wskazywał
+> go 48–52/100 dla prostych źródeł. Jedna miara 40 Hz daje bardzo podobne
+> czyste krzywe NMM i obwiedni po dopasowaniu skali/przesunięcia; przed
+> kolejnymi symulacjami potrzebny jest audyt pomiaru i identyfikowalności.
+> Brak rzeczywistej kalibracji pozostaje osobnym ograniczeniem.
+> 1296 symulacji z replay, 720 identycznych przebiegów, 264 testy Python
+> i trzy Rust, 258 wcześniejszych artefaktów bez zmian. Bez nowych EEG,
+> strojenia neuronów, normalizacji WAV, wybierania korzystnego profilu
+> lub promocji. Progi ≥80/100 oraz ≤20/100 pozostają takie jak w planie.
+
+> **Audyt odczytu Lenaig2026, 2026-09-22:** [interpretacja](benchmarks/p12/LENAIG_READOUT_AUDIT_INTERPRETATION.md).
+> W pełnych czystych przebiegach liniowe przybliżenie obecnego WC ma błąd
+> względny 0,012–5,9%, bez dopasowania skali/czasu, po usunięciu średnich.
+> Samo dodanie 80 Hz nie rozwiązało identyfikowalności: 0/9 profili przeszło
+> dla 40 Hz i 0/9 dla 40+80. Przy SD 0,3 czysty NMM rozpoznawano 26–47/100
+> i 17–25/100, a najgorsze fałszywe wskazania wyniosły 35–51/100 i 26–34/100.
+> Moc po diagnostycznej korekcie o szum czterech replik nie była dodatnia
+> w 25/72 przypadkach przy 40 Hz i 36/72 przy 80 Hz; nie jest to test
+> istotności ani dowód braku odpowiedzi. 286 testów Python, 271 poprzednich
+> artefaktów zachowanych, pełne odtworzenie. Zero nowych symulacji NMM/EEG.
+> Następny krok: prześledzić skalę pobudzenia od WAV przez frontend do
+> neuronów i jej uzasadnienie, przed strojeniem. Nie podnosić wzmocnienia
+> tylko w celu rozróżnienia modeli. Kalibracja fizyczna nadal nieznana;
+> `not_qualified`, brak promocji, holdout zamknięty.
+
+> **Kontrakt wejścia, wdrożony 2026-09-23:**
+> [wynik](benchmarks/p12/input_drive_contract_v1/INTERPRETATION.md).
+> `fixed_pressure_mean_v1`, schema 9, jawne jednostki i diagnostyka obu uszu;
+> identyczne odpowiedzi i score względem schema 8 w tym samym build profile.
+> 46 warunków, 920 symulacji z replay, 1472 identyczne pary przebiegów.
+> Największy błąd poziomu 0,011 dB; kompresja do 12,43%; około 47 s obliczeń.
+> To kontrola implementacji, bez strojenia i walidacji biologicznej.
+> Następny warunek strojenia: zewnętrzny cel fizjologiczny i odłożone bodźce
+> sprawdzające. Lenaig nadal `not_qualified`; holdout pozostaje zamknięty.
+
+> **Cel pierwszej kalibracji, 2026-09-23:**
+> [protokół](P12_PHYSIOLOGICAL_CALIBRATION_PROTOCOL.md),
+> [źródła](benchmarks/p12/calibration_target_v1/SOURCE_REVIEW.md).
+> Wybrano krzywą odpowiedzi na poziom tonu AM około 40 Hz; preferowane
+> badanie Van Eeckhoutte et al. 2018, kohorta 1 kHz. Dostęp do danych
+> indywidualnych niepotwierdzony: `target_selected_data_pending`.
+> Przygotowano podział osób i poziomów, pilot 3 osób, porównanie ze
+> statycznym kompresorem oraz limit 864 trajektorii z replay (cap 1000).
+> Najpierw sprawdzamy identyfikowalność gain bez EEG; jedna częstotliwość
+> nie identyfikuje dynamiki E/I. Protokół gotowy, kalibracja niewykonana;
+> żadnych nowych wyników EEG, zmian neuronów, promocji ani otwarcia testu.
+
+> **Aktualny kierunek, 2026-09-23: bez korespondencji z autorami.**
+> [Dodatek](P12_PUBLIC_DATA_ROUTE_ADDENDUM.md) odkłada empiryczny etap Leuven
+> (`deferred_source_unavailable`). Najpierw 162 czyste trajektorie z replay
+> z istniejącego budżetu, by sprawdzić identyfikowalność gain. Kontakt
+> z autorami nie blokuje prac. KV2TM S1–S3 to znane dane rozwojowe;
+> względne porównanie nie usuwa niepewności poziomu wejścia i nie stanowi
+> nowego niezależnego testu. Nowe źródła muszą być dostępne samodzielnie.
+
+> **Syntetyczny test krzywej poziomu, wykonany 2026-09-23:**
+> [wynik](benchmarks/p12/level_growth_preflight_v1/INTERPRETATION.md).
+> Największa różnica kształtu mocy po usunięciu skali: 8,782% (gain 1/16),
+> powyżej progu 1%; przeprowadzono dalsze zamrożone kontrole. Łącznie
+> 866 trajektorii z replay i 2 kontrolami produkcyjnymi, limit 1000;
+> 1374 identyczne pary przebiegów, około 27,5 s bez kompilacji.
+> Steady state i kontrola poziomu przeszły. Sąsiedzi gain=4 różnią się
+> tylko o około 0,79–1,08%; nie jest to identyfikowalność w EEG ani
+> przewaga nad prostym modelem. Bez zmiany gain produkcyjnego, strojenia,
+> nowych danych lub otwarcia holdoutów. Następny warunek strojenia:
+> sprawdzić czułość na gain i prosty kompresor przy faktycznych warunkach
+> dostępnego KV2TM, w osobnym ograniczonym projekcie.
+
+> **Test gain na bodźcach KV2TM, wykonany 2026-09-23:**
+> [wynik](benchmarks/p12/kv2tm_gain_screen_v1/INTERPRETATION.md),
+> [kontrole](benchmarks/p12/KV2TM_GAIN_SCREEN_VALIDATION.md).
+> 35/40 Hz × pięć głębokości, gain 1–16, wirtualne poziomy 77/80/83 dB.
+> Największa różnica kształtu gain przy 80 dB to 2,209%, lecz prosty filtr
+> przewiduje pominięte głębokości NMM gain=4 z błędem 0,639%; przy 77/83 dB
+> 0,513%/0,823%. Wybór filtra i jednej skali korzystał tylko z pozostałych
+> głębokości. Maksymalny błąd punktu przy 80 dB: 0,03145 dB.
+> Zgodnie z ustaloną wcześniej regułą: **`do_not_fit_gain_on_kv2tm`**.
+> Zachować gain=4; ta cecha KV2TM nie uzasadnia jego strojenia względem
+> prostej alternatywy. Potrzebny osobny dobór pomiaru/bodźca rozróżniającego
+> przewidywania przed następnym etapem empirycznym. Nie jest to dowód,
+> że filtr lepiej wyjaśnia EEG człowieka ani że mózg działa jak filtr.
+> 594 trajektorie z replay, 5,55 s bez kompilacji, 199 MiB cache;
+> 891 identycznych par przebiegów i 33 dokładnie odtworzone stare odpowiedzi.
+> 26 testów przeszło, niezależnie sprawdzono DFT i dopasowania, zachowano
+> 414 wcześniejszych plików. Bez odczytu EEG, nowych danych, zmian produkcji,
+> promocji i otwarcia holdoutów. P-12/P-05C pozostają otwarte naukowo.
+
+> **Plan testu par szumów, następnie wykonany poniżej, 2026-09-23:**
+> [plan par krótkich szumów](P12_PAIRED_BURST_IMPLEMENTATION_PLAN.md).
+> Pełne przebiegi po drugim bodźcu, pięć przerw i trzy wirtualne poziomy;
+> osobne warunki A, B, A+B i cisza oddzielają nakładanie odpowiedzi.
+> Proste modele otrzymują ten sam rzeczywisty napęd po frontendzie.
+> Po 80 trajektoriach development/kontroli/replay stop przy braku różnicy;
+> przy przejściu drugi szum z zamrożonym dopasowaniem, razem maks. 152
+> trajektorie, cap 200. Brak strojenia gain=4 lub utożsamiania E−I z P50/N100.
+> [Publiczne źródło dla pełnej siatki nie jest jeszcze zakwalifikowane](benchmarks/p12/PAIRED_BURST_DATASET_REVIEW_2026-09-23.md).
+> Plan zamrożono przed obliczeniami. Pozytywny wynik miał pozwolić dopiero
+> na osobny test z szumem i kwalifikację źródła.
+
+> **Pary krótkich szumów, wykonane 2026-09-23:**
+> [wynik](benchmarks/p12/paired_burst_v1/INTERPRETATION.md),
+> [kontrole](benchmarks/p12/PAIRED_BURST_VALIDATION.md).
+> Wpływ historii dla pięciu przerw wynosi 0,142% / 0,200% / 0,286% przy
+> 67/70/73 dB; poniżej uprzedniego progu 1%. Decyzja:
+> **`not_informative_for_current_nmm`**. Zatrzymano po 80 trajektoriach,
+> bez symulacji drugiej realizacji. Cała odpowiedź NMM różni się od
+> najlepszego liniowego przybliżenia o 3,25% / 4,68% / 6,76%; nie należy
+> mylić tej różnicy z małym wpływem wcześniejszego bodźca. Przy 70 dB
+> błąd przewidywania wpływu historii wynosi 0,192% odpowiedzi izolowanej.
+> 201 dokładnych par replay, 11 zgodności z kontraktem produkcyjnym,
+> zerowa różnica po wydłużeniu ciszy początkowej. 67 testów Python
+> przeszło; check/build release oraz niezależny odczyt i 75 dopasowań
+> również. Zachowano 440 wcześniejszych plików. Około 11,05 s bez
+> kompilacji i 149,3 MiB cache. Nie zmieniono gain=4, kernela, holdoutów
+> ani nie analizowano EEG. Ten projekt bodźców jest zamknięty dla obecnej
+> konfiguracji. Przed kolejnym eksperymentem potrzebny osobny audyt
+> przewidywanego mechanizmu i równań modelu; kolejnej siatki nie uruchamiać
+> automatycznie. P-12/P-05C pozostają otwarte naukowo, bez promocji.
+
+> **Audyt skali wejścia, 2026-09-23:** [interpretacja](benchmarks/p12/LENAIG_INPUT_SCALE_INTERPRETATION.md).
+> Niezależna rekonstrukcja całej ścieżki audio → średnia obwiedni zgadza
+> się z 72 wejściami Rust (maks. różnica 3,61e-16); brak wykrytej niezgodności
+> przeliczeń. Wszystkie 48 kontroli skali +10 dB zaliczone. Mały napęd
+> obejmuje wpływ amplitud WAV, odniesienia 85 dB i globalnej średniej
+> 32 kanałów. Obwiednia jest stosunkiem amplitud, nie częstością wyładowań.
+> Przy g60_flat pliki dają wirtualnie około 28 dB dla mruczenia i 69–71 dB
+> dla tonu; nie są to poziomy zmierzone w badaniu. Kompresja w [1,9) s
+> redukuje szczyty najwyżej o 4,66%. Potrzebne są jawny kontrakt jednostek
+> i niezależna walidacja mapowania dźwięku na pobudzenie, przed strojeniem.
+> Nie zwiększać gain tylko w celu zwycięstwa NMM. 306 testów Python,
+> pełne odtworzenie i 279 wcześniejszych artefaktów zachowanych; zero nowych
+> symulacji NMM/EEG, parametry i Rust bez zmian. Fizyczne źródło pozostaje
+> `not_qualified`, holdout zamknięty, brak promocji.
+
 ## Purpose
 
 This document separates three different questions that are currently mixed together in the NMM:
@@ -199,11 +404,19 @@ The model may reward presets for the wrong ADHD mechanism.
 
 ---
 
-### F6. The ASSR model captures amplitude gain but misses the best current explanation for the 40 Hz peak
+### F6. The ASSR model does not separate response amplitude from temporal consistency
 
 **Status:** incomplete mechanism.
 
-The ASSR path is currently a scalar frequency-response curve applied to modulation amplitude. Recent experimental work indicates the 40 Hz peak is driven strongly by reduced latency variability / greater temporal consistency, not simply larger response amplitude.
+The ASSR path is currently a scalar frequency-response curve applied to modulation amplitude. Johnson et al. (2024) found an important contribution of temporal consistency to the 40 Hz response in rats. This motivates separate amplitude and timing measurements; it is not a calibrated human transfer function or a universal explanation for every ASSR protocol.
+
+**P-05 audit update, 2026-09-21:** The current scope is defined in
+[P05_RENDERED_AUDIO_ASSR_PLAN.md](P05_RENDERED_AUDIO_ASSR_PLAN.md): first a
+waveform-based response analyzer and matched controls (P-05A), then dynamic
+Candidate integration (P-04/P-05B), then empirical evaluation (P-12/P-05C).
+The heuristic jitter formula is an assumption, not a measured latency.
+The historical fix direction below does not authorize an additional cortical
+resonance filter on top of a dynamic model already representing that resonance.
 
 **Current code surfaces**
 

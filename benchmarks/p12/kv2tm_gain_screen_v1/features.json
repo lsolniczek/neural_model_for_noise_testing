@@ -1,0 +1,4538 @@
+[
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c00",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 1.345679116769756e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c00",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 2.7392958892802696e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c00",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 5.616948078979578e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c00",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 1.1636535054552174e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c00",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 2.4458494701944347e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c00",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 5.2464109019682975e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c00",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 1.1578408174357617e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c00",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 2.65840524870364e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c00",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 6.445661007527626e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c01",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 5.379877895091386e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c01",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 1.0951451235203354e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c01",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 2.2456181474182677e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c01",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 4.652254606852382e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c01",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 9.778590900905296e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c01",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 2.0975852489213793e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c01",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 4.62938459481256e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c01",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 1.0629716299302042e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c01",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 2.5775226161629623e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c02",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 2.1472872654560797e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c02",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 4.371162210526656e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c02",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 8.963395757040917e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c02",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 1.85702505048558e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c02",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 3.9035364127472505e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c02",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 8.374241993887784e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c02",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 1.8484966296995184e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c02",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 4.2454418213756015e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c02",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 1.029777832926785e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c03",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 8.5044628227403e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c03",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 1.7313631015192952e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c03",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 3.550713687593234e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c03",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 7.357664777990396e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c03",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 1.5470457824819692e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c03",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 3.320340914799192e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c03",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 7.334258356445608e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c03",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 1.6862140227855446e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c03",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 4.095686884602331e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c04",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 3.047793248543936e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c04",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 6.210106378219185e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c04",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 1.2751542681166665e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c04",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 2.6470590059283e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c04",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 5.580304244160929e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c04",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 1.2022406072401842e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c04",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 2.670400582366964e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c04",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 6.188240398520581e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c04",
+      "level_db": 77.0,
+      "rate_hz": 35.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 1.518703163178775e-05
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c05",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 9.843149600392788e-11
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c05",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 2.0022916731579952e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c05",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 4.101594188928001e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c05",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 8.484907745555128e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c05",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 1.7796687222467973e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c05",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 3.8056447126139364e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c05",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 8.360044367793803e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c05",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 1.905981773199145e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l77_c05",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 4.570344365670046e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c06",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 3.934546466369261e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c06",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 8.003694743743971e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c06",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 1.6395311620243637e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c06",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 3.391718513267179e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c06",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 7.114107825230499e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c06",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 1.5213271623006456e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c06",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 3.3421265278681946e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c06",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 7.620131488629329e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l77_c06",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 1.8273917576970972e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c07",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 1.5693629115205143e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c07",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 3.1924921538723843e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c07",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 6.539953242054374e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c07",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 1.3530009198000075e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c07",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 2.8381405573479466e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c07",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 6.070011947739669e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c07",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 1.3337392781627714e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c07",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 3.0417955116626704e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l77_c07",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 7.29721961764677e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c08",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 6.1967718908099565e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c08",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 1.260723478674135e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c08",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 2.583061890576779e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c08",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 5.345177432937651e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c08",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 1.1216393955649742e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c08",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 2.4001747755806295e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c08",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 5.278077964130221e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c08",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 1.2051690349963774e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l77_c08",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 2.8956787176661726e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c09",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 2.1672218522238574e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c09",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 4.413741906829883e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c09",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 9.056572400209807e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c09",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 1.8780674250282726e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c09",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 3.9529761736467874e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c09",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 8.495996098199125e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c09",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 1.880027780430691e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c09",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 4.330455112214706e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l77_c09",
+      "level_db": 77.0,
+      "rate_hz": 40.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 1.0524030544583437e-05
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 4.1246762242090586e-22
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 4.1113677433015717e-22
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 8.370830648729657e-22
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 8.343822630060024e-22
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 1.7089932600826783e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 1.7034794938892247e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 3.518367253529968e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 3.507016491537601e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 7.328163398736562e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 7.304523532319552e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 1.5510635084675827e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 1.546060478488725e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 3.355705597861835e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 3.3448831504568064e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 7.475570477355034e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 7.451465453122047e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 1.7291704782100657e-19
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l77_c10",
+      "level_db": 77.0,
+      "rate_hz": 0.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 1.7235959507831025e-19
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c00",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 2.6470937722749747e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c00",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 5.426674011971072e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c00",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 1.1238807044829008e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c00",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 2.361205596126706e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c00",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 5.061699757005026e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c00",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 1.1161071544356638e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c00",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 2.5595031816542377e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c00",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 6.195642277555201e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c00",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 1.6140421852964317e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c01",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 1.058274893825051e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c01",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 2.1695269288476016e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c01",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 4.493191425951879e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c01",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 9.440043226917433e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c01",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 2.023696953734318e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c01",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 4.462409641518889e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c01",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 1.0233909958850885e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c01",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 2.477432899666464e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c01",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 6.454274521154977e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c02",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 4.223855584405241e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c02",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 8.659334495383218e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c02",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 1.7934465023415322e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c02",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 3.768165845492803e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c02",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 8.078636034623744e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c02",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 1.781644093473678e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c02",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 4.0868069424054884e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c02",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 9.896116330443777e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c02",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 2.578574779798549e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c03",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 1.6727588415681244e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c03",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 3.429656182719715e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c03",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 7.104266973313141e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c03",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 1.4930108035546775e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c03",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 3.202091061863497e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c03",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 7.066019065555653e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c03",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 1.622300710909637e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c03",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 3.9330433796882585e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c03",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 1.025544978075843e-05
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c04",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 5.990122869564528e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c04",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 1.2295554984569465e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c04",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 2.551143163248155e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c04",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 5.374350410000589e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c04",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 1.1567285278137612e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c04",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 2.565756323302966e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c04",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 5.934369915727873e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c04",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 1.4526927730602646e-05
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c04",
+      "level_db": 80.0,
+      "rate_hz": 35.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 3.822456370796011e-05
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c05",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 1.9349359766814896e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c05",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 3.962771252158782e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c05",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 8.195259052501934e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c05",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 1.7181903421280287e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c05",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 3.672011487124608e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c05",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 8.059882652352972e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c05",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 1.835485629678899e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c05",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 4.394650401643245e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l80_c05",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 1.1245438936356228e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c06",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 7.734365592666584e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c06",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 1.5840187758700376e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c06",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 3.2758866138402823e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c06",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 6.868230345037853e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c06",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 1.4678747749519516e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c06",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 3.222042049842685e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c06",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 7.338030853903555e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c06",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 1.7570637090801732e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l80_c06",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 4.496434072143275e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c07",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 3.084914586874595e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c07",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 6.318181096089683e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c07",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 1.3067141068561263e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c07",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 2.739851069130664e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c07",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 5.856225107391597e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c07",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 1.2856756540923468e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c07",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 2.9287738356046036e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c07",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 7.015111010457588e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l80_c07",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 1.7956925885848085e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c08",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 1.2179770765317882e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c08",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 2.49487504281214e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c08",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 5.1609275649660626e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c08",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 1.0824561874535844e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c08",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 2.314769926607204e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c08",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 5.085509222480091e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c08",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 1.1597079219160743e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c08",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 2.781656396566864e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l80_c08",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 7.128743590044163e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c09",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 4.255439827093494e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c09",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 8.728856507700606e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c09",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 1.8092611848676293e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c09",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 3.805638318273943e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c09",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 8.171744782183188e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c09",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 1.805940528728898e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c09",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 4.152450843966224e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c09",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 1.006803312347086e-05
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l80_c09",
+      "level_db": 80.0,
+      "rate_hz": 40.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 2.6092388859292358e-05
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 8.089803242770662e-22
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 8.063701842285522e-22
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 1.6513175582423658e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 1.6459898627265971e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 3.398762834967174e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 3.3877979274359762e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 7.076546191531573e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 7.053718137223073e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 1.4970793041949487e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 1.4922503946639488e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 3.236783549503483e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 3.2263445811438744e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 7.204410791208723e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 7.181179960910752e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 1.6646426966441649e-19
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 1.6592761596616566e-19
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 4.0233280392549823e-19
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l80_c10",
+      "level_db": 80.0,
+      "rate_hz": 0.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 4.0103601508027083e-19
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c00",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 5.176358427185859e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c00",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 1.0715896384671308e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c00",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 2.2500158296951e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c00",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 4.8193473583829725e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c00",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 1.0614389947136915e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c00",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 2.430233014321251e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c00",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 5.869806272331264e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c00",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 1.5246322433011296e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c00",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c00",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 4.364697802876072e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c01",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 2.0694321401664957e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c01",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 4.284079823343361e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c01",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 8.995356509949014e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c01",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 1.9267594279281586e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c01",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 4.243705392928149e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c01",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 9.716627013042211e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c01",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 2.3470075231293164e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c01",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 6.096292389677143e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c01",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c01",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 1.7448146167407702e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c02",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 8.259470272784022e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c02",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 1.7098885724671037e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c02",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 3.5904120954557566e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c02",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 7.690952064854861e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c02",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 1.6941143259414937e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c02",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 3.879576086284748e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c02",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 9.372975428680631e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c02",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 2.434840221082265e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c02",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c02",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 6.961990399756034e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c03",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 3.27064027068106e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c03",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 6.771642571812533e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c03",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 1.422149222220981e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c03",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 3.0472235212794925e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c03",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 6.715354673702303e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c03",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 1.5389527795074826e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c03",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 3.721622253781137e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c03",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 9.672315513212946e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c03",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c03",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 2.7552193139113575e-05
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c04",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 1.1699485255317708e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c04",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 2.425873315435328e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c04",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 5.105702325964376e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c04",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 1.0974650003022889e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c04",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 2.4298169936130894e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c04",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 5.6056162249255586e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c04",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 1.3675461742988704e-05
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c04",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 3.583683001389352e-05
+  },
+  {
+    "condition": {
+      "condition_id": "c04",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c04",
+      "level_db": 83.0,
+      "rate_hz": 35.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 0.00010146235522578272
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c05",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 3.7801310797418553e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c05",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 7.814411222964991e-10
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c05",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 1.6374207774830396e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c05",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 3.4966432309057782e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c05",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 7.666580680883941e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c05",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 1.7433036580219703e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c05",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 4.165521790606811e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c05",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 1.0630982017453148e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c05",
+      "control": false,
+      "depth": 0.0625,
+      "id": "l83_c05",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 2.9530295950485974e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c06",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 1.5109900128427243e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c06",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 3.1235951095775255e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c06",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 6.545224992635744e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c06",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 1.3977346471679718e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c06",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 3.064710120773229e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c06",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 6.969190059172268e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c06",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 1.6653573168251536e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c06",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 4.250437689615291e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c06",
+      "control": false,
+      "depth": 0.125,
+      "id": "l83_c06",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 1.1805185886957593e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c07",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 6.0265143738550284e-09
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c07",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 1.2458760812588293e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c07",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 2.6107705743050038e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c07",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 5.575790146597303e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c07",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 1.222727447135218e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c07",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 2.7810624437269077e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c07",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 6.647420606518058e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c07",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 1.6969568277643572e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c07",
+      "control": false,
+      "depth": 0.25,
+      "id": "l83_c07",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 4.710764229998004e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c08",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 2.3790277092688783e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c08",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 4.9190443376137135e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c08",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 1.0310632012514542e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c08",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 2.2028927349044397e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c08",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 4.833682159848958e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c08",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 1.1003926373573003e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c08",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 2.633320830502365e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c08",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 6.728777626728625e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c08",
+      "control": false,
+      "depth": 0.5,
+      "id": "l83_c08",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 1.8643880335213365e-05
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c09",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 8.300444000625165e-08
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c09",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 1.7193894056134582e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c09",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 3.6134196612772025e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c09",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 7.749413997150959e-07
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c09",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 1.7096575201474002e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c09",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 3.921793673662085e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c09",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 9.479271987655068e-06
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c09",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 2.4475688015546996e-05
+  },
+  {
+    "condition": {
+      "condition_id": "c09",
+      "control": false,
+      "depth": 1.0,
+      "id": "l83_c09",
+      "level_db": 83.0,
+      "rate_hz": 40.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 6.789410169036085e-05
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 35.0,
+    "power": 1.57542047312776e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 1.0,
+    "gain_index": 0,
+    "measured_rate_hz": 40.0,
+    "power": 1.5703376951177217e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 35.0,
+    "power": 3.2414502020257735e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 1.4142135623730951,
+    "gain_index": 1,
+    "measured_rate_hz": 40.0,
+    "power": 3.230992793184436e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 35.0,
+    "power": 6.7458266130955936e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 2.0,
+    "gain_index": 2,
+    "measured_rate_hz": 40.0,
+    "power": 6.72406525692513e-21
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 35.0,
+    "power": 1.426189271386714e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 2.8284271247461903,
+    "gain_index": 3,
+    "measured_rate_hz": 40.0,
+    "power": 1.421589005377793e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 35.0,
+    "power": 3.0808106934125843e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 4.0,
+    "gain_index": 4,
+    "measured_rate_hz": 40.0,
+    "power": 3.0708746981988733e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 35.0,
+    "power": 6.849325256387033e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 5.656854249492381,
+    "gain_index": 5,
+    "measured_rate_hz": 40.0,
+    "power": 6.827239271919818e-20
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 35.0,
+    "power": 1.5803010225434098e-19
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 8.0,
+    "gain_index": 6,
+    "measured_rate_hz": 40.0,
+    "power": 1.5752063508082765e-19
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 35.0,
+    "power": 3.813112382408526e-19
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 11.313708498984761,
+    "gain_index": 7,
+    "measured_rate_hz": 40.0,
+    "power": 3.8008219769425783e-19
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 35.0,
+    "power": 9.651113528259379e-19
+  },
+  {
+    "condition": {
+      "condition_id": "c10",
+      "control": true,
+      "depth": 0.0,
+      "id": "l83_c10",
+      "level_db": 83.0,
+      "rate_hz": 0.0
+    },
+    "gain": 16.0,
+    "gain_index": 8,
+    "measured_rate_hz": 40.0,
+    "power": 9.620008739763865e-19
+  }
+]

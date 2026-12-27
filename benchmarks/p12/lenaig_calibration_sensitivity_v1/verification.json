@@ -1,0 +1,27 @@
+{
+  "protected_files_unchanged": 258,
+  "original_WAVs_verified": 4,
+  "prepared_ear_waveforms_exact": 8,
+  "identical_replayed_traces": 720,
+  "features_replayed_identically": true,
+  "recovery_replayed_identically": true,
+  "total_NMM_simulations_including_replay": 1296,
+  "new_human_EEG_opened": false,
+  "physical_calibration_qualified": false,
+  "promotion_allowed": false,
+  "verified_at_utc": "2026-09-22T19:10:02.088528+00:00",
+  "artifacts_sha256": {
+    "summary.json": "ed3c293051cc91be58dade73ab5cceb1e5f12a59c3b64192b192e528e3be6e88",
+    "audio_manifest.json": "07b2c35403b0fdc33869bee43d0ac0463f18814cd633a42ac4a23bf56e84ee0a",
+    "model_design.json": "782a5ca9d009add883fefa5b01207fa104778965f4c550dcf74c57d38c1ec33e",
+    "model_features.json": "a6090f5b8a91179ba9b598c7c46cff2583fe5dd80fe48a1df3bfe11386e32432",
+    "design_seal.json": "23bd21fdae77f3043604c6531606a56dfd88248bccf528364d58af7b0a73e306",
+    "README.md": "1f470ea6b9ac5a7a6386e8d2375ff313886a2ad5d5f4d98b8861725f351d66a5",
+    "replay_manifest.json": "d04860b5805ffe889776f0a5cec8286f8b4a52bed888be724439a4f9a6659ca6",
+    "model.log": "cb6463a8a7ec6e2974e5ed008cca38a187581d122798a659504bed04b154330e",
+    "protocol.json": "49de28415c9867dc5afde46a5cacad41fa38b86e6c922aa0a570d84b66031539",
+    "replay.log": "cb6463a8a7ec6e2974e5ed008cca38a187581d122798a659504bed04b154330e",
+    "result_seal.json": "85ae1b40ab8c578c9a932da83d07190d1792d0c53d6fac3463152cebd0753634",
+    "model_manifest.json": "19bf83cf9c95693ccaee8532043bfcdc2b140b7994b8c91923b7ac2a493d2414"
+  }
+}

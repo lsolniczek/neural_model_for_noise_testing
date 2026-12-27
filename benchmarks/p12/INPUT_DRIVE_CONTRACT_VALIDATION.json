@@ -1,0 +1,48 @@
+{
+  "canonical_rust": {
+    "passed": 1420,
+    "failed": 0,
+    "ignored": 11
+  },
+  "python_passed": 315,
+  "release_contract_passed": 9,
+  "full_release_historical_failures": 3,
+  "logs": {
+    "canonical_rust": {
+      "log_sha256": "9b45872fe9b3983d838ef8b9688a1b5dcdd59c2cd2a60a2f0c9769119ed0f616",
+      "local_log": "/tmp/nmm-input-drive-rust-canonical-final.log"
+    },
+    "release_contract": {
+      "log_sha256": "cb1f0075e6e1e02df32c126eaf04b3e210fd69d58ce5416e05a2d1bcbcdd5345",
+      "local_log": "/tmp/nmm-input-drive-release-final.log"
+    },
+    "all_target_check": {
+      "log_sha256": "3d96b4ab23e910275955e00fdae336a6f5febbc9e58b38ef535cbc631556ecdb",
+      "local_log": "/tmp/nmm-input-drive-check-final.log"
+    },
+    "public_eeg_python": {
+      "log_sha256": "35104a8f23247ee3b064b5135d89c2a79465369d046041284f95bf69b3cddc42",
+      "local_log": "/tmp/nmm-input-drive-python-full.log"
+    },
+    "calibration_python": {
+      "log_sha256": "77d97440939a824e3dc6d9c8847af06659fd081c54533265e32070cbf04fb57f",
+      "local_log": "/tmp/nmm-input-drive-calibration-tests.log"
+    },
+    "compatibility_python": {
+      "log_sha256": "df370fe372cfcb620b5daaf83b7999b03b0ed6d326fd22b2f518600ccb12065b",
+      "local_log": "/tmp/nmm-input-drive-compatibility-tests.log"
+    },
+    "prior_input_scale_verify": {
+      "log_sha256": "912f970df20021cb43344ad1fff30af465abcb2133832c0013fb0cfb761b8920",
+      "local_log": "/tmp/nmm-input-drive-old-audit.log"
+    },
+    "bounded_benchmark": {
+      "log_sha256": "30d2e4149be8dda98f155445b31e1ba994bac1351ba3f9d45fe4cd38329b9b84",
+      "local_log": "/tmp/nmm-input-drive-benchmark.log"
+    },
+    "optional_full_release_with_three_historical_failures": {
+      "log_sha256": "6f84d52c4ee11a01627f1ffeb5546d1b2eb59efd553914f82586fc0653867365",
+      "local_log": "/tmp/nmm-input-drive-rust-full.log"
+    }
+  }
+}

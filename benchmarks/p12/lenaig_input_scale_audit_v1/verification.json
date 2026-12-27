@@ -1,0 +1,21 @@
+{
+  "protected_files_unchanged": 279,
+  "archived_replayed_traces_verified": 720,
+  "Rust_inputs_independently_reconstructed": 72,
+  "profile_scale_checks_passed": 48,
+  "features_replayed_identically": true,
+  "new_neural_simulations": 0,
+  "new_human_EEG_samples": 0,
+  "physical_calibration_qualified": false,
+  "promotion_allowed": false,
+  "verified_at_utc": "2026-09-23T04:42:44.221744+00:00",
+  "artifacts_sha256": {
+    "summary.json": "a66ace8cf9c20ee453fec320b98b2c2f88e07b47fdecc39d2a327d530da38757",
+    "unit_contract.json": "4ee1aaeafde7e5e73a4167c39f817dc3d67f1f26050927df56a329de926c4af6",
+    "design_seal.json": "ddc6c0b37c55b615d8e05bfc8db1e34edc19736138e1ac5f28a39f9567a09458",
+    "README.md": "0948557880f2f1256ade877d1e493abfb29b39484088219ac3f1b6ed88654420",
+    "protocol.json": "85ed8124183e266136011eecead9ed5719b3685531ea4aa57a4105ade9512c04",
+    "result_seal.json": "39c9195d50f1cda203eefcdf3c13788fc095a9463319726dac811cad6f811bb1",
+    "input_scale_features.json": "e2e567f04b0b3ad27bdbcd5c5f1f6edd400ca16a93212d704d8f397db45a398e"
+  }
+}

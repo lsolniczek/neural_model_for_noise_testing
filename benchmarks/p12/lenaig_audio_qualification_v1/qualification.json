@@ -1,0 +1,15 @@
+{
+  "status": "not_qualified",
+  "failed_gates": [
+    "stimulus_condition_mapping_verified",
+    "presentation_levels_reconstructable",
+    "measurement_protocol_defined"
+  ],
+  "exact_stimulus_simulation_allowed": false,
+  "new_human_EEG_analysis_allowed": false,
+  "promotion_allowed": false,
+  "reason": "A passing source gate still requires frozen model recovery and a separate human QC protocol",
+  "source_inventory_stage_complete": true,
+  "unique_human_count_verified": false,
+  "full_EEG_archive_checksum_verified": false
+}

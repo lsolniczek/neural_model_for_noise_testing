@@ -1,0 +1,8 @@
+{
+  "status": "awaiting_independent_review",
+  "sampled_windows": 72,
+  "required_independent_human_raters": 2,
+  "completed_independent_raters": 0,
+  "independent_qc_validated": false,
+  "model_ranking_allowed": false
+}

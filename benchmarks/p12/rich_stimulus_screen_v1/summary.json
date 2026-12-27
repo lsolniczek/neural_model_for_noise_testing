@@ -1,0 +1,55 @@
+{
+  "rows": [
+    {
+      "panel": "tone_12",
+      "phase": "development",
+      "NMM_correct": 96,
+      "worst_false_NMM": 27,
+      "worst_source": "constant_mean",
+      "passed": false
+    },
+    {
+      "panel": "tone_12",
+      "phase": "confirmation",
+      "NMM_correct": 95,
+      "worst_false_NMM": 25,
+      "worst_source": "constant_mean",
+      "passed": false
+    },
+    {
+      "panel": "noise_24",
+      "phase": "development",
+      "NMM_correct": 95,
+      "worst_false_NMM": 22,
+      "worst_source": "constant_mean",
+      "passed": false
+    },
+    {
+      "panel": "noise_24",
+      "phase": "confirmation",
+      "NMM_correct": 93,
+      "worst_false_NMM": 17,
+      "worst_source": "constant_mean",
+      "passed": false
+    },
+    {
+      "panel": "all_36",
+      "phase": "development",
+      "NMM_correct": 92,
+      "worst_false_NMM": 19,
+      "worst_source": "constant_mean",
+      "passed": true
+    },
+    {
+      "panel": "all_36",
+      "phase": "confirmation",
+      "NMM_correct": 94,
+      "worst_false_NMM": 20,
+      "worst_source": "constant_mean",
+      "passed": true
+    }
+  ],
+  "selected_engineering_panel": "all_36",
+  "next_step": "qualify_exact_EEG_source",
+  "EEG_dataset_qualified": false
+}

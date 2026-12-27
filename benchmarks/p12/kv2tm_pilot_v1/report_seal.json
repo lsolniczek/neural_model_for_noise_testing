@@ -1,0 +1,10 @@
+{
+  "created_at_utc": "2026-09-22T15:46:30.611778+00:00",
+  "artifacts_sha256": {
+    "pilot_seal.json": "4f5dccb2c76d6ba39eef6597fe2d0e27198de7d0d6d9ca203ea2b94c2d9bec8c",
+    "README.md": "c7e94a83c1a550950ae7fb15d579065dc3f53e820b9dcf97c044e70a0acc909d",
+    "EEG_comparison.png": "63c6f875f8059eaf3e37c348286a56df5e7793cd8f5e28e674abb1d6bf3d7274",
+    "EEG_comparison.svg": "8bf2edd157431e6ccb600208c40bf443aca4499b7685a1e41084684d20554f67",
+    "model_recovery.png": "0a54149816b315061a86b9e2d65e728a7a664994168f3d9885d1a823cf6d03e7"
+  }
+}

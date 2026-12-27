@@ -148,3 +148,31 @@ uncertainty, valid range, and separate left/right frequency responses covering
 The validation datasets in this directory serve P-12. They compare model
 outputs with external measurements or human observations and remain separate
 from P-02's unit conversion.
+
+## P-12 update: grouped multivariate calibration
+
+Current runs use `p12_nested_ridge_v1`. Each feature is retained separately;
+scaling is fitted on training participants only, and ridge strength is chosen
+in inner grouped cross-validation. When fewer than three training participants
+are available, the report records a fixed penalty instead of claiming nested
+model selection. These historical feature columns do not automatically become
+P-04 dynamic predictions: the new empirical bridge is described below.
+
+Metrics now aggregate **all** out-of-fold predictions once per outcome/family,
+with equal participant weight. Their bootstrap intervals use the same data and
+estimand. Common support applies to both training and evaluation observations.
+Intervals condition on fitted models; they do not include refitting uncertainty.
+Undefined R² or insufficient participants for a CI produce missing values.
+`fitted_models.json` records training participants, scaler, coefficients and
+inner selection scores. Existing historical artifacts have not been rewritten.
+
+The default command leaves holdout evaluation closed and writes empty holdout
+CSV files. `--evaluate-holdout` explicitly opts into the final generic CSV
+calibration evaluation. That legacy CSV runner is not the persistent one-use
+holdout gate; the P-12 source workflow below provides `freeze`/`holdout` artifacts.
+Do not use repeated holdout evaluations to choose features or penalties.
+
+The actual-source ds005048 workflow is separate and avoids loading held-out
+EEG outcomes during development. It verifies source files, measures both
+stimulus and silence, and compares rendered-audio Candidate with simpler
+models. See [P-12 commands, report and limitations](../benchmarks/p12/README.md).

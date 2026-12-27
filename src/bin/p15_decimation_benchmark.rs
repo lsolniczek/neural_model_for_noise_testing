@@ -136,6 +136,7 @@ fn benchmark_runtime(repetitions: usize, duration_secs: f32) -> (f64, f64) {
         warmup_discard_secs: 2.0,
         brain_type: BrainType::Normal,
         model_version: ModelVersion::CandidateV2,
+        candidate_dynamics: None, // Frozen pre-P-04 compatibility case.
         seed_policy: SeedPolicy::domain_separated(42, SeedPanel::Direct, 0),
         level_calibration_profile: Some(LevelCalibrationProfile::virtual_reference_v1()),
         assr_enabled: false,

@@ -1,0 +1,236 @@
+{
+  "revision": "osf_kv2tm_metadata_inventory_v1",
+  "checked_on": "2026-09-22",
+  "recorded_at_utc": "2026-09-22T13:19:43.015663+00:00",
+  "scope": "public_metadata_and_analysis_source_only",
+  "project": {
+    "id": "kv2tm",
+    "url": "https://osf.io/kv2tm/",
+    "api": "https://api.osf.io/v2/nodes/kv2tm/"
+  },
+  "license": {
+    "name": "CC-By Attribution 4.0 International",
+    "api": "https://api.osf.io/v2/licenses/563c1cf88c5e4a3877f9e96a/"
+  },
+  "raw_catalog_url": "https://api.osf.io/v2/nodes/rcv4w/files/osfstorage/",
+  "raw_catalog_all_pages_followed": true,
+  "participant_archives": 12,
+  "participant_archive_bytes": 17432586240,
+  "raw_file_inventory": [
+    {
+      "id": "5d32b5545d2cdc001a0490f1",
+      "name": "S1.tar",
+      "bytes": 1456732160,
+      "hashes": {
+        "md5": "2958cfd46cdcb3531ba4b94104da9225",
+        "sha256": "39c647a13f01dbeda056089ffaf9d700809b3d3ad5be2c94a2c6d8c2ec531690"
+      },
+      "download": "https://osf.io/download/pcm92/"
+    },
+    {
+      "id": "5d32d66ca667db0018f966d5",
+      "name": "S10.tar",
+      "bytes": 1446553600,
+      "hashes": {
+        "md5": "b397c22001a214f9d2e16d1365870642",
+        "sha256": "dbf47a04d1bdeee0b950ae0066cfc13aac984de3d199f2878b0a11ed4e78af76"
+      },
+      "download": "https://osf.io/download/9kgjf/"
+    },
+    {
+      "id": "5d32d9565d2cdc001706a529",
+      "name": "S11.tar",
+      "bytes": 1428285440,
+      "hashes": {
+        "md5": "3a09206482ac62ed8098a76939057f51",
+        "sha256": "d7c890a46cf93431a7aa4f0ecc688816b84ce5f4e400735d2b5c2496d1681cd8"
+      },
+      "download": "https://osf.io/download/v3uwe/"
+    },
+    {
+      "id": "5d32dacf835aff001957c2e4",
+      "name": "S12.tar",
+      "bytes": 1463080960,
+      "hashes": {
+        "md5": "3e42667de605071a73e832ca360e83fa",
+        "sha256": "2a4b0a8b83c9c2c3b1c987fbdb5ff667416065d915cffed3b8401d968c824aa8"
+      },
+      "download": "https://osf.io/download/4xndt/"
+    },
+    {
+      "id": "5d32b80d251f0e0018071908",
+      "name": "S2.tar",
+      "bytes": 1446492160,
+      "hashes": {
+        "md5": "32a1b2e58178a76fad29295a885bb297",
+        "sha256": "fbecdc72755dd44ab0bd7f2956c5b74076d4c73e36c980f8febfce5321904b6a"
+      },
+      "download": "https://osf.io/download/5fdcx/"
+    },
+    {
+      "id": "5d32be67251f0e0019065c2b",
+      "name": "S3.tar",
+      "bytes": 1446072320,
+      "hashes": {
+        "md5": "dadc0238044a161466dd3e628aa500fb",
+        "sha256": "60bf6e459797d9e0f5f118d146663ad2422907b8de0fe90a3f713adae31f3092"
+      },
+      "download": "https://osf.io/download/gkzp8/"
+    },
+    {
+      "id": "5d32c17aa667db0018f95db6",
+      "name": "S4.tar",
+      "bytes": 1455534080,
+      "hashes": {
+        "md5": "2de8f09ad63d83a537db9828d927cfdb",
+        "sha256": "7cde1e94aaa75053f6a9230560d09f51a82db140205f91f2534c9f6bc6daa220"
+      },
+      "download": "https://osf.io/download/st9zu/"
+    },
+    {
+      "id": "5d32c70d251f0e0016096b19",
+      "name": "S5.tar",
+      "bytes": 1460346880,
+      "hashes": {
+        "md5": "dfcd9d9da0f178c8a2ba812e445d9c08",
+        "sha256": "b483c75333dfce5acbb1592d64b07aa2f2c3ec257ca8bf61c0e2f761cabafa63"
+      },
+      "download": "https://osf.io/download/5d32c70d251f0e0016096b19/"
+    },
+    {
+      "id": "5d32c9f0251f0e0017072f48",
+      "name": "S6.tar",
+      "bytes": 1508311040,
+      "hashes": {
+        "md5": "da15053f799ec7e0aa1eb853fa4afb04",
+        "sha256": "56a88349f7e3f09411bd7351deeb1442e604a2c431c4fd70e52521c121eeb5fb"
+      },
+      "download": "https://osf.io/download/7de48/"
+    },
+    {
+      "id": "5d32cbf8835aff001a54e98e",
+      "name": "S7.tar",
+      "bytes": 1388687360,
+      "hashes": {
+        "md5": "c9eb193f4cd241aafb6fc2b781a6d356",
+        "sha256": "9605d5f748a3d3f213034ae7230f08dd80d8a352a1713524233c2f65f140e90b"
+      },
+      "download": "https://osf.io/download/5d32cbf8835aff001a54e98e/"
+    },
+    {
+      "id": "5d32cf9c251f0e001609702c",
+      "name": "S8.tar",
+      "bytes": 1493647360,
+      "hashes": {
+        "md5": "bcbc6bd05efee6a70ea727bb1778b275",
+        "sha256": "4bf3e74d54b004092ccd4619e759ce944e9ebac40bd41983045a8eaf27dd6988"
+      },
+      "download": "https://osf.io/download/dbmnr/"
+    },
+    {
+      "id": "5d32d4aa5d2cdc001a04a173",
+      "name": "S9.tar",
+      "bytes": 1438842880,
+      "hashes": {
+        "md5": "ac01f27bfa6e06be99d502e94ceffa78",
+        "sha256": "f42f52e9728bb8a1b0282c30fa765118edbedf6660bfd3bce5aed54009195b9a"
+      },
+      "download": "https://osf.io/download/7548q/"
+    },
+    {
+      "id": "5d31c6f8a667db001af75617",
+      "name": "d_EEG2CSV.m",
+      "bytes": 3403,
+      "hashes": {
+        "md5": "60a5d9a6a903610071d61d6f090bc4ac",
+        "sha256": "5f77a5238a933a4783c718e6d2727d4b35ed5d367dcf561bad94750392b523db"
+      },
+      "download": "https://osf.io/download/5ncqr/"
+    },
+    {
+      "id": "5d31c70da667db001af75629",
+      "name": "d_EEGheader.m",
+      "bytes": 3577,
+      "hashes": {
+        "md5": "f01c83454688ddffe0b67fc47b32c0a1",
+        "sha256": "1bd0b936846dd91ab0e74f8f667b51d2317b5ab229a06f79a9d0d62f57e1357c"
+      },
+      "download": "https://osf.io/download/47xvw/"
+    },
+    {
+      "id": "5d31c30da667db0018f8ac76",
+      "name": "headerfile.csv",
+      "bytes": 4766,
+      "hashes": {
+        "md5": "828ae4a3c6bfb0920e5627b9812b09b9",
+        "sha256": "2475ff6d7034a78d31f0f26c29d6b279126401ce6ac300f0c531819f7bce1d13"
+      },
+      "download": "https://osf.io/download/nzjqv/"
+    }
+  ],
+  "analysis_catalog_url": "https://api.osf.io/v2/nodes/2xb65/files/osfstorage/",
+  "analysis_file_inventory": [
+    {
+      "id": "5d332920a667db0017fbcdea",
+      "name": "SNRdata.csv",
+      "bytes": 14663,
+      "hashes": {
+        "md5": "1fc2c1be75a3d772692917ee5e1d3004",
+        "sha256": "6d49fec869e87dcfc9926344c4c195b0d69b5a45a1f7de648bd0dc0ecb25a133"
+      },
+      "download": "https://osf.io/download/sc4ky/"
+    },
+    {
+      "id": "5d3c790ff644df001d617b47",
+      "name": "Fig45analyseEEG.R",
+      "bytes": 24451,
+      "hashes": {
+        "md5": "b7f39cd56f4d11660807269b2ba32c82",
+        "sha256": "de83c40514dd582fb545b861262baf5ad973d41df349f5188fd923f77852c5e8"
+      },
+      "download": "https://osf.io/download/z5vwy/"
+    },
+    {
+      "id": "5d32dd425d2cdc001706a78b",
+      "name": "binauralSSVEPdata.RData",
+      "bytes": 175708935,
+      "hashes": {
+        "md5": "2c89a177a334f59f320884b2297a18a6",
+        "sha256": "adf6e466871f014efe8944b750b1fac461d548306251934a9a7f8d7de6ba4f43"
+      },
+      "download": "https://osf.io/download/qgruc/"
+    }
+  ],
+  "downloaded_scripts": {
+    "d_EEGheader.m": {
+      "download": "https://osf.io/download/47xvw/",
+      "bytes": 3577,
+      "sha256": "1bd0b936846dd91ab0e74f8f667b51d2317b5ab229a06f79a9d0d62f57e1357c",
+      "verified": true
+    },
+    "d_EEG2CSV.m": {
+      "download": "https://osf.io/download/5ncqr/",
+      "bytes": 3403,
+      "sha256": "5f77a5238a933a4783c718e6d2727d4b35ed5d367dcf561bad94750392b523db",
+      "verified": true
+    },
+    "Fig45analyseEEG.R": {
+      "download": "https://osf.io/download/z5vwy/",
+      "bytes": 24451,
+      "sha256": "de83c40514dd582fb545b861262baf5ad973d41df349f5188fd923f77852c5e8",
+      "verified": true
+    }
+  },
+  "scripts_executed": false,
+  "raw_EEG_downloaded": false,
+  "individual_results_downloaded": false,
+  "archive_contents_verified": false,
+  "remaining_checks": [
+    "archive member inventory and trigger-condition mapping",
+    "sample time and amplitude units",
+    "stimulus waveform and acoustic level reconstruction",
+    "justification of modeled ear configuration",
+    "common estimator and design recovery for exact source conditions",
+    "predefined development people and analysis protocol before individual outcomes"
+  ]
+}

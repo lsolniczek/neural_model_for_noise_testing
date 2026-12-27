@@ -1,0 +1,9 @@
+{
+  "created_at_utc": "2026-09-22T17:08:18.856129+00:00",
+  "artifacts_sha256": {
+    "pilot_seal.json": "5bb2c267f323fdaee160213d4bd53edbcb026a54871eb65e6d6b56e6a4167722",
+    "README.md": "bb852ea507c062cc89fdd602d7ecacf27e43252233c9acfa59cf4210ddedd782",
+    "EEG_comparison.png": "3dff2c4b62791edeab1de9fc47444e0c31f13966f32bf9ce2b8e51a6e29bb854",
+    "EEG_comparison.svg": "4d152af2ebd4140ca57c37b9a0e77d2a8451325b9f51f25fdfb2bc9d12b8855c"
+  }
+}

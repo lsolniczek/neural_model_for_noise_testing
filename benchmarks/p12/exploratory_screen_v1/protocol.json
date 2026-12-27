@@ -1,0 +1,102 @@
+{
+  "revision": "p12_exploratory_screen_v1",
+  "scope": "exploratory_design_not_biological_validation",
+  "simulation": {
+    "rates_hz": [
+      10.24,
+      20.48,
+      30.72,
+      40.96,
+      61.44,
+      76.8
+    ],
+    "depths": [
+      0.25,
+      1.0
+    ],
+    "carrier_hz": 500.0,
+    "rms_dbfs": -30.2,
+    "seconds": 15.0,
+    "audio_sample_rate_hz": 48000,
+    "model_sample_rate_hz": 1000,
+    "fade_seconds": 0.01,
+    "noisy_replicas": 8,
+    "noise_std": 0.015,
+    "run_seed": 20260922
+  },
+  "measurement": {
+    "start_seconds": 2.0,
+    "window_seconds": 6.25,
+    "windows": 2,
+    "detrend": "linear",
+    "window": "periodic_Hann",
+    "scaling": "one_sided_PSD",
+    "noise_bin_offsets": [
+      -10,
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "primary_feature": "10_log10_mean_target_PSD",
+    "model_SNR_is_not_EEG_SNR": true
+  },
+  "linear_baseline": {
+    "tau_seconds": [
+      0.0025,
+      0.005,
+      0.01,
+      0.02,
+      0.04
+    ],
+    "cascade_orders": [
+      1,
+      2
+    ],
+    "fit": "choose_variant_by_training_MSE_only_average_tied_predictions"
+  },
+  "recovery": {
+    "simulated_people": 8,
+    "runs_per_source": 100,
+    "seed": 20260924,
+    "noise_sd_in_signal_sd": [
+      0.0,
+      0.1,
+      0.3,
+      0.6
+    ],
+    "person_intercept_sd": 0.5,
+    "log_person_gain_sd": 0.15,
+    "condition_noise_sd": 0.1,
+    "folds": "leave_one_person_and_one_modulation_rate_out",
+    "readout": "one_intercept_one_unrestricted_gain_per_family_shared_across_conditions",
+    "metric": "MAE_equal_people_equal_rates",
+    "tie_tolerance": 1e-10,
+    "panels": [
+      "all_12",
+      "full_depth_6"
+    ],
+    "engineering_target": {
+      "noise_sd": 0.3,
+      "minimum_family_recovery": 0.8,
+      "meaning": "fraction_of_synthetic_experiments_not_80_percent_truth_or_human_accuracy"
+    }
+  },
+  "max_noisy_neural_simulations": 104,
+  "max_zero_noise_neural_simulations": 13,
+  "additional_human_subjects_to_open": [],
+  "human_model_ranking_allowed": false,
+  "confirmatory_holdout_release_allowed": false,
+  "promotion_allowed": false
+}

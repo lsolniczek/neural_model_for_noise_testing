@@ -1,0 +1,99 @@
+{
+  "benchmark_source_blake3": "9aa2aa167cab0221b7a3e298af1c2119ef2ee1218e887fac5f77abd087ecf30d",
+  "cases": [
+    {
+      "gain_relative_error": 0.014925373134328401,
+      "holdout_relative_rms_error": 0.03753657697299939,
+      "observed_signal_hashes": [
+        "0fdb7bcb0f2a249abca22bc6689d996fbfeb683ed1be4d0618dec789fd79a3ca",
+        "5fc292ce3da92716ca86c79ff6da0d22882f09d3c9c2d6ab4ab7f518bc97dfc3",
+        "be45bc52935ccc03743e2c291e096bbba988b3c6d254d4537a234ad1e09748a8",
+        "ea9316b397fc7068464ecd65078c5173ba43422f36ea242d222f2cfdd53e8e0b",
+        "c1b96e1585bf5440874caf34c5d5079b7855b5d7990d2e21ce26552dbb84bbb2",
+        "a6c364f13ba73a9f9ca1dac88744099e559b5e918939273f55b357cc054cf1c4"
+      ],
+      "passed": true,
+      "recovered_parameters": {
+        "arousal_gain": 0.8,
+        "baseline_excitation": 0.8,
+        "input_gain": 3.4,
+        "tau_e_secs": 0.008,
+        "tau_i_secs": 0.01
+      },
+      "tau_relative_error": 0.024390243902439046,
+      "true_parameters": {
+        "arousal_gain": 0.8,
+        "baseline_excitation": 0.8,
+        "input_gain": 3.35,
+        "tau_e_secs": 0.008,
+        "tau_i_secs": 0.01025
+      }
+    },
+    {
+      "gain_relative_error": 0.0117647058823529,
+      "holdout_relative_rms_error": 0.027761998503807273,
+      "observed_signal_hashes": [
+        "35e6d228c042f7cc4fb41aa6a6b728cac0e5c012535ad1f4a0f3fb4c99b1b82f",
+        "0db61dfaa6e4ba403c1599274f1210d5bd749d90e7d2a8c94ecec42fa93e2f19",
+        "7f26cfb7e4161f86e3b74ad10e4bde1300f8316182aeb624ddcff34fa9810d46",
+        "b42071d2663afddfe662f4a2715f79b24adca8fcfb0fbf78eeeb3e51869969f8",
+        "7780931e48a3aa9c1aea606c140fed5227fd098ae84b1e62c496e6eb14d73186",
+        "f208bdc404fb4785f252a70391d81faf2e3d211121fcb6f705589c5ca010fae7"
+      ],
+      "passed": true,
+      "recovered_parameters": {
+        "arousal_gain": 0.8,
+        "baseline_excitation": 0.8,
+        "input_gain": 4.2,
+        "tau_e_secs": 0.008,
+        "tau_i_secs": 0.013000000000000001
+      },
+      "tau_relative_error": 0.01886792452830177,
+      "true_parameters": {
+        "arousal_gain": 0.8,
+        "baseline_excitation": 0.8,
+        "input_gain": 4.25,
+        "tau_e_secs": 0.008,
+        "tau_i_secs": 0.01325
+      }
+    },
+    {
+      "gain_relative_error": 0.010752688172043112,
+      "holdout_relative_rms_error": 0.027699679085415076,
+      "observed_signal_hashes": [
+        "95459ab0b055aecb1e8cd5379b5b6a1f59b7ae22b8aa78318e296f421e71fb5b",
+        "2da90e0f9911ac66a81dbb937581bae551597ce4ce536bf8eaec63b67574fd6f",
+        "e1a99a5be67ba65198bf25d504a3a406e86baec23fad733e77dfa0e2cb9f63bc",
+        "eafe58cdf9d7f5b8e8f245bbd5c51576af908d646fe732ccfc1633c030fd8e18",
+        "c02a7475a51a238aa873c1a1a9709b267556ea1dd5ed5655beb315a4278016dd",
+        "9444799869496cc62c4858f69ae8668108477130a9491e055e7b5d1774bb789c"
+      ],
+      "passed": true,
+      "recovered_parameters": {
+        "arousal_gain": 0.8,
+        "baseline_excitation": 0.8,
+        "input_gain": 4.6,
+        "tau_e_secs": 0.008,
+        "tau_i_secs": 0.0165
+      },
+      "tau_relative_error": 0.01538461538461533,
+      "true_parameters": {
+        "arousal_gain": 0.8,
+        "baseline_excitation": 0.8,
+        "input_gain": 4.65,
+        "tau_e_secs": 0.008,
+        "tau_i_secs": 0.01625
+      }
+    }
+  ],
+  "elapsed_secs": 11.13303175,
+  "independent_model_trials_per_rate": 16,
+  "independent_trial_measurements_passed": true,
+  "manifest_blake3": "ae12823bcc416f10c004e4a7c18792e684893eb126cbacba0975071fd9c2ee1a",
+  "max_integration_relative_rms_error": 9.900788947391091e-8,
+  "model_source_blake3": "3296dbccd7c3e39c1b9dfeaeeb373cb008f4f381ef72ecf3a19194689cbf0c39",
+  "passed": true,
+  "rendered_pairs": 4,
+  "rendered_pairs_passed": true,
+  "scope": "conditional_two_parameter_recovery_and_synthetic_transfer_not_human_validation"
+}

@@ -1,0 +1,30 @@
+{
+  "artifacts_sha256": {
+    "INTERPRETATION.md": "af64dd365b9543c756e433b107678e9b665c472db7774bcdb55d39de76cb04b7",
+    "audio_long_manifest.json": "647639299ca6255ef31d45b9c50931df63102cc276dd536ea17d9cb48e4f02fa",
+    "audio_main_manifest.json": "fc8275233abd4f8c3dfbae9c7101b4c11a086eb6656a7c930a58f05ec0d18e17",
+    "audio_offsets_manifest.json": "94100a42e1d5f53145b1784465ec371d95b1cee7d89f633b20d2fa8196c269f3",
+    "budget.json": "12fdfa033d8af43f239c478a410af0c14c8676241c797bc67f3f117bf33761d1",
+    "build.log": "57615bf052f617f8a195a2a835dee99be4421e1ecdd1249fe9ccb39be980d349",
+    "clean_model_manifest.json": "be0da8c67a4ee462db335d28449cea5eabb7c9c8b080e417767cad335f3be89f",
+    "clean_replay_manifest.json": "4d06fac1c09fa99ff06bbee9b5bdab88159b3a68922ca72f85ac215d152c70dd",
+    "compat_model_manifest.json": "6cfc379da029e75061723c83f816b3fdf2cd12c70ea4814bab770ad0f63f9a96",
+    "completed_phases.json": "f8e42594797ab2f37a3617b1080ea6565b52cc7da3a27ab2f06f2e5abb33d28c",
+    "design_seal.json": "dd93a904aa5f6cc304f278968500ab3af6ae49cbd58cf684f89ada8ea55b8b37",
+    "environment.json": "35f9efa5df98ad6dce39f346d4eb96059c26720736d060aece5e71f362cbeede",
+    "execution.json": "879baa32da6612e9706df5055203b3b22f238fb87b507a48524367c8ff75f67b",
+    "features.json": "4a771915bc7bf259dcd535cd54a9a44134bd91187c15d79a3449d554899b9b64",
+    "long_model_manifest.json": "c61ecaf4869e31994420f48df9ca65bdfff10cea1e2dee351fe40b06548822d1",
+    "long_replay_manifest.json": "2c5114b0e25363671dc2818706e100dacc884a87a15ca7bec2a7a7a318499e6a",
+    "offsets_model_manifest.json": "d2db17e1461f8787a80f8c0cb416bfc545dc332a884624cfe7b5683c240e288f",
+    "offsets_replay_manifest.json": "58a338204306ce6a8c9468f6f7aeca49247df28a48525af33c96dfe173a23c52",
+    "ou_model_manifest.json": "e12779f235665ef2017e77c1a9b4ad783ccb09e7f5aad14d3b426fcdd8592d47",
+    "ou_replay_manifest.json": "f8608d9882ecf2d6949ac8697a88a4ee7191eb9b576163b5c2f9552f5c0983b5",
+    "protocol.json": "97984a12efaaca50619cd8fa2e3299be239ff9afdc4b1918cba41efaadcc982e",
+    "shape_comparison.png": "e4be8bb6816a57ebf4d9eb53283f6b354ee2cb2080ef2d75f3395512e1e17228",
+    "shape_comparison.svg": "560e0d88ecf95d377c8a76207a311d569a79318329c417d91b4a384b4da027d5",
+    "shape_gate.json": "661e998710ee1d6bb0adbac454a79c05853bc910a515fb711e7b40e34c45eb75",
+    "steady_gate.json": "acc5f0f39287713cb718d4c8157e9d49fb4484277e12c418fe57e080a1734bfd",
+    "summary.json": "c74c691f5cde872c334f38d72f783a3e2732e3a7075106a924015d2c28489e34"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "recorded_at_utc": "2026-09-22T06:19:23.851289+00:00",
+  "tests": {
+    "command": "python -m unittest discover -s tests -p test_*.py -v",
+    "passed": true,
+    "tests_run": 125,
+    "skipped": false,
+    "returncode": 0,
+    "log_sha256": "6993a5cc44e7f7d2abbdd3d510a313325accae60fff2193ecf5055ef736fc0c0",
+    "code_sha256": {
+      "tools/public_eeg_benchmarks/assr2_qc.py": "77b73f1431e68c4fc0115ca30f6d2cf4829e2b2f81de9b0ae32a06c819cea7c0",
+      "tools/public_eeg_benchmarks/run_assr2_qc.py": "c983dc0f8538fefe8987d380fc3ef268fb76c4ece4f3f6d7df3a810ca2e277cf",
+      "tools/public_eeg_benchmarks/report_assr2_qc.py": "b262a62dbd76c9bae24020aa2f2d58418c840420b14b5bb7854f56f1ec80421c",
+      "tests/public_eeg_benchmarks/test_assr2_qc.py": "17848371f2866c99a096fb421d9029277b0aa5dd194d49d947727f086ef3dd66",
+      "tools/public_eeg_benchmarks/requirements-assr2.txt": "4536d340f434aab2b031168a6c78fa341140f4fc81bf98938cd997dfe77a7ecf",
+      "tools/public_eeg_benchmarks/requirements-p12.txt": "53435363ee751cdad7c4afbcf01fb1aca88f9715710f843042c5b5e432f44ca4"
+    },
+    "completed_at_utc": "2026-09-22T06:18:19.562931+00:00"
+  },
+  "oracle": {
+    "compared_channel_blocks": 108,
+    "max_abs_snr_difference_db": 3.1086244689504383e-15
+  },
+  "original_artifacts_unchanged": true,
+  "unique_time_windows": 972,
+  "channel_windows": 1944,
+  "physical_blocks": 54,
+  "all_variants_reported": true,
+  "threshold_retention_monotonic": true,
+  "blinded_review": "visual_review.json",
+  "execution": {
+    "seconds": 2.509343625,
+    "peak_rss_mib": 946.65625
+  },
+  "artifacts_sha256": {
+    "QC_AUDIT.md": "062f2e201b5bafa26f388e60442b1d2764d0d359fadf8d6034b9bc2c22e4cd8f",
+    "README.md": "11e46e49aa773b8cfa96d472f3a3e0e0a254433dd4fcbc57a2dcc07eb019ef6d",
+    "audit_seal.json": "aa295d23aa1480bc2ddbb1b4c1c0944f37ff2ae2306bca1a3f909f8af6f1c884",
+    "diagnostics_fp05_EEG_without_EOG.png": "73e7f423d4d7985aee06d0d4ee12b2e2fb47de62c9fd673d713c1ced7cb89297",
+    "diagnostics_fp05_EOG.png": "00265e8fd6ac3ded6d8bf0726d1ebe75aaf2e2ec3cce88924b8892c2868fe577",
+    "diagnostics_fp05_slow_only.png": "e326b9fb6fc648f01ca0ee4a9c36e9c2a610f389045ef6e4c4a60d83db7e4be6",
+    "diagnostics_fp05_unflagged.png": "df9fcc5da08b3d38cd7b4bb826d9078d49881865f052ee21958da43124b5f9a5",
+    "diagnostics_fp06_EEG_without_EOG.png": "1504e02a5c71d4f61a27dc652116cd64ced085769623b7576621af128c215ff4",
+    "diagnostics_fp06_EOG.png": "8bc9a1684875ee787d4926fa731e6e78a62426edbecfbd2b1e5eb1d4b3cdc456",
+    "diagnostics_fp06_slow_only.png": "a0424837f46d4d500c06d83809060aaac860506a9c77f568fd51595f6dfd4c8d",
+    "diagnostics_fp06_unflagged.png": "6db59472aa831dae9dad3edb92ab83be475f73e0a465b2e1614c87f5b3d2b202",
+    "diagnostics_fp07_EEG_without_EOG.png": "4358874f3a289f8d2f9eb426bf4152091747178345893345570e7e955968b363",
+    "diagnostics_fp07_EOG.png": "cbbe44f0c3ac36663bb3231b95bc346aefaf10b1fbb774006e92a1a0b6cedd08",
+    "diagnostics_fp07_slow_only.png": "574b3862abe07d2bf3064d2f3c5cb992971d74acd34cd021d2037a2582e387f3",
+    "diagnostics_fp07_unflagged.png": "3c79f2136809ce1bf9e9496605b030b4be81a8990527e994aa4660a54cb9ca58",
+    "input_manifest.json": "379bfecfbbab2411b0fe61f4e6114d3c17c06becb4bf6b1b2c4e0967344eecab",
+    "pre_freeze_display_amendment.json": "02285859363e655b2995418d2481ae2a1a51ead6fafcd05397fb4ebe1fef7faf",
+    "protocol.json": "0a2eae2bd11444b6a69bb79f3817fb0a5eed68391fd8292efe1f32bb16d36250",
+    "protocol_freeze.json": "6d941b6d796f5b54acbc3c83d8fba2251cbc48fda4b9748b6c3449402d51be41",
+    "qc_intervals.json": "01c1b9fcddcff7e9cdf64f129ba750dc49ff7a8f3f9a851f8c4a2ee5f24f62a2",
+    "qc_summary.json": "d7684349b87aac0702fe80d1af5bad5ee584db20e9497466d7af09629c63894f",
+    "qc_windows.jsonl": "bdcd6fccd5031798994f07d639800b738cc464bb930865665a0489c48a50ef4b",
+    "results.json": "211a92c7c121369de7f8e8d90a88b3f5e27810fff6030275d5b11580dee0f6fe",
+    "retention_by_condition.csv": "3eca8b2f2d3e0f5ef063a2225d622ac07a48b6b947226ec5a66fc110ff7cdc9c",
+    "review_selection.json": "d9e9b953dd2065bf3ccb2a8c4eef331ee0e8138c0ed7219ffdef7437a79b8bf1",
+    "snr_all_variants.png": "85ff1a42df9804a3f708dab85d028877a06f60b934532f0778daa876676c391d",
+    "snr_all_variants.svg": "c03d676a44bc39559bec15a426ead520786723dd2c19d7c7efea15f77aab5d29",
+    "test_verification.json": "630693f0bfde16d2843e06b02075501c8f82fe35af5369638d5c731a1f2713e1",
+    "tests.log": "6993a5cc44e7f7d2abbdd3d510a313325accae60fff2193ecf5055ef736fc0c0",
+    "visual_review.json": "d76a186cf8165fe4513413093eb5ed6039a9fff215c33207f80947697ecad19f"
+  },
+  "confirmatory_holdout_opened": false,
+  "promotion_allowed": false
+}

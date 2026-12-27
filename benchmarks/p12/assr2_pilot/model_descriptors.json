@@ -1,0 +1,314 @@
+{
+  "absolute_latency": null,
+  "amendment_sha256": "edbc0803b3af32a82c577bcdf9c46f5795d8abe8815fac79779a21d085d35091",
+  "candidate_snapshot": {
+    "config": {
+      "integration_substeps": 4,
+      "noise_std": 0.015,
+      "parameter_seed": null
+    },
+    "end_guard_secs": 0.006,
+    "evidence": "engineering_prior_unvalidated",
+    "fhn_readout_a_b_epsilon_timescale_inputscale": [
+      0.7,
+      0.8,
+      0.08,
+      300.0,
+      1.5
+    ],
+    "fhn_readout_gain": 2.0,
+    "initial_e_i": [
+      0.1,
+      0.1
+    ],
+    "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+    "integrator": "rk4_zero_order_hold_v1",
+    "neutral_arousal": 0.5,
+    "noise_tau_secs": 0.02,
+    "output_unit": "dimensionless_population_difference",
+    "parameters": {
+      "arousal_gain": 0.8,
+      "baseline_excitation": 0.8,
+      "input_gain": 4.0,
+      "tau_e_secs": 0.008,
+      "tau_i_secs": 0.012
+    },
+    "priors": {
+      "arousal_gain": {
+        "high": 0.96,
+        "low": 0.6400000000000001
+      },
+      "baseline_excitation": {
+        "high": 0.96,
+        "low": 0.6400000000000001
+      },
+      "input_gain": {
+        "high": 4.8,
+        "low": 3.2
+      },
+      "tau_e_secs": {
+        "high": 0.0096,
+        "low": 0.0064
+      },
+      "tau_i_secs": {
+        "high": 0.0144,
+        "low": 0.009600000000000001
+      }
+    },
+    "revision": "candidate_wc_ei_v1",
+    "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+    "sigmoid_thresholds": [
+      3.0,
+      3.0
+    ],
+    "start_guard_secs": 1.0,
+    "weights_ee_ei_ie_ii": [
+      8.0,
+      10.0,
+      10.0,
+      2.0
+    ]
+  },
+  "conditions": [
+    {
+      "acoustic_mean_square": 0.0009557340764437581,
+      "assr": {
+        "carrier_hz": 500.0,
+        "config": {
+          "cycles_per_window": 4.0,
+          "estimator": "hann_complex_demodulation_nonoverlapping_v1",
+          "family_alpha": 0.05,
+          "family_comparisons": 1,
+          "minimum_independent_trials": 8,
+          "minimum_snr_db": 6.0,
+          "minimum_window_secs": 0.5,
+          "minimum_windows": 2,
+          "pipeline_end_guard_secs": 0.006,
+          "pipeline_start_guard_secs": 1.0,
+          "revision": "rendered_assr_v1",
+          "surrogate_count": 999,
+          "surrogate_seed": 505
+        },
+        "ear": "left",
+        "level_profile_id": "virtual-reference-v1",
+        "rates": [
+          {
+            "absolute_latency_ms": null,
+            "analyzed_trials": 2,
+            "control_status": "missing_matched_control",
+            "control_total_power_delta": null,
+            "cycle_jitter_ms": null,
+            "duration_secs": 16.0,
+            "evoked_power": null,
+            "independent_trial_status": "insufficient_independent_trials",
+            "independent_trials": 2,
+            "itpc": null,
+            "lag_modulo_period_ms": 5.4107746882163115,
+            "latency_status": "phase_modulo_period_only_no_cycle_markers",
+            "mean_phase_rad": -0.6962565124394995,
+            "phase_randomization_p": null,
+            "ppc": null,
+            "ppc_jackknife_standard_error": null,
+            "rayleigh_resolution_hz": 0.0625,
+            "reference_peak_amplitude": 0.001990155993024562,
+            "reference_snr_db": 125.97774237497435,
+            "response_peak_amplitude": 0.0004933951315179274,
+            "response_snr_db": 21.70038689451026,
+            "status": "available",
+            "synchronized_after_family_correction": null,
+            "target": {
+              "frequency_hz": 20.48,
+              "origin": "protocol"
+            },
+            "time_plv": 0.9499136755316686,
+            "total_power": 1.217210149360188e-7,
+            "trial_lag_circular_sd_ms": null,
+            "valid_windows": 64,
+            "window_secs": 0.5
+          }
+        ],
+        "reference_id": "reconstructed_500hz_am_virtual_level",
+        "response_source": "candidate_dynamic",
+        "response_unit": "dimensionless_population_difference",
+        "sample_rate_hz": 1000.0,
+        "scope": "monaural_envelopes_only_central_binaural_beats_not_modeled",
+        "stimulus_status": "targets_supplied",
+        "trials": [
+          {
+            "id": "engineering_replica_0",
+            "independent": true,
+            "reference_blake3": "704b68eb1f5bb20e6c3e6e563fab3e0939ffe56844819317759fb83c0d349466",
+            "response_blake3": "08cc8e4ca963b09dd06f2b56237a46cd1d881d6507532ce909a4b457d9442323",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "engineering_replica_1",
+            "independent": true,
+            "reference_blake3": "704b68eb1f5bb20e6c3e6e563fab3e0939ffe56844819317759fb83c0d349466",
+            "response_blake3": "e44bdfeb004db56c85f5ff9b241262d13def6bb26f4521dbbb663dde5b4e3136",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          }
+        ]
+      },
+      "audio_sha256": "5732b451e7718287b3c4e335ce5e6539616c3569a46df2e277c95c7195e71d4b",
+      "candidate_target_power": 1.217210149360188e-7,
+      "linear_target_power": 7.466904479826914e-7,
+      "pooled_target_power": 1.9803604382857897e-6,
+      "rate_hz": 20.48,
+      "response_blake3": [
+        "5b3ea73dee59ae52aa62769cd961e297c10070d2b09f7d9e18448749c2b88fe8",
+        "d05fb05632105457512423a81b9601ad652216090d099ec0b316d58b768becf8"
+      ]
+    },
+    {
+      "acoustic_mean_square": 0.0009551080392629602,
+      "assr": {
+        "carrier_hz": 500.0,
+        "config": {
+          "cycles_per_window": 4.0,
+          "estimator": "hann_complex_demodulation_nonoverlapping_v1",
+          "family_alpha": 0.05,
+          "family_comparisons": 1,
+          "minimum_independent_trials": 8,
+          "minimum_snr_db": 6.0,
+          "minimum_window_secs": 0.5,
+          "minimum_windows": 2,
+          "pipeline_end_guard_secs": 0.006,
+          "pipeline_start_guard_secs": 1.0,
+          "revision": "rendered_assr_v1",
+          "surrogate_count": 999,
+          "surrogate_seed": 505
+        },
+        "ear": "left",
+        "level_profile_id": "virtual-reference-v1",
+        "rates": [
+          {
+            "absolute_latency_ms": null,
+            "analyzed_trials": 2,
+            "control_status": "missing_matched_control",
+            "control_total_power_delta": null,
+            "cycle_jitter_ms": null,
+            "duration_secs": 16.0,
+            "evoked_power": null,
+            "independent_trial_status": "insufficient_independent_trials",
+            "independent_trials": 2,
+            "itpc": null,
+            "lag_modulo_period_ms": 4.934910594109912,
+            "latency_status": "phase_modulo_period_only_no_cycle_markers",
+            "mean_phase_rad": -1.2700449889139214,
+            "phase_randomization_p": null,
+            "ppc": null,
+            "ppc_jackknife_standard_error": null,
+            "rayleigh_resolution_hz": 0.0625,
+            "reference_peak_amplitude": 0.0014420571292008695,
+            "reference_snr_db": 123.1796493186977,
+            "response_peak_amplitude": 0.00020905382271803856,
+            "response_snr_db": 24.238122256654158,
+            "status": "available",
+            "synchronized_after_family_correction": null,
+            "target": {
+              "frequency_hz": 40.96,
+              "origin": "protocol"
+            },
+            "time_plv": 0.969266241572733,
+            "total_power": 2.1877219862176426e-8,
+            "trial_lag_circular_sd_ms": null,
+            "valid_windows": 64,
+            "window_secs": 0.5
+          }
+        ],
+        "reference_id": "reconstructed_500hz_am_virtual_level",
+        "response_source": "candidate_dynamic",
+        "response_unit": "dimensionless_population_difference",
+        "sample_rate_hz": 1000.0,
+        "scope": "monaural_envelopes_only_central_binaural_beats_not_modeled",
+        "stimulus_status": "targets_supplied",
+        "trials": [
+          {
+            "id": "engineering_replica_0",
+            "independent": true,
+            "reference_blake3": "ae64023818761292bfc871b3f8c480671f2ef1cafc36906c1f838b5c81e50d27",
+            "response_blake3": "234c8b04c044cc0d667b5fef83d0b0ddeae3a1fc040e4f6a31ff0131ba5838ab",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          },
+          {
+            "id": "engineering_replica_1",
+            "independent": true,
+            "reference_blake3": "ae64023818761292bfc871b3f8c480671f2ef1cafc36906c1f838b5c81e50d27",
+            "response_blake3": "3c29d2d5edfbaa75129c9a794f7c8dab44c9c67d270605930b7e7558a133cf03",
+            "time_origin_secs": 0.0,
+            "timing_markers": [],
+            "valid_end": 18000,
+            "valid_start": 2000
+          }
+        ]
+      },
+      "audio_sha256": "3f93384b45ff3c0d8b5f39a5d5312390a172fc0338deaa4d46a9da856c224202",
+      "candidate_target_power": 2.1877219862176426e-8,
+      "linear_target_power": 1.371464612955362e-7,
+      "pooled_target_power": 1.0397643819395269e-6,
+      "rate_hz": 40.96,
+      "response_blake3": [
+        "b3bb01cb72d21443c623282b4ac7f1e3d71f6682a19f432c7aa04274e2bf6e48",
+        "58bf5c8e3b81961af311337933bb438007cacc77b89b447d9ebe075effd2b721"
+      ]
+    }
+  ],
+  "identifiability": "two_supported_acoustic_conditions_do_not_support_ranking_freely_affine_calibrated_models",
+  "level_profile": {
+    "frequency_response": [
+      {
+        "frequency_hz": 50.0,
+        "left_offset_db": 0.0,
+        "right_offset_db": 0.0
+      },
+      {
+        "frequency_hz": 8000.0,
+        "left_offset_db": 0.0,
+        "right_offset_db": 0.0
+      }
+    ],
+    "id": "virtual-reference-v1",
+    "kind": "virtual_reference",
+    "reference_point": "virtual_model",
+    "reference_signal": {
+      "frequency_hz": 1000.0,
+      "left_level_db_spl": 70.0,
+      "right_level_db_spl": 70.0,
+      "rms_dbfs": -20.0
+    },
+    "sample_rate_hz": 48000,
+    "schema_version": 1,
+    "valid_range": {
+      "max_frequency_hz": 8000.0,
+      "max_level_db_spl": 90.0,
+      "min_frequency_hz": 50.0,
+      "min_level_db_spl": 0.0
+    }
+  },
+  "physical_spl": null,
+  "protocol_sha256": "7ad5ff1e9995b934bab35e61af5cec05cbce9e4229cd8abf46914caa5b57eb1d",
+  "revision": "assr2_pilot_model_descriptors_v1",
+  "scope": "engineering_descriptors_at_virtual_level_no_eeg_fitting_or_population_inference",
+  "source_hashes": {
+    "assr": "8ec815956832b629ffb30d72a8d222fccd4969303840ac5c92557a572cae2d78",
+    "auditory": "feb618aa8428ee1e4edcc14e0b6b6d6968a70be1d3ff9642618d33cafeb8cc32",
+    "bridge": "26f983637b198f7a25c154ef678aa122c860485c7102d813b7cbadd17ca8e21c",
+    "candidate": "3296dbccd7c3e39c1b9dfeaeeb373cb008f4f381ef72ecf3a19194689cbf0c39",
+    "cargo_lock": "2a15924dbb98e274e43e0c1da979d2bc33a3573be7e7aafb4aec4c64e616d82c",
+    "decimation": "24989b83fe6ac89d8e85c7dfeca5174eda1bf2aef3455b27845f9b9af2c5f89b"
+  },
+  "unsupported_rate": {
+    "rate_hz": 81.92,
+    "reason": "outside_validated_0.5_to_80_hz_domain"
+  }
+}

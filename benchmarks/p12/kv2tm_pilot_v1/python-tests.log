@@ -1,0 +1,246 @@
+test_common_support_uses_identical_training_and_test_observations (calibration.test_p12_validation.P12StatisticsTests) ... ok
+test_holdout_consumption_is_exclusive_even_if_evaluation_fails (calibration.test_p12_validation.P12StatisticsTests) ... ok
+test_invalid_nonfinite_values_are_not_imputed (calibration.test_p12_validation.P12StatisticsTests) ... ok
+test_multidimensional_signal_not_destroyed_by_feature_average (calibration.test_p12_validation.P12StatisticsTests) ... ok
+test_paired_comparison_rejects_mismatched_support_and_duplicates (calibration.test_p12_validation.P12StatisticsTests) ... ok
+test_paired_improvement_has_correct_direction (calibration.test_p12_validation.P12StatisticsTests) ... ok
+test_pooled_metrics_cover_all_unequal_folds_and_ci_same_estimand (calibration.test_p12_validation.P12StatisticsTests) ... ok
+test_singular_features_and_constant_outcome_are_explicit (calibration.test_p12_validation.P12StatisticsTests) ... ok
+test_split_generation_is_row_order_invariant_and_balances_small_cohorts (calibration.test_p12_validation.P12StatisticsTests) ... ok
+test_split_validation_rejects_leak_omission_repeat_holdout_and_duplicate_trials (calibration.test_p12_validation.P12StatisticsTests) ... ok
+test_test_values_do_not_change_training_scaler_or_fit (calibration.test_p12_validation.P12StatisticsTests) ... ok
+test_unequal_trial_counts_do_not_change_participant_weight (calibration.test_p12_validation.P12StatisticsTests) ... ok
+test_acoustic_only_has_no_subjective_targets_as_predictors (calibration.test_stage8_calibration.Stage8CalibrationTests) ... ok
+test_calibration_runner_emits_required_families_and_failures (calibration.test_stage8_calibration.Stage8CalibrationTests) ... ok
+test_common_support_outputs_have_shared_trial_ids_across_families (calibration.test_stage8_calibration.Stage8CalibrationTests) ... Wrote split manifest: /var/folders/xw/cxglw7c11yd98h5w8zl8q6cm0000gn/T/tmpk7si7wrx/splits.json
+/var/folders/xw/cxglw7c11yd98h5w8zl8q6cm0000gn/T/tmpk7si7wrx/artifacts/fixture_daytime_attention_v1/run_20260922T153936Z
+ok
+test_failure_thresholds_cover_all_outcomes (calibration.test_stage8_calibration.Stage8CalibrationTests) ... ok
+test_holdout_outputs_are_separate_from_cv (calibration.test_stage8_calibration.Stage8CalibrationTests) ... Wrote split manifest: /var/folders/xw/cxglw7c11yd98h5w8zl8q6cm0000gn/T/tmpr2s2oonv/splits.json
+/var/folders/xw/cxglw7c11yd98h5w8zl8q6cm0000gn/T/tmpr2s2oonv/artifacts/fixture_daytime_attention_v1/run_20260922T153938Z
+ok
+test_missing_candidate_score_is_not_silently_zero_imputed (calibration.test_stage8_calibration.Stage8CalibrationTests) ... ok
+test_outcomes_cover_stage8_required_list (calibration.test_stage8_calibration.Stage8CalibrationTests) ... ok
+test_report_includes_family_specific_coverage_section_and_promotion_note (calibration.test_stage8_calibration.Stage8CalibrationTests) ... Wrote split manifest: /var/folders/xw/cxglw7c11yd98h5w8zl8q6cm0000gn/T/tmp00qbu29n/splits.json
+/var/folders/xw/cxglw7c11yd98h5w8zl8q6cm0000gn/T/tmp00qbu29n/artifacts/fixture_daytime_attention_v1/run_20260922T153941Z
+/var/folders/xw/cxglw7c11yd98h5w8zl8q6cm0000gn/T/tmp00qbu29n/artifacts/fixture_daytime_attention_v1/run_20260922T153941Z/calibration_report.md
+ok
+test_schema_accepts_valid_fixture (calibration.test_stage8_calibration.Stage8CalibrationTests) ... ok
+test_schema_rejects_duplicate_trial_id (calibration.test_stage8_calibration.Stage8CalibrationTests) ... ok
+test_split_generation_keeps_participants_disjoint (calibration.test_stage8_calibration.Stage8CalibrationTests) ... ok
+test_split_generation_reduces_or_rejects_empty_fold_case (calibration.test_stage8_calibration.Stage8CalibrationTests) ... ok
+test_validation_rejects_invalid_numeric_without_crash (calibration.test_stage8_calibration.Stage8CalibrationTests) ... ok
+test_validation_rejects_manifest_missing_created_at_and_extra_field (calibration.test_stage8_calibration.Stage8CalibrationTests) ... ok
+test_validation_rejects_unexpected_trial_and_peak_columns (calibration.test_stage8_calibration.Stage8CalibrationTests) ... ok
+test_capture_cli_requires_explicit_baseline_id (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_capture_state_difference_names_the_changed_runtime_group (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_current_test_contract_requires_green_without_fixed_pass_count (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_file_inventory_changes_when_dependency_file_changes (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_historical_baseline_tampering_is_detected (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_historical_schema_v2_baseline_integrity_is_valid (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_manifest_dependency_walker_covers_all_dsp_path_crates (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_manifest_rejects_unstable_capture (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_parse_summary_selects_largest_suite (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_profiles_are_complete_and_regression_window_is_meaningful (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_replay_uses_frozen_inputs_and_validates_all_profiles (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_replay_with_tests_uses_green_current_contract (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_safe_relative_rejects_absolute_and_parent_paths (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_schema_v2_manifest_and_inventory_are_adapted_in_memory (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_schema_v3_rejects_historical_red_tests (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_smoke_command_is_legacy_ablated_and_regression_preserves_standard_flags (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_snapshot_and_report_paths_preserve_nesting (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_swift_registry_classifies_active_inactive_and_provider_only (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_validate_report_rejects_profile_and_nonfinite_mismatch (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_write_json_rejects_nan (compatibility.test_stage1_baseline.Stage1BaselineTests) ... ok
+test_bad_archive_crc_does_not_publish_a_file (public_eeg_benchmarks.test_assr2_pilot.ArchiveTests) ... ok
+test_local_member_name_must_match_central_directory (public_eeg_benchmarks.test_assr2_pilot.ArchiveTests) ... ok
+test_nested_member_is_exact_and_existing_corruption_is_rejected (public_eeg_benchmarks.test_assr2_pilot.ArchiveTests) ... ok
+test_clipping_and_flat_windows_are_counted_not_imputed (public_eeg_benchmarks.test_assr2_pilot.MeasurementTests) ... ok
+test_known_amplitude_and_neighbor_snr (public_eeg_benchmarks.test_assr2_pilot.MeasurementTests) ... ok
+test_large_amplitude_flag_does_not_select_on_outcome (public_eeg_benchmarks.test_assr2_pilot.MeasurementTests) ... ok
+test_non_bin_rate_is_not_rounded (public_eeg_benchmarks.test_assr2_pilot.MeasurementTests) ... ok
+test_phase_changes_preserve_power_but_destroy_consistency (public_eeg_benchmarks.test_assr2_pilot.MeasurementTests) ... ok
+test_reconstruction_rms_and_three_expected_spectral_lines (public_eeg_benchmarks.test_assr2_pilot.MeasurementTests) ... ok
+test_actual_audio_edges_and_exact_visual_log_matching (public_eeg_benchmarks.test_assr2_pilot.TimingTests) ... ok
+test_missing_audio_edge_never_falls_back_to_trigger (public_eeg_benchmarks.test_assr2_pilot.TimingTests) ... ok
+test_single_detector_is_usable_but_loss_is_reported (public_eeg_benchmarks.test_assr2_pilot.TimingTests) ... ok
+test_visual_marker_mismatch_is_not_silently_accepted (public_eeg_benchmarks.test_assr2_pilot.TimingTests) ... ok
+test_wrong_condition_order_is_rejected (public_eeg_benchmarks.test_assr2_pilot.TimingTests) ... ok
+test_blink_union_and_margin_reject_both_adjacent_windows (public_eeg_benchmarks.test_assr2_qc.DetectorTests) ... ok
+test_clean_three_rates_are_not_rejected_and_inputs_are_unchanged (public_eeg_benchmarks.test_assr2_qc.DetectorTests) ... ok
+test_electrode_step_and_overlapping_causes_keep_channel_identity (public_eeg_benchmarks.test_assr2_qc.DetectorTests) ... ok
+test_flat_exact_one_second_off_grid_and_status_is_not_flat_eeg (public_eeg_benchmarks.test_assr2_qc.DetectorTests) ... ok
+test_half_open_intervals_do_not_reject_nonintersecting_window (public_eeg_benchmarks.test_assr2_qc.DetectorTests) ... ok
+test_mask_is_deterministic_monotonic_and_label_independent (public_eeg_benchmarks.test_assr2_qc.DetectorTests) ... ok
+test_missing_channel_or_samples_is_unavailable (public_eeg_benchmarks.test_assr2_qc.DetectorTests) ... ok
+test_nonfinite_clipping_main_reference_and_aux_are_local (public_eeg_benchmarks.test_assr2_qc.DetectorTests) ... ok
+test_recording_edges_short_segments_and_filter_guard (public_eeg_benchmarks.test_assr2_qc.DetectorTests) ... ok
+test_slow_drift_flag_does_not_reject (public_eeg_benchmarks.test_assr2_qc.DetectorTests) ... ok
+test_all_keep_matches_original_power_snr_phase_for_three_rates (public_eeg_benchmarks.test_assr2_qc.MeasurementTests) ... ok
+test_comparison_requires_common_rates_and_equal_person_weight (public_eeg_benchmarks.test_assr2_qc.MeasurementTests) ... ok
+test_eight_nine_and_undefined_ratio_are_explicit (public_eeg_benchmarks.test_assr2_qc.MeasurementTests) ... ok
+test_kept_sample_oracle_and_phase_use_original_index (public_eeg_benchmarks.test_assr2_qc.MeasurementTests) ... ok
+test_two_blocks_equal_weight_despite_unequal_windows (public_eeg_benchmarks.test_assr2_qc.MeasurementTests) ... ok
+test_audit_freeze_analyze_lifecycle_with_synthetic_bdf_only (public_eeg_benchmarks.test_assr2_qc.SourceAndProvenanceTests) ... /private/tmp/nmm-p12-venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+/private/tmp/nmm-p12-venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  parse = parser.parseString(pattern)
+/private/tmp/nmm-p12-venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  parser.resetCache()
+/private/tmp/nmm-p12-venv/lib/python3.9/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+  ParserElement.enablePackrat()
+In /private/tmp/nmm-p12-venv/lib/python3.9/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+In /private/tmp/nmm-p12-venv/lib/python3.9/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+ok
+test_bdf_bad_units_missing_channel_and_truncation_fail_closed (public_eeg_benchmarks.test_assr2_qc.SourceAndProvenanceTests) ... ok
+test_blinded_selection_is_reproducible_without_replacement_and_no_labels (public_eeg_benchmarks.test_assr2_qc.SourceAndProvenanceTests) ... ok
+test_hash_source_and_configuration_tamper_prevent_analysis (public_eeg_benchmarks.test_assr2_qc.SourceAndProvenanceTests) ... ok
+test_old_output_and_existing_revision_are_protected (public_eeg_benchmarks.test_assr2_qc.SourceAndProvenanceTests) ... ok
+test_small_bdf_full_signal_path_without_network (public_eeg_benchmarks.test_assr2_qc.SourceAndProvenanceTests) ... ok
+test_unavailable_people_keep_every_block_and_window_in_report (public_eeg_benchmarks.test_assr2_qc.SourceAndProvenanceTests) ... ok
+test_constant_baseline_is_distinct_and_rank_one (public_eeg_benchmarks.test_assr2_validation_design.IdentifiabilityTests) ... ok
+test_descriptor_domain_duplicates_and_nonpositive_power_rejected (public_eeg_benchmarks.test_assr2_validation_design.IdentifiabilityTests) ... ok
+test_invalid_features_are_not_silently_coerced_to_valid_design (public_eeg_benchmarks.test_assr2_validation_design.IdentifiabilityTests) ... ok
+test_model_recovery_preserves_ties_and_reproducibility (public_eeg_benchmarks.test_assr2_validation_design.IdentifiabilityTests) ... ok
+test_repeated_people_loads_and_blocks_do_not_add_condition_information (public_eeg_benchmarks.test_assr2_validation_design.IdentifiabilityTests) ... ok
+test_three_conditions_can_separate_non_affine_predictions (public_eeg_benchmarks.test_assr2_validation_design.IdentifiabilityTests) ... ok
+test_three_conditions_do_not_automatically_separate_affine_predictions (public_eeg_benchmarks.test_assr2_validation_design.IdentifiabilityTests) ... ok
+test_two_nonconstant_conditions_equivalent_despite_shape_scale_and_sign (public_eeg_benchmarks.test_assr2_validation_design.IdentifiabilityTests) ... ok
+test_blind_packet_has_no_coordinator_labels_or_outcomes (public_eeg_benchmarks.test_assr2_validation_design.IndependentReviewTests) ... ok
+test_duplicate_missing_and_wrong_person_sources_rejected (public_eeg_benchmarks.test_assr2_validation_design.IndependentReviewTests) ... ok
+test_evaluation_checks_seal_before_writing_and_supports_pending_review (public_eeg_benchmarks.test_assr2_validation_design.IndependentReviewTests) ... {
+  "revision": "assr2_independent_review_v1",
+  "reviewer_ids": [
+    "",
+    ""
+  ],
+  "reviewed_sample_size": 8,
+  "independent_qc_validated": false,
+  "promotion_allowed": false,
+  "population_inference": "development_pilot_only_no_window_based_confidence_intervals",
+  "status": "awaiting_independent_review",
+  "weighted_agreement": null,
+  "per_person": null,
+  "pooled_equal_person": null,
+  "input_sha256": {
+    "design_seal": "6f74441d27fb19019882f9c35890d0f6f8ff55deda10efef50ffb33bc6fca002",
+    "first_review": "99761f4dae4ab93eb40a45f7976537ca921480393941467e05aa5ed9ebf9b07b",
+    "second_review": "99761f4dae4ab93eb40a45f7976537ca921480393941467e05aa5ed9ebf9b07b"
+  }
+}
+ok
+test_existing_pilot_qc_and_design_outputs_cannot_be_overwritten (public_eeg_benchmarks.test_assr2_validation_design.IndependentReviewTests) ... ok
+test_invalid_weights_rejected (public_eeg_benchmarks.test_assr2_validation_design.IndependentReviewTests) ... ok
+test_mismatched_duplicate_unknown_ids_and_bad_labels_rejected (public_eeg_benchmarks.test_assr2_validation_design.IndependentReviewTests) ... ok
+test_partial_reviews_or_missing_declaration_never_pass (public_eeg_benchmarks.test_assr2_validation_design.IndependentReviewTests) ... ok
+test_plot_uses_raw_samples_without_modifying_input (public_eeg_benchmarks.test_assr2_validation_design.IndependentReviewTests) ... ok
+test_population_weighting_and_equal_person_weight_are_not_naive_sample_mean (public_eeg_benchmarks.test_assr2_validation_design.IndependentReviewTests) ... ok
+test_sampling_is_deterministic_balanced_and_outcome_blind (public_eeg_benchmarks.test_assr2_validation_design.IndependentReviewTests) ... ok
+test_small_stratum_uses_all_without_duplicate_windows (public_eeg_benchmarks.test_assr2_validation_design.IndependentReviewTests) ... ok
+test_uncertainty_and_disagreement_stay_unresolved (public_eeg_benchmarks.test_assr2_validation_design.IndependentReviewTests) ... ok
+test_zip_rejects_unexpected_key_or_symlink (public_eeg_benchmarks.test_assr2_validation_design.IndependentReviewTests) ... ok
+test_amplitude_scaling_and_offset_invariance (public_eeg_benchmarks.test_exploratory_screen.CommonMeasurementTests) ... ok
+test_common_estimator_matches_frozen_EEG_measurement_in_physical_units (public_eeg_benchmarks.test_exploratory_screen.CommonMeasurementTests) ... ok
+test_common_estimator_matches_independent_scipy_periodogram (public_eeg_benchmarks.test_exploratory_screen.CommonMeasurementTests) ... ok
+test_linear_filter_frequency_response_matches_transfer_function (public_eeg_benchmarks.test_exploratory_screen.CommonMeasurementTests) ... ok
+test_linear_filter_superposition_and_delay (public_eeg_benchmarks.test_exploratory_screen.CommonMeasurementTests) ... ok
+test_missing_samples_nonfinite_and_frequency_rounding_are_rejected (public_eeg_benchmarks.test_exploratory_screen.CommonMeasurementTests) ... ok
+test_psd_means_before_log_and_inputs_unchanged (public_eeg_benchmarks.test_exploratory_screen.CommonMeasurementTests) ... ok
+test_exact_affine_prediction_extrapolates_to_unseen_conditions (public_eeg_benchmarks.test_exploratory_screen.RecoveryTests) ... ok
+test_grouped_score_distinguishes_shapes_without_noise (public_eeg_benchmarks.test_exploratory_screen.RecoveryTests) ... ok
+test_leave_person_out_predicts_without_using_their_intercept (public_eeg_benchmarks.test_exploratory_screen.RecoveryTests) ... ok
+test_nonidentifiable_filter_ties_are_averaged_not_first_variant (public_eeg_benchmarks.test_exploratory_screen.RecoveryTests) ... ok
+test_overlapping_or_insufficient_split_is_rejected (public_eeg_benchmarks.test_exploratory_screen.RecoveryTests) ... ok
+test_recovery_is_deterministic_and_never_counts_ties_as_success (public_eeg_benchmarks.test_exploratory_screen.RecoveryTests) ... ok
+test_test_feature_scaling_does_not_refit_training (public_eeg_benchmarks.test_exploratory_screen.RecoveryTests) ... ok
+test_variant_selection_uses_training_only (public_eeg_benchmarks.test_exploratory_screen.RecoveryTests) ... ok
+test_old_and_existing_outputs_and_overlapping_cache_are_protected (public_eeg_benchmarks.test_exploratory_screen.TraceAndProtectionTests) ... ok
+test_trace_hash_size_and_paths_are_verified (public_eeg_benchmarks.test_exploratory_screen.TraceAndProtectionTests) ... ok
+test_existing_experiments_and_repository_cache_are_protected (public_eeg_benchmarks.test_kv2tm.ComparisonTests) ... ok
+test_held_person_and_both_rates_of_depth_do_not_enter_fit (public_eeg_benchmarks.test_kv2tm.ComparisonTests) ... ok
+test_incomplete_pilot_is_descriptive_without_imputation (public_eeg_benchmarks.test_kv2tm.ComparisonTests) ... ok
+test_known_distinct_shapes_predict_held_conditions (public_eeg_benchmarks.test_kv2tm.ComparisonTests) ... ok
+test_nonnegative_gain_and_constant_collapse (public_eeg_benchmarks.test_kv2tm.ComparisonTests) ... ok
+test_recovery_detects_identical_curves_and_recovers_distinct_noiseless_truth (public_eeg_benchmarks.test_kv2tm.ComparisonTests) ... ok
+test_trial_aggregation_keeps_six_trial_threshold_and_technical_variant (public_eeg_benchmarks.test_kv2tm.ComparisonTests) ... ok
+test_variant_selection_uses_training_only_and_averages_ties (public_eeg_benchmarks.test_kv2tm.ComparisonTests) ... ok
+test_audio_phase_rms_sidebands_and_no_normalization (public_eeg_benchmarks.test_kv2tm.MeasurementTests) ... ok
+test_coherent_mean_precedes_power_channels_and_log (public_eeg_benchmarks.test_kv2tm.MeasurementTests) ... ok
+test_common_coefficient_and_power_match_independent_dft (public_eeg_benchmarks.test_kv2tm.MeasurementTests) ... ok
+test_polyphase_resampling_matches_analytic_interior (public_eeg_benchmarks.test_kv2tm.MeasurementTests) ... ok
+test_zero_power_and_bad_inputs_are_not_replaced_by_one (public_eeg_benchmarks.test_kv2tm.MeasurementTests) ... ok
+test_nonfinite_and_interval_boundaries (public_eeg_benchmarks.test_kv2tm.QualityTests) ... ok
+test_qc_is_scale_invariant_and_does_not_modify_samples (public_eeg_benchmarks.test_kv2tm.QualityTests) ... ok
+test_unaligned_exact_one_second_flat_is_detected (public_eeg_benchmarks.test_kv2tm.QualityTests) ... ok
+test_actual_source_EOG_columns_do_not_shift_ROI (public_eeg_benchmarks.test_kv2tm.SourceTests) ... ok
+test_full_response_cannot_be_appended_to_partial (public_eeg_benchmarks.test_kv2tm.SourceTests) ... ok
+test_invalid_mapping_and_unsafe_archives_are_rejected (public_eeg_benchmarks.test_kv2tm.SourceTests) ... ok
+test_metadata_is_complete_and_reads_no_EEG_payload (public_eeg_benchmarks.test_kv2tm.SourceTests) ... ok
+test_no_unselected_person_or_individual_summary_download (public_eeg_benchmarks.test_kv2tm.SourceTests) ... ok
+test_reader_rejects_missing_time_channels_or_corrupt_gzip (public_eeg_benchmarks.test_kv2tm.SourceTests) ... ok
+test_resume_and_pinned_digest (public_eeg_benchmarks.test_kv2tm.SourceTests) ... Downloading S1.tar from 3/6 bytes
+Verified S1.tar
+ok
+test_streaming_reader_preserves_samples_and_cross_chunk_time (public_eeg_benchmarks.test_kv2tm.SourceTests) ... ok
+test_sync_markers_and_separate_clock_do_not_change_EEG_times (public_eeg_benchmarks.test_kv2tm.SourceTests) ... ok
+test_trigger_width_unknown_codes_and_count_are_not_guessed (public_eeg_benchmarks.test_kv2tm.SourceTests) ... ok
+test_truncated_download_resumes_and_bad_hash_never_publishes (public_eeg_benchmarks.test_kv2tm.SourceTests) ... Downloading S1.tar from 0/6 bytes
+Retry S1.tar after 15s: Truncated HTTP body
+Downloading S1.tar from 3/6 bytes
+Verified S1.tar
+Downloading S1.tar from 0/6 bytes
+ok
+test_annex_hash_checks_full_content_and_size (public_eeg_benchmarks.test_p12_source.P12ProvenanceTests) ... ok
+test_development_extractor_never_reads_holdout_outcomes (public_eeg_benchmarks.test_p12_source.P12ProvenanceTests) ... ok
+test_fixture_or_development_advantage_cannot_promote_component (public_eeg_benchmarks.test_p12_source.P12ProvenanceTests) ... ok
+test_freeze_and_holdout_predict_with_frozen_models_then_refuse_reuse (public_eeg_benchmarks.test_p12_source.P12ProvenanceTests) ... ok
+test_frozen_lock_rejects_mutated_models_reports_or_evaluator (public_eeg_benchmarks.test_p12_source.P12ProvenanceTests) ... ok
+test_model_features_require_protocol_revision_and_finite_descriptors (public_eeg_benchmarks.test_p12_source.P12ProvenanceTests) ... ok
+test_two_condition_design_does_not_identify_mechanism (public_eeg_benchmarks.test_p12_source.P12ProvenanceTests) ... ok
+test_incomplete_epoch_is_logged_not_padded (public_eeg_benchmarks.test_p12_source.P12RawEegTests) ... ok
+test_known_snr_and_power_preserve_scale (public_eeg_benchmarks.test_p12_source.P12RawEegTests) ... ok
+test_marker_disagreement_gates_phase_and_large_error_fails (public_eeg_benchmarks.test_p12_source.P12RawEegTests) ... ok
+test_phases_use_blocks_not_windows_and_random_phase_control (public_eeg_benchmarks.test_p12_source.P12RawEegTests) ... ok
+test_semantic_source_order_scale_and_truncation (public_eeg_benchmarks.test_p12_source.P12RawEegTests) ... ok
+test_source_channel_and_sampling_rate_mismatches_fail (public_eeg_benchmarks.test_p12_source.P12RawEegTests) ... ok
+test_assr_metric_engine_computes_expected_fixture_outputs (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_assr_runner_fails_cleanly_when_dataset_not_downloaded (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_ds005048_adapter_discovers_mock_layout (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_ds005048_adapter_rejects_intermediate_hash_mismatch (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_ds005048_adapter_rejects_malformed_layout (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_ds005048_adapter_rejects_weak_provenance (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_evidence_map_promotes_only_when_registry_ready (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_evidence_map_uses_real_result_metadata_for_promotion (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_fixture_adapter_normalizes_common_row_contract (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_fixture_benchmark_reports_and_evidence_map (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_intermediate_consumed_file_coverage_is_required (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_intermediate_declared_only_result_does_not_promote (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_intermediate_result_does_not_promote_via_raw_adapter_branch (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_low_sample_rate_rejected_for_40hz_target (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_manifest_underreporting_conversion_inputs_prevents_source_verified (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... Wrote provenance manifest: /var/folders/xw/cxglw7c11yd98h5w8zl8q6cm0000gn/T/tmpyxfjhnad/converted/nmm_benchmark_manifest.json
+ok
+test_non_fixture_assr_result_lists_dominant_rate_unavailable_limitations (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_placeholder_datasets_are_not_evidence_usable (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_real_assr_mode_requires_dataset_root (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_real_assr_run_uses_observed_fields_from_adapter (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_registry_ds005048_conversion_status_truthfulness (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_registry_has_required_component_support_and_limitations (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_registry_validator_accepts_current_registry (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_registry_validator_rejects_invalid_enum_missing_and_extra (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_short_epoch_is_rejected_for_resolution (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_source_coverage_gap_prevents_source_verified (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... Wrote provenance manifest: /var/folders/xw/cxglw7c11yd98h5w8zl8q6cm0000gn/T/tmp9hrg4dit/converted/nmm_benchmark_manifest.json
+ok
+test_source_verified_downgrades_when_source_root_missing (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... Wrote provenance manifest: /var/folders/xw/cxglw7c11yd98h5w8zl8q6cm0000gn/T/tmpnb46fz9u/converted/nmm_benchmark_manifest.json
+ok
+test_source_verified_rejected_on_source_hash_mismatch (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... Wrote provenance manifest: /var/folders/xw/cxglw7c11yd98h5w8zl8q6cm0000gn/T/tmpqguxwgyu/converted/nmm_benchmark_manifest.json
+ok
+test_stage8d_b_readme_no_longer_claims_predictions_unavailable (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... ok
+test_stage8d_converter_remains_non_evidence_scaffold (public_eeg_benchmarks.test_stage8c_public_eeg.Stage8cPublicEegTests) ... Wrote provenance manifest: /var/folders/xw/cxglw7c11yd98h5w8zl8q6cm0000gn/T/tmputg6mo9n/converted/nmm_benchmark_manifest.json
+ok
+
+----------------------------------------------------------------------
+Ran 190 tests in 12.915s
+
+OK
+Readout frozen; holdout remains closed.
+/var/folders/xw/cxglw7c11yd98h5w8zl8q6cm0000gn/T/tmpa95z8qv4/holdout.md

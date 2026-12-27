@@ -1,0 +1,39 @@
+{
+  "files": [
+    {
+      "file": "S1.tar",
+      "bytes": 1456732160,
+      "sha256": "39c647a13f01dbeda056089ffaf9d700809b3d3ad5be2c94a2c6d8c2ec531690",
+      "verified": true
+    },
+    {
+      "file": "headerfile.csv",
+      "bytes": 4766,
+      "sha256": "2475ff6d7034a78d31f0f26c29d6b279126401ce6ac300f0c531819f7bce1d13",
+      "verified": true
+    },
+    {
+      "file": "d_EEGheader.m",
+      "bytes": 3577,
+      "sha256": "1bd0b936846dd91ab0e74f8f667b51d2317b5ab229a06f79a9d0d62f57e1357c",
+      "verified": true
+    },
+    {
+      "file": "d_EEG2CSV.m",
+      "bytes": 3403,
+      "sha256": "5f77a5238a933a4783c718e6d2727d4b35ed5d367dcf561bad94750392b523db",
+      "verified": true
+    },
+    {
+      "file": "Fig45analyseEEG.R",
+      "bytes": 24451,
+      "sha256": "de83c40514dd582fb545b861262baf5ad973d41df349f5188fd923f77852c5e8",
+      "verified": true
+    }
+  ],
+  "EEG_samples_analyzed": false,
+  "source_archive_fully_verified": true,
+  "condition_mapping_source": "Fig45analyseEEG.R colnames: mon,bin,dich,cross-mon,cross-bin,cross-dich",
+  "amplitude_units": "source_native_not_verified_microvolts",
+  "nominal_acoustic_level_is_assumption": true
+}

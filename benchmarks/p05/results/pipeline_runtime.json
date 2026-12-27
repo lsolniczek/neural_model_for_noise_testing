@@ -1,0 +1,23 @@
+{
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "duration_secs": 5,
+  "replicates": 1,
+  "repetitions": 3,
+  "includes_process_and_json_export": true,
+  "disabled_seconds": [
+    0.971839958,
+    1.25369825,
+    0.967255625
+  ],
+  "enabled_seconds": [
+    0.983074792,
+    1.0040057500000001,
+    1.0017654579999995
+  ],
+  "disabled_median_seconds": 0.971839958,
+  "enabled_median_seconds": 1.0017654579999995,
+  "overhead_fraction": 0.030792621515156382,
+  "identical_score": 0.4216979843234879,
+  "disabled_schema": 6,
+  "enabled_schema": 7
+}

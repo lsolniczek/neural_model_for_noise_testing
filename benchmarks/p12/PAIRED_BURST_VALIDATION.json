@@ -1,0 +1,213 @@
+{
+  "baseline_selection": [
+    {
+      "family": "zero",
+      "level_db": 67,
+      "variant_indices": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "family": "envelope",
+      "level_db": 67,
+      "variant_indices": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "family": "linear",
+      "level_db": 67,
+      "variant_indices": [
+        22,
+        22,
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "family": "compressor",
+      "level_db": 67,
+      "variant_indices": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "family": "compressor_linear",
+      "level_db": 67,
+      "variant_indices": [
+        206,
+        206,
+        206,
+        206,
+        206
+      ]
+    },
+    {
+      "family": "zero",
+      "level_db": 70,
+      "variant_indices": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "family": "envelope",
+      "level_db": 70,
+      "variant_indices": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "family": "linear",
+      "level_db": 70,
+      "variant_indices": [
+        22,
+        22,
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "family": "compressor",
+      "level_db": 70,
+      "variant_indices": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "family": "compressor_linear",
+      "level_db": 70,
+      "variant_indices": [
+        206,
+        206,
+        206,
+        206,
+        206
+      ]
+    },
+    {
+      "family": "zero",
+      "level_db": 73,
+      "variant_indices": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "family": "envelope",
+      "level_db": 73,
+      "variant_indices": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "family": "linear",
+      "level_db": 73,
+      "variant_indices": [
+        22,
+        22,
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "family": "compressor",
+      "level_db": 73,
+      "variant_indices": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "family": "compressor_linear",
+      "level_db": 73,
+      "variant_indices": [
+        206,
+        206,
+        206,
+        206,
+        206
+      ]
+    }
+  ],
+  "ci_yaml_syntax": "passed",
+  "decision": {
+    "default_gain": 4,
+    "new_eeg": false,
+    "promotion_allowed": false,
+    "status": "not_informative_for_current_nmm"
+  },
+  "design_code_files": 8,
+  "existing_input_drive_tests": 9,
+  "existing_readout_audit_tests": 22,
+  "existing_rich_stimulus_tests": 17,
+  "final_hash_verification": "passed",
+  "github_actions_executed": false,
+  "independent_lstsq_folds": 75,
+  "independent_readout_conditions": 15,
+  "independent_scope": "Raw readout reconstruction and SVD fitting; reuses frozen baseline bank.",
+  "independent_verification_runs_neural_trajectories": false,
+  "markdown_local_links_checked": 13,
+  "max_abs_metric_difference": 5.551115123125783e-17,
+  "max_abs_readout_difference": 0.0,
+  "max_prediction_difference_over_isolated_norm": 5.731825255291813e-16,
+  "max_relative_scale_difference": 1.4524041792136046e-15,
+  "new_python_tests": 19,
+  "plot_visually_inspected": true,
+  "protected_files": 440,
+  "resource_usage": {
+    "cache_bytes": 156578361,
+    "compute_wall_seconds": 11.048464750000004,
+    "hard_limit": 200,
+    "reserved_ear_trajectories": 80
+  },
+  "rust_check": "passed",
+  "rust_release_build": "passed",
+  "sealed_audio_files": 75,
+  "sealed_result_files": 20,
+  "skipped_tests": 0,
+  "status": "passed",
+  "verification": {
+    "bridge_seconds": 7.9802691249999995,
+    "completed_ear_trajectories": 80,
+    "confirmation_executed": false,
+    "production_trace_matches": 11,
+    "replay_trace_pairs": 201
+  }
+}

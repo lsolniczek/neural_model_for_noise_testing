@@ -1,0 +1,13 @@
+{
+  "revision": "p12_lenaig_source_qualification_v1",
+  "record": "https://zenodo.org/api/records/21156618",
+  "archive_bytes": 2273362229,
+  "published_md5": "8c32112b3f22b5da10600d0461e6098a",
+  "max_range_bytes": 8388608,
+  "max_range_requests": 512,
+  "source_cache": "/Users/lukasz/Library/Caches/nmm/p12_lenaig_source_v1",
+  "EEG_samples_to_decode": 0,
+  "new_neural_simulations_at_source_stage": 0,
+  "holdout_release_allowed": false,
+  "promotion_allowed": false
+}

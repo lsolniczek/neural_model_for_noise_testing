@@ -1,0 +1,1763 @@
+{
+  "audio_manifest_sha256": "91fb309d419206358a6d799543e728038eb7a40e2f6ab376ad6c7437035db035",
+  "combined": null,
+  "conditions": [
+    {
+      "channels": {
+        "blake3": "26d863fc89d121002152ee15e048877291e5bcec0e5b1161e04f590cb4fdb967",
+        "file": "d_l67_a_channels.f64",
+        "samples": 128000,
+        "sha256": "eb45e9835e7dc8da0d3ab788275bd8c60d977157743cae9db96f0f7b9f0581cb"
+      },
+      "condition": {
+        "gap_ms": null,
+        "id": "d_l67_a",
+        "kind": "a",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "4eb18f0bb1f2276d5426abd1c0721c6432cc0f9abf5f26310166de2ce904f98e",
+        "file": "d_l67_a_input.f64",
+        "samples": 4000,
+        "sha256": "ea6a40e796981448de3da0f5bc52ac5ea2af8afa98a3b1414065e5f9c64878a0"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "709d661c4f74fde4f969ec6094dc3dcb4fa0628e8cc786fb86f0185453aeabf5",
+          "file": "d_l67_a_excitation.f64",
+          "samples": 4000,
+          "sha256": "071302df309326dca31e493ce11837d9fd603ea272fa07dc73a81e35a12aecb0"
+        },
+        "inhibition": {
+          "blake3": "2949cb3ca0fc820310a16a271cfa6a5eceb00478cb5de18afab5844cc31cd4d6",
+          "file": "d_l67_a_inhibition.f64",
+          "samples": 4000,
+          "sha256": "5d97f700d64a342863a933e71a45cf38f1856b629220826732bea23f27e371e3"
+        },
+        "response": {
+          "blake3": "dd5ffe141ce0c1cc017fb3fb5bd4c80a85260e5a7211d5f1d505efdfaafa8acc",
+          "file": "d_l67_a_response.f64",
+          "samples": 4000,
+          "sha256": "e6eb1e66b5ef3514dfd81dcbf690ae905099802d86202e8bc20b7a76e87ca497"
+        },
+        "solver_input_blake3": "4eb18f0bb1f2276d5426abd1c0721c6432cc0f9abf5f26310166de2ce904f98e"
+      },
+      "whole_band_level_db": 48.09392889994743
+    },
+    {
+      "channels": {
+        "blake3": "d2cf2f65914a663b137fcc522d3c6df3109a8304ffcfdb2e52ba3c233082f187",
+        "file": "d_l67_b_g25_channels.f64",
+        "samples": 128000,
+        "sha256": "446af43981f3b464fdbca5f2344ba2c4e457ae06ef4d5bf02e1af81fa3c40e88"
+      },
+      "condition": {
+        "gap_ms": 25,
+        "id": "d_l67_b_g25",
+        "kind": "b",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "9759f7c4140e99fbe3309aaba9b3a816c8f55802c36083c56c38d77432acfb24",
+        "file": "d_l67_b_g25_input.f64",
+        "samples": 4000,
+        "sha256": "203f834b276481eb35477b707fdc7a6c28ffad4afe52b77ebf9fd6166b6afec4"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "bcff454087915ded1e9b25ffa1202ac765c40e2fa6c784e90d3b23920958e9b3",
+          "file": "d_l67_b_g25_excitation.f64",
+          "samples": 4000,
+          "sha256": "0f93cd955cbfff5d8d82ad0aa6975f653d51ef9b2163db38582a6722c396a48b"
+        },
+        "inhibition": {
+          "blake3": "b8350d894c2d07b541a742ac21e691a1d97fd5d0009e4f174990c8b34bff9d43",
+          "file": "d_l67_b_g25_inhibition.f64",
+          "samples": 4000,
+          "sha256": "0aba11ec7ab7fbfb2494ef56f6ed4c295fe5aa1234666c45f7d35201a19f3613"
+        },
+        "response": {
+          "blake3": "d1bd191ba6c05f401c0b9beb44db0d351df9416d535e4154eea0f6b801ef1fe3",
+          "file": "d_l67_b_g25_response.f64",
+          "samples": 4000,
+          "sha256": "c59f20b51f2d2d9fe7bb0ba126de9afa57ddf1485214082e03b3de4d40588456"
+        },
+        "solver_input_blake3": "9759f7c4140e99fbe3309aaba9b3a816c8f55802c36083c56c38d77432acfb24"
+      },
+      "whole_band_level_db": 47.41433572231053
+    },
+    {
+      "channels": {
+        "blake3": "f53b8a4e25e410030713b258b5a4d4684bbc3680201db1d608c933273a4b7b5c",
+        "file": "d_l67_pair_g25_channels.f64",
+        "samples": 128000,
+        "sha256": "736557ebea6449fbccbd162716a00e07918196b209e51b67687dbb3c5bd26990"
+      },
+      "condition": {
+        "gap_ms": 25,
+        "id": "d_l67_pair_g25",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "c009dca8ad6cdc159244e2b2f2e2e9f1060631ab65a39723e7bb6d246ef16931",
+        "file": "d_l67_pair_g25_input.f64",
+        "samples": 4000,
+        "sha256": "d112ef054e53a507a6b49b6cadd3f3150c63c222755b8f3a943b5aee418f947b"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "01b48eaf29d0b5e5be7df9f7de271bbff3dcdfad62177aabf67e7a888c50ab6e",
+          "file": "d_l67_pair_g25_excitation.f64",
+          "samples": 4000,
+          "sha256": "5189f6d14f77e918ac6c7cf5f324e662221f07fcbfe861a4b61651c9cff1124d"
+        },
+        "inhibition": {
+          "blake3": "414a5e7c27617a09875c047687df2941c82bfa4244a675f3845833ba70d90341",
+          "file": "d_l67_pair_g25_inhibition.f64",
+          "samples": 4000,
+          "sha256": "345632368618a6f11b2dbf461c33c562331413777383c529dc83729e1e79ffc6"
+        },
+        "response": {
+          "blake3": "e2dc1ad8398f8a4803b798f213a2a2816cc9953c8f0fc909fd976eaa5b9fecd3",
+          "file": "d_l67_pair_g25_response.f64",
+          "samples": 4000,
+          "sha256": "f61d34bb121f3a4cfc20ed4667c9da1fdcb6af20616fc23f8d3c6cb9474ffd01"
+        },
+        "solver_input_blake3": "c009dca8ad6cdc159244e2b2f2e2e9f1060631ab65a39723e7bb6d246ef16931"
+      },
+      "whole_band_level_db": 50.77771235152564
+    },
+    {
+      "channels": {
+        "blake3": "4d6c4d02b60bc60a1937103e8f8978891a003c2eae7804b81ae4f166c81b8b46",
+        "file": "d_l67_b_g50_channels.f64",
+        "samples": 128000,
+        "sha256": "29306fe02a76ee04284c374599f62fe8442dad7646ebf564bb3f9067d31badc1"
+      },
+      "condition": {
+        "gap_ms": 50,
+        "id": "d_l67_b_g50",
+        "kind": "b",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "3bd6daf79f3f5be9eb50a9e49bf8c7980c87b15300cb6a1ffddc8ffab3060d11",
+        "file": "d_l67_b_g50_input.f64",
+        "samples": 4000,
+        "sha256": "ebfe0775fa16b33d8bfa0ebefdd2492d03ed8f729d3e90f3ac89d80eafdab152"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "8f94b30d32ab032195b2d1a8fe40d3d68c21cea2e0c0c6fef74cb8854ca7c08b",
+          "file": "d_l67_b_g50_excitation.f64",
+          "samples": 4000,
+          "sha256": "e6985d9cf61cb4638dd7ba03a74c9e389d193c09a8a2ff5be0e641ccbed3ba51"
+        },
+        "inhibition": {
+          "blake3": "b2f005b49a2e79e673828f2298c8790f575b8efc4f309876191795d6e2038c91",
+          "file": "d_l67_b_g50_inhibition.f64",
+          "samples": 4000,
+          "sha256": "410357803bf59aff348dd34caaeaafd83b09fe402bca580303dde58539e56630"
+        },
+        "response": {
+          "blake3": "672b838c35ed9582eff5f070514b807c56e9855724703c703f5b9444dc639b0e",
+          "file": "d_l67_b_g50_response.f64",
+          "samples": 4000,
+          "sha256": "d0dbea891db24b04bc5e916037930a70af7fcd21396cc0f87e600738edd3c006"
+        },
+        "solver_input_blake3": "3bd6daf79f3f5be9eb50a9e49bf8c7980c87b15300cb6a1ffddc8ffab3060d11"
+      },
+      "whole_band_level_db": 48.87114683029822
+    },
+    {
+      "channels": {
+        "blake3": "39e5692685bdb515358074643ee418c0ebea14f8b56a0bb6d66f1a72081c1049",
+        "file": "d_l67_pair_g50_channels.f64",
+        "samples": 128000,
+        "sha256": "123e5b46bdab8f9c2ce98b83a86aa5761d9151ce31ebce976f19a318dcb3e902"
+      },
+      "condition": {
+        "gap_ms": 50,
+        "id": "d_l67_pair_g50",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "c3b69f1050628f80e2fe772a031e9285c7cf401f438cebd91afd47fcf1f3d518",
+        "file": "d_l67_pair_g50_input.f64",
+        "samples": 4000,
+        "sha256": "3539d71e4a28f56621bc4ca5b8a14bae80774fc86a04a52ab752a3616935d132"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "2103d8c63f6f22f9c45aaed5235af428dca3ba37bf645b5fa1a37a21c6009cb3",
+          "file": "d_l67_pair_g50_excitation.f64",
+          "samples": 4000,
+          "sha256": "c818aa203e9fdbe67c9b3a2dee39ffbb68a5afdb7f37a99fd28ad1669e45dc95"
+        },
+        "inhibition": {
+          "blake3": "e4e07824a890abe6845a5d56386c3cd2d6ff6963ccbbd614a8609686a32fd5dc",
+          "file": "d_l67_pair_g50_inhibition.f64",
+          "samples": 4000,
+          "sha256": "8582e98ad8d81830002dc2e9fc70bd26a74c0d87bd2f09320e57ee05e2d92390"
+        },
+        "response": {
+          "blake3": "ad8db49636b454dd7cd28d91f52abbdbd420e855b45f3a4c94404bd15faecc74",
+          "file": "d_l67_pair_g50_response.f64",
+          "samples": 4000,
+          "sha256": "1c0637deb6ae01ca069d60f393af9fdb0f9ef077f86ed49fb4fc28f20d91d7f5"
+        },
+        "solver_input_blake3": "c3b69f1050628f80e2fe772a031e9285c7cf401f438cebd91afd47fcf1f3d518"
+      },
+      "whole_band_level_db": 51.51020088364784
+    },
+    {
+      "channels": {
+        "blake3": "d811cd30804ef1d4c59425f340a8398dea095fc8363db2cbdfa5116d69b5cb40",
+        "file": "d_l67_b_g100_channels.f64",
+        "samples": 128000,
+        "sha256": "1db18cbcf9afb520077131a30a38d87bd096b36ac1720d5d1ae6739e340bb799"
+      },
+      "condition": {
+        "gap_ms": 100,
+        "id": "d_l67_b_g100",
+        "kind": "b",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "d450b368fcb8d28f4f6677a6cc24df746b71c7106cd9f9b94ebb167104df9095",
+        "file": "d_l67_b_g100_input.f64",
+        "samples": 4000,
+        "sha256": "e1bb6583b97bd4e0d348efe64b93a85f4b70788007819e9704fc905ea66cd23b"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "119fcb9d2caa4f298a9080754247e11871c94972c0cbbdef644060ed2f23a619",
+          "file": "d_l67_b_g100_excitation.f64",
+          "samples": 4000,
+          "sha256": "ff5b21a58c6ff17527fe315689f3164933d81715d62d9c4d27b297d280233faf"
+        },
+        "inhibition": {
+          "blake3": "b4a368c2c7223842195949c161475f1edd9d7a9267a804741b115239b2c14045",
+          "file": "d_l67_b_g100_inhibition.f64",
+          "samples": 4000,
+          "sha256": "ab35dc4f6f6020b862f0187cf5ff5a2f040cf8d7ad7a65efd0769722f1def0cc"
+        },
+        "response": {
+          "blake3": "c77e8e58cc38dfd16e1469bac2af9d6108c9ea1313622564a175637548f6a3ef",
+          "file": "d_l67_b_g100_response.f64",
+          "samples": 4000,
+          "sha256": "502bb79e157d98e08671da0489252414af0cf7723b7dc8f648f87623da4b9391"
+        },
+        "solver_input_blake3": "d450b368fcb8d28f4f6677a6cc24df746b71c7106cd9f9b94ebb167104df9095"
+      },
+      "whole_band_level_db": 47.10786566076373
+    },
+    {
+      "channels": {
+        "blake3": "6b884e75538e5e14e142374b8bc2d09d4b4e2cd11227e0943234e16f6b164609",
+        "file": "d_l67_pair_g100_channels.f64",
+        "samples": 128000,
+        "sha256": "bd6dc13b8d3db54387f831eb14add26e3a6912b8a164b552becb1aad34d718da"
+      },
+      "condition": {
+        "gap_ms": 100,
+        "id": "d_l67_pair_g100",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "6404afbc51033d5f1d57aa2d3fa0726218e1f029c7f3a2e33d7acdf62f4e0721",
+        "file": "d_l67_pair_g100_input.f64",
+        "samples": 4000,
+        "sha256": "820071b86632346a99f9b8a0c2939d52125a9a4a8582667f13e6671f77ed5145"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "583580ff3e42a14f02f9fc6070311fc48e3d94c0d01e04d0753aafb2d4b17de6",
+          "file": "d_l67_pair_g100_excitation.f64",
+          "samples": 4000,
+          "sha256": "18721ffc69ed29185a124b6ce14825a21ecc3a71b3f743a0882b628399555c6b"
+        },
+        "inhibition": {
+          "blake3": "e7274d743274d93f396cd1c0d163c026083af27febb9a723720d2f2b6b0c9024",
+          "file": "d_l67_pair_g100_inhibition.f64",
+          "samples": 4000,
+          "sha256": "6f97b6f5a8884db54d7eb7c9ef0fa02f60c6f947f5c51335402395ed941d06eb"
+        },
+        "response": {
+          "blake3": "6e31689acce39968f6b2bf7df669fc48035b7f3b67d093caeff3fa95ac4ff946",
+          "file": "d_l67_pair_g100_response.f64",
+          "samples": 4000,
+          "sha256": "f99bb95f14e332a548fa7d26636c602e1f17a776d1d4acf288c3e5a0c040c362"
+        },
+        "solver_input_blake3": "6404afbc51033d5f1d57aa2d3fa0726218e1f029c7f3a2e33d7acdf62f4e0721"
+      },
+      "whole_band_level_db": 50.63912296987664
+    },
+    {
+      "channels": {
+        "blake3": "328545e814b841feefe9403428d18fa157000cea26e4328fa3a717fef4f60111",
+        "file": "d_l67_b_g250_channels.f64",
+        "samples": 128000,
+        "sha256": "d2495620ea96f2a1ef4589bfacd8334b76694ae1683126a6f7343913c56494d9"
+      },
+      "condition": {
+        "gap_ms": 250,
+        "id": "d_l67_b_g250",
+        "kind": "b",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "25f74ffdc275d9bd9289308c40bbceb5c72d505441478894398e753c9accd8a1",
+        "file": "d_l67_b_g250_input.f64",
+        "samples": 4000,
+        "sha256": "0f50d5bf150956f3b901045b29b6a5fc10850ac998425e41f7d67876d7f71770"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "d95da6b2e8b9b4e78e88abdbf6c052886a4bcec67c111a180e296e99787473fa",
+          "file": "d_l67_b_g250_excitation.f64",
+          "samples": 4000,
+          "sha256": "82b8581982967ebc6f8caaa410ec68bcb1a7c3397e55d98f235ca82076ead6c0"
+        },
+        "inhibition": {
+          "blake3": "22bbe758eee0c98a5da5120ed768ea68c9821a329bbe4fff4a609cdc4580a0fa",
+          "file": "d_l67_b_g250_inhibition.f64",
+          "samples": 4000,
+          "sha256": "80cdd90c044fa69b09658b61340eff12baf55182bcdf08da097a8f1f8819aac4"
+        },
+        "response": {
+          "blake3": "e491541414273686fe49fd26484e0779aba9c1a55afc3e92d40682d97d2061d3",
+          "file": "d_l67_b_g250_response.f64",
+          "samples": 4000,
+          "sha256": "c899c571aab6919fab5859d1dd93df95a3d6225d81e2be0e97ffaea1f65bf990"
+        },
+        "solver_input_blake3": "25f74ffdc275d9bd9289308c40bbceb5c72d505441478894398e753c9accd8a1"
+      },
+      "whole_band_level_db": 48.10769402812332
+    },
+    {
+      "channels": {
+        "blake3": "ad17496c93be1c6f3360784ef3c2f6a92c20018d36c0704db6d82ff1e02ccb23",
+        "file": "d_l67_pair_g250_channels.f64",
+        "samples": 128000,
+        "sha256": "985a30bfd59d373d7d319fb7a7feda0bd333a0c13bc0fbf7a7431bcbd59501d9"
+      },
+      "condition": {
+        "gap_ms": 250,
+        "id": "d_l67_pair_g250",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "faccae8cf020dee7f2c8f57d751ced718e15b23fad6316ed0ed02123c7aecf3e",
+        "file": "d_l67_pair_g250_input.f64",
+        "samples": 4000,
+        "sha256": "cbf4ab31a3d7461239727996a1206db6f0d5254f212c0de960c97955b031f6dd"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "3f33636f51952bfd5685a7a2f42cd171528a90bfb640427fdc9540d5ffb77899",
+          "file": "d_l67_pair_g250_excitation.f64",
+          "samples": 4000,
+          "sha256": "f9a56b8be8ba1c03bb19c0bc0f4a0177998b23176ff504b379c94e5e33f8646c"
+        },
+        "inhibition": {
+          "blake3": "9163fdade8be5d0a97f86e21ad70b82167a0404b22ac8fd82b36bd4d7ecca5ef",
+          "file": "d_l67_pair_g250_inhibition.f64",
+          "samples": 4000,
+          "sha256": "fa2e2581c9cb5d31cc75524ef1f5e8b87d4f864b6865468e6e8c1d806adb9cfc"
+        },
+        "response": {
+          "blake3": "4ec2f9ff38e690af811b88856ad40eeddb67b9e136b5273ed4b04a500aab8ac0",
+          "file": "d_l67_pair_g250_response.f64",
+          "samples": 4000,
+          "sha256": "2cddff11cdfec87884e352051e0af0679b5ece7ec6e0dfacdacdf13a090087ad"
+        },
+        "solver_input_blake3": "faccae8cf020dee7f2c8f57d751ced718e15b23fad6316ed0ed02123c7aecf3e"
+      },
+      "whole_band_level_db": 51.111116874309815
+    },
+    {
+      "channels": {
+        "blake3": "940632cc60aff283240ab3a34569441e15f191750cd440d92e17723a21e350df",
+        "file": "d_l67_b_g500_channels.f64",
+        "samples": 128000,
+        "sha256": "3188efa373e5c2cf25c0bb0c4fd9ba2e6f256180bebb2deb7e8547e368f6c12e"
+      },
+      "condition": {
+        "gap_ms": 500,
+        "id": "d_l67_b_g500",
+        "kind": "b",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "6c1719e8ba49780a9f710c5b7452bb021cac8eced059f10c9e7022db6cbff316",
+        "file": "d_l67_b_g500_input.f64",
+        "samples": 4000,
+        "sha256": "e948e0f37c358b14b24a4713821b89412e3f55e94c6e4c46061d10ea799ca8cc"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "08b3f54a0480191661ad7f6ce0622a3012fb815cb9dfcd6c48885023b1c1b6f4",
+          "file": "d_l67_b_g500_excitation.f64",
+          "samples": 4000,
+          "sha256": "24a70c7d27be7a96924e751765f78415ec44c46f6f08591cf0d2feca835054c9"
+        },
+        "inhibition": {
+          "blake3": "33bf51cdcab73ea44b5cf621e233f1d13d8c263e7971b2d8981d0d955638ae40",
+          "file": "d_l67_b_g500_inhibition.f64",
+          "samples": 4000,
+          "sha256": "e5ff8d4dff530653762cd2474b756f7dd0617f6f634233eb56a562160a0ff00c"
+        },
+        "response": {
+          "blake3": "5dd47356c43ee1e7fd9568cfbd7f1b0f69f751de6267230a2feb24818ff649e7",
+          "file": "d_l67_b_g500_response.f64",
+          "samples": 4000,
+          "sha256": "e2736db2ff9d4376f35c11e04935aa6df7ff22b00b1b182c8d5ff1fb4be883df"
+        },
+        "solver_input_blake3": "6c1719e8ba49780a9f710c5b7452bb021cac8eced059f10c9e7022db6cbff316"
+      },
+      "whole_band_level_db": 48.49202528987712
+    },
+    {
+      "channels": {
+        "blake3": "96475b3985a5a7d8b23bc514bb7ecc6fbe9be5bda772b21b48864698be7c04e5",
+        "file": "d_l67_pair_g500_channels.f64",
+        "samples": 128000,
+        "sha256": "dfe14477007d828ff9e23179200f9aaa8c8bf86380e49aa15d79775c67315d8e"
+      },
+      "condition": {
+        "gap_ms": 500,
+        "id": "d_l67_pair_g500",
+        "kind": "pair",
+        "level_db": 67,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "630cb281068029c0c6ca5fb7253ef57097166e396a31e75fdd4ab8926c1052aa",
+        "file": "d_l67_pair_g500_input.f64",
+        "samples": 4000,
+        "sha256": "a977e22eac0d75596c1d2bc28bc34f06d4781895620f339592178e0ecdf0a247"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "82cf2c6153c779580efe7dbc2901bd4b5a396fc2047efd2d4bd2eacdcd0b43d4",
+          "file": "d_l67_pair_g500_excitation.f64",
+          "samples": 4000,
+          "sha256": "3b3bf319d4675eccbc61f795bfae166e812c8748a426f578329758077440c106"
+        },
+        "inhibition": {
+          "blake3": "2a785f1b86c7407494648fb67df3108c69c7ed46fd20865d8d4bfd52767d18aa",
+          "file": "d_l67_pair_g500_inhibition.f64",
+          "samples": 4000,
+          "sha256": "4c64c95c7d7a990a1bb0a5fe813b302e6b6dcd0c55c031b014add84116e909ac"
+        },
+        "response": {
+          "blake3": "276e5bc0da6dae44370fcbfade14585c320ba8c87b41fcece7331ef26a9e1f40",
+          "file": "d_l67_pair_g500_response.f64",
+          "samples": 4000,
+          "sha256": "0e960af56eac1b8af6f054353e1ac701ab124cece97c37153617f5ae32ba5ff6"
+        },
+        "solver_input_blake3": "630cb281068029c0c6ca5fb7253ef57097166e396a31e75fdd4ab8926c1052aa"
+      },
+      "whole_band_level_db": 51.307836897712264
+    },
+    {
+      "channels": {
+        "blake3": "e18be9c59b1668a2eb3a547657f43fa06150ed30cf8565c1e1c0e9ff34fce986",
+        "file": "d_l70_a_channels.f64",
+        "samples": 128000,
+        "sha256": "19d73d555e2243c7cfdcf3ce726db79de9d1c068559346b496be0f25a33f817f"
+      },
+      "condition": {
+        "gap_ms": null,
+        "id": "d_l70_a",
+        "kind": "a",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "2962047920f2a312ea4f8e03ebc20df2a5bcfe9126a51c13196ceac5e3dead43",
+        "file": "d_l70_a_input.f64",
+        "samples": 4000,
+        "sha256": "ef59bf2fb9402f1a28a9a97afd854fa863f56608ef442cc2217980b5ed1759f4"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "57d79643b61d3833d6fce34f196e3c18df27b50ed287365ccf139441d18fcc67",
+          "file": "d_l70_a_excitation.f64",
+          "samples": 4000,
+          "sha256": "107e8b6ccdf9f620ae7749c2c4a38bd5ba9d39c38fa9f97ee3d0575ca88cbd91"
+        },
+        "inhibition": {
+          "blake3": "9663902dabe100b8e5f4d4187be3006c7944811a1ae1f2822a4514dbbcc3b6c1",
+          "file": "d_l70_a_inhibition.f64",
+          "samples": 4000,
+          "sha256": "9a40995e567edd600c7672077987a7e8f85bd0207dc2b7869ff3dd1101e1dc18"
+        },
+        "response": {
+          "blake3": "de77648ec7923a2447c11c2918c94f84ba3a29ae0001e20d6adc2386236af60f",
+          "file": "d_l70_a_response.f64",
+          "samples": 4000,
+          "sha256": "6fe6ce85435746eb72d70356fb25c178785a155f5ac38ac67ddedc87c89192a9"
+        },
+        "solver_input_blake3": "2962047920f2a312ea4f8e03ebc20df2a5bcfe9126a51c13196ceac5e3dead43"
+      },
+      "whole_band_level_db": 51.093928898994676
+    },
+    {
+      "channels": {
+        "blake3": "f7ba0cdedb53fd816ace16d8da57c62e120a124b2043092085fd04a41b786994",
+        "file": "d_l70_b_g25_channels.f64",
+        "samples": 128000,
+        "sha256": "534af4f0427e8ee4ddc138c4e99469ca1f2cb5377a4cd104a1c0759eeba42c26"
+      },
+      "condition": {
+        "gap_ms": 25,
+        "id": "d_l70_b_g25",
+        "kind": "b",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "3e162510739d7a95d0c5b5ad01ed53c73c9dbf51d04817078ad87adaeeda558c",
+        "file": "d_l70_b_g25_input.f64",
+        "samples": 4000,
+        "sha256": "54881c459ec5de03f1b85d425663706a05b8bb5bebf30551c417baaca2f88cb6"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "e1f99f16d5867e215157ecb99d39166b39fac27f08f40bda68cd1e9f904e9da6",
+          "file": "d_l70_b_g25_excitation.f64",
+          "samples": 4000,
+          "sha256": "98b798cc8cc81faa70d1b0ddae1165e6d863c10a75807a849e0e3b86dc82392d"
+        },
+        "inhibition": {
+          "blake3": "e9f34079b1f339d49d62f0378be81e2d0f815a6fd113f6ac7ee2d5b6b1fd68d8",
+          "file": "d_l70_b_g25_inhibition.f64",
+          "samples": 4000,
+          "sha256": "2c2b09ed81ec88d8f48cfa21b0a74d9ad3bb2a963100daaff9d5690811170ad8"
+        },
+        "response": {
+          "blake3": "6423e865fdd49254faf0b4d8f1c88d0bd21ddb06df9083e9ed6ca00435410cba",
+          "file": "d_l70_b_g25_response.f64",
+          "samples": 4000,
+          "sha256": "2a443847391942d3e09e2b68350bd00143795783313bd6de96de93fbc7af5a55"
+        },
+        "solver_input_blake3": "3e162510739d7a95d0c5b5ad01ed53c73c9dbf51d04817078ad87adaeeda558c"
+      },
+      "whole_band_level_db": 50.41433572089545
+    },
+    {
+      "channels": {
+        "blake3": "438214e2ca60b5dff979db0c8d898ca1a687bac195dd4a0887485e97c89704b3",
+        "file": "d_l70_pair_g25_channels.f64",
+        "samples": 128000,
+        "sha256": "2ff019fc2a41ccd81f22137a78ef412d5c1b01d69322750ecef58e858e3cec4c"
+      },
+      "condition": {
+        "gap_ms": 25,
+        "id": "d_l70_pair_g25",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "dea00ad19df9f2c56597cfeb0a8166d2a054724f0da51f0a5c8392dbd51019aa",
+        "file": "d_l70_pair_g25_input.f64",
+        "samples": 4000,
+        "sha256": "7e9fdfe03e6c2a217dd7ef14f5068a1d51350fc260e684ce9009e7d9fbfd46de"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "ada123dc782da5dc7f7ef945fd8483b8ee7cac5b2878e80005ac64c075445f2c",
+          "file": "d_l70_pair_g25_excitation.f64",
+          "samples": 4000,
+          "sha256": "cfb57cc83df04eb0b30b6d9bfcbcf7787c389feddb5598219f838119212c070f"
+        },
+        "inhibition": {
+          "blake3": "81ad0f6defda4e2e23675a48844ff3cb5761adec15ed93117ba0a9d5cc1d09f1",
+          "file": "d_l70_pair_g25_inhibition.f64",
+          "samples": 4000,
+          "sha256": "a9da38687a0ec4f7691c5640cd850c849c40d913c9c20505af9097e390d1f8e2"
+        },
+        "response": {
+          "blake3": "aa34f71689e49b900aadd8fa8eedf326122feb6ac4332dc513db37f4947e2540",
+          "file": "d_l70_pair_g25_response.f64",
+          "samples": 4000,
+          "sha256": "46f2daf8ed703b800dda9271efaa5a19d13b305294920e9f514c7dad0575d400"
+        },
+        "solver_input_blake3": "dea00ad19df9f2c56597cfeb0a8166d2a054724f0da51f0a5c8392dbd51019aa"
+      },
+      "whole_band_level_db": 53.77771235035954
+    },
+    {
+      "channels": {
+        "blake3": "f4b957d3efb4521576f3baf6d56e442f6e5c34b4189eeb6b8ccdac91f5c37b61",
+        "file": "d_l70_b_g50_channels.f64",
+        "samples": 128000,
+        "sha256": "e0e8b6d4a7391491b1f2f7f3154bb9f4d4278fe95e2f0e367805f05d950fde38"
+      },
+      "condition": {
+        "gap_ms": 50,
+        "id": "d_l70_b_g50",
+        "kind": "b",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "541cb498f2d99cc8355fbd5afa41f15eb554e528c3641f7750e36948feb4385e",
+        "file": "d_l70_b_g50_input.f64",
+        "samples": 4000,
+        "sha256": "00f3650351bad149cf6e764689375c47a6e23b2a38eb54693b141816e2545d9a"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "3b35e68ebf733a5714dca5dd7937a50280594c8822ec6591f27f6dd3df05b010",
+          "file": "d_l70_b_g50_excitation.f64",
+          "samples": 4000,
+          "sha256": "8c4d4e87f3af13911f65512fce6f972c8b7454bad16c9db4139966eaa05b49eb"
+        },
+        "inhibition": {
+          "blake3": "530e4f664085c3a3a10ac511dbda7e9bce4d09c0b1f7a50b6697a1ad81d4a307",
+          "file": "d_l70_b_g50_inhibition.f64",
+          "samples": 4000,
+          "sha256": "a540cd476f60db25531d5d88a8fc84b28153315e57b3875c2206eee684b7c6b5"
+        },
+        "response": {
+          "blake3": "02b8796f411de33f276e27b37e97e0c3ffd2a5a781339727825c8cb889bc7e1e",
+          "file": "d_l70_b_g50_response.f64",
+          "samples": 4000,
+          "sha256": "4c45f8515f6e50731a013faf0f69c02e46904d0a4eda8a08eae8fa41acc1805a"
+        },
+        "solver_input_blake3": "541cb498f2d99cc8355fbd5afa41f15eb554e528c3641f7750e36948feb4385e"
+      },
+      "whole_band_level_db": 51.87114682822727
+    },
+    {
+      "channels": {
+        "blake3": "a024df409cc437b8c7608e9d308ec0f7974c3d198614be0d74f24007b12029dc",
+        "file": "d_l70_pair_g50_channels.f64",
+        "samples": 128000,
+        "sha256": "a076e3359fe7820199fa794909387bf3a1ea6f6bec3768ac18ec8eb10bc01dea"
+      },
+      "condition": {
+        "gap_ms": 50,
+        "id": "d_l70_pair_g50",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "98974052b319183b38ba8a9e7c445f3d9a7ab95501092bd6da3d6dca738f7df5",
+        "file": "d_l70_pair_g50_input.f64",
+        "samples": 4000,
+        "sha256": "de141495018a7848cdc73725592f3f6f7139d429d09ae25c251f11bfbe4830f5"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "50bc152f1d1601c163c59800fdeeb937aa85032c7c5b0525b315f25c6676bb1e",
+          "file": "d_l70_pair_g50_excitation.f64",
+          "samples": 4000,
+          "sha256": "8a3f2447806a048194b825804599713abe060e8096d344d9d0c74926e831aed9"
+        },
+        "inhibition": {
+          "blake3": "2a562f1e3ea1635b6fa79f0d8cf6c048a286240a61808988f4c418164f1bf123",
+          "file": "d_l70_pair_g50_inhibition.f64",
+          "samples": 4000,
+          "sha256": "326b0e557bc34d918b2c1dc13ddfb8806c0b1c5e94d8907ecea0b05e0e41f6c3"
+        },
+        "response": {
+          "blake3": "53aa3df0e516610f47a40ebdc7159e911a10c7e4236d064f4126355d9cbccce7",
+          "file": "d_l70_pair_g50_response.f64",
+          "samples": 4000,
+          "sha256": "58fc0d3049a8c472141073ade84149e59c9d4f9396341034132ad4155c1b4845"
+        },
+        "solver_input_blake3": "98974052b319183b38ba8a9e7c445f3d9a7ab95501092bd6da3d6dca738f7df5"
+      },
+      "whole_band_level_db": 54.51020088208636
+    },
+    {
+      "channels": {
+        "blake3": "1039d51d82dfd5740248017f2689f5956c2591445a45a4d41c9400e186eaf685",
+        "file": "d_l70_b_g100_channels.f64",
+        "samples": 128000,
+        "sha256": "ad7f0a0e87af25b5c08e5b7ade226de54541fd6b1a15b24e91e5f1be0c9f3a00"
+      },
+      "condition": {
+        "gap_ms": 100,
+        "id": "d_l70_b_g100",
+        "kind": "b",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "6b9529d69047285dcb64f0c2f963fbb3b636f6c38658709d1fc89544ebca67bd",
+        "file": "d_l70_b_g100_input.f64",
+        "samples": 4000,
+        "sha256": "8da987fa68256a0a2cddd1d98354d4301fa43403016d168a5d9993bac8e6ce6c"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "b258b0fbbd5fe14a1e635fe5a37ed35b7c7af6e2e745082ad2e2d94fe493544d",
+          "file": "d_l70_b_g100_excitation.f64",
+          "samples": 4000,
+          "sha256": "96cb8261a6d04afe6b9913a5c7ae856b884170df0e7b0c9d6ae9d933027203ce"
+        },
+        "inhibition": {
+          "blake3": "e83c897b834b36f27227625449be2a79e8b05b44d23cb1f9560d70be5775f07b",
+          "file": "d_l70_b_g100_inhibition.f64",
+          "samples": 4000,
+          "sha256": "11c8af9b6d7ef149bcf0a6b2fbd9505241d7bda2921e94e63a66065c7ff40e14"
+        },
+        "response": {
+          "blake3": "c2ad55e066fc1c4797a140acba16a6a0b9ada66e1c26df8dfc986f00aa9f378a",
+          "file": "d_l70_b_g100_response.f64",
+          "samples": 4000,
+          "sha256": "bbd6cab1ec9fc53c320ad2cb0458550ff58ca1b2b3d31a8db91dcb0de2468f95"
+        },
+        "solver_input_blake3": "6b9529d69047285dcb64f0c2f963fbb3b636f6c38658709d1fc89544ebca67bd"
+      },
+      "whole_band_level_db": 50.10786565764499
+    },
+    {
+      "channels": {
+        "blake3": "e2e1d8a1208f5044b3d1d38bd340702738d3d8e53a986042d6d7ab8cc60dd3e3",
+        "file": "d_l70_pair_g100_channels.f64",
+        "samples": 128000,
+        "sha256": "2cf5e87b122cea41ac27ba385430352f55655cc718a5a5dd0f15f7354a31663f"
+      },
+      "condition": {
+        "gap_ms": 100,
+        "id": "d_l70_pair_g100",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "e7cdfca23531fd3041ce9bd36a92d109875d66129b3add09607207aa7b8d8585",
+        "file": "d_l70_pair_g100_input.f64",
+        "samples": 4000,
+        "sha256": "fa85be26f8d2ff46aa16623bd38236d0f81a641afe02abd3f1b08f66f70ef14f"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "06a3496d224de24395c1bda4c4470498636be7076112b93efa0d5c0707b34ad4",
+          "file": "d_l70_pair_g100_excitation.f64",
+          "samples": 4000,
+          "sha256": "c3eb94dbe5d271bb8cb7d850df9ffd2f3ed502fe393535860a8284a36c2f9709"
+        },
+        "inhibition": {
+          "blake3": "6c95455f3954f84a754c106152e7ca2f694fdd4621922a615d05ef7b8aabc670",
+          "file": "d_l70_pair_g100_inhibition.f64",
+          "samples": 4000,
+          "sha256": "90703e752de31fcd98dcca30d079f1dba7b4bd3ae9d35c7e67fb9dd76805a4a0"
+        },
+        "response": {
+          "blake3": "49a322be36c197441dc3bede047ea453d640ffd3a46122200a43840c9798e758",
+          "file": "d_l70_pair_g100_response.f64",
+          "samples": 4000,
+          "sha256": "ce429eac93e3af017bc5d15ee37d215ec50c9b6f99baa2493a4adfaf36106203"
+        },
+        "solver_input_blake3": "e7cdfca23531fd3041ce9bd36a92d109875d66129b3add09607207aa7b8d8585"
+      },
+      "whole_band_level_db": 53.639122967963324
+    },
+    {
+      "channels": {
+        "blake3": "3b7658e6d2808301cdadf34f252abadbaace853469690a7faf4459d4c8c81dd2",
+        "file": "d_l70_b_g250_channels.f64",
+        "samples": 128000,
+        "sha256": "5cc4e5c77d7a4598a9a95660c57e4717343ea8ce64abb6971035081420c35495"
+      },
+      "condition": {
+        "gap_ms": 250,
+        "id": "d_l70_b_g250",
+        "kind": "b",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "86a9450e46289deff6d7016a195d2133a42c82c3c688d99d090e04c8087afdc8",
+        "file": "d_l70_b_g250_input.f64",
+        "samples": 4000,
+        "sha256": "5a0605a94e37a90a890f458bc06d282fd93871a61932e5910a509768b46e0134"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "15bb01ec3638577aa3da8367fcedac24e7cef705b390dc2d54d22d8f6d47198c",
+          "file": "d_l70_b_g250_excitation.f64",
+          "samples": 4000,
+          "sha256": "bc31949ba0260ddd61e7c8bd56f78cd22a4bbf00ecf2d91d16eba57a7be740eb"
+        },
+        "inhibition": {
+          "blake3": "c7e027800d079667aff62ea69dee6a7ee7dec2c55ec67bd66b478401d76e2ca6",
+          "file": "d_l70_b_g250_inhibition.f64",
+          "samples": 4000,
+          "sha256": "6ca95d51921fc8987a0e7ff74e3667fdff9bf4d1f7e8fb0b937ede4cfbe9a901"
+        },
+        "response": {
+          "blake3": "a1f3758b1c187881ee3ae8aaf1784d19f55c604c6ff7e074cc16b633fee13882",
+          "file": "d_l70_b_g250_response.f64",
+          "samples": 4000,
+          "sha256": "7983566273559cff5c5d0870b7ed0579234d9841293e0ce051fdbd73cfdaecc8"
+        },
+        "solver_input_blake3": "86a9450e46289deff6d7016a195d2133a42c82c3c688d99d090e04c8087afdc8"
+      },
+      "whole_band_level_db": 51.10769402303702
+    },
+    {
+      "channels": {
+        "blake3": "912c3dbe13973bf2b30ee24ae1c1a7f8670f2e7d790eb398d24727d1cb9142ab",
+        "file": "d_l70_pair_g250_channels.f64",
+        "samples": 128000,
+        "sha256": "28f10324ca9f893c0b39e0d98f51988e73d691b7042505311ba30065caf256e4"
+      },
+      "condition": {
+        "gap_ms": 250,
+        "id": "d_l70_pair_g250",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "d3d6cea6dac947cafd1b5e8f39c8341df08f6091d5124ecf336d196d86ad8bd3",
+        "file": "d_l70_pair_g250_input.f64",
+        "samples": 4000,
+        "sha256": "6cd7d8518711c34ce2fd1e9b9ea675706689f92d4c6fc21b06b636beb63d4dcb"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "3fbcbfb15aea4fc95c4acdf0c53f11576738e5b757dddec10ae053d2be7fd4b9",
+          "file": "d_l70_pair_g250_excitation.f64",
+          "samples": 4000,
+          "sha256": "e01c3e959eb2aff58e2dfcf581365c59830ee0266dcfd21395c3289fa8f35527"
+        },
+        "inhibition": {
+          "blake3": "9bedbf5fa47721828306d9cbf0362c82ea65f685a53041f6ecb43efb30c5ebfb",
+          "file": "d_l70_pair_g250_inhibition.f64",
+          "samples": 4000,
+          "sha256": "5c3c7aedf0e0e5f5d06fd80fb346432c169d1408aea79b3223bf18a9dab2622b"
+        },
+        "response": {
+          "blake3": "d516dbc78bf2d2fa73e5814119e460747e2545cc3e993931f653d7d930734b1c",
+          "file": "d_l70_pair_g250_response.f64",
+          "samples": 4000,
+          "sha256": "20402758f55f3670914850acc620617bf7f3c7e7899ca50852164736cacebd1e"
+        },
+        "solver_input_blake3": "d3d6cea6dac947cafd1b5e8f39c8341df08f6091d5124ecf336d196d86ad8bd3"
+      },
+      "whole_band_level_db": 54.11111687128702
+    },
+    {
+      "channels": {
+        "blake3": "3ec2e3c69e953aa8fa0b94590124ed9e2f8d368865bd9d6376d8f446d56d5678",
+        "file": "d_l70_b_g500_channels.f64",
+        "samples": 128000,
+        "sha256": "2283820ae812a9e9aa5663bb9a025075bf7ed70d57a81f4fa977de2866a658ff"
+      },
+      "condition": {
+        "gap_ms": 500,
+        "id": "d_l70_b_g500",
+        "kind": "b",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "8debadbfee24c213c5afc38bd1d6ec3b4c535b54b4ebdd15bfa94f76ce302177",
+        "file": "d_l70_b_g500_input.f64",
+        "samples": 4000,
+        "sha256": "73743bd1fb7ef4ceaaac12f14f1fea4c54be2452c664a44f2d81293fd1a170e4"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "771f1bdcafccbbe44acc21cd1dcc3125255867c6b7d9dbb08bd68532b5d68955",
+          "file": "d_l70_b_g500_excitation.f64",
+          "samples": 4000,
+          "sha256": "402e3e6ed1f7633af8516862245ec83550ea14e6f33cfe1a98a0771a0f72508b"
+        },
+        "inhibition": {
+          "blake3": "1fcdaa81b56c350a0c1204d6cf3f19f70c90abceb2a49a1ab04e4d0b4235bccd",
+          "file": "d_l70_b_g500_inhibition.f64",
+          "samples": 4000,
+          "sha256": "e28a46636d4f81dc9f660915d87aabb0a90c8f88c4b8ab7d1144b888b69ba0a3"
+        },
+        "response": {
+          "blake3": "bf28e1057f40b6c33db30ec54315eead07cfd03e8fa7dba54ded0e3b0697ffec",
+          "file": "d_l70_b_g500_response.f64",
+          "samples": 4000,
+          "sha256": "29ae9866ce2921414f7b48f8ccc9a35d1f97b6d2adbc4ab74cec340dffbd6369"
+        },
+        "solver_input_blake3": "8debadbfee24c213c5afc38bd1d6ec3b4c535b54b4ebdd15bfa94f76ce302177"
+      },
+      "whole_band_level_db": 51.49202528513895
+    },
+    {
+      "channels": {
+        "blake3": "a994b914eb46859f91ef69480b29fc6d4a046129c104d63dd02caea915b9a8db",
+        "file": "d_l70_pair_g500_channels.f64",
+        "samples": 128000,
+        "sha256": "58380a8cc6541cefbca71c6617075147bc281ccd0e5fb477872b5cf8848af712"
+      },
+      "condition": {
+        "gap_ms": 500,
+        "id": "d_l70_pair_g500",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "77fe0c85d80f727655d230fcf7fdb299c6f3409bf59b7b4e7da017ea8e954f30",
+        "file": "d_l70_pair_g500_input.f64",
+        "samples": 4000,
+        "sha256": "84fff7e267f714945984acb05b4ef2a841006594c362c9ed861cd9d071187b7e"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "6d8dc656003849d764d5626a45cc0dc40e972672232c18d4765f112297ac9647",
+          "file": "d_l70_pair_g500_excitation.f64",
+          "samples": 4000,
+          "sha256": "08cd4a24e86b49a4cb39d52607654db101f25ac5d3914ed8aa61eec92a159103"
+        },
+        "inhibition": {
+          "blake3": "cfee79ddc8ddaf561af1e57b45d5d54d7b863463f360715bcf670394824aeae1",
+          "file": "d_l70_pair_g500_inhibition.f64",
+          "samples": 4000,
+          "sha256": "03a908881856865e4edfb966e94202d6de0c315dd5609f0d656cc1ce52557d4d"
+        },
+        "response": {
+          "blake3": "ae603606edaa0d299ff672a19c77a0114d08efb182f863c24ead5487da9ce51c",
+          "file": "d_l70_pair_g500_response.f64",
+          "samples": 4000,
+          "sha256": "81314b933be1d1939dcb1d89d2dab1f66a9a7ba96f65900687b809ae64cb0b04"
+        },
+        "solver_input_blake3": "77fe0c85d80f727655d230fcf7fdb299c6f3409bf59b7b4e7da017ea8e954f30"
+      },
+      "whole_band_level_db": 54.30783689478011
+    },
+    {
+      "channels": {
+        "blake3": "e5c7a85d1625a4ca14c130e2ade172e276f0e2fad067132477ae511955ae0198",
+        "file": "d_l73_a_channels.f64",
+        "samples": 128000,
+        "sha256": "b84b80e7b88148d5caf6153b2b72728adec2945c844ad64688d56bbd9251f64b"
+      },
+      "condition": {
+        "gap_ms": null,
+        "id": "d_l73_a",
+        "kind": "a",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "e0cda621dcb10928dceddfea7f010263fae756ef8f26e8d54b46bfba34b361c8",
+        "file": "d_l73_a_input.f64",
+        "samples": 4000,
+        "sha256": "95d0adf9833585a02538e823c39d49e379e098203494a0aa57a95bc60c3a80fc"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "df323e953593a1a543de7cff88c387f4d093f30b8236e9f0c52eceb622e6e2dc",
+          "file": "d_l73_a_excitation.f64",
+          "samples": 4000,
+          "sha256": "66c4755829fb40c69a346048bb61f331e66c9582a57af0ac4b320b79541d2ec3"
+        },
+        "inhibition": {
+          "blake3": "face8693ef5b3efcb7b5868a1ac9a2ab27bab877824cd3866b8d8590b92c8dbb",
+          "file": "d_l73_a_inhibition.f64",
+          "samples": 4000,
+          "sha256": "c6eed6739778634aa2fbe0f2d614686b114958c9900ea098deab5010551da17e"
+        },
+        "response": {
+          "blake3": "ad7b1b50690196149d8946d89801520d95f97b212cfb607223db350f1f28bee7",
+          "file": "d_l73_a_response.f64",
+          "samples": 4000,
+          "sha256": "599d7c68b214d50cb59733de92caf8ce42912b9dc8c9981749347b09eaf14bc0"
+        },
+        "solver_input_blake3": "e0cda621dcb10928dceddfea7f010263fae756ef8f26e8d54b46bfba34b361c8"
+      },
+      "whole_band_level_db": 54.09392889865756
+    },
+    {
+      "channels": {
+        "blake3": "b2d8c2bc9aa51c7b33ac9a379694d300a8cc51616e6572473f75ab41bd9b5e6c",
+        "file": "d_l73_b_g25_channels.f64",
+        "samples": 128000,
+        "sha256": "9f2cd0180fee9b67be1f1b1e3affa3c1df7b6c93a0e096d7715e70fa20892165"
+      },
+      "condition": {
+        "gap_ms": 25,
+        "id": "d_l73_b_g25",
+        "kind": "b",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "76527f857161d06e8ae2cb248aa594c9bc2c0d2cdaea8d2dacb7159e7935a632",
+        "file": "d_l73_b_g25_input.f64",
+        "samples": 4000,
+        "sha256": "be5ce06a6e1aa2f3b6649fca857f1e94558580442204e51c8582e6bc675d5723"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "5a1eb0f0556e61a7be1355435867901d709c005614bd19d87338e7f284f6ba3e",
+          "file": "d_l73_b_g25_excitation.f64",
+          "samples": 4000,
+          "sha256": "95f54e83e41b88c01ede2ecfb1c0a5d00bf7bb38bf992c8da6c7b010e97fb722"
+        },
+        "inhibition": {
+          "blake3": "9b69fe57683b6e92348757dede9ff6a73691437876550549135987e2c1065414",
+          "file": "d_l73_b_g25_inhibition.f64",
+          "samples": 4000,
+          "sha256": "59b76dfd1fe7e52a1bb94edc84c7e1054db2ce761176e6ae941ea4a6022d2169"
+        },
+        "response": {
+          "blake3": "ff6aaf6e46a075dba00c0ec6e12dccb5dae55c6905d9fd40a0a96aa061d97dae",
+          "file": "d_l73_b_g25_response.f64",
+          "samples": 4000,
+          "sha256": "42ad265ce85b796c921d0d8102cf11be773e57d4d4e3e05cca854d7a51ddb111"
+        },
+        "solver_input_blake3": "76527f857161d06e8ae2cb248aa594c9bc2c0d2cdaea8d2dacb7159e7935a632"
+      },
+      "whole_band_level_db": 53.41433571829877
+    },
+    {
+      "channels": {
+        "blake3": "f3c8d521ab2fca1f2aaf6e1dc66d4f9b82976c9ebd942d0e58f1ed75aa8e424a",
+        "file": "d_l73_pair_g25_channels.f64",
+        "samples": 128000,
+        "sha256": "f74f8917e06a7a9c6ba021195bee60a0236c15cd34ae418d004e8707be0d08b5"
+      },
+      "condition": {
+        "gap_ms": 25,
+        "id": "d_l73_pair_g25",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "e6aa93803220a0e0a564261f3c6c4a56573fb32affb35ef1b7a93e08513b81f2",
+        "file": "d_l73_pair_g25_input.f64",
+        "samples": 4000,
+        "sha256": "c1f00ee93fccce3ab313434c17e8523cd73d3c01d3d0b3f99812cc39ef74d3ce"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "7b7d1949ea062e96f0174b64d4dbbbadd2e3cac47e1cc63920f81483c7242cab",
+          "file": "d_l73_pair_g25_excitation.f64",
+          "samples": 4000,
+          "sha256": "492e15d1f43e217b5d58b3e1b97c9b90b8c61b0b8308609291552767d4fd679f"
+        },
+        "inhibition": {
+          "blake3": "0e2ae0082050fb551cd2b7bb4f3dc307986d7c00ea9f918dbd75e808df0fd962",
+          "file": "d_l73_pair_g25_inhibition.f64",
+          "samples": 4000,
+          "sha256": "5586984a0d2f77504f5b4c6e00c4eb3a4212a1756c8d4a8276b89b185965f826"
+        },
+        "response": {
+          "blake3": "e58c0d3ed4d210af4591413658480033c43a5d96b02a97aa7ff1b33c923830bb",
+          "file": "d_l73_pair_g25_response.f64",
+          "samples": 4000,
+          "sha256": "43ad79cd92a91065a94441b0c734eff1eafd37db3b23b9e7d92081df51e30080"
+        },
+        "solver_input_blake3": "e6aa93803220a0e0a564261f3c6c4a56573fb32affb35ef1b7a93e08513b81f2"
+      },
+      "whole_band_level_db": 56.777712348980984
+    },
+    {
+      "channels": {
+        "blake3": "af65fb58b4211fee784066d108f8b5d77e4e9c80f7429d382a48ed83ee369a64",
+        "file": "d_l73_b_g50_channels.f64",
+        "samples": 128000,
+        "sha256": "6627e66cb7dc215b2db19ea20f0009e64a0972a954abb7fd5428c1dda6e04076"
+      },
+      "condition": {
+        "gap_ms": 50,
+        "id": "d_l73_b_g50",
+        "kind": "b",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "ab747167172fcf70aee212b8ad7091001626d7a49337fefb338ecdf05ff2b266",
+        "file": "d_l73_b_g50_input.f64",
+        "samples": 4000,
+        "sha256": "67c36678bc1116097d8ac925d7bc86c0945e6a4ecc77a72167b1d2a14b8b5de3"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "69b2b2193d635ce538152ec5635e3df32ba73260b4ee5fd79ac175bbb49bd77d",
+          "file": "d_l73_b_g50_excitation.f64",
+          "samples": 4000,
+          "sha256": "19f2373be7c4fc2e79b6ce91193ee308747749ec6b5b7a2222edda27cf216e0f"
+        },
+        "inhibition": {
+          "blake3": "a0b8dd3211df8d24964db6435181265988eac014ae4aa96da451a8bedaa4c11c",
+          "file": "d_l73_b_g50_inhibition.f64",
+          "samples": 4000,
+          "sha256": "42882218affc1d8033df83a4315e2719f193a22f867ec993d89f90206da0b553"
+        },
+        "response": {
+          "blake3": "188c99eef9e9a367ebfd3b8183ddfeecb9d45ecd7dc397944df20e6e9101296e",
+          "file": "d_l73_b_g50_response.f64",
+          "samples": 4000,
+          "sha256": "523709c70e01f59f2971286f38e5aaa8124c2846d116dae0f8bb6eb17cc1b829"
+        },
+        "solver_input_blake3": "ab747167172fcf70aee212b8ad7091001626d7a49337fefb338ecdf05ff2b266"
+      },
+      "whole_band_level_db": 54.87114682954942
+    },
+    {
+      "channels": {
+        "blake3": "bfb1fe62e7843a2d29c82873f9725663852d0d6ef093f2fef4e66f193f3a7fd5",
+        "file": "d_l73_pair_g50_channels.f64",
+        "samples": 128000,
+        "sha256": "5eb0e51ecf6227a7ee016673a86348b35b4cd5c8f6be4b49d1cc576379dec420"
+      },
+      "condition": {
+        "gap_ms": 50,
+        "id": "d_l73_pair_g50",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "71f2f45e21b6894302293ff8d8b0e1beed6dfcd42ba043af4e7db6579add4342",
+        "file": "d_l73_pair_g50_input.f64",
+        "samples": 4000,
+        "sha256": "440e782413089c8a36d4f51884d4e506b358ffe32aea7d0f1db513cb76644938"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "c14f42d090916a3aeb06a4a50cf69e0bdc2c68c2e43c49f697e7511917cd58c8",
+          "file": "d_l73_pair_g50_excitation.f64",
+          "samples": 4000,
+          "sha256": "37eb6256e5a13d452938b6d5111f7d710af33f50a57fe149a3c60f884ea5e4b0"
+        },
+        "inhibition": {
+          "blake3": "a2adccba4e5254a946ffc549a40439c37809802e463fb49fdc09ae1236a9c6f2",
+          "file": "d_l73_pair_g50_inhibition.f64",
+          "samples": 4000,
+          "sha256": "c97f835ff474741cce39ce679b219ae4df1ba3f0b465f30c78db4dbb8409426b"
+        },
+        "response": {
+          "blake3": "2534f6e113b0aa759db44d73b1b6a68bb218d5bae006733b14db14c5882b65ad",
+          "file": "d_l73_pair_g50_response.f64",
+          "samples": 4000,
+          "sha256": "d5a03051ba13076da01d8052c5225f24b7c179e9a48d288b545e5e088a5110b1"
+        },
+        "solver_input_blake3": "71f2f45e21b6894302293ff8d8b0e1beed6dfcd42ba043af4e7db6579add4342"
+      },
+      "whole_band_level_db": 57.510200882652654
+    },
+    {
+      "channels": {
+        "blake3": "f4b81f563d494a0b65efbdb502127f0d805bdf644a505d473b5bb77cdd80bcb1",
+        "file": "d_l73_b_g100_channels.f64",
+        "samples": 128000,
+        "sha256": "bb846376bd9d04ced4e3d8a2536db3493567062f5739d99fb8ffd3bbc1b8ea3e"
+      },
+      "condition": {
+        "gap_ms": 100,
+        "id": "d_l73_b_g100",
+        "kind": "b",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "b94b54a9144ffe023122db8cb0049fe5bee47742a8b2c50b0b038e8cc676aa39",
+        "file": "d_l73_b_g100_input.f64",
+        "samples": 4000,
+        "sha256": "d77a0b3483a72e29a9c87fca3bfeabefa74c0422cab93f846a0941c38e2f3988"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "3a6fcb670ae580d71551c3cfba36e33deaee513e9c243400248177c77d915cb3",
+          "file": "d_l73_b_g100_excitation.f64",
+          "samples": 4000,
+          "sha256": "06d0a799fb8bd166b94419c20ee99370279f5a6f75784352593602a8a29d8da2"
+        },
+        "inhibition": {
+          "blake3": "d114f1f0deaa0c935ce11105255f1cf6778008c77b93c02b8f7b1e4177211657",
+          "file": "d_l73_b_g100_inhibition.f64",
+          "samples": 4000,
+          "sha256": "baa908ee6cf3d8ddaf71dd29fbcc9e909478186bc88ce2563bffc90064d0c496"
+        },
+        "response": {
+          "blake3": "e516e7a1dfc8b2f4b9589c60e1025c3995135bcd0687190af767b244982eb015",
+          "file": "d_l73_b_g100_response.f64",
+          "samples": 4000,
+          "sha256": "acbb7c2b01a79da0918934228f43a7e9ea3fe0733b6a020cbfaf877991b50340"
+        },
+        "solver_input_blake3": "b94b54a9144ffe023122db8cb0049fe5bee47742a8b2c50b0b038e8cc676aa39"
+      },
+      "whole_band_level_db": 53.107865653413384
+    },
+    {
+      "channels": {
+        "blake3": "d8455797988ddc5d8ef00b81a1c26e43d3cbb5580a8c85d2b4313c15a02213c5",
+        "file": "d_l73_pair_g100_channels.f64",
+        "samples": 128000,
+        "sha256": "193876b9b828c4a513c984a508202dc890937755db4e7fa58b5e43d65be2d800"
+      },
+      "condition": {
+        "gap_ms": 100,
+        "id": "d_l73_pair_g100",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "f9e0c91adc207f4afd4b50ad693fb8182e87a1811357b853674a3fcc317dd53c",
+        "file": "d_l73_pair_g100_input.f64",
+        "samples": 4000,
+        "sha256": "69910fef792cb19686132fa5ba46ea37995908d4ee64236cf007deb1e82e1829"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "d9ed6395948285a86a681bfdf3dbb7d07fbd83e627b715749392c0a01589dded",
+          "file": "d_l73_pair_g100_excitation.f64",
+          "samples": 4000,
+          "sha256": "5c5a3382564fa3a901e3c3d83dfe7476d34e18b180c1cb1dc3805954f3558aeb"
+        },
+        "inhibition": {
+          "blake3": "176b789d4183cd184fd72e77d7381ac2d43dfd7c856200a9fc2dc61ec538cb47",
+          "file": "d_l73_pair_g100_inhibition.f64",
+          "samples": 4000,
+          "sha256": "1a49e8a83002320944196cd6cf7a5c7cd4c645cc73d5506f28ed6d7d1b3c3a25"
+        },
+        "response": {
+          "blake3": "b8ba81aa0d88c4ccaefdf4242f56cc03cac335b8925b4cde3b0dfb2b4d67f7cd",
+          "file": "d_l73_pair_g100_response.f64",
+          "samples": 4000,
+          "sha256": "49774d06ca8bdd30311e6555113b36bba8119918bedc0b68f53fc28cdd2e9f2e"
+        },
+        "solver_input_blake3": "f9e0c91adc207f4afd4b50ad693fb8182e87a1811357b853674a3fcc317dd53c"
+      },
+      "whole_band_level_db": 56.63912296589906
+    },
+    {
+      "channels": {
+        "blake3": "7f6d8f026737e8145dd1b2f06b069122741fae97a6f4101d823516843c10f812",
+        "file": "d_l73_b_g250_channels.f64",
+        "samples": 128000,
+        "sha256": "049799f8f22d2c2c247d9d8f7ad668b378ccf38cd7cff5228d66a0b76e8e6565"
+      },
+      "condition": {
+        "gap_ms": 250,
+        "id": "d_l73_b_g250",
+        "kind": "b",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "de2dd37421a48fa80028f2849c2cb3070d17c7f7cde34098453412ee25965192",
+        "file": "d_l73_b_g250_input.f64",
+        "samples": 4000,
+        "sha256": "9aece187e2e7ca706635a4a4d2b9ed6e8290eb18dfa1ad1bca5985b567933968"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "c8e3a5567640443c34f3ea7021e356ad3e87410ae7be0bf5c1e3788272b7b05f",
+          "file": "d_l73_b_g250_excitation.f64",
+          "samples": 4000,
+          "sha256": "5f95d9421997a5491bf6090cfe14225124ffb28ddcf5d7df0955e1973beb9994"
+        },
+        "inhibition": {
+          "blake3": "dd1d20e5ed6dc9198cf6c2a8acfd78f59467fa7afcc2e2700792aef6a4440647",
+          "file": "d_l73_b_g250_inhibition.f64",
+          "samples": 4000,
+          "sha256": "89990d13edc8922ea8e7137ffde4010d3078a8d92b255c81b7c5edbf6fe090d2"
+        },
+        "response": {
+          "blake3": "87fa22407b0bb20738678c0a0f6fa3ec22db470be8b7598ef38d291741897c3f",
+          "file": "d_l73_b_g250_response.f64",
+          "samples": 4000,
+          "sha256": "06708a99e5e9d2f5c4a6e26cfe427f82c441b9f02cc5b4ede164b7400c5b5ce4"
+        },
+        "solver_input_blake3": "de2dd37421a48fa80028f2849c2cb3070d17c7f7cde34098453412ee25965192"
+      },
+      "whole_band_level_db": 54.107694021349374
+    },
+    {
+      "channels": {
+        "blake3": "b160c402d846be6da6f8b36a2477bc2ce6983e9c01953e517933849552f672a5",
+        "file": "d_l73_pair_g250_channels.f64",
+        "samples": 128000,
+        "sha256": "2a12e5f46029de7f9a74ccd9cf7d418f19fe03bebf39dfc3c173fe6f625bb4f6"
+      },
+      "condition": {
+        "gap_ms": 250,
+        "id": "d_l73_pair_g250",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "88c232563be0004499825b89c9df623e64c27071e843c1db9c22cb2258bfbd3c",
+        "file": "d_l73_pair_g250_input.f64",
+        "samples": 4000,
+        "sha256": "98950044c2d64c89bf7f97574698cf905b98d387370b318bfc7bff2838b18ba0"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "167dfe6b874e8972d92d46e5810ca49b62a7270ccfe36520715bd647d2acf78c",
+          "file": "d_l73_pair_g250_excitation.f64",
+          "samples": 4000,
+          "sha256": "2660fb466de053e33ed3b0c4ae820fe5dac328d45f69c0f3e2ad9dbe1a3553a5"
+        },
+        "inhibition": {
+          "blake3": "d33ef05c63783075f961feaea91a96d023d6f3d39e37b79475c3152374ce8b11",
+          "file": "d_l73_pair_g250_inhibition.f64",
+          "samples": 4000,
+          "sha256": "d694a339bf88fa689574b76b866a3415ca3af6d40a265de2498af955c42162b7"
+        },
+        "response": {
+          "blake3": "8bb8bc55130b93147d6f1b2c33aeaec744c8fda26b55f6c5249ca6cde9d2b4a6",
+          "file": "d_l73_pair_g250_response.f64",
+          "samples": 4000,
+          "sha256": "92adcb4d4be4ab5b6f683e1221bae1b0b3ab3c837df02d49bec429c4654a8587"
+        },
+        "solver_input_blake3": "88c232563be0004499825b89c9df623e64c27071e843c1db9c22cb2258bfbd3c"
+      },
+      "whole_band_level_db": 57.11111687027356
+    },
+    {
+      "channels": {
+        "blake3": "f245d13de73ee3b79b32cd307aae7a3c202a5e2ecf006458cff7184d7d2624a6",
+        "file": "d_l73_b_g500_channels.f64",
+        "samples": 128000,
+        "sha256": "df4764dd7da1ac75781d86bebce37c1241054ac788842463fe17479d77aa2cac"
+      },
+      "condition": {
+        "gap_ms": 500,
+        "id": "d_l73_b_g500",
+        "kind": "b",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "ba7ed6d7a2d95f4cb89413920b5fafe02639b28c1929f75979f21c76b753b329",
+        "file": "d_l73_b_g500_input.f64",
+        "samples": 4000,
+        "sha256": "f61b7fbdf2bfc592a83518a57d5f03bef4db5ce6aa4a001730de1442aac218f6"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "00748cf17697690cd157da223082ba855c751aaa7f2ae5be8843dc06537d25de",
+          "file": "d_l73_b_g500_excitation.f64",
+          "samples": 4000,
+          "sha256": "8abe3617e5c4a3497e64849596e2f7b914e875bd68cbd70b1aa495f4139e157f"
+        },
+        "inhibition": {
+          "blake3": "4cdb969caba0554dfd60f4a7349197faa017767eb853d88c4d09d539c6dcb99b",
+          "file": "d_l73_b_g500_inhibition.f64",
+          "samples": 4000,
+          "sha256": "0fe56d69c4221ea79dc554c30677f64ef9d16fabd7668b2bb2f805c61f3d56fe"
+        },
+        "response": {
+          "blake3": "7dc139c0132383443fcfb50d59af9787aa5e0d60193c4d391f894a87ee7074c0",
+          "file": "d_l73_b_g500_response.f64",
+          "samples": 4000,
+          "sha256": "ac2b4a3ad50f58c40022d6a1894f8ae2f71373cdcea99232a7629535abaf4d67"
+        },
+        "solver_input_blake3": "ba7ed6d7a2d95f4cb89413920b5fafe02639b28c1929f75979f21c76b753b329"
+      },
+      "whole_band_level_db": 54.49202528461697
+    },
+    {
+      "channels": {
+        "blake3": "1bb59b7c4b7279215b64bfdd1556c78d89ab9f2cd0c3686e4f09ab961dcf6fc2",
+        "file": "d_l73_pair_g500_channels.f64",
+        "samples": 128000,
+        "sha256": "c841f775f63260d2c2f1d0665040116f0534c00a6d5dbec6b730ea6cd44531e7"
+      },
+      "condition": {
+        "gap_ms": 500,
+        "id": "d_l73_pair_g500",
+        "kind": "pair",
+        "level_db": 73,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "13312ce5ca355653ac7b04ed0d3248de5010a69158176507f028ca8b21289a7f",
+        "file": "d_l73_pair_g500_input.f64",
+        "samples": 4000,
+        "sha256": "5b4d4808adb2f386c93a4162eab7928d62db8ed0f15420471e1b2a3fa69e62ac"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "31d2d26d3df53075d302e7f092c4743aed51baaee83e4820f39ed73dad84301f",
+          "file": "d_l73_pair_g500_excitation.f64",
+          "samples": 4000,
+          "sha256": "3140172a4760464c112a4045801abfe14b3d0aef78277c9271d5139c4fa8843f"
+        },
+        "inhibition": {
+          "blake3": "aadb0396d129f1d85a1f4fb7383de2390e0f736767129f4f782e39146874ff1a",
+          "file": "d_l73_pair_g500_inhibition.f64",
+          "samples": 4000,
+          "sha256": "27e5b2724af67b56fc8e4f61a54927848f33b3ce89a2dfc1effe84143a93bf00"
+        },
+        "response": {
+          "blake3": "b986e40c31a958b765ed16b47933d8cb1942c55e3b32a82c233da121d0da3652",
+          "file": "d_l73_pair_g500_response.f64",
+          "samples": 4000,
+          "sha256": "b34c0d44adb83b0156ea688548e09912b05927e5f9f3bc4bcfa46e88ed21c7ff"
+        },
+        "solver_input_blake3": "13312ce5ca355653ac7b04ed0d3248de5010a69158176507f028ca8b21289a7f"
+      },
+      "whole_band_level_db": 57.30783689434634
+    },
+    {
+      "channels": {
+        "blake3": "3f680d48d5709ab57666e2e470245032b451053ccb0c0dc7028d14e4397a9929",
+        "file": "silence4_channels.f64",
+        "samples": 128000,
+        "sha256": "7b331c02e313c7599d5a90212e17e6d3cb729bd2e1c9b873c302a63c95a2f9bf"
+      },
+      "condition": {
+        "gap_ms": null,
+        "id": "silence4",
+        "kind": "silence",
+        "level_db": null,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "de183c44272b138f9ad10726f951fabc26bb7935ef114e651093298fe3daf67a",
+        "file": "silence4_input.f64",
+        "samples": 4000,
+        "sha256": "0c92bddb4e96f3ea9ec9f0f64a668255a6c15527ac09f6f119cafde60c7c4a39"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "0ec8fdefad8f75646469d5b612b4f75c00a87fd04f0313851a0ba155e7434670",
+          "file": "silence4_excitation.f64",
+          "samples": 4000,
+          "sha256": "5fb3f78b729ee5fed73c3fee14f87b62c6e6ad9f797cde86df72e9d7c4fbee9c"
+        },
+        "inhibition": {
+          "blake3": "6e08965d243e700a9b8738c898c8f5ba3df24229d7b27b21632574a707aae1be",
+          "file": "silence4_inhibition.f64",
+          "samples": 4000,
+          "sha256": "f38ceb8c71b787a8d34ab5886887e59cb45cc400335a26f27fb89703af9804ca"
+        },
+        "response": {
+          "blake3": "84929c68331701cd2480ec714966a66e9e7f8b207d1e6335a48f0f890d68a2da",
+          "file": "silence4_response.f64",
+          "samples": 4000,
+          "sha256": "83792a149367cd82a5682ff1ae8d7e41ef3bb2858d9ae9a4e444e90207272d91"
+        },
+        "solver_input_blake3": "de183c44272b138f9ad10726f951fabc26bb7935ef114e651093298fe3daf67a"
+      },
+      "whole_band_level_db": null
+    }
+  ],
+  "ear_simulations": 34,
+  "execution_seconds": 3.1959,
+  "input_drive_contract": {
+    "channel_center_frequencies_hz": [
+      49.999999999999986,
+      82.16910588506992,
+      118.04957861622441,
+      158.06960055934655,
+      202.70675370748023,
+      252.49371894207505,
+      308.0246328210303,
+      369.96217775275534,
+      439.0454901673795,
+      516.098981057879,
+      602.0421741517209,
+      697.9006791176026,
+      804.8184307568804,
+      924.0713402370258,
+      1057.0825212751363,
+      1205.4392729743354,
+      1370.912021979035,
+      1555.4754499967162,
+      1761.3320588131342,
+      1990.9384540158524,
+      2247.034661084924,
+      2532.676823696554,
+      2851.273674447427,
+      3206.627213225879,
+      3602.9780786683955,
+      4045.0561541451525,
+      4538.137012185001,
+      5088.104870923781,
+      5701.522813871536,
+      6385.711110971606,
+      7148.834575601923,
+      7999.999999999997
+    ],
+    "compression": "x/(1+x); stimulus_increment=input_gain*x/(1+x); no_stimulus_normalization",
+    "envelope_reference_level_db": 85.0,
+    "envelope_reference_peak_pa": 0.5029733718731743,
+    "envelope_unit": "dimensionless_pressure_amplitude_ratio_to_reference_sine_peak",
+    "evidence": "engineering_prior_unvalidated",
+    "input_gain_source": "candidate_dynamics.parameters.input_gain",
+    "neural_drive_unit": "dimensionless_sigmoid_argument_not_spikes_per_second",
+    "noise_std_source": "candidate_dynamics.config.noise_std",
+    "noise_tau_source": "candidate_dynamics.noise_tau_secs",
+    "pooling": "clip_each_channel_at_zero_then_equal_mean_32_channels_per_ear",
+    "pressure_reference_rms_pa": 0.00002,
+    "revision": "fixed_pressure_mean_v1",
+    "sample_rate_hz": 1000.0
+  },
+  "level_profile": {
+    "frequency_response": [
+      {
+        "frequency_hz": 50.0,
+        "left_offset_db": 0.0,
+        "right_offset_db": 0.0
+      },
+      {
+        "frequency_hz": 8000.0,
+        "left_offset_db": 0.0,
+        "right_offset_db": 0.0
+      }
+    ],
+    "id": "paired-burst-virtual80-flat",
+    "kind": "virtual_reference",
+    "reference_point": "virtual_model",
+    "reference_signal": {
+      "frequency_hz": 1000.0,
+      "left_level_db_spl": 80.0,
+      "right_level_db_spl": 80.0,
+      "rms_dbfs": -20.0
+    },
+    "sample_rate_hz": 48000,
+    "schema_version": 1,
+    "valid_range": {
+      "max_frequency_hz": 8000.0,
+      "max_level_db_spl": 90.0,
+      "min_frequency_hz": 50.0,
+      "min_level_db_spl": 0.0
+    }
+  },
+  "offline_parameters_only": true,
+  "phase": "development",
+  "production_snapshot": {
+    "config": {
+      "integration_substeps": 4,
+      "noise_std": 0.0,
+      "parameter_seed": null
+    },
+    "end_guard_secs": 0.006,
+    "evidence": "engineering_prior_unvalidated",
+    "fhn_readout_a_b_epsilon_timescale_inputscale": [
+      0.7,
+      0.8,
+      0.08,
+      300.0,
+      1.5
+    ],
+    "fhn_readout_gain": 2.0,
+    "initial_e_i": [
+      0.1,
+      0.1
+    ],
+    "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+    "integrator": "rk4_zero_order_hold_v1",
+    "neutral_arousal": 0.5,
+    "noise_tau_secs": 0.02,
+    "output_unit": "dimensionless_population_difference",
+    "parameters": {
+      "arousal_gain": 0.8,
+      "baseline_excitation": 0.8,
+      "input_gain": 4.0,
+      "tau_e_secs": 0.008,
+      "tau_i_secs": 0.012
+    },
+    "priors": {
+      "arousal_gain": {
+        "high": 0.96,
+        "low": 0.6400000000000001
+      },
+      "baseline_excitation": {
+        "high": 0.96,
+        "low": 0.6400000000000001
+      },
+      "input_gain": {
+        "high": 4.8,
+        "low": 3.2
+      },
+      "tau_e_secs": {
+        "high": 0.0096,
+        "low": 0.0064
+      },
+      "tau_i_secs": {
+        "high": 0.0144,
+        "low": 0.009600000000000001
+      }
+    },
+    "revision": "candidate_wc_ei_v1",
+    "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+    "sigmoid_thresholds": [
+      3.0,
+      3.0
+    ],
+    "start_guard_secs": 1.0,
+    "weights_ee_ei_ie_ii": [
+      8.0,
+      10.0,
+      10.0,
+      2.0
+    ]
+  },
+  "protocol_sha256": "6cb71465a23425f952a34941f0f5836db481c2485cc496baccf3a61acd28b486",
+  "source_sha256": {
+    "bridge": "5c1db91c7b4789ee1c1dc6d42ed7756533fde402d2bf68b6b1112c9001fdfa91",
+    "contract": "1a30845b392b41bdea7ca2443bc937e37bcff6cb5bcf7d5a355e1bcc04a85a8a",
+    "kernel": "8adb15d267c0d89735a075e2a631ab402f25f7171a04b868c44be7a33143c8b9",
+    "protocol": "0ae8c693df5b1511c8f7905646181c119d6d26ac5bb081250bae3202dfd2b25c"
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "file": "README.md",
+    "url": "https://raw.githubusercontent.com/lenaiggueho/Supplementary-material-BIOSIGNALS/017d44e63bab649d66768fdd145123328cb8b940/README.md",
+    "bytes": 609,
+    "git_blob": "82b0b0673b8f6b49d050c9e4a777819bec71bbaa",
+    "sha256": "1fee29152f1f1a20d560dd5a6dd25f4b88e7defdc370a8bb6257b563abb968a8"
+  },
+  {
+    "file": "stimulus_brownnoise.wav",
+    "url": "https://raw.githubusercontent.com/lenaiggueho/Supplementary-material-BIOSIGNALS/017d44e63bab649d66768fdd145123328cb8b940/stimulus_brownnoise.wav",
+    "bytes": 1920044,
+    "git_blob": "b68ae17d3b04e7ab137f92526eab41d8a62cc233",
+    "sha256": "a5b536af7a7ebcf5ca20e3abcfe7b774af70505292567360fc53b2c65e3b5e1a"
+  },
+  {
+    "file": "stimulus_catspurring.wav",
+    "url": "https://raw.githubusercontent.com/lenaiggueho/Supplementary-material-BIOSIGNALS/017d44e63bab649d66768fdd145123328cb8b940/stimulus_catspurring.wav",
+    "bytes": 1920044,
+    "git_blob": "a8ffc8f35a56b3dffd25916ca3a07607199c39f1",
+    "sha256": "c336c14a545a4ed743c8f1afb8908fd6187d85b84fcf2394f48fedc0dcb9b2e8"
+  },
+  {
+    "file": "stimulus_cicadas.wav",
+    "url": "https://raw.githubusercontent.com/lenaiggueho/Supplementary-material-BIOSIGNALS/017d44e63bab649d66768fdd145123328cb8b940/stimulus_cicadas.wav",
+    "bytes": 1920044,
+    "git_blob": "159d15eccc090670734808b67ba699392eed143e",
+    "sha256": "2a24041986d8135301d017b10104538b62958cf8657bbe013a880e0c1e9ae191"
+  },
+  {
+    "file": "stimulus_sinusoid.wav",
+    "url": "https://raw.githubusercontent.com/lenaiggueho/Supplementary-material-BIOSIGNALS/017d44e63bab649d66768fdd145123328cb8b940/stimulus_sinusoid.wav",
+    "bytes": 1920044,
+    "git_blob": "b40b1c5d119dcc34d96e85f0d2b6d4baf8c91e16",
+    "sha256": "98b49ab3bd77dbc89fb6bfe716b423504dc2c613e15663c4e3ea78cfc8c1b106"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "status": "passed_documentation_consistency_checks",
+  "checked_at_utc": "2026-09-23T06:14:52.058425+00:00",
+  "checks": {
+    "budget_trajectories": 864,
+    "budget_counts_replay_and_ears": true,
+    "disjoint_levels_and_split_counts": true,
+    "epoch_cycles": 40,
+    "measurement_window_cycles": 320,
+    "channel_count": 20,
+    "matched_shape_grid_sizes": 9,
+    "metadata_cache_files_verified": 8,
+    "metadata_access_failures_retained": [
+      {
+        "url": "https://ddfe.curtin.edu.au/tvw4-am97/",
+        "error": "The read operation timed out"
+      }
+    ],
+    "local_markdown_links_verified": 6,
+    "prior_code_hashes_verified": 22,
+    "prior_protected_hashes_verified": 341,
+    "prior_result_hashes_verified": 9
+  },
+  "empirical_calibration_performed": false,
+  "new_simulations_performed": 0,
+  "new_individual_eeg_opened": false,
+  "new_test_suite_run": false,
+  "reason_no_suite_run": "Only new research/protocol documentation and mutable registers changed; protected implementation hashes verified."
+}

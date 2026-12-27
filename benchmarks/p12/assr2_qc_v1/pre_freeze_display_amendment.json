@@ -1,0 +1,17 @@
+{
+  "created_at_utc": "2026-09-22T06:18:06.621282+00:00",
+  "scope": "display_only_before_freeze_and_before_new_ASSR_outcomes",
+  "changes": [
+    "subtract_each_trace_median_for_display_only",
+    "plot_every_original_sample_to_preserve_short_spikes"
+  ],
+  "unchanged_across_three_pre_freeze_audits_sha256": {
+    "qc_windows.jsonl": "bdcd6fccd5031798994f07d639800b738cc464bb930865665a0489c48a50ef4b",
+    "qc_intervals.json": "01c1b9fcddcff7e9cdf64f129ba750dc49ff7a8f3f9a851f8c4a2ee5f24f62a2",
+    "retention_by_condition.csv": "3eca8b2f2d3e0f5ef063a2225d622ac07a48b6b947226ec5a66fc110ff7cdc9c",
+    "review_selection.json": "d9e9b953dd2065bf3ccb2a8c4eef331ee0e8138c0ed7219ffdef7437a79b8bf1"
+  },
+  "threshold_changes": 0,
+  "mask_changes": 0,
+  "selection_changes": 0
+}

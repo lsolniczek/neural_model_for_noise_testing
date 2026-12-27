@@ -99,8 +99,9 @@ impl BrainType {
     /// Stage 7 candidate-v2 brain profile priors.
     ///
     /// These are structured, serializable assumptions for inspection and later
-    /// calibration. They are metadata-only in Stage 7 and do not retune
-    /// candidate cortical dynamics yet.
+    /// calibration. Historical schema 4–7 treated them as metadata only.
+    /// P-04 schema 8 maps their directions to explicit engineering priors in
+    /// `neural::candidate_dynamics`; this does not establish clinical validity.
     ///
     /// Aperiodic priors stay intentionally unspecified (except the normal
     /// reference baseline) until cohort-specific calibration evidence exists.

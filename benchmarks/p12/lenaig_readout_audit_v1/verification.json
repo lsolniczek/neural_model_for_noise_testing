@@ -1,0 +1,20 @@
+{
+  "protected_files_unchanged": 271,
+  "archived_replayed_traces_verified": 720,
+  "audit_features_replayed_identically": true,
+  "recovery_replayed_identically": true,
+  "new_NMM_simulations": 0,
+  "new_human_EEG_opened": false,
+  "physical_calibration_qualified": false,
+  "promotion_allowed": false,
+  "verified_at_utc": "2026-09-22T19:39:16.322587+00:00",
+  "artifacts_sha256": {
+    "summary.json": "e16057bbb767830ec26388bbdca86688e83f998ee95686356fc5c15382fa7a46",
+    "model_design.json": "25bae3edfecc95005416761b61f90de845b13c50c2140b46988b80f3c7901592",
+    "design_seal.json": "81620009885ee28cb17a1940521625aa6cceaff5a83165b395b2b7f837030737",
+    "README.md": "a8f28ce6a42bd962846f5c610b944224356e6dd4f92e152b0dea111f51776fb1",
+    "protocol.json": "52500787b5fc353b1f752e9d359172598dc5b5a54461ee5ab46a0b1a95f6d70a",
+    "result_seal.json": "96e85c5d28147096a0a36e39c1ef9f55884e6072bdb083dfd9b9fc3813563717",
+    "audit_features.json": "f19140d41f8f2faed9d2c2daec75d7ee45a1ca45551fa72aacbb69f30dabd3b2"
+  }
+}

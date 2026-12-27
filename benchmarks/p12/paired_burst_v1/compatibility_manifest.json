@@ -1,0 +1,264 @@
+{
+  "audio_manifest_sha256": "91fb309d419206358a6d799543e728038eb7a40e2f6ab376ad6c7437035db035",
+  "combined": {
+    "blake3": "09630b9d32770103b938a50b62c4bc98c789637f48cb62df78156f983bd9738c",
+    "file": "combined.f64",
+    "samples": 4000,
+    "sha256": "96568ddf45fbad22d7419f13915a35ae74239a9424dcb56fc7dc69080db9ee8a"
+  },
+  "conditions": [
+    {
+      "channels": {
+        "blake3": "e2e1d8a1208f5044b3d1d38bd340702738d3d8e53a986042d6d7ab8cc60dd3e3",
+        "file": "d_l70_pair_g100_channels.f64",
+        "samples": 128000,
+        "sha256": "2cf5e87b122cea41ac27ba385430352f55655cc718a5a5dd0f15f7354a31663f"
+      },
+      "condition": {
+        "gap_ms": 100,
+        "id": "d_l70_pair_g100",
+        "kind": "pair",
+        "level_db": 70,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "left",
+      "input": {
+        "blake3": "e7cdfca23531fd3041ce9bd36a92d109875d66129b3add09607207aa7b8d8585",
+        "file": "d_l70_pair_g100_input.f64",
+        "samples": 4000,
+        "sha256": "fa85be26f8d2ff46aa16623bd38236d0f81a641afe02abd3f1b08f66f70ef14f"
+      },
+      "seed_hex": "7f51e01dd70939e42a298b3bc2e3f059685388794834622ca6f707b3f8c1cb27",
+      "traces": {
+        "excitation": {
+          "blake3": "06a3496d224de24395c1bda4c4470498636be7076112b93efa0d5c0707b34ad4",
+          "file": "d_l70_pair_g100_excitation.f64",
+          "samples": 4000,
+          "sha256": "c3eb94dbe5d271bb8cb7d850df9ffd2f3ed502fe393535860a8284a36c2f9709"
+        },
+        "inhibition": {
+          "blake3": "6c95455f3954f84a754c106152e7ca2f694fdd4621922a615d05ef7b8aabc670",
+          "file": "d_l70_pair_g100_inhibition.f64",
+          "samples": 4000,
+          "sha256": "90703e752de31fcd98dcca30d079f1dba7b4bd3ae9d35c7e67fb9dd76805a4a0"
+        },
+        "response": {
+          "blake3": "49a322be36c197441dc3bede047ea453d640ffd3a46122200a43840c9798e758",
+          "file": "d_l70_pair_g100_response.f64",
+          "samples": 4000,
+          "sha256": "ce429eac93e3af017bc5d15ee37d215ec50c9b6f99baa2493a4adfaf36106203"
+        },
+        "solver_input_blake3": "e7cdfca23531fd3041ce9bd36a92d109875d66129b3add09607207aa7b8d8585"
+      },
+      "whole_band_level_db": 53.639122967963324
+    },
+    {
+      "channels": {
+        "blake3": "3f680d48d5709ab57666e2e470245032b451053ccb0c0dc7028d14e4397a9929",
+        "file": "silence4_channels.f64",
+        "samples": 128000,
+        "sha256": "7b331c02e313c7599d5a90212e17e6d3cb729bd2e1c9b873c302a63c95a2f9bf"
+      },
+      "condition": {
+        "gap_ms": null,
+        "id": "silence4",
+        "kind": "silence",
+        "level_db": null,
+        "onset_a_ms": 2000,
+        "realization": 0,
+        "samples": 4000
+      },
+      "ear": "right",
+      "input": {
+        "blake3": "de183c44272b138f9ad10726f951fabc26bb7935ef114e651093298fe3daf67a",
+        "file": "silence4_input.f64",
+        "samples": 4000,
+        "sha256": "0c92bddb4e96f3ea9ec9f0f64a668255a6c15527ac09f6f119cafde60c7c4a39"
+      },
+      "seed_hex": "0b99c991fd8df3c48fccc8246946036346200c3e0885f583852c857c77b9a140",
+      "traces": {
+        "excitation": {
+          "blake3": "0ec8fdefad8f75646469d5b612b4f75c00a87fd04f0313851a0ba155e7434670",
+          "file": "silence4_excitation.f64",
+          "samples": 4000,
+          "sha256": "5fb3f78b729ee5fed73c3fee14f87b62c6e6ad9f797cde86df72e9d7c4fbee9c"
+        },
+        "inhibition": {
+          "blake3": "6e08965d243e700a9b8738c898c8f5ba3df24229d7b27b21632574a707aae1be",
+          "file": "silence4_inhibition.f64",
+          "samples": 4000,
+          "sha256": "f38ceb8c71b787a8d34ab5886887e59cb45cc400335a26f27fb89703af9804ca"
+        },
+        "response": {
+          "blake3": "84929c68331701cd2480ec714966a66e9e7f8b207d1e6335a48f0f890d68a2da",
+          "file": "silence4_response.f64",
+          "samples": 4000,
+          "sha256": "83792a149367cd82a5682ff1ae8d7e41ef3bb2858d9ae9a4e444e90207272d91"
+        },
+        "solver_input_blake3": "de183c44272b138f9ad10726f951fabc26bb7935ef114e651093298fe3daf67a"
+      },
+      "whole_band_level_db": null
+    }
+  ],
+  "ear_simulations": 2,
+  "execution_seconds": 0.194027708,
+  "input_drive_contract": {
+    "channel_center_frequencies_hz": [
+      49.999999999999986,
+      82.16910588506992,
+      118.04957861622441,
+      158.06960055934655,
+      202.70675370748023,
+      252.49371894207505,
+      308.0246328210303,
+      369.96217775275534,
+      439.0454901673795,
+      516.098981057879,
+      602.0421741517209,
+      697.9006791176026,
+      804.8184307568804,
+      924.0713402370258,
+      1057.0825212751363,
+      1205.4392729743354,
+      1370.912021979035,
+      1555.4754499967162,
+      1761.3320588131342,
+      1990.9384540158524,
+      2247.034661084924,
+      2532.676823696554,
+      2851.273674447427,
+      3206.627213225879,
+      3602.9780786683955,
+      4045.0561541451525,
+      4538.137012185001,
+      5088.104870923781,
+      5701.522813871536,
+      6385.711110971606,
+      7148.834575601923,
+      7999.999999999997
+    ],
+    "compression": "x/(1+x); stimulus_increment=input_gain*x/(1+x); no_stimulus_normalization",
+    "envelope_reference_level_db": 85.0,
+    "envelope_reference_peak_pa": 0.5029733718731743,
+    "envelope_unit": "dimensionless_pressure_amplitude_ratio_to_reference_sine_peak",
+    "evidence": "engineering_prior_unvalidated",
+    "input_gain_source": "candidate_dynamics.parameters.input_gain",
+    "neural_drive_unit": "dimensionless_sigmoid_argument_not_spikes_per_second",
+    "noise_std_source": "candidate_dynamics.config.noise_std",
+    "noise_tau_source": "candidate_dynamics.noise_tau_secs",
+    "pooling": "clip_each_channel_at_zero_then_equal_mean_32_channels_per_ear",
+    "pressure_reference_rms_pa": 0.00002,
+    "revision": "fixed_pressure_mean_v1",
+    "sample_rate_hz": 1000.0
+  },
+  "level_profile": {
+    "frequency_response": [
+      {
+        "frequency_hz": 50.0,
+        "left_offset_db": 0.0,
+        "right_offset_db": 0.0
+      },
+      {
+        "frequency_hz": 8000.0,
+        "left_offset_db": 0.0,
+        "right_offset_db": 0.0
+      }
+    ],
+    "id": "paired-burst-virtual80-flat",
+    "kind": "virtual_reference",
+    "reference_point": "virtual_model",
+    "reference_signal": {
+      "frequency_hz": 1000.0,
+      "left_level_db_spl": 80.0,
+      "right_level_db_spl": 80.0,
+      "rms_dbfs": -20.0
+    },
+    "sample_rate_hz": 48000,
+    "schema_version": 1,
+    "valid_range": {
+      "max_frequency_hz": 8000.0,
+      "max_level_db_spl": 90.0,
+      "min_frequency_hz": 50.0,
+      "min_level_db_spl": 0.0
+    }
+  },
+  "offline_parameters_only": true,
+  "phase": "compatibility",
+  "production_snapshot": {
+    "config": {
+      "integration_substeps": 4,
+      "noise_std": 0.0,
+      "parameter_seed": null
+    },
+    "end_guard_secs": 0.006,
+    "evidence": "engineering_prior_unvalidated",
+    "fhn_readout_a_b_epsilon_timescale_inputscale": [
+      0.7,
+      0.8,
+      0.08,
+      300.0,
+      1.5
+    ],
+    "fhn_readout_gain": 2.0,
+    "initial_e_i": [
+      0.1,
+      0.1
+    ],
+    "input_pooling": "equal_mean_channels_per_ear_then_x_over_1_plus_x",
+    "integrator": "rk4_zero_order_hold_v1",
+    "neutral_arousal": 0.5,
+    "noise_tau_secs": 0.02,
+    "output_unit": "dimensionless_population_difference",
+    "parameters": {
+      "arousal_gain": 0.8,
+      "baseline_excitation": 0.8,
+      "input_gain": 4.0,
+      "tau_e_secs": 0.008,
+      "tau_i_secs": 0.012
+    },
+    "priors": {
+      "arousal_gain": {
+        "high": 0.96,
+        "low": 0.6400000000000001
+      },
+      "baseline_excitation": {
+        "high": 0.96,
+        "low": 0.6400000000000001
+      },
+      "input_gain": {
+        "high": 4.8,
+        "low": 3.2
+      },
+      "tau_e_secs": {
+        "high": 0.0096,
+        "low": 0.0064
+      },
+      "tau_i_secs": {
+        "high": 0.0144,
+        "low": 0.009600000000000001
+      }
+    },
+    "revision": "candidate_wc_ei_v1",
+    "score_contract": "legacy_goal_formula_on_wc_response_and_fhn_readout_v1",
+    "sigmoid_thresholds": [
+      3.0,
+      3.0
+    ],
+    "start_guard_secs": 1.0,
+    "weights_ee_ei_ie_ii": [
+      8.0,
+      10.0,
+      10.0,
+      2.0
+    ]
+  },
+  "protocol_sha256": "6cb71465a23425f952a34941f0f5836db481c2485cc496baccf3a61acd28b486",
+  "source_sha256": {
+    "bridge": "5c1db91c7b4789ee1c1dc6d42ed7756533fde402d2bf68b6b1112c9001fdfa91",
+    "contract": "1a30845b392b41bdea7ca2443bc937e37bcff6cb5bcf7d5a355e1bcc04a85a8a",
+    "kernel": "8adb15d267c0d89735a075e2a631ab402f25f7171a04b868c44be7a33143c8b9",
+    "protocol": "0ae8c693df5b1511c8f7905646181c119d6d26ac5bb081250bae3202dfd2b25c"
+  }
+}

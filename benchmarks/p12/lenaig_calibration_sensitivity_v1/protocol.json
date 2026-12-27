@@ -1,0 +1,204 @@
+{
+  "revision": "p12_lenaig_calibration_sensitivity_v1",
+  "scope": "virtual_calibration_stress_not_EEG_reconstruction",
+  "simulation": {
+    "carriers": [
+      "brownnoise",
+      "catspurring",
+      "cicadas",
+      "sinusoid"
+    ],
+    "seconds": 10.0,
+    "audio_sample_rate_hz": 48000,
+    "model_sample_rate_hz": 1000,
+    "noise_std": 0.015,
+    "noisy_replicas_per_phase": 4,
+    "phases": [
+      "development",
+      "confirmation"
+    ],
+    "ears": [
+      "left",
+      "right"
+    ],
+    "audio_count": 8,
+    "profile_count": 9,
+    "ear_simulations": 648,
+    "with_replay": 1296,
+    "hard_limit": 1500,
+    "run_seed": 2026092206
+  },
+  "profiles": [
+    {
+      "id": "g50_flat",
+      "reference_level_db": 50.0,
+      "shape": "flat",
+      "offsets_db": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "g50_bass",
+      "reference_level_db": 50.0,
+      "shape": "bass",
+      "offsets_db": [
+        6.0,
+        0.0,
+        -6.0
+      ]
+    },
+    {
+      "id": "g50_treble",
+      "reference_level_db": 50.0,
+      "shape": "treble",
+      "offsets_db": [
+        -6.0,
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "id": "g60_flat",
+      "reference_level_db": 60.0,
+      "shape": "flat",
+      "offsets_db": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "g60_bass",
+      "reference_level_db": 60.0,
+      "shape": "bass",
+      "offsets_db": [
+        6.0,
+        0.0,
+        -6.0
+      ]
+    },
+    {
+      "id": "g60_treble",
+      "reference_level_db": 60.0,
+      "shape": "treble",
+      "offsets_db": [
+        -6.0,
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "id": "g70_flat",
+      "reference_level_db": 70.0,
+      "shape": "flat",
+      "offsets_db": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "g70_bass",
+      "reference_level_db": 70.0,
+      "shape": "bass",
+      "offsets_db": [
+        6.0,
+        0.0,
+        -6.0
+      ]
+    },
+    {
+      "id": "g70_treble",
+      "reference_level_db": 70.0,
+      "shape": "treble",
+      "offsets_db": [
+        -6.0,
+        0.0,
+        6.0
+      ]
+    }
+  ],
+  "reference_profile": "g60_flat",
+  "modes": [
+    "fixed_reference",
+    "matched_profile"
+  ],
+  "reference_tone": {
+    "frequency_hz": 1000.0,
+    "rms_dbfs": -20.0
+  },
+  "response_frequencies_hz": [
+    50.0,
+    1000.0,
+    8000.0
+  ],
+  "measurement": {
+    "rate_hz": 40.0,
+    "start_seconds": 1.0,
+    "end_seconds": 9.0,
+    "window": "rectangular",
+    "remove_mean": true,
+    "feature": "10log10_mean_ear_power_of_replica_mean_complex_coefficient",
+    "power_floor": 1e-30,
+    "model_of_EEG_sensors": false
+  },
+  "recovery": {
+    "runs": 100,
+    "people": 3,
+    "noise_sd": [
+      0.0,
+      0.1,
+      0.3,
+      0.6
+    ],
+    "target_noise": 0.3,
+    "person_intercept_sd": 0.5,
+    "log_person_gain_sd": 0.15,
+    "condition_noise_fraction": 0.1,
+    "seed": 2026092207,
+    "minimum_NMM_recovery": 0.8,
+    "maximum_false_NMM": 0.2,
+    "folds": "leave_one_person_and_entire_carrier_out",
+    "predictors": "zero_noise_fixed_reference_or_matched_virtual_profile",
+    "readout": "shared_intercept_nonnegative_gain",
+    "tie_tolerance": 1e-10
+  },
+  "linear_baseline": {
+    "lowpass_tau_seconds": [
+      0.0025,
+      0.005,
+      0.01,
+      0.02,
+      0.04
+    ],
+    "orders": [
+      1,
+      2
+    ],
+    "resonance_hz": [
+      10.0,
+      20.0,
+      40.0,
+      60.0
+    ],
+    "quality_factors": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "resonator": "scipy.signal.iirpeak",
+    "selection": "training_MSE_only"
+  },
+  "seed_pairing": "same_carrier_ear_phase_replica_across_profiles",
+  "measurement_noise_pairing": "same_source_phase_noise_across_profiles_and_modes",
+  "input_normalization": false,
+  "physical_SPL": null,
+  "measured_calibration_available": false,
+  "source_receipts_sha256": "d8495062f255b1c30553a7db46fc5c452d83892ff34f48d7510622b256c99084",
+  "new_human_EEG_analysis_allowed": false,
+  "promotion_allowed": false,
+  "neural_parameter_fitting": false,
+  "drive_abs_limit": 4.0
+}

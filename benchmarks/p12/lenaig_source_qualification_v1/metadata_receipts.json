@@ -1,0 +1,17 @@
+{
+  "before": {
+    "url": "https://zenodo.org/api/records/21156618",
+    "file": "zenodo_before.json",
+    "bytes": 5191,
+    "sha256": "84f5c60e7764748d4d37c12a66542bb44c1528ea4d262da4fdc17be4274eccac",
+    "content_type": "application/json"
+  },
+  "after": {
+    "url": "https://zenodo.org/api/records/21156618",
+    "file": "zenodo_after.json",
+    "bytes": 5191,
+    "sha256": "84f5c60e7764748d4d37c12a66542bb44c1528ea4d262da4fdc17be4274eccac",
+    "content_type": "application/json"
+  },
+  "published_file_identity_unchanged": true
+}

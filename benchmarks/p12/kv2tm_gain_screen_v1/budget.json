@@ -1,0 +1,17 @@
+{
+  "hard_limit": 1000,
+  "protocol_sha256": "19f433c64caeb39d0d14d20e2227851002799be92a15f589d47bb3f43464f179",
+  "reservations": [
+    {
+      "output": "/Users/lukasz/Library/Caches/nmm/p12_kv2tm_gain_screen_v1/model",
+      "ticket": "t000",
+      "trajectories": 297
+    },
+    {
+      "output": "/Users/lukasz/Library/Caches/nmm/p12_kv2tm_gain_screen_v1/replay",
+      "ticket": "t001",
+      "trajectories": 297
+    }
+  ],
+  "source_manifest_sha256": "a1d48a966c4800dc7190e512fc2244271a882267b647f45646d5e3b7020876b9"
+}
